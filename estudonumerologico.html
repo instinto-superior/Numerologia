@@ -1427,7 +1427,7 @@ const nomesExibicao = {
     "comportamento": "Tendências de Comportamento",
     "motivacao": "Sua Motivação ",
     "influencia": "Sua Aparencia e Influência ",
-    "Personalidade": "Sua Personalidade de Impacto Real",
+    "Personalidade": "Personalidade",
     "CaminhodeVida": "Caminho de Vida e Destino",
     "Propósito": "Missão, Objetivo ou Propósito",
     "Maturidade": "Sua Fase de Maturidade",
@@ -4468,12 +4468,12 @@ html += renderizarBotaoSimples("📺 Galeria de Vídeos ", "tela-videos-exclusiv
 
 html += renderizarBotaoSimples("Índice completo das seções", "tela-sumario", "");    
 html += renderizarBotaoComVideo("Parte 1: Essência e Identidade", "tela-parte2", VIDEOS_SUMARIO.parte1);
-html += renderizarBotaoComVideo("Parte 2: Performance dos Pilares do Instinto Natural", "tela-parte1", VIDEOS_SUMARIO.parte2);
+html += renderizarBotaoComVideo("Parte 2: Performance Natural", "tela-parte1", VIDEOS_SUMARIO.parte2);
 html += renderizarBotaoComVideo("Parte 3: Alinhamento e Desafios", "tela-parte3", VIDEOS_SUMARIO.parte3);
 html += renderizarBotaoComVideo("Parte 4: Finalidade e Realização", "tela-parte4", VIDEOS_SUMARIO.parte4);
-html += renderizarBotaoComVideo("Parte 5: Ciclos de Vida", "tela-parte5", VIDEOS_SUMARIO.parte5);
-html += renderizarBotaoComVideo("Parte 6: Ano Pessoal e seus Meses", "tela-parte6", VIDEOS_SUMARIO.parte6);
-html += renderizarBotaoComVideo("Parte 7: Influências de Momento (Trânsito e Pilares)", "tela-parte7", VIDEOS_SUMARIO.parte7);
+html += renderizarBotaoComVideo("Parte 5: Fases da Vida", "tela-parte5", VIDEOS_SUMARIO.parte5);
+html += renderizarBotaoComVideo("Parte 6: Ciclos Temporais", "tela-parte6", VIDEOS_SUMARIO.parte6);
+html += renderizarBotaoComVideo("Parte 7: Clima Operacional", "tela-parte7", VIDEOS_SUMARIO.parte7);
 html += renderizarBotaoComVideo("Parte 8: A Grande Matriz", "tela-parte9", VIDEOS_SUMARIO.parte8);
 html += renderizarBotaoComVideo("Parte 9: Complementares", "tela-parte8", VIDEOS_SUMARIO.parte9);
 html += renderizarBotaoComVideo("Parte 10: Filosofia e Numerologia", "tela-parte10", VIDEOS_SUMARIO.parte10);
@@ -5286,7 +5286,7 @@ const listaItensSintese = [
 ];
 
 function calcularFrequenciaDosNumeros(listaItens) {
-  const numerosValidosNumerologia = [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 22, 33, 44, 55, 66, 77, 88, 99];
+  const numerosValidosNumerologia = [1, 2, 3, 4, 5, 6, 7, 8, 9];
   const contagem = {};
   numerosValidosNumerologia.forEach(n => contagem[n] = 0);
   
