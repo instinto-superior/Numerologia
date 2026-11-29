@@ -3912,34 +3912,11 @@ function renderizarCardsEmGrid(listaItens, idGrid) {
 function montarBlocoUnicoDeVideos(res) {
     if (!res) return;
 
-    const videosIntro = [
-        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "naNvhAbhgpY" },
-        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "naNvhAbhgpY" }
-    ];
-const chavesIntroComVideo = [
-    "dia",
-    "essencia",
-    "talento",
-    "motivacao",
-    "influencia",
-    "comportamento",
-    "Personalidade",
-    "inclinacoes",
-    "CaminhodeVida",
-    "Relacionamento",
-    "proposito",
-    "Maturidade",
-    "ciclos",
-    "desafios",
-    "momentos",
-    "anoPessoal",
-    "deficiencias",
-    "deficitRecorrente"
-];
+    const introSeDisponivel = (chave, tituloCustomizado) => {
+        const itemIntro = (typeof textos !== "undefined" && textos.introducoes)
+            ? textos.introducoes[chave]
+            : null;
 
-const itensIntroVideos = (typeof textos !== "undefined" && textos.introducoes)
-    ? chavesIntroComVideo.flatMap(chave => {
-        const itemIntro = textos.introducoes[chave];
         const rawID = (typeof itemIntro === "object" && itemIntro !== null)
             ? itemIntro.videoID
             : itemIntro;
@@ -3955,27 +3932,44 @@ const itensIntroVideos = (typeof textos !== "undefined" && textos.introducoes)
 
         if (!idDecodificado) return [];
 
-        const nomeSeção = (typeof nomesExibicao !== "undefined" && nomesExibicao[chave])
-            ? nomesExibicao[chave]
-            : chave;
+        const nomeSecao = tituloCustomizado
+            || (typeof nomesExibicao !== "undefined" && nomesExibicao[chave])
+            || chave;
 
         return [{
-            titulo: `Introdução - ${nomeSeção}`,
+            titulo: `Introdução - ${nomeSecao}`,
             videoIDDireto: idDecodificado
         }];
-    })
-    : [];
-    const videosResultados = [
-      ...introSeDisponivel("dia", "Dia de Nascimento"),
-        { titulo: "Dia de Nascimento", valor: res.dia, objeto: textos.dia },
-        { titulo: "Essência", valor: res.essencia, objeto: textos.essencia },
-        { titulo: "Talento Oculto", valor: res.talento, objeto: textos.talento },
-        { titulo: "Motivação", valor: res.motivacao, objeto: textos.motivacao },
-        { titulo: "Influência", valor: res.influencia, objeto: textos.influencia },
-        { titulo: "Comportamento", valor: res.comportamento, objeto: textos.comportamento },
-        { titulo: "Personalidade", valor: res.Personalidade, objeto: textos.Personalidade },
-       
+    };
 
+    const videosIntro = [
+        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "naNvhAbhgpY" },
+        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "naNvhAbhgpY" }
+    ];
+
+    const videosResultados = [
+        ...introSeDisponivel("dia", "Dia de Nascimento"),
+        { titulo: "Dia de Nascimento", valor: res.dia, objeto: textos.dia },
+
+        ...introSeDisponivel("essencia", "Essência"),
+        { titulo: "Essência", valor: res.essencia, objeto: textos.essencia },
+
+        ...introSeDisponivel("talento", "Talento Oculto"),
+        { titulo: "Talento Oculto", valor: res.talento, objeto: textos.talento },
+
+        ...introSeDisponivel("motivacao", "Motivação"),
+        { titulo: "Motivação", valor: res.motivacao, objeto: textos.motivacao },
+
+        ...introSeDisponivel("influencia", "Influência"),
+        { titulo: "Influência", valor: res.influencia, objeto: textos.influencia },
+
+        ...introSeDisponivel("comportamento", "Comportamento"),
+        { titulo: "Comportamento", valor: res.comportamento, objeto: textos.comportamento },
+
+        ...introSeDisponivel("Personalidade", "Personalidade"),
+        { titulo: "Personalidade", valor: res.Personalidade, objeto: textos.Personalidade },
+
+        ...introSeDisponivel("inclinacoes", "Inclinações"),
         ...(Array.isArray(res.inclinacoes) && res.inclinacoes.length > 0
             ? (() => {
                 let inclinacoesParaVideos = res.inclinacoes;
@@ -4000,31 +3994,61 @@ const itensIntroVideos = (typeof textos !== "undefined" && textos.introducoes)
             })()
             : []),
 
+        ...introSeDisponivel("CaminhodeVida", "Caminho de Vida"),
         { titulo: "Caminho de Vida", valor: res.CaminhodeVida, objeto: textos.CaminhodeVida || textos.caminhodevida },
+
+        ...introSeDisponivel("Relacionamento", "Relacionamento"),
         { titulo: "Relacionamento", valor: res.Relacionamento, objeto: textos.Relacionamento },
+
+        ...introSeDisponivel("proposito", "Propósito"),
         { titulo: "Propósito", valor: res.Propósito, objeto: textos.proposito || {} },
+
+        ...introSeDisponivel("Maturidade", "Maturidade"),
         { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
+
+        ...introSeDisponivel("equilibrio", "Como Começa / Como Termina"),
         { titulo: "Como Começa", valor: res.equilibrio?.inicio, objeto: textos.equilibrioInicio },
         { titulo: "Como Termina", valor: res.equilibrio?.fim, objeto: textos.equilibrioFim },
+
+        ...introSeDisponivel("deficitRecorrente", "Déficit Recorrente"),
         { titulo: "Déficit Recorrente", valor: res.deficitRecorrente, objeto: textos.deficitRecorrente },
+
+        ...introSeDisponivel("subconsciente", "Subconsciente"),
         { titulo: "Subconsciente", valor: res.subconsciente, objeto: textos.subconsciente },
+
+        ...introSeDisponivel("ciclos", "Ciclos de Vida"),
         { titulo: "1° Ciclo de Vida", valor: res.ciclos?.[1], objeto: textos.ciclos },
         { titulo: "2° Ciclo de Vida", valor: res.ciclos?.[2], objeto: textos.ciclos },
         { titulo: "3° Ciclo de Vida", valor: res.ciclos?.[3], objeto: textos.ciclos },
+
+        ...introSeDisponivel("momentos", "Momentos Decisivos"),
         { titulo: "1° Momento Decisivo", valor: res.momentos?.[1], objeto: textos.momentos },
         { titulo: "2° Momento Decisivo", valor: res.momentos?.[2], objeto: textos.momentos },
         { titulo: "3° Momento Decisivo", valor: res.momentos?.[3], objeto: textos.momentos },
         { titulo: "4° Momento Decisivo", valor: res.momentos?.[4], objeto: textos.momentos },
+
+        ...introSeDisponivel("desafios", "Desafios"),
         { titulo: "1° Desafio", valor: res.desafios?.[1], objeto: textos.desafios },
         { titulo: "2° Desafio", valor: res.desafios?.[2], objeto: textos.desafios },
         { titulo: "Desafio Principal", valor: res.desafios?.[3], objeto: textos.desafios },
+
+        ...introSeDisponivel("anoPessoal", "Ano Pessoal"),
         { titulo: "Ano Pessoal", valor: res.anoPessoal, objeto: textos.anoPessoal },
         { titulo: "Próximo Ano Pessoal", valor: res.proximoAnoPessoal, objeto: textos.proximoAnoPessoal },
+
+        ...introSeDisponivel("planos", "Pilar de Dominância Natural"),
         { titulo: "Pilar de dominância Natural", valor: res.planoDominanteNome, objeto: textos.planos || {} },
+
+        ...introSeDisponivel("perfilNativo", "Expressão Nativa Natural"),
         { titulo: "Expressão Nativa Natural", valor: res.perfilNativoTexto, objeto: textos.perfilNativo || {} },
+
+        ...introSeDisponivel("transitos", "Trânsito Atual"),
         { titulo: "Trânsito Atual", valor: res.transitoFinal, objeto: textos.transitos || {} },
+
+        ...introSeDisponivel("regentePiramide", "Regente da Matriz"),
         { titulo: "Regente da Matriz", valor: res.regentePiramide, objeto: textos.regentePiramide || {} },
 
+        ...introSeDisponivel("deficiencias", "Fraqueza"),
         ...(Array.isArray(res.deficiencias)
             ? res.deficiencias.map(num => ({
                 titulo: "Fraqueza",
@@ -4033,6 +4057,7 @@ const itensIntroVideos = (typeof textos !== "undefined" && textos.introducoes)
             }))
             : []),
 
+        ...introSeDisponivel("deficitsOcultos", "Déficit Oculto"),
         ...(Array.isArray(res.deficitsOcultos)
             ? res.deficitsOcultos.map(num => ({
                 titulo: "Déficit Oculto",
