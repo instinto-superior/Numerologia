@@ -3916,8 +3916,57 @@ function montarBlocoUnicoDeVideos(res) {
         { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "naNvhAbhgpY" },
         { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "naNvhAbhgpY" }
     ];
+const chavesIntroComVideo = [
+    "dia",
+    "essencia",
+    "talento",
+    "motivacao",
+    "influencia",
+    "comportamento",
+    "Personalidade",
+    "inclinacoes",
+    "CaminhodeVida",
+    "Relacionamento",
+    "proposito",
+    "Maturidade",
+    "ciclos",
+    "desafios",
+    "momentos",
+    "anoPessoal",
+    "deficiencias",
+    "deficitRecorrente"
+];
 
+const itensIntroVideos = (typeof textos !== "undefined" && textos.introducoes)
+    ? chavesIntroComVideo.flatMap(chave => {
+        const itemIntro = textos.introducoes[chave];
+        const rawID = (typeof itemIntro === "object" && itemIntro !== null)
+            ? itemIntro.videoID
+            : itemIntro;
+
+        if (!rawID) return [];
+
+        let idDecodificado = null;
+        try {
+            idDecodificado = atob(rawID);
+        } catch (e) {
+            idDecodificado = rawID;
+        }
+
+        if (!idDecodificado) return [];
+
+        const nomeSeção = (typeof nomesExibicao !== "undefined" && nomesExibicao[chave])
+            ? nomesExibicao[chave]
+            : chave;
+
+        return [{
+            titulo: `Introdução - ${nomeSeção}`,
+            videoIDDireto: idDecodificado
+        }];
+    })
+    : [];
     const videosResultados = [
+      ...introSeDisponivel("dia", "Dia de Nascimento"),
         { titulo: "Dia de Nascimento", valor: res.dia, objeto: textos.dia },
         { titulo: "Essência", valor: res.essencia, objeto: textos.essencia },
         { titulo: "Talento Oculto", valor: res.talento, objeto: textos.talento },
