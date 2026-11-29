@@ -1434,7 +1434,7 @@ const nomesExibicao = {
     "Relacionamento": "Seu Número de Relacionamento",
     "anoPessoal": " Seu Ano Pessoal ",
     "essencia": "A Essência da sua Alma",
-    "talento": "Talento ou habilidade Oculta",
+    "talento": "Talento Oculta",
     "equilibrio": "Pilar de Equilíbrio Emocional",
     "inclinacoes": "Suas Inclinações Ocultas",
     "subconsciente": "Seu Mecanismo do Subconsciente",
@@ -5727,7 +5727,7 @@ html += `
 // ==========================================
 // BLOCO INDIVIDUAL: INCLINAÇÕES (inclinacoes)
 // ==========================================
-tituloBonito = "Inclinacoes";
+tituloBonito = "Inclinacão Oculta";
 let conteudoInclinacoes = "";
 
 if (res.inclinacoes && res.inclinacoes.length > 0) {
@@ -5876,7 +5876,7 @@ const blocosResultadosHTML = listaNumerosHabilidade.map((num) => {
     `;
 }).join("");
 
-tituloBonito = "Habilidades Especiais e Deficiencias";
+tituloBonito = "Habilidades Especiais";
 
 html += `
 <div class="separador-luxo">
@@ -5939,7 +5939,7 @@ html += `
 
 
 
- tituloBonito = "Seus 4 Pilares do Instinto Natural";    
+ tituloBonito = "Pilares do Instinto Natural";    
 html += `
 <div class="separador-luxo">
     <div class="caixa-interna">
@@ -6183,7 +6183,7 @@ const videoDesafio3 = window.desembaralharID(videoDesafio3Bruto);
 const idVideoIntrodesafioEmbaralhado = "ejFuVzNybU5lRUk="; 
 const idVideoIntrodesafio = window.desembaralharID(idVideoIntrodesafioEmbaralhado);
 
-tituloBonito = "O seu DESAFIO PRINCIPAL"; 
+tituloBonito = "DESAFIO PRINCIPAL "; 
 
 html += `
 <div class="separador-luxo">
@@ -6430,8 +6430,8 @@ html += `
 // 2. CICLOS, MOMENTOS E DESAFIOS DE JORNADA
 // ==========================================
 ["ciclos", "momentos", "desafios"].forEach(sec => {
-    tituloBonito = sec === "ciclos" ? "Ciclos da Vida" : 
-                   sec === "momentos" ? "Momentos de decisão" : "Desafios de Jornada";    
+    tituloBonito = sec === "ciclos" ? "Ciclos de Influência" : 
+                   sec === "momentos" ? "Momentos de Decisão" : "Desafios de Jornada";    
     
     // Busca os dados da INTRODUÇÃO (com suporte para variações de nomenclatura)
     const dadosIntroo = (typeof textos !== 'undefined' && textos.introducoes) ? (textos.introducoes[sec] || textos.introducoes[sec === "momentos" ? "momentosdecisao" : sec]) : "";
