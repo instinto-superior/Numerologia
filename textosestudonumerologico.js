@@ -6518,7 +6518,7 @@ window.bancoEquilibrioUnificado = {
             conteudo: `<h3>Início Amplo e Conclusão Abrangente (9 → 9)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com visão larga, atenção ao panorama completo e abertura para considerar o impacto maior desde o primeiro passo. Sua atitude inicial evita respostas estreitas diante de desafios.</p>
             <p>Na conclusão, você mantém essa mesma amplitude de visão, encerrando ciclos com maturidade, senso de conjunto e consolidação do que foi construído. Esse padrão favorece fechamentos maduros e abrangentes, pedindo apenas foco prático e limites claros para concluir sem se sobrecarregar.</p>`,
-            videoID: "cklia1hCN0g2aWM"
+            videoID: "aFR0RXpFZDY4Yzg"
         },
 
  
