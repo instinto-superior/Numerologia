@@ -4007,8 +4007,8 @@ function montarBlocoUnicoDeVideos(res) {
         { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
 
         ...introSeDisponivel("equilibrio", "Como Começa / Como Termina"),
-        { titulo: "Como Começa", valor: res.equilibrio?.inicio, objeto: textos.equilibrioInicio },
-        { titulo: "Como Termina", valor: res.equilibrio?.fim, objeto: textos.equilibrioFim },
+        { titulo: "Como Começa", valor: res.equilibrio?.combinacoes, objeto: textos. combinacoes },
+       
 
         ...introSeDisponivel("deficitRecorrente", "Déficit Recorrente"),
         { titulo: "Déficit Recorrente", valor: res.deficitRecorrente, objeto: textos.deficitRecorrente },
