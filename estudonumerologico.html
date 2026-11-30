@@ -1132,19 +1132,41 @@ input[type="text"], select {
 
 
     <script>
-        const tabela = { A:1, J:1, I:1, Q:1, Y:1, B:2, K:2, R:2, C:3, G:3, L:3, S:3, D:4, M:4, T:4, E:5, H:5, N:5, U:6, V:6, W:6, X:6, Ç:3, O:7, Z:7, F:8, P:8 };
+const tabela = { 
+            A:1, J:1, S:1, 
+            B:2, K:2, T:2, 
+            C:3, L:3, U:3, Ç:3, 
+            D:4, M:4, V:4, 
+            E:5, N:5, W:5, 
+            F:6, O:6, X:6, 
+            G:7, P:7, Y:7, 
+            H:8, Q:8, Z:8, 
+            I:9, R:9 
+        };
         const vogais = ["A","E","I","O","U","Y"];
-    // Títulos amigáveis para cada estrutura
-    const titulosEstrutura = {
-        "FMMM": "Ponto de Equilíbrio",
-        "FFMM": "Dualidade de Potência",
-        "FFFM": "Tripé de Sustentação Ampla",
-        "FMMf": "Equilíbrio com Ponto de Resgate",
-        "Ffff": "Estrutura de Especialização",
-        "FFff": "Binário de Extremos",
-        "FMff": "Pico de Transição Dinâmica"
-    };
-const mapaMatriz = { A:1,I:1,Q:1,J:1,Y:1, B:2,K:2,R:2, C:3,G:3,L:3,S:3, D:4,M:4,T:4, E:5,H:5,N:5, U:6,V:6,W:6,X:6,Ç:3, O:7,Z:7, F:8,P:8 };
+        
+        // Títulos amigáveis para cada estrutura
+        const titulosEstrutura = {
+            "FMMM": "Ponto de Equilíbrio",
+            "FFMM": "Dualidade de Potência",
+            "FFFM": "Tripé de Sustentação Ampla",
+            "FMMf": "Equilíbrio com Ponto de Resgate",
+            "Ffff": "Estrutura de Especialização",
+            "FFff": "Binário de Extremos",
+            "FMff": "Pico de Transição Dinâmica"
+        };
+
+        const mapaMatriz = { 
+            A:1, J:1, S:1, 
+            B:2, K:2, T:2, 
+            C:3, L:3, U:3, Ç:3, 
+            D:4, M:4, V:4, 
+            E:5, N:5, W:5, 
+            F:6, O:6, X:6, 
+            G:7, P:7, Y:7, 
+            H:8, Q:8, Z:8, 
+            I:9, R:9 
+        };
    
 // Tabelas para o Plano de Expressão
 const tabelaExpressao = {
