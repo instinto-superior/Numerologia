@@ -1182,30 +1182,28 @@ input[type="text"], select {
 // 1. Função que limpa e personaliza qualquer texto que venha do banco
 
  
-const mapa = { A:1,I:1,Q:1,J:1,Y:1, B:2,K:2,R:2, C:3,G:3,L:3,S:3, D:4,M:4,T:4, E:5,H:5,N:5, U:6,V:6,W:6,X:6, O:7,Z:7, F:8,P:8 };
+const mapa = {
+    A: 1, J: 1, S: 1,
+    B: 2, K: 2, T: 2,
+    C: 3, L: 3, U: 3,
+    D: 4, M: 4, V: 4,
+    E: 5, N: 5, W: 5,
+    F: 6, O: 6, X: 6,
+    G: 7, P: 7, Y: 7,
+    H: 8, Q: 8, Z: 8,
+    I: 9, R: 9
+};
 
-function valorLetra(letra){
-    if(!letra || letra===" ") return 0;
-    let normal = letra.normalize("NFD");
-    let base = normal[0];
-    let acentos = normal.slice(1);
+function valorLetra(letra) {
+    if (!letra || letra === " ") return 0;
+
+    // Normaliza em NFD, remove todos os sinais diacríticos/acentos e converte para maiúscula
+    let base = letra.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
+
     let valorBase = mapa[base] ?? 0;
-    let somaAcentos = 0, multAcentos = 1;
-    for(let a of acentos){
-        if(a === "\u0301") somaAcentos += 2;
-        else if(a === "\u0302") somaAcentos += 7;
-        else if(a === "\u0303") somaAcentos += 3;
-        else if(a === "\u0327") somaAcentos += 3;
-        else if (a === "\u030a") somaAcentos += 7;     // Círculo/Grau superior (°)     
-        else if(a === "\u0300") multAcentos *= 2;
-        else if(a === "\u0308") multAcentos *= 2;
-    }
-    
-    let resultado = (valorBase + somaAcentos) * multAcentos;
-    
-    // A CORREÇÃO ESTÁ AQUI: 
-    // Reduzimos o resultado final para um único dígito (1-9)
-    return reduzir(resultado); 
+    if (valorBase === 0) return 0;
+
+    return reduzir(valorBase);
 }
 
 function reduzir(n) {
