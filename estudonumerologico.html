@@ -5342,13 +5342,13 @@ const listaItensSintese = [
     { label: "Inclinações Ocultas", valor: res.inclinacoes, categoria: "inclinacoes" },
     { label: "Subconsciente", valor: res.subconsciente, categoria: "subconsciente" },
     { label: "Déficit Comportamental", valor: vDeficitFinal, categoria: "deficits" },
-    { label: "Habilidades / Deficiências", valor: vHabDefFinal, categoria: "Potencias" },
-    { label: "Fraquezas / Inibições", valor: (res.deficiencias && res.deficiencias.length > 0) ? res.deficiencias : "Livre", categoria: "deficiencias" },
+    { label: "Habilidade", valor: vHabDefFinal, categoria: "Potencias" },
+    { label: "Fraquezas", valor: (res.deficiencias && res.deficiencias.length > 0) ? res.deficiencias : "Livre", categoria: "deficiencias" },
     { label: "Caminho de Vida", valor: res.CaminhodeVida, categoria: "CaminhodeVida" },
     { label: "Propósito", valor: res.Propósito, categoria: "Propósito" },
     { label: "Maturidade", valor: res.Maturidade, categoria: "Maturidade" },
     { label: "Profissão", valor: formatarProfissoesSimples(res), categoria: null },
-    { label: "Ciclos da Vida", valor: res.ciclos, categoria: "ciclos" },
+    { label: "Ciclos de Vida", valor: res.ciclos, categoria: "ciclos" },
     { label: "Desafios", valor: res.desafios, categoria: "desafios" },
     { label: "Momentos de Decisão", valor: res.momentos, categoria: "momentos" },
     { label: "Ano Pessoal", valor: res.anoPessoal, categoria: "anoPessoal" },
@@ -5367,10 +5367,10 @@ function calcularFrequenciaDosNumeros(listaItens) {
   let totalValidos = 0;
 
   const categoriasPermitidas = [
-    "dia", "essencia", "motivacao", "desejoOculto", "influencia", 
-    "Personalidade", "comportamento", "Relacionamento", "talento", 
+    "dia", "essencia", "motivacao",  "influencia", 
+    "Personalidade", "comportamento", "talento", 
     "inclinacoes", "subconsciente", "deficits", "Potencias", 
-    "deficiencias", "CaminhodeVida", "Propósito", "Maturidade", 
+    "deficiencias", "CaminhodeVida", "Propósito",  
     "ciclos", "desafios", "momentos", "equilibrio"
   ];
 
