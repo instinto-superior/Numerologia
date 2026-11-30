@@ -1626,19 +1626,19 @@ function calcularTalentoEspecial(nomeCompleto) {
 }
 
         
-function calcularIntensidadeAtributo(nums, resultados, faltantes,  d3, regenteMatriz, negativasMatriz, vibPlano, statusPlano, dominantePerfil, planoAtual) {
+function calcularIntensidadeAtributo(nums, resultados, faltantes,  nomeRaw, d3, regenteMatriz, negativasMatriz, vibPlano, statusPlano, dominantePerfil, planoAtual) {
     let nota = 5.5; 
 
     // MOTOR DE STATUS
-    if (statusPlano === "forte") nota += 2.18; 
-    else if (statusPlano === "medio") nota += 1.53;
-    else if (statusPlano === "fraco") nota -= 2.13;
+    if (statusPlano === "forte") nota += 1.9; 
+    else if (statusPlano === "medio") nota += 1.5;
+    else if (statusPlano === "fraco") nota -= 1.5;
 
     // MODULAÇÃO POR PERFIL
     const perfil = (dominantePerfil || "neutro").toLowerCase();
-    if (perfil === "criativo") nota += 1.33;
-    else if (perfil === "neutro") nota += 1.25;
-    else if (perfil === "indeciso") nota -= 1.23;
+    if (perfil === "criativo") nota += 1.5;
+    else if (perfil === "neutro") nota += 1.5;
+    else if (perfil === "indeciso") nota -= 1.5;
 
     // DNA E SOMBRAS
     let dnaPositivo = [
@@ -1674,7 +1674,7 @@ function calcularIntensidadeAtributo(nums, resultados, faltantes,  d3, regenteMa
         nota -= (sombras.filter(num => num === n).length * 1.5);
         
         if (faltantes.includes(n.toString()) || faltantes.includes(Number(n))) {
-            nota -= 1.2;
+            nota -= 1.5;
         }
     });
 
@@ -1932,7 +1932,7 @@ function gerarTodosOsGraficos(res, faltantes, nomeRaw, d3, regenteMatriz, negati
         let htmlFinal = ""; 
 
         const ordemVisual = ["Físico", "Mental", "Emocional", "Intuitivo"].sort((a, b) => {
-            const pesos = { "forte": 3, "medio": 2, "fraco": 1 };
+            const pesos = { "forte": 1, "medio": 1, "fraco": 1 };
             return (pesos[statusPlanos[b]] || 0) - (pesos[statusPlanos[a]] || 0);
         });
 
