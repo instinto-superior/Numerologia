@@ -1065,6 +1065,7 @@ const tabela = {
 const vogais = ["A", "E", "I", "O", "U"];
 
 // Pitagórica pura: sem soma/multiplicação de acentos
+// Pitagórica pura: sem soma/multiplicação de acentos
 function calcularValorLetra(letra) {
     if (!letra) return 0;
 
@@ -1079,6 +1080,9 @@ function calcularValorLetra(letra) {
     const charFinal = String(letra).toUpperCase().trim() === "Ç" ? "Ç" : limpa[0];
     return tabela[charFinal] || 0;
 }
+
+// Mantém compatibilidade caso algum ponto ainda chame o nome antigo
+const calcularValorComAcentos = calcularValorLetra;
 
 // Redução simples até 1..9 (sem preservação de números mestres)
 function reduzir(n) {
