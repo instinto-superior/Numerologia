@@ -100,10 +100,12 @@ introducoes: {
     },
 
         
-        equilibrio: `<p><strong>Fundamento e Origem:</strong> Obtido a partir da análise das letras extremas da assinatura nominal. A primeira letra do nome completo define o padrão de iniciação (como a pessoa aborda oportunidades e dá o primeiro passo em novos projetos), enquanto a última letra do nome completo revela o padrão de conclusão (como a pessoa fecha ciclos e finaliza o que começa).</p>
+        equilibrio: {
+     conteudo:`<p><strong>Fundamento e Origem:</strong> Obtido a partir da análise das letras extremas da assinatura nominal. A primeira letra do nome completo define o padrão de iniciação (como a pessoa aborda oportunidades e dá o primeiro passo em novos projetos), enquanto a última letra do nome completo revela o padrão de conclusão (como a pessoa fecha ciclos e finaliza o que começa).</p>
 
 <p><strong>Perfil e Identidade Estática:</strong> O Número de Equilíbrio atua como um guia estratégico para momentos de alta pressão ou desafios. O balanço entre o impulso de começar e a disciplina de terminar define a eficácia das realizações, servindo como uma ferramenta de ajuste para equilibrar excessos e otimizar a postura diante de situações complexas.</p>`,
-     
+         videoID: "U1l0NndYTGNFR28"
+    },
         
         
         talento: {
