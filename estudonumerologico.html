@@ -6049,7 +6049,6 @@ html += `
 `;
 // ==========================================
 
-
 const nInicio = res.equilibrio.inicio;
 const nFim = res.equilibrio.fim;
 const chaveCombinada = `${nInicio}-${nFim}`;
@@ -6069,27 +6068,27 @@ const decodificarVideoID = (idValor) => {
     }
 };
 
-// Se tiver o ID em Base64 do vídeo de introdução, coloque a string aqui dentro; se ainda não tiver, deixe null
-const idVideoIntroequilEmbaralhado = "bmFOdmhBYmhncFk";
-const idVideoIntroequil = decodificarVideoID(idVideoIntroequilEmbaralhado);
+// Lê de textos.introducoes.equilibrio
+const introEquilObj = (typeof textos !== "undefined" && textos.introducoes && textos.introducoes.equilibrio)
+    ? textos.introducoes.equilibrio
+    : {};
+
+const textoIntroEquil = introEquilObj.conteudo || "";
+const idVideoIntroequil = decodificarVideoID(introEquilObj.videoID || null);
 const idVideoCombinacao = decodificarVideoID(blocoCombinado && blocoCombinado.video);
 
-const txtIntroEquil = renderizarBlocoComVideo(`
-<p><strong>Fundamento e Origem:</strong> A primeira letra do seu nome completo mostra suas inclinações e a atitude inicial — como você aborda oportunidades e obstáculos ao começar algo. A última letra do seu nome revela sua atitude e capacidade para concluir seus projetos.</p>
-
-<p><strong>Perfil e Identidade Estática:</strong> Juntas, essas duas referências orientam sobre a relação entre iniciar e concluir na prática, reunindo em uma leitura única a forma como você começa e como você realiza.</p>
-`, idVideoIntroequil);
+const txtIntroEquil = renderizarBlocoComVideo(textoIntroEquil, idVideoIntroequil);
+const textoCombinacaoSeguro = blocoCombinado && blocoCombinado.texto ? blocoCombinado.texto : "";
 
 const htmlEquil = `
     ${txtIntroEquil}
     <div class="grupo-respostas-bloco pula-pagina">
         <div class="secao-resultado">
-           
-            ${aplicarFiltroTexto(blocoCombinado.texto)}
+            ${textoCombinacaoSeguro}
             ${idVideoCombinacao ? gerarPlayerYouTube(idVideoCombinacao) : ""}
         </div>
     </div>
-`;   //<h3 style="text-align: center;">COMBINAÇÃO DE INÍCIO E REALIZAÇÃO: ${nInicio} → ${nFim}</h3>
+`;
 
 const textoFormatado = aplicarFiltroTexto(htmlEquil);
 
@@ -6102,7 +6101,6 @@ html += `
         <div class="texto-res">${textoFormatado}</div>
     </div>
 `;
-
     
     
 const dadosHabilidade = calcularHabilidadeEspecialCientifica(nomeRaw);
