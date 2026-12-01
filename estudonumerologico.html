@@ -1643,13 +1643,15 @@ function calcularIntensidadeAtributo(
     // 1. BASE DOMINANTE: O STATUS DO PLANO (Físico, Mental, Emocional, Intuitivo)
     const statusNorm = String(statusPlano ?? "").toLowerCase().trim();
     if (statusNorm === "forte") nota += 2.2;
-    else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 1.2;
-    else if (statusNorm === "fraco") nota -= 1.8;
+    else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 1.1;
+    else if (statusNorm === "fraco") nota -= 2.2;
 
     // 2. MODULAÇÃO PELO PERFIL DO PLANO
-    const perfil = String(dominantePerfil ?? "neutro").toLowerCase().trim();
-    if (perfil === "criativo" || perfil === "neutro") nota += 1.0;
-    else if (perfil === "indeciso") nota -= 1.0;
+const perfil = String(dominantePerfil ?? "neutro").toLowerCase().trim();
+
+if (perfil === "criativo") nota += 1.2;
+else if (perfil === "neutro") nota += 0.6;
+else if (perfil === "indeciso") nota -= 1.2;
 
     // 3. RESULTADOS ÚNICOS DO MAPA (sem repetir cálculos idênticos como Propósito/Maturidade)
     const dnaPositivo = [
