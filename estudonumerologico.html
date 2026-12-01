@@ -1169,11 +1169,38 @@ const tabela = {
         };
    
 // Tabelas para o Plano de Expressão
+// Tabelas para o Plano de Expressão (organizada por categoria)
 const tabelaExpressao = {
-    'E':'criativo','W':'indeciso','D':'neutro','M':'neutro',
-    'A':'criativo','H':'indeciso','J':'indeciso','N':'indeciso','P':'indeciso','G':'neutro','L':'neutro',
-    'I':'criativo','O':'criativo','R':'criativo','Z':'criativo','B':'indeciso','S':'indeciso','T':'indeciso','X':'indeciso',
-    'K':'criativo','F':'indeciso','Q':'indeciso','U':'indeciso','Y':'indeciso','C':'neutro','V':'neutro'
+    // --- CRIATIVO (iniciativa, projeção e abertura; inclui vogais A, E, I, O e impulsos R, Z, K) ---
+    'A': 'criativo', // 1 | Mental
+    'E': 'criativo', // 5 | Físico
+    'I': 'criativo', // 9 | Intuitivo
+    'O': 'criativo', // 6 | Emocional
+    'R': 'criativo', // 9 | Intuitivo
+    'Z': 'criativo', // 8 | Mental
+    'K': 'criativo', // 2 | Emocional
+
+    // --- NEUTRO (estabilidade, contenção e meio-termo; reúne toda a base 4 [D, M, V] e estruturais C, L, G) ---
+    'D': 'neutro',   // 4 | Físico
+    'M': 'neutro',   // 4 | Físico
+    'V': 'neutro',   // 4 | Físico
+    'C': 'neutro',   // 3 | Emocional
+    'L': 'neutro',   // 3 | Emocional
+    'G': 'neutro',   // 7 | Intuitivo
+
+    // --- INDECISO (ponderação, oscilação e dúvida; reúne letras de análise/dualidade e letras de impulso restantes) ---
+    'W': 'indeciso', // 5 | Físico
+    'N': 'indeciso', // 5 | Físico
+    'H': 'indeciso', // 8 | Mental
+    'J': 'indeciso', // 1 | Mental
+    'S': 'indeciso', // 1 | Mental
+    'B': 'indeciso', // 2 | Emocional
+    'T': 'indeciso', // 2 | Emocional
+    'F': 'indeciso', // 6 | Emocional
+    'U': 'indeciso', // 3 | Emocional
+    'X': 'indeciso', // 6 | Emocional
+    'P': 'indeciso', // 7 | Intuitivo
+    'Y': 'indeciso'  // 7 | Intuitivo
 };
 
 const gruposPlanos = {
