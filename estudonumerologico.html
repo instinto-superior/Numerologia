@@ -5889,7 +5889,7 @@ html += `
 `;
             
 // 1. A lista deve ter exatamente as chaves que você colocou no 'res'
-const listaPremium = ["dia",  "essencia", "talento", "motivacao", "influencia", "comportamento", "Personalidade"];
+const listaPremium = ["dia",  "essencia", "motivacao", "talento",  "influencia", , "Personalidade", "comportamento"];
 
 listaPremium.forEach(chave => {
     const tituloBonito = nomesExibicao[chave] || chave;
@@ -6049,58 +6049,7 @@ html += `
 `;
 // ==========================================
 
-const nInicio = res.equilibrio.inicio;
-const nFim = res.equilibrio.fim;
-const chaveCombinada = `${nInicio}-${nFim}`;
 
-const dadosCombinacao = (typeof window.bancoEquilibrioUnificado !== "undefined" && window.bancoEquilibrioUnificado.combinacoes)
-    ? window.bancoEquilibrioUnificado.combinacoes[chaveCombinada]
-    : null;
-
-const blocoCombinado = extrairDadosEquilibrio(dadosCombinacao);
-
-const decodificarVideoID = (idValor) => {
-    if (!idValor) return null;
-    try {
-        return atob(idValor);
-    } catch (e) {
-        return idValor;
-    }
-};
-
-// Lê de textos.introducoes.equilibrio
-const introEquilObj = (typeof textos !== "undefined" && textos.introducoes && textos.introducoes.equilibrio)
-    ? textos.introducoes.equilibrio
-    : {};
-
-const textoIntroEquil = introEquilObj.conteudo || "";
-const idVideoIntroequil = decodificarVideoID(introEquilObj.videoID || null);
-const idVideoCombinacao = decodificarVideoID(blocoCombinado && blocoCombinado.video);
-
-const txtIntroEquil = renderizarBlocoComVideo(textoIntroEquil, idVideoIntroequil);
-const textoCombinacaoSeguro = blocoCombinado && blocoCombinado.texto ? blocoCombinado.texto : "";
-
-const htmlEquil = `
-    ${txtIntroEquil}
-    <div class="grupo-respostas-bloco pula-pagina">
-        <div class="secao-resultado">
-            ${textoCombinacaoSeguro}
-            ${idVideoCombinacao ? gerarPlayerYouTube(idVideoCombinacao) : ""}
-        </div>
-    </div>
-`;
-
-const textoFormatado = aplicarFiltroTexto(htmlEquil);
-
-html += `
-    <div class="separador-luxo">
-        <div class="caixa-interna"><h2>Equilíbrio</h2></div>
-    </div>
-    <div class="page">
-        <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">Equilíbrio</h2>
-        <div class="texto-res">${textoFormatado}</div>
-    </div>
-`;
     
     
 const dadosHabilidade = calcularHabilidadeEspecialCientifica(nomeRaw);
@@ -6170,6 +6119,62 @@ html += `
         `}
     </div>
 `;
+
+
+
+const nInicio = res.equilibrio.inicio;
+const nFim = res.equilibrio.fim;
+const chaveCombinada = `${nInicio}-${nFim}`;
+
+const dadosCombinacao = (typeof window.bancoEquilibrioUnificado !== "undefined" && window.bancoEquilibrioUnificado.combinacoes)
+    ? window.bancoEquilibrioUnificado.combinacoes[chaveCombinada]
+    : null;
+
+const blocoCombinado = extrairDadosEquilibrio(dadosCombinacao);
+
+const decodificarVideoID = (idValor) => {
+    if (!idValor) return null;
+    try {
+        return atob(idValor);
+    } catch (e) {
+        return idValor;
+    }
+};
+
+// Lê de textos.introducoes.equilibrio
+const introEquilObj = (typeof textos !== "undefined" && textos.introducoes && textos.introducoes.equilibrio)
+    ? textos.introducoes.equilibrio
+    : {};
+
+const textoIntroEquil = introEquilObj.conteudo || "";
+const idVideoIntroequil = decodificarVideoID(introEquilObj.videoID || null);
+const idVideoCombinacao = decodificarVideoID(blocoCombinado && blocoCombinado.video);
+
+const txtIntroEquil = renderizarBlocoComVideo(textoIntroEquil, idVideoIntroequil);
+const textoCombinacaoSeguro = blocoCombinado && blocoCombinado.texto ? blocoCombinado.texto : "";
+
+const htmlEquil = `
+    ${txtIntroEquil}
+    <div class="grupo-respostas-bloco pula-pagina">
+        <div class="secao-resultado">
+            ${textoCombinacaoSeguro}
+            ${idVideoCombinacao ? gerarPlayerYouTube(idVideoCombinacao) : ""}
+        </div>
+    </div>
+`;
+
+const textoFormatado = aplicarFiltroTexto(htmlEquil);
+
+html += `
+    <div class="separador-luxo">
+        <div class="caixa-interna"><h2>Equilíbrio</h2></div>
+    </div>
+    <div class="page">
+        <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">Equilíbrio</h2>
+        <div class="texto-res">${textoFormatado}</div>
+    </div>
+`;
+    
     
  html += '</div>'; 
 
