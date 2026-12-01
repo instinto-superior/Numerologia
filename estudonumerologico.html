@@ -1626,78 +1626,94 @@ function calcularTalentoEspecial(nomeCompleto) {
 }
 
         
-function calcularIntensidadeAtributo(nums, resultados, faltantes, d3, regenteMatriz, negativasMatriz, vibPlano, statusPlano, dominantePerfil, planoAtual) {
+function calcularIntensidadeAtributo(
+    nums,
+    resultados,
+    faltantes,
+    d3,
+    regenteMatriz,
+    negativasMatriz,
+    vibPlano,
+    statusPlano,
+    dominantePerfil,
+    planoAtual
+) {
     let nota = 5.5;
 
     // 1. BASE DOMINANTE: O STATUS DO PLANO (Físico, Mental, Emocional, Intuitivo)
-    const statusNorm = (statusPlano || "").toLowerCase();
+    const statusNorm = String(statusPlano ?? "").toLowerCase().trim();
     if (statusNorm === "forte") nota += 2.2;
     else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 1.2;
     else if (statusNorm === "fraco") nota -= 1.8;
 
     // 2. MODULAÇÃO PELO PERFIL DO PLANO
-    const perfil = (dominantePerfil || "neutro").toLowerCase();
+    const perfil = String(dominantePerfil ?? "neutro").toLowerCase().trim();
     if (perfil === "criativo" || perfil === "neutro") nota += 1.0;
     else if (perfil === "indeciso") nota -= 1.0;
 
     // 3. RESULTADOS ÚNICOS DO MAPA (sem repetir cálculos idênticos como Propósito/Maturidade)
     const dnaPositivo = [
-        resultados.motivacao,
-        resultados.Personalidade,
-        resultados.influencia,
-        resultados.comportamento,
-        resultados.CaminhodeVida,
-        resultados.Propósito, // Maturidade tem o mesmo cálculo, então não repete aqui
-        resultados.subconsciente,
-        resultados.dia,
-        resultados.numEquilibrioInicio,
-        resultados.numEquilibrioFim,
-        resultados.talento,
-        resultados.essencia,
+        resultados?.motivacao,
+        resultados?.Personalidade,
+        resultados?.influencia,
+        resultados?.comportamento,
+        resultados?.CaminhodeVida,
+        resultados?.Propósito, // Maturidade tem o mesmo cálculo, então não repete aqui
+        resultados?.subconsciente,
+        resultados?.dia,
+        resultados?.numEquilibrioInicio,
+        resultados?.numEquilibrioFim,
+        resultados?.talento,
+        resultados?.essencia,
         regenteMatriz
     ].filter(v => v !== undefined && v !== null);
 
     // Habilidade e Inclinações tratados separadamente para dividir peso em caso de empate/sobreposição
-    const habNums = Array.isArray(resultados.habilidade)
+    const habNums = Array.isArray(resultados?.habilidade)
         ? resultados.habilidade
-        : (resultados.habilidade ? [resultados.habilidade] : []);
+        : (resultados?.habilidade !== undefined && resultados?.habilidade !== null ? [resultados.habilidade] : []);
 
-    const incNums = Array.isArray(resultados.inclinacoes)
+    const incNums = Array.isArray(resultados?.inclinacoes)
         ? resultados.inclinacoes
-        : (resultados.inclinacoes ? [resultados.inclinacoes] : []);
+        : (resultados?.inclinacoes !== undefined && resultados?.inclinacoes !== null ? [resultados.inclinacoes] : []);
 
     // Sombras / pontos de atenção do mapa
     const sombras = [
-        resultados.deficitRecorrente,
+        resultados?.deficitRecorrente,
         d3,
-        ...(resultados.deficitsOcultos || []),
+        ...(resultados?.deficitsOcultos || []),
         ...(Array.isArray(negativasMatriz) ? negativasMatriz : [negativasMatriz])
     ].filter(v => v !== undefined && v !== null);
 
-const tabelaPontos = {
-    "fisico": {
-        "criativo": [5],
-        "indeciso": [4],
-        "neutro": [4, 5]
-    },
-    "mental": {
-        "criativo": [1],
-        "indeciso": [5, 8],
-        "neutro": [3, 7]
-    },
-    "emocional": {
-        "criativo": [9, 6],
-        "indeciso": [2, 8],
-        "neutro": [1, 6]
-    },
-    "intuitivo": {
-        "criativo": [7, 2],
-        "indeciso": [6, 8],
-        "neutro": [3, 4]
-    }
-};
+    const tabelaPontos = {
+        "fisico": {
+            "criativo": [5],
+            "indeciso": [4],
+            "neutro": [4, 5]
+        },
+        "mental": {
+            "criativo": [1],
+            "indeciso": [5, 8],
+            "neutro": [3, 7]
+        },
+        "emocional": {
+            "criativo": [9, 6],
+            "indeciso": [2, 8],
+            "neutro": [1, 6]
+        },
+        "intuitivo": {
+            "criativo": [7, 2],
+            "indeciso": [6, 8],
+            "neutro": [3, 4]
+        }
+    };
 
-    const planoBusca = (planoAtual || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    const planoBusca = String(planoAtual ?? "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim();
+
     const listaFaltantes = Array.isArray(faltantes) ? faltantes : [];
 
     // 4. INFLUÊNCIA DOS NÚMEROS DO MAPA SOBRE O ATRIBUTO
@@ -1722,8 +1738,8 @@ const tabelaPontos = {
         if (temNaHab && temNaInc) {
             nota += 1.0; // 0.5 da habilidade + 0.5 da inclinação
         } else {
-            if (temNaHab) nota += 0.75; // Habilidade isolada (força positiva)
-            if (temNaInc) nota += 0.35; // Inclinação isolada (tendência repetitiva moderada)
+            if (temNaHab) nota += 0.75; // Habilidade isolada
+            if (temNaInc) nota += 0.35; // Inclinação isolada
         }
 
         // Influência negativa (sombras e faltantes)
@@ -1736,7 +1752,6 @@ const tabelaPontos = {
 
     return Math.min(Math.max(nota, 1.78), 9.87);
 }
-// --- NOVO MOTOR DE GRÁFICOS DINÂMICOS (PLANOS DE EXPRESSÃO) ---
 
 function calcularIntensidadeMomento(
     configAtributo,
@@ -1755,7 +1770,7 @@ function calcularIntensidadeMomento(
 ) {
     // 1. Parte da estrutura do atributo modulada pelo estado do plano NO MOMENTO
     let nota = calcularIntensidadeAtributo(
-        configAtributo.nums,
+        configAtributo?.nums,
         res,
         faltantes,
         d3,
@@ -1767,7 +1782,7 @@ function calcularIntensidadeMomento(
         planoAtual
     );
 
-    const anoP = res.anoPessoal;
+    const anoP = res?.anoPessoal;
     const desafioPrincipal = d3;
 
     // 2. Define ciclo, momento e desafio temporário conforme idade, fim1 e fim2
@@ -1776,21 +1791,21 @@ function calcularIntensidadeMomento(
     let desafioTemporarioAtivo = null;
 
     if (idadeCronologica <= fim1) {
-        cicloAtivo = res.ciclos?.[1];
-        momentoAtivo = res.momentos?.[1];
-        desafioTemporarioAtivo = res.desafios?.[1];
+        cicloAtivo = res?.ciclos?.[1];
+        momentoAtivo = res?.momentos?.[1];
+        desafioTemporarioAtivo = res?.desafios?.[1];
     } else if (idadeCronologica <= fim2) {
-        cicloAtivo = res.ciclos?.[2];
-        momentoAtivo = res.momentos?.[2];
-        desafioTemporarioAtivo = res.desafios?.[2];
+        cicloAtivo = res?.ciclos?.[2];
+        momentoAtivo = res?.momentos?.[2];
+        desafioTemporarioAtivo = res?.desafios?.[2];
     } else {
-        cicloAtivo = res.ciclos?.[3];
-        momentoAtivo = res.momentos?.[4];
+        cicloAtivo = res?.ciclos?.[3];
+        momentoAtivo = res?.momentos?.[4];
         desafioTemporarioAtivo = null;
     }
 
     // 3. Aplica a influência temporal do ciclo sobre os números do atributo
-    (configAtributo.nums || []).forEach(n => {
+    (configAtributo?.nums || []).forEach(n => {
         if (n === anoP) nota += 0.35;
         if (n === momentoAtivo) nota += 0.35;
         if (n === cicloAtivo) nota += 0.25;
@@ -1949,12 +1964,13 @@ const megaBancoAtributos = {
 
     };
 
-function gerarTodosOsGraficos(res, faltantes,  d3, regenteMatriz, negativasMatriz) {
+function gerarTodosOsGraficos(res, faltantes, d3, regenteMatriz, negativasMatriz) {
     try {
         let rankingGeral = [];
-        const dadosNaturais = calcularDadosPlanos(nomeRaw);
+        const nomeParaPlanos = res?.nomeCompleto || res?.nomeRaw || res?.nome || "";
+        const dadosNaturais = calcularDadosPlanos(nomeParaPlanos);
         const dominantePerfil = dadosNaturais.dominantePerfil || "neutro";
-        
+
         const somasValores = [
             dadosNaturais.soma.fisico || 0,
             dadosNaturais.soma.mental || 0,
@@ -1967,7 +1983,10 @@ function gerarTodosOsGraficos(res, faltantes,  d3, regenteMatriz, negativasMatri
         const vibPlanos = {};
 
         const mapaChaves = {
-            "Físico": "fisico", "Mental": "mental", "Emocional": "emocional", "Intuitivo": "intuitivo"
+            "Físico": "fisico",
+            "Mental": "mental",
+            "Emocional": "emocional",
+            "Intuitivo": "intuitivo"
         };
 
         for (let label in mapaChaves) {
@@ -1980,16 +1999,23 @@ function gerarTodosOsGraficos(res, faltantes,  d3, regenteMatriz, negativasMatri
 
         for (let nomeAtributo in megaBancoAtributos) {
             let config = megaBancoAtributos[nomeAtributo];
-            let pAlvo = config.plano; 
+            let pAlvo = config.plano;
 
             let statusRelativo = statusPlanos[pAlvo];
             let vibRelativa = vibPlanos[pAlvo];
 
             if (statusRelativo) {
                 let notaFinal = calcularIntensidadeAtributo(
-                    config.nums, res, faltantes, nomeRaw, d3, 
-                    regenteMatriz, negativasMatriz, vibRelativa, 
-                    statusRelativo, dominantePerfil, pAlvo
+                    config.nums,
+                    res,
+                    faltantes,
+                    d3,
+                    regenteMatriz,
+                    negativasMatriz,
+                    vibRelativa,
+                    statusRelativo,
+                    dominantePerfil,
+                    pAlvo
                 );
 
                 rankingGeral.push({
@@ -2000,28 +2026,30 @@ function gerarTodosOsGraficos(res, faltantes,  d3, regenteMatriz, negativasMatri
                     percentual: (notaFinal * 10).toFixed(1)
                 });
             }
-        }       
-        
-        // 1. Começamos o HTML vazio para injetar o título no momento certo
-        let htmlFinal = ""; 
+        }
+
+        let htmlFinal = "";
 
         const ordemVisual = ["Físico", "Mental", "Emocional", "Intuitivo"].sort((a, b) => {
             const pesos = { "forte": 1, "medio": 1, "fraco": 1 };
             return (pesos[statusPlanos[b]] || 0) - (pesos[statusPlanos[a]] || 0);
         });
 
-        const legendas = { "Físico": "Físico", "Emocional": "Emocional", "Intuitivo": "Intuitivo", "Mental": "Mental" };
+        const legendas = {
+            "Físico": "Físico",
+            "Emocional": "Emocional",
+            "Intuitivo": "Intuitivo",
+            "Mental": "Mental"
+        };
 
         ordemVisual.forEach((p, index) => {
             const status = statusPlanos[p];
             const cor = status === "forte" ? "#827108" : (status === "medio" ? "#555" : "#cc0000");
 
-            // 2. Abertura do Card com 'break-inside: avoid' para não separar o título do conteúdo
             htmlFinal += `
                 <div style="margin-top: 20px; margin-bottom: 30px; break-inside: avoid; border: 1px solid #ffffff; padding: 25px; border-radius: 12px; background: #fff;">
             `;
 
-            // 3. INJEÇÃO DO TÍTULO: Apenas no primeiro item do ranking (index 0)
             if (index === 0) {
                 htmlFinal += `
                     <div style="text-align:center; border-bottom: 1px solid #fff; margin-bottom: 25px; padding-bottom: 10px;">
@@ -2032,7 +2060,6 @@ function gerarTodosOsGraficos(res, faltantes,  d3, regenteMatriz, negativasMatri
                 `;
             }
 
-            // 4. Cabeçalho do Plano (Físico, Mental, etc.)
             htmlFinal += `
                     <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid ${cor}; padding-bottom: 12px; margin-bottom: 20px;">
                         <h2 style="margin:0; color:${cor}; text-transform:uppercase; font-size:20px; font-weight:bold;">${legendas[p]}</h2>
@@ -2046,15 +2073,15 @@ function gerarTodosOsGraficos(res, faltantes,  d3, regenteMatriz, negativasMatri
             subgrupos.forEach(sub => {
                 htmlFinal += `<div style="margin-bottom: 40px; padding-top: 20px; break-inside: avoid; page-break-inside: avoid;">`;
                 htmlFinal += `<h4 style="color:#000000; font-size:18px; text-align:center; text-transform:uppercase; margin: 0 0 25px 0; padding-left: 10px; font-family: sans-serif;">${sub}</h4>`;
-                
-                atributos.filter(item => item.sub === sub).sort((a,b) => b.nota - a.nota).forEach(item => {
+
+                atributos.filter(item => item.sub === sub).sort((a, b) => b.nota - a.nota).forEach(item => {
                     htmlFinal += montarBarraGrafico(item);
                 });
 
-                htmlFinal += `</div>`; 
+                htmlFinal += `</div>`;
             });
 
-            htmlFinal += `</div>`; // Fecha o card do plano
+            htmlFinal += `</div>`;
         });
 
         return htmlFinal;
@@ -2064,14 +2091,30 @@ function gerarTodosOsGraficos(res, faltantes,  d3, regenteMatriz, negativasMatri
         return `<div style="color:red;">Erro ao processar gráficos.</div>`;
     }
 }
-function gerarTodosOsGraficosMomento(res, faltantes,  d3, regenteMatriz, negativasMatriz, statusMomentoObj, indiceAno, periodoVigente, travado) {
+
+function gerarTodosOsGraficosMomento(
+    res,
+    faltantes,
+    d3,
+    regenteMatriz,
+    negativasMatriz,
+    statusMomentoObj,
+    indiceAno,
+    periodoVigente,
+    travado,
+    fim1,
+    fim2
+) {
     try {
         let rankingMomento = [];
-        
-        // Mantendo sua lógica original de captura de status e vibrações
-        const statusPlanos = statusMomentoObj.status; 
-        const vibPlanos = statusMomentoObj.vibracoes;
-        const perfilMomento = statusMomentoObj.perfil;
+
+        const statusPlanos = (statusMomentoObj && statusMomentoObj.status) ? statusMomentoObj.status : {};
+        const vibPlanos = (statusMomentoObj && statusMomentoObj.vibracoes) ? statusMomentoObj.vibracoes : {};
+        const perfilMomento = (statusMomentoObj && statusMomentoObj.perfil) ? statusMomentoObj.perfil : "neutro";
+
+        const caminhoBase = res?.CaminhodeVida ?? 1;
+        const calcFim1 = (typeof fim1 === "number" && !Number.isNaN(fim1)) ? fim1 : (37 - reduzirPuro(caminhoBase));
+        const calcFim2 = (typeof fim2 === "number" && !Number.isNaN(fim2)) ? fim2 : (calcFim1 + 27);
 
         for (let nomeAtributo in megaBancoAtributos) {
             let config = megaBancoAtributos[nomeAtributo];
@@ -2079,10 +2122,19 @@ function gerarTodosOsGraficosMomento(res, faltantes,  d3, regenteMatriz, negativ
 
             if (statusPlanos[pAlvo]) {
                 let notaFinal = calcularIntensidadeMomento(
-                    config, res, faltantes, nomeRaw, d3, 
-                    regenteMatriz, negativasMatriz, 
-                    vibPlanos[pAlvo], statusPlanos[pAlvo], 
-                    perfilMomento, pAlvo
+                    config,
+                    res,
+                    faltantes,
+                    d3,
+                    regenteMatriz,
+                    negativasMatriz,
+                    vibPlanos[pAlvo],
+                    statusPlanos[pAlvo],
+                    perfilMomento,
+                    pAlvo,
+                    indiceAno,
+                    calcFim1,
+                    calcFim2
                 );
 
                 rankingMomento.push({
@@ -2093,43 +2145,41 @@ function gerarTodosOsGraficosMomento(res, faltantes,  d3, regenteMatriz, negativ
                     percentual: (notaFinal * 10).toFixed(1)
                 });
             }
-        }   
-        
-        let html = ""; // Começamos o HTML vazio para injetar o título no momento certo
+        }
+
+        let html = "";
         const ordemVisual = ["Físico", "Mental", "Emocional", "Intuitivo"];
-        
+
         ordemVisual.forEach((p, index) => {
             const status = statusPlanos[p];
+            if (!status) return;
+
             const cor = status === "forte" ? "#827108" : (status === "medio" ? "#555" : "#cc0000");
 
-
-              // INÍCIO DO ENVOLVIMENTO (TRAVA)
             html += travado ? '<div class="conteudo-travado">' : '<div>';
-            // Início do Card Individual (com regra para não quebrar página)
             html += `
                 <div style="margin-top: 20px; margin-bottom: 30px; break-inside: avoid; border: 1px solid #ffffff; padding: 25px; border-radius: 12px; background: #fff; border-top: 5px solid ${cor};">
-                
             `;
-const idVideoIntrograficosMom = "z1nW3rmNeEI"; 
-            // SE FOR O PRIMEIRO ITEM (FÍSICO), INJETA O TÍTULO E INTRODUÇÃO AQUI DENTRO
+
+            const idVideoIntrograficosMom = "z1nW3rmNeEI";
             if (index === 0) {
                 html += `
-                    <div style=" width: 100%; text-align:center; border-bottom: 1px solid #eee; margin-bottom: 25px; padding-bottom: 15px;">
+                    <div style="width: 100%; text-align:center; border-bottom: 1px solid #eee; margin-bottom: 25px; padding-bottom: 15px;">
                         <h2 style="color:#000; margin:0; text-transform:uppercase; letter-spacing:1px; font-weight:bold; font-size: 20px;">
                            Seu indicador de Potenciais do Momento
                         </h2>
                         <div style="margin: 8px 0 15px 0;">
-                            <span style="color:var(--gold); font-weight:bold; font-size:20px;">IDADE: ${indiceAno} ANOS</span> | 
+                            <span style="color:var(--gold); font-weight:bold; font-size:20px;">IDADE: ${indiceAno} ANOS</span> |
                             <span style="color:var(--gold); font-weight:bold; font-size:20px;">PERÍODO: ${periodoVigente}</span>
                         </div>
                         <div style="font-size: 18px; line-height: 1.6; color: #333; text-align: justify; max-width: 95%; margin: 0 auto;">
                             <p style="margin:0;">Os <b>Potenciais do Momento</b> revelam como suas habilidades naturais estão sendo filtradas pelo ciclo atual. Esta análise indica quais talentos estão mais vibrantes e quais exigem mais atenção agora, servindo como um guia prático para este período específico.</p>
-                       ${idVideoIntrograficosMom ? gerarPlayerYouTube(idVideoIntrograficosMom) : ""} </div>
+                            ${idVideoIntrograficosMom ? gerarPlayerYouTube(idVideoIntrograficosMom) : ""}
+                        </div>
                     </div>
                 `;
             }
 
-            // Linha do Status do Plano (Ex: Físico - Tendência de Momento)
             html += `
                 <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee; padding-bottom: 12px; margin-bottom: 20px;">
                     <h2 style="margin:0; color:${cor}; text-transform:uppercase; font-size:18px;">${p} <small style="color:#444; font-size:12px;">(Tendência de Momento)</small></h2>
@@ -2140,27 +2190,21 @@ const idVideoIntrograficosMom = "z1nW3rmNeEI";
             const atributos = rankingMomento.filter(item => item.plano === p);
             const subgrupos = [...new Set(atributos.map(item => item.sub))];
 
-      subgrupos.forEach(sub => {
-                // Abre o subgrupo (ex: Realização, Relacionamento)
+            subgrupos.forEach(sub => {
                 html += `<div style="margin-bottom: 30px; padding-top: 10px; break-inside: avoid;">`;
                 html += `<h4 style="color:#000000; font-size:16px; text-align:center; text-transform:uppercase; margin: 0 0 15px 0;">${sub}</h4>`;
-                
-                atributos.filter(item => item.sub === sub).sort((a,b) => b.nota - a.nota).forEach(item => {
+
+                atributos.filter(item => item.sub === sub).sort((a, b) => b.nota - a.nota).forEach(item => {
                     html += montarBarraGrafico(item);
                 });
 
-                html += `</div>`; // Fecha o subgrupo
+                html += `</div>`;
             });
 
-            // --- FECHAMENTOS CRUCIAL AQUI ---
-            html += `</div>`; // 1. Fecha o Card Branco (o que tem a borda colorida no topo)
-            
-            html += `</div>`; // 2. Fecha a DIV que a interrogação abriu lá no topo (conteudo-travado ou div comum)
-
-            // 3. Adiciona o aviso de trava fora de tudo para não ficar embaçado
+            html += `</div>`;
+            html += `</div>`;
             html += travado ? '<div class="aviso-trava">🔒 CONTEÚDO LIBERADO APÓS O PERÍODO DE GARANTIA</div>' : '';
-            
-        }); // Fim do ordemVisual.forEach
+        });
 
         return html;
 
@@ -2730,7 +2774,22 @@ const siglaMomento = planosOrdenados.map(p => {
             perfil: dominanteMomento
         };
 
-        h += gerarTodosOsGraficosMomento(res, faltantes, nomeCompleto, d3, regenteMatriz, negativasMatriz, statusParaGrafico, indiceAno, periodoVigente, travado);
+       const fim1 = 37 - reduzirPuro(res?.CaminhodeVida ?? 1);
+const fim2 = fim1 + 27;
+
+h += gerarTodosOsGraficosMomento(
+    res,
+    faltantes,
+    d3,
+    regenteMatriz,
+    negativasMatriz,
+    statusParaGrafico,
+    indiceAno,
+    periodoVigente,
+    travado,
+    fim1,
+    fim2
+);
 
         return h; 
     };
@@ -4508,6 +4567,14 @@ if (candidatosInclinacao.length > 0) {
         regentePiramide: regenteVida    
     };
 
+
+
+if (res && typeof res === "object" && !res.nomeRaw) {
+    res.nomeRaw = nomeRaw;
+}
+
+
+    
     res.numEquilibrioInicio = numInicio; 
     res.numEquilibrioFim = numFim;
 
@@ -6167,7 +6234,7 @@ html += `
             ${videoIntrograficos ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrograficos)}</div>` : ""}
         </div>
 
-        ${gerarTodosOsGraficos(res, res.deficiencias, nomeRaw, res.desafios[3], regenteVida, dadosNegativas.nums)}
+       ${gerarTodosOsGraficos(res, res.deficiencias, res.desafios[3], regenteVida, dadosNegativas.nums)}
     </div>
 `;
  html += '</div>'; 
