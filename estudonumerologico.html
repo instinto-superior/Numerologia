@@ -1949,7 +1949,7 @@ const megaBancoAtributos = {
 
     };
 
-function gerarTodosOsGraficos(res, faltantes, nomeRaw, d3, regenteMatriz, negativasMatriz) {
+function gerarTodosOsGraficos(res, faltantes,  d3, regenteMatriz, negativasMatriz) {
     try {
         let rankingGeral = [];
         const dadosNaturais = calcularDadosPlanos(nomeRaw);
@@ -2064,7 +2064,7 @@ function gerarTodosOsGraficos(res, faltantes, nomeRaw, d3, regenteMatriz, negati
         return `<div style="color:red;">Erro ao processar gráficos.</div>`;
     }
 }
-function gerarTodosOsGraficosMomento(res, faltantes, nomeRaw, d3, regenteMatriz, negativasMatriz, statusMomentoObj, indiceAno, periodoVigente, travado) {
+function gerarTodosOsGraficosMomento(res, faltantes,  d3, regenteMatriz, negativasMatriz, statusMomentoObj, indiceAno, periodoVigente, travado) {
     try {
         let rankingMomento = [];
         
