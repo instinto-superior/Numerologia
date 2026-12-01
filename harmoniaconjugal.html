@@ -1065,24 +1065,20 @@ const tabela = {
 const vogais = ["A", "E", "I", "O", "U"];
 
 // Pitagórica pura: sem soma/multiplicação de acentos
-// Pitagórica pura: sem soma/multiplicação de acentos
 function calcularValorLetra(letra) {
     if (!letra) return 0;
 
-    const limpa = String(letra)
-        .toUpperCase()
+    const str = String(letra).toUpperCase().trim();
+    if (!str) return 0;
+
+    if (str === "Ç") return tabela["Ç"] || 0;
+
+    const limpa = str
         .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .trim();
+        .replace(/[\u0300-\u036f]/g, "");
 
-    if (!limpa) return 0;
-
-    const charFinal = String(letra).toUpperCase().trim() === "Ç" ? "Ç" : limpa[0];
-    return tabela[charFinal] || 0;
+    return tabela[limpa[0]] || 0;
 }
-
-// Mantém compatibilidade caso algum ponto ainda chame o nome antigo
-const calcularValorComAcentos = calcularValorLetra;
 
 // Redução simples até 1..9 (sem preservação de números mestres)
 function reduzir(n) {
@@ -1101,11 +1097,7 @@ function reduzir(n) {
     return num;
 }
 
-
-    
-
 function calcularCVLinear(dia, mes, ano) {
-
     let dataCompleta =
         dia.toString() +
         mes.toString() +
@@ -1114,9 +1106,7 @@ function calcularCVLinear(dia, mes, ano) {
     let somaTotal = 0;
 
     for (let i = 0; i < dataCompleta.length; i++) {
-
-        let digito = parseInt(dataCompleta[i]);
-
+        let digito = parseInt(dataCompleta[i], 10);
         if (!isNaN(digito)) {
             somaTotal += digito;
         }
@@ -1127,55 +1117,57 @@ function calcularCVLinear(dia, mes, ano) {
 
 // FUNÇÃO INTELIGENTE DE BUSCA DE TEXTOS POR GÊNERO
 function obterTexto(modulo, numeroChave, genero) {
-    // Se o gênero selecionado for feminino e a árvore feminina existir, busca nela
     if (genero === 'feminino' && window.textosFeminino && window.textosFeminino[modulo]) {
         return window.textosFeminino[modulo][numeroChave] || "";
     }
-    
-    // Caso contrário, recorre à árvore padrão/masculina atual
+
     if (window.textos && window.textos[modulo]) {
         return window.textos[modulo][numeroChave] || "";
     }
-    
-    return ""; // Retorna vazio se não encontrar nada
-}
-    
 
-function calcularAnoPessoal(data){
-  if(!data || data.length < 10) return 0;
-  const [dia, mes, ano] = data.split("/").map(Number);
-  const anoAtual = new Date().getFullYear();
-  return reduzir(reduzir(dia) + reduzir(mes) + reduzir(anoAtual));
-}  
+    return "";
+}
+
+function calcularAnoPessoal(data) {
+    if (!data || data.length < 10) return 0;
+    const [dia, mes, ano] = data.split("/").map(Number);
+    const anoAtual = new Date().getFullYear();
+    return reduzir(reduzir(dia) + reduzir(mes) + reduzir(anoAtual));
+}
 
 let dados1 = null;
 let dados2 = null;
 
-function calcularPessoa(nome, data){
-  nome = nome.toUpperCase();
-  let somaV=0, somaC=0;
-  let valores=[];
+function calcularPessoa(nome, data) {
+    nome = String(nome || "").toUpperCase();
+    let somaV = 0, somaC = 0;
+    let valores = [];
 
-  for(let l of nome){
-    const valor = calcularValorComAcentos(l);
-    if(!valor) continue;
-    valores.push(reduzir(valor));
-    const base = l.normalize("NFD")[0];
-    if(vogais.includes(base)) somaV += valor;
-    else somaC += valor;
-  }
+    for (let l of nome) {
+        const valor = calcularValorLetra(l);
+        if (!valor) continue;
+        valores.push(reduzir(valor));
 
-  const motivacao = reduzir(somaV);
-  const influencia = reduzir(somaC);
-  const personality = reduzir(somaV+somaC);
-  let caminho=0, proposito=0;
+        const base = l === "Ç"
+            ? "Ç"
+            : l.normalize("NFD").replace(/[\u0300-\u036f]/g, "")[0];
 
-  if(data && data.length === 10){
-    const [dia, mes, ano] = data.split("/").map(Number);
-    caminho = calcularCVLinear(dia, mes, ano);
-    proposito = reduzir(caminho+personality);
-  }
-  return { motivacao, influencia, personalidade: personality, caminho, proposito, harmonia: proposito, valores };
+        if (vogais.includes(base)) somaV += valor;
+        else somaC += valor;
+    }
+
+    const motivacao = reduzir(somaV);
+    const influencia = reduzir(somaC);
+    const personality = reduzir(somaV + somaC);
+    let caminho = 0, proposito = 0;
+
+    if (data && data.length === 10) {
+        const [dia, mes, ano] = data.split("/").map(Number);
+        caminho = calcularCVLinear(dia, mes, ano);
+        proposito = reduzir(caminho + personality);
+    }
+
+    return { motivacao, influencia, personalidade: personality, caminho, proposito, harmonia: proposito, valores };
 }
 
 function gerarPiramide(valores, elementoPiramide, elementoRegente){
