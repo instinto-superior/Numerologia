@@ -1755,7 +1755,7 @@ function calcularIntensidadeAtributo(
     dadosNegativas = null
 ) {
     // Base moderada para evitar saturação no topo do gráfico
-    let nota = 3.8;
+    let nota = 4.5;
 
     // 1. STATUS DO PLANO (base do eixo)
     const statusNorm = String(statusPlano ?? "").toLowerCase().trim();
@@ -1767,7 +1767,7 @@ function calcularIntensidadeAtributo(
     const perfil = String(dominantePerfil ?? "neutro").toLowerCase().trim();
     if (perfil === "criativo") nota += 0.25;
     else if (perfil === "neutro") nota += 0.0;
-    else if (perfil === "indeciso") nota -= 0.95;
+    else if (perfil === "indeciso") nota -= 0.35;
 
     // 3. REFERÊNCIAS DO MAPA
     const dnaPositivo = [
@@ -1805,7 +1805,7 @@ function calcularIntensidadeAtributo(
         ...(Array.isArray(negativasMatriz) ? negativasMatriz : [negativasMatriz])
     ].filter(v => v !== undefined && v !== null);
 
-    const tabelaPontos = {
+    /*const tabelaPontos = {
         "fisico": {
             "criativo": [5],
             "indeciso": [4],
@@ -1826,7 +1826,7 @@ function calcularIntensidadeAtributo(
             "indeciso": [6, 8],
             "neutro": [3, 4]
         }
-    };
+    };*/
 
     const planoBusca = String(planoAtual ?? "")
         .toLowerCase()
@@ -1839,16 +1839,16 @@ function calcularIntensidadeAtributo(
 
     // 4. PONTUAÇÃO POR NÚMERO DO ATRIBUTO
     listaNums.forEach(n => {
-        if (tabelaPontos[planoBusca]?.[perfil]?.includes(n)) {
+       /* if (tabelaPontos[planoBusca]?.[perfil]?.includes(n)) {
             nota += 0.25;
-        }
+        }*/
 
         if (n === vibPlano && statusNorm !== "fraco") {
             nota += 0.25;
         }
 
         const ocorrenciasPositivas = dnaPositivo.filter(num => num === n).length;
-        nota += Math.min(ocorrenciasPositivas, 2) * 0.18;
+        nota += Math.min(ocorrenciasPositivas, 2) * 0.50;
 
         const temNaHab = habNums.includes(n);
         const temNaInc = incNums.includes(n);
@@ -1857,7 +1857,7 @@ function calcularIntensidadeAtributo(
             nota += 0.20;
         }
         if (temNaInc) {
-            nota -= 0.50;
+            nota -= 0.25;
         }
 
         if (n === d3) {
