@@ -1663,53 +1663,18 @@ function resolverBaseTopoOriginal(arcanosTopoOriginal, piramideVida) {
     return null;
 }
 
-function extrairBloqueiosComVigencia(
-    dadosNegativas,
-    resultados,
-    piramideVida = null,
-    arcanosTopoOriginal = null
-) {
-    const lista = [];
-    const baseTopo = resolverBaseTopoOriginal(arcanosTopoOriginal, piramideVida);
+function obterNumerosNegativas(dadosNegativas, resultados) {
+    const numeros = [];
 
     if (dadosNegativas && Array.isArray(dadosNegativas.detalhes)) {
         dadosNegativas.detalhes.forEach(neg => {
             if (neg === null || neg === undefined) return;
-            const numero = Number(neg.numero);
-            if (isNaN(numero)) return;
-
-            let idadeInicio = Number(neg.idadeInicio);
-            let duracaoTotal = Number(neg.duracaoTotal);
-
-            // Calcula a faixa etária pela ordem fixa do topo quando vier colunaInicio e repeticoes
-            if ((isNaN(idadeInicio) || isNaN(duracaoTotal)) && Array.isArray(baseTopo) && baseTopo.length > 0) {
-                idadeInicio = 0;
-                duracaoTotal = 0;
-                const colIni = Number(neg.colunaInicio) || 0;
-                const rep = Number(neg.repeticoes) || 0;
-
-                for (let a = 0; a < colIni; a++) {
-                    const arcRef = baseTopo[a] || baseTopo[baseTopo.length - 1];
-                    idadeInicio += parseInt(String(arcRef)[0], 10) || 1;
-                }
-
-                for (let b = 0; b < rep; b++) {
-                    const colReal = colIni + b;
-                    const arcAtual = baseTopo[colReal] || baseTopo[baseTopo.length - 1];
-                    duracaoTotal += parseInt(String(arcAtual)[0], 10) || 1;
-                }
-            }
-
-            lista.push({
-                numero,
-                idadeInicio: isNaN(idadeInicio) ? null : idadeInicio,
-                idadeFim: (!isNaN(idadeInicio) && !isNaN(duracaoTotal)) ? (idadeInicio + duracaoTotal) : null
-            });
+            const parsed = Number(neg.numero);
+            if (!isNaN(parsed)) numeros.push(parsed);
         });
     }
 
-    // Fallback caso dadosNegativas não seja passado diretamente
-    if (lista.length === 0) {
+    if (numeros.length === 0) {
         const extras = [
             ...(Array.isArray(resultados?.sequenciaNegativa) ? resultados.sequenciaNegativa : (resultados?.sequenciaNegativa !== undefined && resultados?.sequenciaNegativa !== null ? [resultados.sequenciaNegativa] : [])),
             ...(Array.isArray(resultados?.sequenciasNegativas) ? resultados.sequenciasNegativas : (resultados?.sequenciasNegativas !== undefined && resultados?.sequenciasNegativas !== null ? [resultados.sequenciasNegativas] : [])),
@@ -1717,11 +1682,61 @@ function extrairBloqueiosComVigencia(
         ];
         extras.forEach(num => {
             const parsed = Number(num);
-            if (!isNaN(parsed)) {
-                lista.push({ numero: parsed, idadeInicio: null, idadeFim: null });
-            }
+            if (!isNaN(parsed)) numeros.push(parsed);
         });
     }
+
+    return numeros;
+}
+
+function extrairBloqueiosComVigencia(
+    dadosNegativas,
+    piramideVida = null,
+    arcanosTopoOriginal = null
+) {
+    const lista = [];
+    if (!dadosNegativas || !Array.isArray(dadosNegativas.detalhes)) {
+        return lista;
+    }
+
+    const baseTopo = (Array.isArray(arcanosTopoOriginal) && arcanosTopoOriginal.length > 0)
+        ? arcanosTopoOriginal
+        : ((piramideVida && Array.isArray(piramideVida[0]) && typeof topo === "function")
+            ? topo(piramideVida[0])
+            : null);
+
+    dadosNegativas.detalhes.forEach(neg => {
+        if (neg === null || neg === undefined) return;
+        const numero = Number(neg.numero);
+        if (isNaN(numero)) return;
+
+        let idadeInicio = Number(neg.idadeInicio);
+        let duracaoTotal = Number(neg.duracaoTotal);
+
+        if ((isNaN(idadeInicio) || isNaN(duracaoTotal)) && Array.isArray(baseTopo) && baseTopo.length > 0) {
+            idadeInicio = 0;
+            duracaoTotal = 0;
+            const colIni = Number(neg.colunaInicio) || 0;
+            const rep = Number(neg.repeticoes) || 0;
+
+            for (let a = 0; a < colIni; a++) {
+                const arcRef = baseTopo[a] || baseTopo[baseTopo.length - 1];
+                idadeInicio += parseInt(String(arcRef)[0], 10) || 1;
+            }
+
+            for (let b = 0; b < rep; b++) {
+                const colReal = colIni + b;
+                const arcAtual = baseTopo[colReal] || baseTopo[baseTopo.length - 1];
+                duracaoTotal += parseInt(String(arcAtual)[0], 10) || 1;
+            }
+        }
+
+        lista.push({
+            numero,
+            idadeInicio: isNaN(idadeInicio) ? null : idadeInicio,
+            idadeFim: (!isNaN(idadeInicio) && !isNaN(duracaoTotal)) ? (idadeInicio + duracaoTotal) : null
+        });
+    });
 
     return lista;
 }
@@ -1737,9 +1752,7 @@ function calcularIntensidadeAtributo(
     statusPlano,
     dominantePerfil,
     planoAtual,
-    dadosNegativas = null,
-    arcanosTopoOriginal = null,
-    piramideVida = null
+    dadosNegativas = null
 ) {
     // Base moderada para evitar saturação no topo do gráfico
     let nota = 3.8;
@@ -1781,13 +1794,8 @@ function calcularIntensidadeAtributo(
         ? resultados.inclinacoes
         : (resultados?.inclinacoes !== undefined && resultados?.inclinacoes !== null ? [resultados.inclinacoes] : []);
 
-    const bloqueiosDetalhados = extrairBloqueiosComVigencia(
-        dadosNegativas,
-        resultados,
-        piramideVida,
-        arcanosTopoOriginal
-    );
-    const numerosBloqueios = bloqueiosDetalhados.map(b => b.numero);
+    // Pontuação fixa natural da sequência negativa (para a vida inteira, sem tempo)
+    const numerosBloqueios = obterNumerosNegativas(dadosNegativas, resultados);
 
     // Sombras / déficits / desafio natural (d3)
     const sombras = [
@@ -1831,7 +1839,6 @@ function calcularIntensidadeAtributo(
 
     // 4. PONTUAÇÃO POR NÚMERO DO ATRIBUTO
     listaNums.forEach(n => {
-        // --- PONTUAÇÕES POSITIVAS (contidas para dar destaque às tensões reais) ---
         if (tabelaPontos[planoBusca]?.[perfil]?.includes(n)) {
             nota += 0.25;
         }
@@ -1843,7 +1850,6 @@ function calcularIntensidadeAtributo(
         const ocorrenciasPositivas = dnaPositivo.filter(num => num === n).length;
         nota += Math.min(ocorrenciasPositivas, 2) * 0.18;
 
-        // Habilidade isolada soma leve; inclinação puxa negativamente como padrão repetitivo a ajustar
         const temNaHab = habNums.includes(n);
         const temNaInc = incNums.includes(n);
 
@@ -1854,7 +1860,6 @@ function calcularIntensidadeAtributo(
             nota -= 0.50;
         }
 
-        // --- PONTUAÇÕES NEGATIVAS (desafios, sequência negativa natural, sombras e faltantes) ---
         if (n === d3) {
             nota -= 1.25;
         }
@@ -1862,7 +1867,7 @@ function calcularIntensidadeAtributo(
         const ocorrenciasSombras = sombras.filter(num => num === n && num !== d3).length;
         nota -= Math.min(ocorrenciasSombras, 3) * 0.75;
 
-        // Sequência negativa natural (peso fixo da vida toda)
+        // Sequência negativa natural (valor fixo intacto)
         const ocorrenciasBloqueios = numerosBloqueios.filter(num => num === n).length;
         nota -= Math.min(ocorrenciasBloqueios, 3) * 1.10;
 
@@ -1893,7 +1898,7 @@ function calcularIntensidadeMomento(
     piramideVida = null
 ) {
     // 1. Parte da base natural modulada pelo estado do plano NO MOMENTO
-    // (já inclui o peso fixo natural da sequência negativa)
+    // (já traz a pontuação natural intacta da sequência negativa)
     let nota = calcularIntensidadeAtributo(
         configAtributo?.nums,
         res,
@@ -1905,9 +1910,7 @@ function calcularIntensidadeMomento(
         statusPlanoMomento,
         dominanteMomento,
         planoAtual,
-        dadosNegativas,
-        arcanosTopoOriginal,
-        piramideVida
+        dadosNegativas
     );
 
     const anoP = res?.anoPessoal;
@@ -1932,10 +1935,10 @@ function calcularIntensidadeMomento(
         desafioTemporarioAtivo = null;
     }
 
-    // Bloqueios cuja janela de vigência (baseada na ordem original do topo) inclui a idade atual
+    // 3. Apenas no momento: verifica se a idade está dentro da vigência (pelo topo original)
+    // para aplicar o aumento extra de intensidade da sequência negativa
     const bloqueiosDetalhados = extrairBloqueiosComVigencia(
         dadosNegativas,
-        res,
         piramideVida,
         arcanosTopoOriginal
     );
@@ -1949,7 +1952,7 @@ function calcularIntensidadeMomento(
         )
         .map(b => b.numero);
 
-    // 3. Modulação temporal no momento
+    // 4. Modulação temporal no momento
     (configAtributo?.nums || []).forEach(n => {
         if (n === anoP) nota += 0.15;
         if (n === momentoAtivo) nota += 0.15;
@@ -1960,7 +1963,7 @@ function calcularIntensidadeMomento(
             nota -= 0.95;
         }
 
-        // Intensificação extra quando a pessoa está dentro do período de maior influência do bloqueio
+        // Aumento extra apenas quando a idade está no período ativo da sequência negativa
         const vezesAtivoNoMomento = bloqueiosAtivosNaIdade.filter(num => num === n).length;
         if (vezesAtivoNoMomento > 0) {
             nota -= Math.min(vezesAtivoNoMomento, 2) * 0.70;
