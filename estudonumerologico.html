@@ -1653,6 +1653,79 @@ function calcularTalentoEspecial(nomeCompleto) {
 }
 
         
+function resolverBaseTopoOriginal(arcanosTopoOriginal, piramideVida) {
+    if (Array.isArray(arcanosTopoOriginal) && arcanosTopoOriginal.length > 0) {
+        return arcanosTopoOriginal;
+    }
+    if (piramideVida && Array.isArray(piramideVida[0]) && typeof topo === "function") {
+        return topo(piramideVida[0]);
+    }
+    return null;
+}
+
+function extrairBloqueiosComVigencia(
+    dadosNegativas,
+    resultados,
+    piramideVida = null,
+    arcanosTopoOriginal = null
+) {
+    const lista = [];
+    const baseTopo = resolverBaseTopoOriginal(arcanosTopoOriginal, piramideVida);
+
+    if (dadosNegativas && Array.isArray(dadosNegativas.detalhes)) {
+        dadosNegativas.detalhes.forEach(neg => {
+            if (neg === null || neg === undefined) return;
+            const numero = Number(neg.numero);
+            if (isNaN(numero)) return;
+
+            let idadeInicio = Number(neg.idadeInicio);
+            let duracaoTotal = Number(neg.duracaoTotal);
+
+            // Calcula a faixa etária pela ordem fixa do topo quando vier colunaInicio e repeticoes
+            if ((isNaN(idadeInicio) || isNaN(duracaoTotal)) && Array.isArray(baseTopo) && baseTopo.length > 0) {
+                idadeInicio = 0;
+                duracaoTotal = 0;
+                const colIni = Number(neg.colunaInicio) || 0;
+                const rep = Number(neg.repeticoes) || 0;
+
+                for (let a = 0; a < colIni; a++) {
+                    const arcRef = baseTopo[a] || baseTopo[baseTopo.length - 1];
+                    idadeInicio += parseInt(String(arcRef)[0], 10) || 1;
+                }
+
+                for (let b = 0; b < rep; b++) {
+                    const colReal = colIni + b;
+                    const arcAtual = baseTopo[colReal] || baseTopo[baseTopo.length - 1];
+                    duracaoTotal += parseInt(String(arcAtual)[0], 10) || 1;
+                }
+            }
+
+            lista.push({
+                numero,
+                idadeInicio: isNaN(idadeInicio) ? null : idadeInicio,
+                idadeFim: (!isNaN(idadeInicio) && !isNaN(duracaoTotal)) ? (idadeInicio + duracaoTotal) : null
+            });
+        });
+    }
+
+    // Fallback caso dadosNegativas não seja passado diretamente
+    if (lista.length === 0) {
+        const extras = [
+            ...(Array.isArray(resultados?.sequenciaNegativa) ? resultados.sequenciaNegativa : (resultados?.sequenciaNegativa !== undefined && resultados?.sequenciaNegativa !== null ? [resultados.sequenciaNegativa] : [])),
+            ...(Array.isArray(resultados?.sequenciasNegativas) ? resultados.sequenciasNegativas : (resultados?.sequenciasNegativas !== undefined && resultados?.sequenciasNegativas !== null ? [resultados.sequenciasNegativas] : [])),
+            ...(Array.isArray(resultados?.bloqueios) ? resultados.bloqueios : (resultados?.bloqueios !== undefined && resultados?.bloqueios !== null ? [resultados.bloqueios] : []))
+        ];
+        extras.forEach(num => {
+            const parsed = Number(num);
+            if (!isNaN(parsed)) {
+                lista.push({ numero: parsed, idadeInicio: null, idadeFim: null });
+            }
+        });
+    }
+
+    return lista;
+}
+
 function calcularIntensidadeAtributo(
     nums,
     resultados,
@@ -1663,31 +1736,34 @@ function calcularIntensidadeAtributo(
     vibPlano,
     statusPlano,
     dominantePerfil,
-    planoAtual
+    planoAtual,
+    dadosNegativas = null,
+    arcanosTopoOriginal = null,
+    piramideVida = null
 ) {
-    let nota = 5.5;
+    // Base moderada para evitar saturação no topo do gráfico
+    let nota = 3.8;
 
-    // 1. BASE DOMINANTE: O STATUS DO PLANO (Físico, Mental, Emocional, Intuitivo)
+    // 1. STATUS DO PLANO (base do eixo)
     const statusNorm = String(statusPlano ?? "").toLowerCase().trim();
-    if (statusNorm === "forte") nota += 2.2;
-    else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 1.1;
-    else if (statusNorm === "fraco") nota -= 2.2;
+    if (statusNorm === "forte") nota += 1.1;
+    else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 0.2;
+    else if (statusNorm === "fraco") nota -= 1.5;
 
-    // 2. MODULAÇÃO PELO PERFIL DO PLANO
-const perfil = String(dominantePerfil ?? "neutro").toLowerCase().trim();
+    // 2. PERFIL DO PLANO (indeciso pesa mais negativamente)
+    const perfil = String(dominantePerfil ?? "neutro").toLowerCase().trim();
+    if (perfil === "criativo") nota += 0.25;
+    else if (perfil === "neutro") nota += 0.0;
+    else if (perfil === "indeciso") nota -= 0.95;
 
-if (perfil === "criativo") nota += 1.2;
-else if (perfil === "neutro") nota += 0.6;
-else if (perfil === "indeciso") nota -= 1.2;
-
-    // 3. RESULTADOS ÚNICOS DO MAPA (sem repetir cálculos idênticos como Propósito/Maturidade)
+    // 3. REFERÊNCIAS DO MAPA
     const dnaPositivo = [
         resultados?.motivacao,
         resultados?.Personalidade,
         resultados?.influencia,
         resultados?.comportamento,
         resultados?.CaminhodeVida,
-        resultados?.Propósito, // Maturidade tem o mesmo cálculo, então não repete aqui
+        resultados?.Propósito,
         resultados?.subconsciente,
         resultados?.dia,
         resultados?.numEquilibrioInicio,
@@ -1697,7 +1773,6 @@ else if (perfil === "indeciso") nota -= 1.2;
         regenteMatriz
     ].filter(v => v !== undefined && v !== null);
 
-    // Habilidade e Inclinações tratados separadamente para dividir peso em caso de empate/sobreposição
     const habNums = Array.isArray(resultados?.habilidade)
         ? resultados.habilidade
         : (resultados?.habilidade !== undefined && resultados?.habilidade !== null ? [resultados.habilidade] : []);
@@ -1706,7 +1781,15 @@ else if (perfil === "indeciso") nota -= 1.2;
         ? resultados.inclinacoes
         : (resultados?.inclinacoes !== undefined && resultados?.inclinacoes !== null ? [resultados.inclinacoes] : []);
 
-    // Sombras / pontos de atenção do mapa
+    const bloqueiosDetalhados = extrairBloqueiosComVigencia(
+        dadosNegativas,
+        resultados,
+        piramideVida,
+        arcanosTopoOriginal
+    );
+    const numerosBloqueios = bloqueiosDetalhados.map(b => b.numero);
+
+    // Sombras / déficits / desafio natural (d3)
     const sombras = [
         resultados?.deficitRecorrente,
         d3,
@@ -1744,38 +1827,47 @@ else if (perfil === "indeciso") nota -= 1.2;
         .trim();
 
     const listaFaltantes = Array.isArray(faltantes) ? faltantes : [];
+    const listaNums = Array.isArray(nums) ? nums : [];
 
-    // 4. INFLUÊNCIA DOS NÚMEROS DO MAPA SOBRE O ATRIBUTO
-    (nums || []).forEach(n => {
-        // Ressonância com o perfil do plano
+    // 4. PONTUAÇÃO POR NÚMERO DO ATRIBUTO
+    listaNums.forEach(n => {
+        // --- PONTUAÇÕES POSITIVAS (contidas para dar destaque às tensões reais) ---
         if (tabelaPontos[planoBusca]?.[perfil]?.includes(n)) {
-            nota += 0.8;
+            nota += 0.25;
         }
 
-        // Vibração do próprio plano (só soma se o plano não estiver fraco)
         if (n === vibPlano && statusNorm !== "fraco") {
-            nota += 0.8;
+            nota += 0.25;
         }
 
-        // Influência dos resultados positivos do mapa
-        nota += dnaPositivo.filter(num => num === n).length * 0.65;
+        const ocorrenciasPositivas = dnaPositivo.filter(num => num === n).length;
+        nota += Math.min(ocorrenciasPositivas, 2) * 0.18;
 
-        // Habilidade e Inclinação: se o mesmo número estiver nos dois, divide o peso (0.5 + 0.5)
+        // Habilidade isolada soma leve; inclinação puxa negativamente como padrão repetitivo a ajustar
         const temNaHab = habNums.includes(n);
         const temNaInc = incNums.includes(n);
 
-        if (temNaHab && temNaInc) {
-            nota += 1.0; // 0.5 da habilidade + 0.5 da inclinação
-        } else {
-            if (temNaHab) nota += 0.75; // Habilidade isolada
-            if (temNaInc) nota += 0.35; // Inclinação isolada
+        if (temNaHab && !temNaInc) {
+            nota += 0.20;
+        }
+        if (temNaInc) {
+            nota -= 0.50;
         }
 
-        // Influência negativa (sombras e faltantes)
-        nota -= sombras.filter(num => num === n).length * 1.1;
+        // --- PONTUAÇÕES NEGATIVAS (desafios, sequência negativa natural, sombras e faltantes) ---
+        if (n === d3) {
+            nota -= 1.25;
+        }
+
+        const ocorrenciasSombras = sombras.filter(num => num === n && num !== d3).length;
+        nota -= Math.min(ocorrenciasSombras, 3) * 0.75;
+
+        // Sequência negativa natural (peso fixo da vida toda)
+        const ocorrenciasBloqueios = numerosBloqueios.filter(num => num === n).length;
+        nota -= Math.min(ocorrenciasBloqueios, 3) * 1.10;
 
         if (listaFaltantes.includes(n.toString()) || listaFaltantes.includes(Number(n))) {
-            nota -= 1.1;
+            nota -= 1.05;
         }
     });
 
@@ -1795,9 +1887,13 @@ function calcularIntensidadeMomento(
     planoAtual,
     idadeCronologica,
     fim1,
-    fim2
+    fim2,
+    dadosNegativas = null,
+    arcanosTopoOriginal = null,
+    piramideVida = null
 ) {
-    // 1. Parte da estrutura do atributo modulada pelo estado do plano NO MOMENTO
+    // 1. Parte da base natural modulada pelo estado do plano NO MOMENTO
+    // (já inclui o peso fixo natural da sequência negativa)
     let nota = calcularIntensidadeAtributo(
         configAtributo?.nums,
         res,
@@ -1808,7 +1904,10 @@ function calcularIntensidadeMomento(
         vibPlanoMomento,
         statusPlanoMomento,
         dominanteMomento,
-        planoAtual
+        planoAtual,
+        dadosNegativas,
+        arcanosTopoOriginal,
+        piramideVida
     );
 
     const anoP = res?.anoPessoal;
@@ -1833,15 +1932,38 @@ function calcularIntensidadeMomento(
         desafioTemporarioAtivo = null;
     }
 
-    // 3. Aplica a influência temporal do ciclo sobre os números do atributo
-    (configAtributo?.nums || []).forEach(n => {
-        if (n === anoP) nota += 0.35;
-        if (n === momentoAtivo) nota += 0.35;
-        if (n === cicloAtivo) nota += 0.25;
+    // Bloqueios cuja janela de vigência (baseada na ordem original do topo) inclui a idade atual
+    const bloqueiosDetalhados = extrairBloqueiosComVigencia(
+        dadosNegativas,
+        res,
+        piramideVida,
+        arcanosTopoOriginal
+    );
+    const bloqueiosAtivosNaIdade = bloqueiosDetalhados
+        .filter(b =>
+            b.idadeInicio !== null &&
+            b.idadeFim !== null &&
+            typeof idadeCronologica === "number" &&
+            idadeCronologica >= b.idadeInicio &&
+            idadeCronologica <= b.idadeFim
+        )
+        .map(b => b.numero);
 
-        if (n === desafioPrincipal) nota -= 0.20;
+    // 3. Modulação temporal no momento
+    (configAtributo?.nums || []).forEach(n => {
+        if (n === anoP) nota += 0.15;
+        if (n === momentoAtivo) nota += 0.15;
+        if (n === cicloAtivo) nota += 0.10;
+
+        if (n === desafioPrincipal) nota -= 0.45;
         if (desafioTemporarioAtivo !== null && n === desafioTemporarioAtivo) {
-            nota -= 0.25;
+            nota -= 0.95;
+        }
+
+        // Intensificação extra quando a pessoa está dentro do período de maior influência do bloqueio
+        const vezesAtivoNoMomento = bloqueiosAtivosNaIdade.filter(num => num === n).length;
+        if (vezesAtivoNoMomento > 0) {
+            nota -= Math.min(vezesAtivoNoMomento, 2) * 0.70;
         }
     });
 
@@ -1852,7 +1974,7 @@ const megaBancoAtributos = {
     // --- PLANO FÍSICO ---
     "Ímpeto de Finalização": { nums: [1, 8, 9], plano: "Físico", sub: "EXECUÇÃO E FORÇA BRUTA" },
     "Pragmatismo Operacional": { nums: [4, 8], plano: "Físico", sub: "EXECUÇÃO E FORÇA BRUTA" },
-    "Resistência a Pressão": { nums: [9, 4, 8], plano: "Físico", sub: "EXECUÇÃO E FORÇA BRUTA" },
+    "Resistência a Pressão": { nums: [8, 4, 9], plano: "Físico", sub: "EXECUÇÃO E FORÇA BRUTA" },
     "Poder de Manifestação": { nums: [8, 1], plano: "Físico", sub: "EXECUÇÃO E FORÇA BRUTA" },
     "Vigor Biológico": { nums: [5, 1, 9], plano: "Físico", sub: "EXECUÇÃO E FORÇA BRUTA" },
     "Índice de Produtividade": { nums: [4, 8, 1], plano: "Físico", sub: "EXECUÇÃO E FORÇA BRUTA" },
@@ -1866,7 +1988,7 @@ const megaBancoAtributos = {
 
     "Rigor Metódico": { nums: [4], plano: "Físico", sub: "DISCIPLINA E ESTRUTURA" },
     "Consistência de Hábitos": { nums: [4, 9], plano: "Físico", sub: "DISCIPLINA E ESTRUTURA" },
-    "Estabilidade de Foco": { nums: [4, 1], plano: "Físico", sub: "DISCIPLINA E ESTRUTURA" },
+    "Estabilidade de Foco": { nums: [4, 7], plano: "Físico", sub: "DISCIPLINA E ESTRUTURA" },
     "Organização Logística": { nums: [4, 8], plano: "Físico", sub: "DISCIPLINA E ESTRUTURA" },
     "Persistência Material": { nums: [9, 4, 8], plano: "Físico", sub: "DISCIPLINA E ESTRUTURA" },
 
@@ -1876,31 +1998,31 @@ const megaBancoAtributos = {
     "Otimização de Tempo": { nums: [1, 4, 5], plano: "Físico", sub: "DINAMISMO E ADAPTAÇÃO FÍSICA" },
     "Audácia Empreendedora": { nums: [1, 5, 8], plano: "Físico", sub: "DINAMISMO E ADAPTAÇÃO FÍSICA" },
     "Recuperação Energética": { nums: [5, 9, 1], plano: "Físico", sub: "DINAMISMO E ADAPTAÇÃO FÍSICA" },
-    
+
     "Ambição Construtiva": { nums: [8, 1], plano: "Físico", sub: "CONEXÃO COM A MATÉRIA" },
     "Presença de Comando": { nums: [1, 8, 9], plano: "Físico", sub: "CONEXÃO COM A MATÉRIA" },
     "Solidez de Resultados": { nums: [4, 8], plano: "Físico", sub: "CONEXÃO COM A MATÉRIA" },
     "Autonomia de Movimento": { nums: [1, 5], plano: "Físico", sub: "CONEXÃO COM A MATÉRIA" },
 
     // --- PLANO EMOCIONAL ---
-    "Empatia Ressonante": { nums: [2, 6, 9], plano: "Emocional", sub: "CONEXÃO E EMPATIA" },
+    "Empatia Ressonante": { nums: [2, 9, 6], plano: "Emocional", sub: "CONEXÃO E EMPATIA" },
     "Diplomacia de Relações": { nums: [2, 6], plano: "Emocional", sub: "CONEXÃO E EMPATIA" },
     "Sensibilidade Interpessoal": { nums: [2, 3], plano: "Emocional", sub: "CONEXÃO E EMPATIA" },
-    "Espírito Colaborativo": { nums: [2, 6, 9], plano: "Emocional", sub: "CONEXÃO E EMPATIA" },
+    "Espírito Colaborativo": { nums: [2, 6, 3], plano: "Emocional", sub: "CONEXÃO E EMPATIA" },
     "Acolhimento Humano": { nums: [6, 9], plano: "Emocional", sub: "CONEXÃO E EMPATIA" },
     "Sintonia Afetiva": { nums: [2, 6], plano: "Emocional", sub: "CONEXÃO E EMPATIA" },
 
-    "Entusiasmo Vital": { nums: [3, 5], plano: "Emocional", sub: "ALEGRIA E PRAZER" },
+    "Entusiasmo Vital": { nums: [3, 1, 5], plano: "Emocional", sub: "ALEGRIA E PRAZER" },
     "Capacidade de Desfrute": { nums: [3, 6], plano: "Emocional", sub: "ALEGRIA E PRAZER" },
     "Otimismo Contagiante": { nums: [3, 9], plano: "Emocional", sub: "ALEGRIA E PRAZER" },
     "Fluidez Social": { nums: [3, 2, 5], plano: "Emocional", sub: "ALEGRIA E PRAZER" },
-    "Leveza de Espírito": { nums: [3, 5], plano: "Emocional", sub: "ALEGRIA E PRAZER" },
+    "Leveza de Espírito": { nums: [3, 5, 9], plano: "Emocional", sub: "ALEGRIA E PRAZER" },
     "Magnetismo Pessoal": { nums: [3, 1, 8], plano: "Emocional", sub: "ALEGRIA E PRAZER" },
 
     "Estabilidade Emocional": { nums: [6, 4], plano: "Emocional", sub: "EQUILÍBRIO E HARMONIA" },
     "Paz Interior": { nums: [2, 7, 9], plano: "Emocional", sub: "EQUILÍBRIO E HARMONIA" },
     "Senso de Justiça Afetiva": { nums: [6, 8, 9], plano: "Emocional", sub: "EQUILÍBRIO E HARMONIA" },
-    "Segurança Sentimental": { nums: [6, 2], plano: "Emocional", sub: "EQUILÍBRIO E HARMONIA" },
+    "Segurança Sentimental": { nums: [6, 4, 2], plano: "Emocional", sub: "EQUILÍBRIO E HARMONIA" },
     "Resiliência do Coração": { nums: [9, 6], plano: "Emocional", sub: "EQUILÍBRIO E HARMONIA" },
     "Zelo e Cuidado": { nums: [6, 2], plano: "Emocional", sub: "EQUILÍBRIO E HARMONIA" },
 
@@ -1927,7 +2049,7 @@ const megaBancoAtributos = {
     "Inteligência Competitiva": { nums: [1, 8], plano: "Mental", sub: "ESTRATÉGIA E VISÃO DE FUTURO" },
 
     "Raciocínio Analítico": { nums: [7, 4], plano: "Mental", sub: "LÓGICA E PROCESSAMENTO" },
-    "Estruturação Lógica": { nums: [4, 2], plano: "Mental", sub: "LÓGICA E PROCESSAMENTO" },
+    "Estruturação Lógica": { nums: [4, 7], plano: "Mental", sub: "LÓGICA E PROCESSAMENTO" },
     "Foco e Concentração": { nums: [1, 7, 4], plano: "Mental", sub: "LÓGICA E PROCESSAMENTO" },
     "Precisão de Dados": { nums: [4, 7], plano: "Mental", sub: "LÓGICA E PROCESSAMENTO" },
     "Capacidade de Síntese": { nums: [9, 3, 1], plano: "Mental", sub: "LÓGICA E PROCESSAMENTO" },
@@ -1942,9 +2064,9 @@ const megaBancoAtributos = {
 
     "Curiosidade Investigativa": { nums: [7, 5], plano: "Mental", sub: "APRENDIZADO E ESPECIALIZAÇÃO" },
     "Domínio Técnico": { nums: [4, 7, 8], plano: "Mental", sub: "APRENDIZADO E ESPECIALIZAÇÃO" },
-    "Apreensão de Sistemas": { nums: [4, 2], plano: "Mental", sub: "APRENDIZADO E ESPECIALIZAÇÃO" },
+    "Apreensão de Sistemas": { nums: [4, 2, 7], plano: "Mental", sub: "APRENDIZADO E ESPECIALIZAÇÃO" },
     "Mentalidade Inovadora": { nums: [1, 5], plano: "Mental", sub: "APRENDIZADO E ESPECIALIZAÇÃO" },
-    "Memória Estruturada": { nums: [4, 7], plano: "Mental", sub: "APRENDIZADO E ESPECIALIZAÇÃO" },
+    "Memória Estruturada": { nums: [4, 7, 2], plano: "Mental", sub: "APRENDIZADO E ESPECIALIZAÇÃO" },
     "Filtro de Relevância": { nums: [8, 7, 4], plano: "Mental", sub: "APRENDIZADO E ESPECIALIZAÇÃO" },
 
     "Solução de Complexidades": { nums: [7, 9], plano: "Mental", sub: "RESOLUÇÃO DE PROBLEMAS" },
@@ -1955,28 +2077,28 @@ const megaBancoAtributos = {
     "Gestão de Prioridades": { nums: [1, 4, 8], plano: "Mental", sub: "RESOLUÇÃO DE PROBLEMAS" },
 
     // --- PLANO INTUITIVO ---
-    "Percepção Extrassensorial": { nums: [7, 9, 2], plano: "Intuitivo", sub: "SABEDORIA E CONHECIMENTO INTERNO" },
+    "Percepção Extrassensorial": { nums: [7, 2], plano: "Intuitivo", sub: "SABEDORIA E CONHECIMENTO INTERNO" },
     "Discernimento Interior": { nums: [7, 9], plano: "Intuitivo", sub: "SABEDORIA E CONHECIMENTO INTERNO" },
     "Profundidade Analítica": { nums: [7], plano: "Intuitivo", sub: "SABEDORIA E CONHECIMENTO INTERNO" },
     "Sabedoria Ancestral": { nums: [9, 7], plano: "Intuitivo", sub: "SABEDORIA E CONHECIMENTO INTERNO" },
     "Conexão com o Invisível": { nums: [7, 2], plano: "Intuitivo", sub: "SABEDORIA E CONHECIMENTO INTERNO" },
-    "Busca pela Verdade": { nums: [7, 9], plano: "Intuitivo", sub: "SABEDORIA E CONHECIMENTO INTERNO" },
+    "Busca pela Verdade": { nums: [7, 1], plano: "Intuitivo", sub: "SABEDORIA E CONHECIMENTO INTERNO" },
 
     "Integridade Inabalável": { nums: [4, 9, 7], plano: "Intuitivo", sub: "ÉTICA E VALORES MORAIS" },
     "Nobreza de Caráter": { nums: [6, 9], plano: "Intuitivo", sub: "ÉTICA E VALORES MORAIS" },
     "Fidelidade aos Princípios": { nums: [4, 7], plano: "Intuitivo", sub: "ÉTICA E VALORES MORAIS" },
     "Senso de Justiça Universal": { nums: [9, 8], plano: "Intuitivo", sub: "ÉTICA E VALORES MORAIS" },
-    "Compromisso Espiritual": { nums: [7, 9, 2], plano: "Intuitivo", sub: "ÉTICA E VALORES MORAIS" },
+    "Compromisso Espiritual": { nums: [7, 9, 6], plano: "Intuitivo", sub: "ÉTICA E VALORES MORAIS" },
     "Honradez Intuitiva": { nums: [6, 9], plano: "Intuitivo", sub: "ÉTICA E VALORES MORAIS" },
 
     "Voz Interior": { nums: [7, 2], plano: "Intuitivo", sub: "INTUIÇÃO E CONDUÇÃO" },
     "Clareza de Propósito": { nums: [1, 7, 9], plano: "Intuitivo", sub: "INTUIÇÃO E CONDUÇÃO" },
     "Direcionamento de Alma": { nums: [9, 2], plano: "Intuitivo", sub: "INTUIÇÃO E CONDUÇÃO" },
-    "Sensitividade Aguda": { nums: [2, 7, 2], plano: "Intuitivo", sub: "INTUIÇÃO E CONDUÇÃO" },
+    "Sensitividade Aguda": { nums: [2, 7], plano: "Intuitivo", sub: "INTUIÇÃO E CONDUÇÃO" },
     "Pressentimento Estratégico": { nums: [7, 8], plano: "Intuitivo", sub: "INTUIÇÃO E CONDUÇÃO" },
     "Confiança no Fluxo": { nums: [5, 9], plano: "Intuitivo", sub: "INTUIÇÃO E CONDUÇÃO" },
 
-    "Elevação de Consciência": { nums: [7, 9, 2], plano: "Intuitivo", sub: "TRANSCENDÊNCIA E EVOLUÇÃO" },
+    "Elevação de Consciência": { nums: [9, 7], plano: "Intuitivo", sub: "TRANSCENDÊNCIA E EVOLUÇÃO" },
     "Desapego Evolutivo": { nums: [9, 5], plano: "Intuitivo", sub: "TRANSCENDÊNCIA E EVOLUÇÃO" },
     "Magnetismo Espiritual": { nums: [9, 7, 3], plano: "Intuitivo", sub: "TRANSCENDÊNCIA E EVOLUÇÃO" },
     "Paz Contemplativa": { nums: [7, 2, 6], plano: "Intuitivo", sub: "TRANSCENDÊNCIA E EVOLUÇÃO" },
@@ -1984,14 +2106,12 @@ const megaBancoAtributos = {
     "Harmonia com o Todo": { nums: [9, 6, 2], plano: "Intuitivo", sub: "TRANSCENDÊNCIA E EVOLUÇÃO" },
 
     "Fortaleza Interna": { nums: [9, 4, 7], plano: "Intuitivo", sub: "RESILIÊNCIA DA ALMA" },
-    "Serenidade sob Caos": { nums: [7, 9], plano: "Intuitivo", sub: "RESILIÊNCIA DA ALMA" },
-    "Fé Inata": { nums: [7, 9], plano: "Intuitivo", sub: "RESILIÊNCIA DA ALMA" },
+    "Serenidade sob Caos": { nums: [7, 6, 9], plano: "Intuitivo", sub: "RESILIÊNCIA DA ALMA" },
+    "Fé Inata": { nums: [7, 9, 5], plano: "Intuitivo", sub: "RESILIÊNCIA DA ALMA" },
     "Autossuficiência Espiritual": { nums: [7, 1], plano: "Intuitivo", sub: "RESILIÊNCIA DA ALMA" },
     "Equanimidade": { nums: [9, 6, 2], plano: "Intuitivo", sub: "RESILIÊNCIA DA ALMA" },
     "Sabedoria do Silêncio": { nums: [7], plano: "Intuitivo", sub: "RESILIÊNCIA DA ALMA" }
-
-
-    };
+};
 
 function gerarTodosOsGraficos(res, faltantes, d3, regenteMatriz, negativasMatriz) {
     try {
