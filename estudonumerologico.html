@@ -1759,7 +1759,7 @@ function calcularIntensidadeAtributo(
 
     // 1. STATUS DO PLANO (base do eixo)
     const statusNorm = String(statusPlano ?? "").toLowerCase().trim();
-    if (statusNorm === "forte") nota += 1.5;
+    if (statusNorm === "forte") nota += 1.9;
     else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 0.8;
     else if (statusNorm === "fraco") nota -= 1.5;
 
@@ -1864,12 +1864,17 @@ function calcularIntensidadeAtributo(
             nota -= 1.25;
         }
 
-        const ocorrenciasSombras = sombras.filter(num => num === n && num !== d3).length;
-        nota -= Math.min(ocorrenciasSombras, 3) * 0.75;
+// Sombras / déficits (desconto fixo por número)
+const temSombra = sombras.some(num => Number(num) === Number(n) && Number(num) !== Number(d3));
+if (temSombra) {
+    nota -= 0.75;
+}
 
-        // Sequência negativa natural (valor fixo intacto)
-        const ocorrenciasBloqueios = numerosBloqueios.filter(num => num === n).length;
-        nota -= Math.min(ocorrenciasBloqueios, 3) * 1.10;
+// Sequência negativa natural (peso fixo intacto, sem multiplicar por ocorrência)
+const temBloqueio = numerosBloqueios.some(num => Number(num) === Number(n));
+if (temBloqueio) {
+    nota -= 1.10;
+}
 
         if (listaFaltantes.includes(n.toString()) || listaFaltantes.includes(Number(n))) {
             nota -= 1.05;
@@ -1954,20 +1959,20 @@ function calcularIntensidadeMomento(
 
     // 4. Modulação temporal no momento
     (configAtributo?.nums || []).forEach(n => {
-        if (n === anoP) nota += 0.35;
-        if (n === momentoAtivo) nota += 0.30;
-        if (n === cicloAtivo) nota += 0.15;
+        if (n === anoP) nota += 0.30;
+        if (n === momentoAtivo) nota += 0.35;
+        if (n === cicloAtivo) nota += 0.30;
 
         if (n === desafioPrincipal) nota -= 0.45;
         if (desafioTemporarioAtivo !== null && n === desafioTemporarioAtivo) {
             nota -= 0.50;
         }
 
-        // Aumento extra apenas quando a idade está no período ativo da sequência negativa
-        const vezesAtivoNoMomento = bloqueiosAtivosNaIdade.filter(num => num === n).length;
-        if (vezesAtivoNoMomento > 0) {
-            nota -= Math.min(vezesAtivoNoMomento, 2) * 0.70;
-        }
+// Aumento extra apenas quando a idade está no período ativo da sequência negativa
+const bloqueioAtivoNoMomento = bloqueiosAtivosNaIdade.some(num => Number(num) === Number(n));
+if (bloqueioAtivoNoMomento) {
+    nota -= 0.70;
+}
     });
 
     return Math.min(Math.max(nota, 1.78), 9.87);
