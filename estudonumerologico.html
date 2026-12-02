@@ -1759,8 +1759,8 @@ function calcularIntensidadeAtributo(
 
     // 1. STATUS DO PLANO (base do eixo)
     const statusNorm = String(statusPlano ?? "").toLowerCase().trim();
-    if (statusNorm === "forte") nota += 1.1;
-    else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 0.2;
+    if (statusNorm === "forte") nota += 1.5;
+    else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 0.8;
     else if (statusNorm === "fraco") nota -= 1.5;
 
     // 2. PERFIL DO PLANO (indeciso pesa mais negativamente)
@@ -1954,13 +1954,13 @@ function calcularIntensidadeMomento(
 
     // 4. Modulação temporal no momento
     (configAtributo?.nums || []).forEach(n => {
-        if (n === anoP) nota += 0.15;
-        if (n === momentoAtivo) nota += 0.15;
-        if (n === cicloAtivo) nota += 0.10;
+        if (n === anoP) nota += 0.35;
+        if (n === momentoAtivo) nota += 0.30;
+        if (n === cicloAtivo) nota += 0.15;
 
         if (n === desafioPrincipal) nota -= 0.45;
         if (desafioTemporarioAtivo !== null && n === desafioTemporarioAtivo) {
-            nota -= 0.95;
+            nota -= 0.50;
         }
 
         // Aumento extra apenas quando a idade está no período ativo da sequência negativa
