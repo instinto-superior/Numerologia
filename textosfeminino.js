@@ -42,9 +42,9 @@ textos = {
 
 
  videos: {
-        parte1: "https://www.youtube.com/watch?v=GbAwPhMaHy4",
-        parte2: "https://www.youtube.com/watch?v=GbAwPhMaHy4",
-        parte3: "https://www.youtube.com/watch?v=GbAwPhMaHy4",
+        parte1: "GbAwPhMaHy4",
+        parte2: "",
+        parte3: "GbAwPhMaHy4",
         parte4: "https://www.youtube.com/watch?v=...",
         parte5: "https://www.youtube.com/watch?v=...",
         parte6: "https://www.youtube.com/watch?v=...",
