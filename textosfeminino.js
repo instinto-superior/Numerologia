@@ -6342,31 +6342,31 @@ window.bancoEquilibrioUnificado = {
             conteudo: `<h3>Início Analítico e Conclusão Independente (7 → 1)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com observação, critério e necessidade de entender a lógica por trás do cenário antes de dar o primeiro passo. Sua atitude inicial costuma ser reservada e investigativa, evitando entrar às cegas.</p>
             <p>Na hora de concluir, porém, você assume decisão própria, autonomia e firmeza para fechar o ciclo no seu comando. Essa combinação funciona bem quando a análise inicial do 7 dá clareza de terreno e a objetividade do 1 encerra o projeto sem hesitação.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "QzRPZnJCQUNKNHM"
         },
         "7-2": {
             conteudo: `<h3>Início Criterioso e Conclusão Ajustada (7 → 2)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encara novas frentes com postura cautelosa, análise cuidadosa e leitura atenta dos obstáculos iniciais. O primeiro passo costuma ser reflexivo e seletivo.</p>
             <p>Para concluir o que inicia, você soma escuta, sensibilidade e ajuste fino com pessoas e detalhes envolvidos na reta final. É um cruzamento que junta rigor na partida e sintonia no fechamento, pedindo apenas firmeza para não adiar o encerramento por excesso de dúvida.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "RnMyYnNUSjJLUUk"
         },
         "7-3": {
             conteudo: `<h3>Início Investigativo e Conclusão Expressiva (7 → 3)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com reflexão, curiosidade técnica e vontade de compreender os detalhes antes de acelerar. Sua atitude inicial tende a ser mais observadora e profunda.</p>
             <p>Já na conclusão, você ganha desenvoltura, comunicação clara e criatividade para apresentar e finalizar a entrega com leveza. Essa combinação equilibra profundidade na análise inicial com fluidez expressiva na hora de fechar e comunicar o resultado.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "TzV5RjZ1dkpBckU"
         },
         "7-4": {
             conteudo: `<h3>Início Reflexivo e Conclusão Metódica (7 → 4)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, entra em novas situações com critério, avaliação técnica e cautela diante dos primeiros obstáculos. Sua inclinação inicial busca coerência e consistência antes de avançar.</p>
             <p>Na conclusão, sua capacidade se apoia em método, ordem prática, disciplina e cuidado com os detalhes que sustentam o resultado. Esse padrão garante alto rigor do começo ao fim, pedindo apenas margem de flexibilidade para não travar a partida ou a finalização por excesso de perfeccionismo.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "N19QVzcxbmR3RGs"
         },
         "7-5": {
             conteudo: `<h3>Início Analítico e Conclusão Adaptável (7 → 5)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades avaliando premissas, falhas possíveis e lógica envolvida antes de se comprometer no primeiro passo. Sua atitude inicial diante de obstáculos é criteriosa e pouco impulsiva.</p>
             <p>Ao concluir, porém, você demonstra agilidade prática, flexibilidade e rapidez para ajustar o plano e encerrar etapas quando o cenário muda. Essa combinação une critério na partida e adaptabilidade no fechamento, pedindo apenas foco suficiente para não mudar de rumo antes de terminar.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "UGxrM2pDQ3VYTlE"
         },
         "7-6": {
             conteudo: `<h3>Início Criterioso e Conclusão Comprometida (7 → 6)</h3>
