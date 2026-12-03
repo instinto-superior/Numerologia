@@ -4493,6 +4493,14 @@ function renderizarBotaoSimples(titulo, idTela, subtitulo = "Conteúdo em leitur
     `;
 }
 
+function pegarVideo(chave) {
+    const item = (typeof textos !== "undefined") ? textos?.videos?.[chave] : null;
+    if (!item) return "";
+    if (typeof item === "string") return item; // URL direta do YouTube
+    return item.masculino || item.feminino || "";
+}
+
+        
         
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
@@ -4852,31 +4860,31 @@ let html = `
 </div>,`
     
 
+
 html += `<div class="menu-abas">`;
 
 html += renderizarBotaoSimples("Introdução: Instinto Superior e Numerologia", "tela-introducao", "");
-
 
 html += renderizarBotaoSimples("Resultado Numerológico", "tela-resultado", "");
 html += renderizarBotaoSimples("📺 Galeria de Vídeos ", "tela-videos-exclusivos", "");
 
 html += renderizarBotaoSimples("Índice completo das seções", "tela-sumario", "");    
-html += renderizarBotaoComVideo("Parte 1: Essência e Identidade", "tela-parte2", VIDEOS_SUMARIO.parte1);
-html += renderizarBotaoComVideo("Parte 2: Performance Natural", "tela-parte1", VIDEOS_SUMARIO.parte2);
-html += renderizarBotaoComVideo("Parte 3: Alinhamento e Desafios", "tela-parte3", VIDEOS_SUMARIO.parte3);
-html += renderizarBotaoComVideo("Parte 4: Finalidade e Realização", "tela-parte4", VIDEOS_SUMARIO.parte4);
-html += renderizarBotaoComVideo("Parte 5: Fases da Vida", "tela-parte5", VIDEOS_SUMARIO.parte5);
-html += renderizarBotaoComVideo("Parte 6: Ciclos Temporais", "tela-parte6", VIDEOS_SUMARIO.parte6);
-html += renderizarBotaoComVideo("Parte 7: Clima Operacional", "tela-parte7", VIDEOS_SUMARIO.parte7);
-html += renderizarBotaoComVideo("Parte 8: A Grande Matriz", "tela-parte9", VIDEOS_SUMARIO.parte8);
-html += renderizarBotaoComVideo("Parte 9: Complementares", "tela-parte8", VIDEOS_SUMARIO.parte9);
-html += renderizarBotaoComVideo("Parte 10: Filosofia e Numerologia", "tela-parte10", VIDEOS_SUMARIO.parte10);
+html += renderizarBotaoComVideo("Parte 1: Essência e Identidade", "tela-parte2", pegarVideo("parte1"));
+html += renderizarBotaoComVideo("Parte 2: Performance Natural", "tela-parte1", pegarVideo("parte2"));
+html += renderizarBotaoComVideo("Parte 3: Alinhamento e Desafios", "tela-parte3", pegarVideo("parte3"));
+html += renderizarBotaoComVideo("Parte 4: Finalidade e Realização", "tela-parte4", pegarVideo("parte4"));
+html += renderizarBotaoComVideo("Parte 5: Fases da Vida", "tela-parte5", pegarVideo("parte5"));
+html += renderizarBotaoComVideo("Parte 6: Ciclos Temporais", "tela-parte6", pegarVideo("parte6"));
+html += renderizarBotaoComVideo("Parte 7: Clima Operacional", "tela-parte7", pegarVideo("parte7"));
+html += renderizarBotaoComVideo("Parte 8: A Grande Matriz", "tela-parte9", pegarVideo("parte8"));
+html += renderizarBotaoComVideo("Parte 9: Complementares", "tela-parte8", pegarVideo("parte9"));
+html += renderizarBotaoComVideo("Parte 10: Filosofia e Numerologia", "tela-parte10", pegarVideo("parte10"));
 
 // Botão único agrupando Nome Social, Assinatura e Nome de Casamento
 html += renderizarBotaoComVideo(
   "Nome Social, Assinatura e Nome de Casamento (Cartório)",
   "tela-nomes-assinatura",
-  VIDEOS_SUMARIO.nomesIdentidade
+  pegarVideo("nomesIdentidade")
 );
 html += renderizarBotaoSimples("Capa", "tela-Capa", "");
 html += `
@@ -4887,7 +4895,6 @@ html += `
   </div>
 
 </div>`;
-
     
 
 
