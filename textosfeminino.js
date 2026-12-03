@@ -6175,55 +6175,55 @@ window.bancoEquilibrioUnificado = {
             conteudo: `<h3>Início Estruturado e Conclusão Independente (4 → 1)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com planejamento, cautela prática e necessidade de entender as bases antes de dar o primeiro passo. Sua atitude inicial busca segurança, método e clareza do terreno antes de avançar.</p>
             <p>Na hora de concluir, porém, você assume decisão própria, autonomia e firmeza para fechar o ciclo no seu comando. Essa combinação funciona muito bem quando a organização inicial do 4 dá sustentação para a objetividade do 1 encerrar o projeto sem hesitação.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "NDNXYlNKdWFNRE0"
         },
         "4-2": {
             conteudo: `<h3>Início Metódico e Conclusão Ajustada (4 → 2)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encara novas oportunidades com seriedade, análise das etapas e atenção aos detalhes práticos logo na largada. Diante de obstáculos iniciais, tende a responder com organização, paciência e passo firme.</p>
             <p>Para concluir o que inicia, você soma escuta, tato e cuidado com o alinhamento entre pessoas e detalhes envolvidos. É um cruzamento que traz solidez do começo ao fim, pedindo apenas flexibilidade para não travar a partida ou o fechamento quando algo foge do roteiro previsto.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "VXBFcUNQV0xMMEk"
         },
         "4-3": {
             conteudo: `<h3>Início Planejado e Conclusão Expressiva (4 → 3)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades com critério e organização, preferindo estruturar o plano antes de se lançar. Sua atitude inicial diante de obstáculos é metódica, buscando estabilidade e regras claras para avançar.</p>
             <p>Já na conclusão, você ganha desenvoltura, comunicação clara e criatividade para apresentar e finalizar a entrega com leveza. Essa combinação equilibra uma base bem montada no início com um encerramento mais dinâmico e comunicativo na reta final.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "R3FOWDNucEN3M3M"
         },
         "4-4": {
             conteudo: `<h3>Início Disciplinado e Conclusão Metódica (4 → 4)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, entra em novas frentes com ordem, senso prático e foco na construção passo a passo desde o primeiro momento. Sua inclinação inicial diante de obstáculos é manter constância, rotina e trabalho bem estruturado.</p>
             <p>Na conclusão, você mantém o mesmo rigor técnico, confiabilidade e atenção ao acabamento para entregar resultados sólidos e duráveis. Esse padrão garante alta consistência entre começar e terminar, pedindo apenas margem de adaptação para não engessar processos diante de imprevistos.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "YWZQTWV2SWt2c28"
         },
         "4-5": {
             conteudo: `<h3>Início Cauteloso e Conclusão Adaptável (4 → 5)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades avaliando riscos, prazos e estrutura antes de dar o primeiro passo. Sua atitude inicial diante de obstáculos é prudente, buscando firmar o chão antes de acelerar o movimento.</p>
             <p>Ao concluir, porém, você demonstra agilidade prática, flexibilidade e rapidez para ajustar o plano e encerrar etapas mesmo sob mudança de cenário. É uma combinação útil quando a base firme do 4 evita improvisos no começo e a adaptabilidade do 5 destrava o fechamento.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "S2JlRm5IOF9nb2M"
         },
         "4-6": {
             conteudo: `<h3>Início Organizado e Conclusão Comprometida (4 → 6)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encara novas oportunidades com método, seriedade e atenção às responsabilidades envolvidas logo na partida. Diante de obstáculos iniciais, reage com disciplina e senso de ordem para manter tudo sob controle.</p>
             <p>Na hora de concluir, você se apoia em comprometimento, zelo pelo detalhe e cuidado com quem depende da entrega final. Esse padrão une estrutura no início e responsabilidade na conclusão, pedindo apenas atenção para não carregar exigências excessivas ao fechar cada etapa.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "MFYySnlDTkx3NW8"
         },
         "4-7": {
             conteudo: `<h3>Início Prático e Conclusão Analítica (4 → 7)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades com planejamento, critério e foco na viabilidade concreta antes de agir. Sua inclinação inicial diante de obstáculos é observar a estrutura e organizar os passos com rigor.</p>
             <p>Para concluir o projeto, você tende a aprofundar a revisão, validar informações e exigir precisão técnica antes de encerrar. Essa combinação entrega alto padrão de qualidade do início ao fim, pedindo apenas cuidado para não demorar demais tanto para começar quanto para dar o ponto final.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "NElEZTk2NTV6b0E"
         },
         "4-8": {
             conteudo: `<h3>Início Estruturado e Conclusão Estratégica (4 → 8)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, entra em novas situações com organização, pé no chão e disposição para construir bases firmes desde o primeiro passo. Diante de obstáculos iniciais, responde com método, resistência e foco prático.</p>
             <p>Na conclusão, sua capacidade se expande para gestão de recursos, visão de resultado e firmeza executiva para fechar o ciclo em nível mais alto. É uma combinação muito consistente para transformar planejamento inicial em realização concreta e bem conduzida.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "a0JpbnQtWlB2OU0"
         },
         "4-9": {
             conteudo: `<h3>Início Metódico e Conclusão Abrangente (4 → 9)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com ordem, cautela e necessidade de entender os passos práticos logo na largada. Sua atitude inicial privilegia estabilidade e construção gradual.</p>
             <p>Ao concluir, você tende a enxergar o conjunto maior, fechando ciclos com visão ampla, maturidade e atenção ao impacto coletivo do que foi realizado. Essa combinação une disciplina na partida e amplitude no encerramento, pedindo apenas abertura para soltar o controle rígido na reta final.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "dWRFdHp4V0hERVU"
         },
 
 
@@ -6231,110 +6231,110 @@ window.bancoEquilibrioUnificado = {
             conteudo: `<h3>Início Ágil e Conclusão Independente (5 → 1)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com rapidez, curiosidade e disposição para testar caminhos sem ficar parada esperando o cenário ideal. Sua atitude inicial costuma ser dinâmica, aberta a mudanças e atenta ao que está em movimento.</p>
             <p>Na hora de concluir, porém, você assume decisão própria, autonomia e firmeza para fechar o ciclo no seu comando. Essa combinação funciona bem quando o movimento rápido do 5 abre espaço e a objetividade do 1 garante o encerramento sem perder o rumo.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "VGU0a0NSa25za2c"
         },
         "5-2": {
             conteudo: `<h3>Início Flexível e Conclusão Ajustada (5 → 2)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encara novas frentes com agilidade, adaptabilidade e facilidade para contornar obstáculos iniciais sem travar. O primeiro passo costuma ser versátil e atento às mudanças do ambiente.</p>
             <p>Para concluir o que inicia, você soma escuta, tato e cuidado com o alinhamento entre pessoas e detalhes finais. É um cruzamento que junta mobilidade na partida e ajuste fino no fechamento, pedindo apenas firmeza para não adiar decisões por excesso de acomodação.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "Zjh4dUtma3FNZFU"
         },
         "5-3": {
             conteudo: `<h3>Início Dinâmico e Conclusão Expressiva (5 → 3)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com energia de movimento, curiosidade e facilidade para experimentar novas rotas logo no começo. Sua atitude inicial rejeita a estagnação e busca resposta rápida.</p>
             <p>Na conclusão, você mantém leveza, expressão clara e criatividade para apresentar e finalizar entregas com envolvimento. Esse padrão dá muita velocidade e fluidez ao processo, pedindo apenas foco suficiente para encerrar o ciclo antes que surja a próxima novidade.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "ejFuakpZeHJoUjA"
         },
         "5-4": {
             conteudo: `<h3>Início Versátil e Conclusão Metódica (5 → 4)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, entra em novas situações com agilidade para explorar alternativas e enfrentar obstáculos iniciais com jogo de cintura. Sua inclinação de partida é dinâmica, prática e adaptável.</p>
             <p>Já na conclusão, sua capacidade se apoia em método, ordem, disciplina e cuidado com os detalhes que sustentam o resultado. Essa combinação equilibra muito bem a abertura rápida do início com a consistência do fechamento, ajudando você a transformar movimento em entrega sólida.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "TDQ2UWhKQzlaOXM"
         },
         "5-5": {
             conteudo: `<h3>Início Adaptável e Conclusão Flexível (5 → 5)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com rapidez de reação, curiosidade e facilidade para mudar de estratégia quando o contexto pede. Sua atitude inicial é movida a experiência prática e ajuste em tempo real.</p>
             <p>Ao concluir, você mantém a mesma flexibilidade e agilidade para resolver pendências e fechar etapas mesmo sob imprevistos. Esse padrão favorece fechamentos rápidos e versáteis, pedindo apenas constância para não trocar o alvo antes de concluir o que começou.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "LWtobF9CeURKWVU"
         },
         "5-6": {
             conteudo: `<h3>Início Ágil e Conclusão Comprometida (5 → 6)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encara oportunidades com dinamismo, abertura para o novo e facilidade para se movimentar diante dos obstáculos iniciais. O primeiro passo costuma ser rápido e pouco preso a fórmulas rígidas.</p>
             <p>Na hora de concluir, você assume responsabilidade, zelo pelo acabamento e compromisso sério com o resultado e com quem depende dele. Esse cruzamento une mobilidade na partida e seriedade no fechamento, pedindo apenas cuidado para não assumir peso além da conta na reta final.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "T1BfbmxhcEFndEU"
         },
         "5-7": {
             conteudo: `<h3>Início Explorador e Conclusão Analítica (5 → 7)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda novas frentes com curiosidade, rapidez para testar hipóteses e disposição para encarar obstáculos iniciais sem rigidez. Sua atitude de partida é aberta e investigativa.</p>
             <p>Para concluir o projeto, você tende a aplicar critério, revisão minuciosa e profundidade técnica antes de dar o trabalho por encerrado. Essa combinação junta dinamismo no início e rigor na conclusão, pedindo apenas equilíbrio para não perder o ritmo prático na hora de fechar.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "VVpyLXlpU3VlVTg"
         },
         "5-8": {
             conteudo: `<h3>Início Rápido e Conclusão Estratégica (5 → 8)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, entra nas oportunidades com agilidade, leitura rápida do cenário e facilidade para reagir aos obstáculos logo na largada. Sua inclinação inicial é de quem não espera o tempo passar para se mexer.</p>
             <p>Na conclusão, porém, sua capacidade ganha foco em resultado concreto, organização de recursos e firmeza executiva para fechar o ciclo. É um padrão forte quando a rapidez do 5 abre espaço e a capacidade de realização do 8 consolida a entrega.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "c0RQcHZyalZ6elk"
         },
         "5-9": {
             conteudo: `<h3>Início Dinâmico e Conclusão Abrangente (5 → 9)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com versatilidade, abertura para novas experiências e rapidez para dar o primeiro passo. Sua atitude inicial costuma ser ágil e pouco engessada.</p>
             <p>Ao concluir, você tende a enxergar o panorama maior, encerrando ciclos com visão madura e atenção ao impacto mais amplo do que realizou. Essa combinação une mobilidade para começar e amplitude para fechar, pedindo apenas foco prático para concluir sem dispersar no fim.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "M1Q3U05yMUdTclU"
         },
 
      "6-1": {
             conteudo: `<h3>Início Cuidadoso e Conclusão Independente (6 → 1)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com senso de responsabilidade, atenção ao impacto nas pessoas e cuidado com o que está em jogo logo no primeiro passo. Sua atitude inicial costuma avaliar o dever e o vínculo antes de avançar.</p>
             <p>Na hora de concluir, porém, você assume autonomia, firmeza e decisão própria para fechar o ciclo no seu comando. Essa combinação funciona bem quando o cuidado inicial do 6 organiza o terreno e a objetividade do 1 encerra a entrega com decisão.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "OU5RY0QzRzNyLVU"
         },
         "6-2": {
             conteudo: `<h3>Início Responsável e Conclusão Ajustada (6 → 2)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encara novas frentes com zelo, senso de compromisso e atenção às relações envolvidas desde a largada. Diante de obstáculos iniciais, tende a buscar soluções que preservem a ordem e o respeito mútuo.</p>
             <p>Para concluir o que inicia, você soma escuta, sensibilidade e sintonia fina nos ajustes finais com quem participa do processo. É um cruzamento cuidadoso e harmonioso, pedindo apenas firmeza para não adiar a conclusão por excesso de cautela ou receio de atrito.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "cjBsSTBONURFV2c"
         },
         "6-3": {
             conteudo: `<h3>Início Comprometido e Conclusão Expressiva (6 → 3)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com senso de dever, dedicação e vontade de fazer bem feito desde o início. Sua inclinação inicial carrega seriedade e atenção ao que importa.</p>
             <p>Já na conclusão, você ganha expressão clara, criatividade e agilidade para apresentar e encerrar o resultado de forma envolvente. Essa combinação equilibra responsabilidade na partida e leveza comunicativa no fechamento, ajudando você a concluir sem rigidez excessiva.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "ai1wQmc1SjZKNVU"
         },
         "6-4": {
             conteudo: `<h3>Início Zeloso e Conclusão Metódica (6 → 4)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, entra em novas situações com senso de responsabilidade, atenção aos detalhes e postura séria diante dos primeiros obstáculos. Sua atitude inicial busca estabilidade e compromisso claro.</p>
             <p>Na conclusão, sua capacidade se apoia em método, ordem prática, disciplina e consistência para entregar algo bem acabado e confiável. Esse padrão garante solidez do começo ao fim, pedindo apenas margem de flexibilidade para não engessar o processo por excesso de exigência.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "cTh2c3NXYUVfVE0"
         },
         "6-5": {
             conteudo: `<h3>Início Responsável e Conclusão Adaptável (6 → 5)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades com senso de compromisso e cuidado com as consequências logo no primeiro passo. Diante de obstáculos iniciais, procura manter a responsabilidade mesmo quando o cenário exige movimento.</p>
             <p>Ao concluir, porém, você demonstra agilidade prática, flexibilidade e facilidade para ajustar o plano e encerrar etapas diante de imprevistos. Essa combinação une compromisso na partida e adaptabilidade no fechamento, pedindo apenas constância para não deixar pontas soltas.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "OGtkV1pvdlhVWlE"
         },
         "6-6": {
             conteudo: `<h3>Início Dedicado e Conclusão Comprometida (6 → 6)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encara oportunidades e obstáculos com forte senso de dever, cuidado com o entorno e disposição para assumir o que lhe cabe desde o começo. Sua atitude inicial prioriza responsabilidade e coerência.</p>
             <p>Na hora de concluir, você mantém o mesmo zelo pelo acabamento, fidelidade ao combinado e atenção ao bem-estar ligado ao resultado. Esse padrão favorece entregas sérias e consistentes, pedindo apenas atenção para não carregar sozinha cobranças além do seu limite.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "VGVhLVdqYWRRQWc"
         },
         "6-7": {
             conteudo: `<h3>Início Cuidadoso e Conclusão Analítica (6 → 7)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda novas frentes com senso de responsabilidade e atenção ao que precisa ser protegido ou bem encaminhado na largada. Sua inclinação inicial diante de obstáculos é séria e ponderada.</p>
             <p>Para concluir o projeto, você tende a aplicar critério, revisão minuciosa e profundidade técnica antes de dar o ciclo por encerrado. Essa combinação junta cuidado no início e rigor na conclusão, pedindo apenas equilíbrio para não prolongar demais o fechamento por excesso de análise.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "NEwybHZzb19XTjA"
         },
         "6-8": {
             conteudo: `<h3>Início Comprometido e Conclusão Estratégica (6 → 8)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, entra nas oportunidades com senso de dever, postura firme e disposição para responder aos obstáculos iniciais com seriedade. O primeiro passo costuma ser consciente e orientado ao compromisso.</p>
             <p>Na conclusão, sua capacidade se fortalece na organização prática, na visão de resultado e na firmeza executiva para fechar o ciclo com solidez. É um padrão forte para unir responsabilidade inicial e realização concreta, pedindo apenas medida na cobrança sobre si mesma e sobre os outros.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "VzI2S09hY2N1MkU"
         },
         "6-9": {
             conteudo: `<h3>Início Zeloso e Conclusão Abrangente (6 → 9)</h3>
             <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, aborda oportunidades e obstáculos com senso de cuidado, atenção ao entorno e vontade de agir com responsabilidade desde a partida. Sua atitude inicial busca construir com seriedade.</p>
             <p>Ao concluir, você tende a enxergar o panorama maior, encerrando ciclos com visão madura, senso de conjunto e atenção ao impacto mais amplo do que realizou. Essa combinação une cuidado na partida e amplitude no fechamento, pedindo apenas clareza de limites para não absorver peso excessivo.</p>`,
-            videoID: "F8bg1CTQ9HI"
+            videoID: "UldPTENlVF9uU1k"
         },
 
 
