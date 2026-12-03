@@ -1759,8 +1759,8 @@ function calcularIntensidadeAtributo(
 
     // 1. STATUS DO PLANO (base do eixo)
     const statusNorm = String(statusPlano ?? "").toLowerCase().trim();
-    if (statusNorm === "forte") nota += 1.9;
-    else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 0.8;
+    if (statusNorm === "forte") nota += 2.9;
+    else if (statusNorm === "medio" || statusNorm === "equilibrado") nota += 1.1;
     else if (statusNorm === "fraco") nota -= 1.5;
 
     // 2. PERFIL DO PLANO (indeciso pesa mais negativamente)
@@ -1857,7 +1857,7 @@ function calcularIntensidadeAtributo(
             nota += 0.20;
         }
         if (temNaInc) {
-            nota -= 0.25;
+            nota -= 0.20;
         }
 
         if (n === d3) {
