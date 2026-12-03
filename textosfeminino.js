@@ -39,6 +39,22 @@ BibliotecaVideos= {
 
 
 textos = {
+
+
+ videos: {
+        parte1: "https://www.youtube.com/watch?v=GbAwPhMaHy4",
+        parte2: "https://www.youtube.com/watch?v=GbAwPhMaHy4",
+        parte3: "https://www.youtube.com/watch?v=GbAwPhMaHy4",
+        parte4: "https://www.youtube.com/watch?v=...",
+        parte5: "https://www.youtube.com/watch?v=...",
+        parte6: "https://www.youtube.com/watch?v=...",
+        parte7: "https://www.youtube.com/watch?v=...",
+        parte8: "https://www.youtube.com/watch?v=...",
+        parte9: "https://www.youtube.com/watch?v=...",
+        parte10: "https://www.youtube.com/watch?v=...",
+        nomesIdentidade: "https://www.youtube.com/watch?v=..."
+    },
+
  
 introducoes: {
 
