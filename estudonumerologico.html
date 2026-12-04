@@ -5053,11 +5053,11 @@ let html = `
 
 
 
-<button id="btn-pdf-premium" class="btn-pdf no-print" onclick="window.print(); registrarDownloadRealizado();" disabled style="filter: grayscale(100%); opacity: 0.5; cursor: allowed;">
-    📥 BAIXAR SEU PDF PREMIUM
+<button id="btn-pdf-premium" class="btn-pdf" onclick="baixarPDFMapa();" disabled style="filter: grayscale(100%); opacity: 0.5; cursor: not-allowed; margin-bottom: 14px;">
+    📥 BAIXAR SEU PDF PREMIUM (MAPA)
 </button>
 
-<button id="btn-pdf-videos" class="btn-pdf no-print" onclick="imprimirPDFVideos(); registrarDownloadRealizado();" disabled style="filter: grayscale(100%); opacity: 0.5;">
+<button id="btn-pdf-videos" class="btn-pdf" onclick="baixarPDFVideos();" disabled style="filter: grayscale(100%); opacity: 0.5; cursor: not-allowed; margin-top: 14px;">
     🎬 BAIXAR PDF DE VÍDEOS
 </button>
 
