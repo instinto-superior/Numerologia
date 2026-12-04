@@ -8327,17 +8327,46 @@ function verificarLiberacaoMenu(diasPassados) {
 
 <script>
 // --- TRAVA DE PERFIL INTELIGENTE (COM SUPORTE A RENOVAÇÃO) ---
-document.addEventListener("DOMContentLoaded", function() {
-    // Pegamos o usuário atual da URL 
-    const urlParams = new URLSearchParams(window.location.search);
-    const currentUser = urlParams.get('user');
+function obterUsuarioAtualTrava() {
+    const params = new URLSearchParams(window.location.search);
+    return (params.get('user') || '').trim().toLowerCase();
+}
 
-    // Verificamos se o usuário que está logado agora é o mesmo da última vez
+function travarCamposPerfil() {
+    const salvoGenero = localStorage.getItem('mapa_genero');
+    const salvoNome = localStorage.getItem('mapa_nome');
+    const salvoData = localStorage.getItem('mapa_data');
+
+    if (!salvoNome && !salvoData && !salvoGenero) return;
+
+    // Preenche os campos com os dados salvos da primeira vez
+    const inputGenero = document.getElementById('generoTexto');
+    const inputNome = document.getElementById('nome');
+    const inputData = document.getElementById('data');
+
+    if (inputGenero && salvoGenero !== null && salvoGenero !== '') {
+        inputGenero.value = salvoGenero;
+        inputGenero.disabled = true;
+        inputGenero.style.backgroundColor = "#222";
+    }
+    if (inputNome && salvoNome !== null && salvoNome !== '') {
+        inputNome.value = salvoNome;
+        inputNome.disabled = true;
+        inputNome.style.backgroundColor = "#222";
+    }
+    if (inputData && salvoData !== null && salvoData !== '') {
+        inputData.value = salvoData;
+        inputData.disabled = true;
+        inputData.style.backgroundColor = "#222";
+    }
+}
+
+document.addEventListener("DOMContentLoaded", function () {
+    const currentUser = obterUsuarioAtualTrava();
     const ultimoUsuarioSalvo = localStorage.getItem('mapa_usuario_ativo');
 
-    // Se o usuário mudou (ou seja, comprou um novo acesso com outro link/ID), 
-    // nós limpamos a trava antiga automaticamente para liberar o novo preenchimento!
-    if (ultimoUsuarioSalvo && ultimoUsuarioSalvo !== currentUser) {
+    // Se o usuário mudou (novo acesso/renovação), limpa os dados do perfil anterior
+    if (ultimoUsuarioSalvo && currentUser && ultimoUsuarioSalvo !== currentUser) {
         console.log("Novo acesso detectado! Limpando dados do perfil anterior...");
         localStorage.removeItem('mapa_genero');
         localStorage.removeItem('mapa_nome');
@@ -8345,53 +8374,38 @@ document.addEventListener("DOMContentLoaded", function() {
         localStorage.removeItem('mapa_usuario_ativo');
     }
 
-    const salvoGenero = localStorage.getItem('mapa_genero');
-    const salvoNome = localStorage.getItem('mapa_nome');
-    const salvoData = localStorage.getItem('mapa_data');
-
-    if (salvoNome && salvoData) {
-         Preenche os campos com os dados salvos da primeira vez
-        const inputGenero = document.getElementById('generoTexto');
-        const inputNome = document.getElementById('nome');
-        const inputData = document.getElementById('data');
-
-        if (inputGenero && salvoGenero) {
-            inputGenero.value = salvoGenero;
-            inputGenero.disabled = true; 
-            inputGenero.style.backgroundColor = "#222"; 
-        }
-        if (inputNome) {
-            inputNome.value = salvoNome;
-            inputNome.disabled = true; 
-            inputNome.style.backgroundColor = "#222";
-        }
-        if (inputData) {
-            inputData.value = salvoData;
-            inputData.disabled = true; 
-            inputData.style.backgroundColor = "#222";
-        }
-
-        console.log("Perfil travado para o usuário atual.");
-    }
+    travarCamposPerfil();
+    console.log("Perfil verificado para o usuário atual.");
 });
 
 // Função de salvamento atualizada para registrar o usuário ativo
 function salvarTravaPerfil() {
-    const genero = document.getElementById('generoTexto').value;
-   const nome = document.getElementById('nome').value;
-    const data = document.getElementById('data').value;
+    const elGenero = document.getElementById('generoTexto');
+    const elNome = document.getElementById('nome');
+    const elData = document.getElementById('data');
+
+    const genero = elGenero ? elGenero.value : '';
+    const nome = elNome ? elNome.value : '';
+    const data = elData ? elData.value : '';
 
     if (!nome || !data) {
         alert("Por favor, preencha o nome e a data de nascimento.");
         return false;
     }
 
-    // Se ainda não estiver travado, salva os dados da pessoa
+    const currentUser = obterUsuarioAtualTrava();
+
+    // Se ainda não estiver travado, salva os dados da pessoa e o usuário ativo
     if (!localStorage.getItem('mapa_nome')) {
         localStorage.setItem('mapa_genero', genero);
         localStorage.setItem('mapa_nome', nome);
         localStorage.setItem('mapa_data', data);
+        if (currentUser) {
+            localStorage.setItem('mapa_usuario_ativo', currentUser);
+        }
     }
+
+    travarCamposPerfil();
     return true;
 }
 </script>
