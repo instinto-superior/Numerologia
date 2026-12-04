@@ -1044,6 +1044,72 @@ input[type="text"], select {
     gap: 20px;
     margin-top: 15px;
 }
+
+
+
+.area-pdf-videos {
+    display: none;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    /* PDF do Mapa: esconde a área de vídeos */
+    body.imprimindo-mapa .area-pdf-videos {
+        display: none !important;
+    }
+
+    /* PDF de Vídeos: esconde o conteúdo do mapa e mostra só a área de vídeos */
+    body.imprimindo-videos #resultado,
+    body.imprimindo-videos .conteudo-aba {
+        display: none !important;
+    }
+
+    body.imprimindo-videos .area-pdf-videos {
+        display: block !important;
+    }
+
+    .cabecalho-pdf-videos {
+        text-align: center;
+        margin-bottom: 18px;
+    }
+
+    .grid-pdf-videos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .card-video-pdf {
+        border: 1px solid #bbb;
+        border-radius: 8px;
+        padding: 10px;
+        text-align: center;
+        break-inside: avoid;
+    }
+
+    .titulo-video-pdf {
+        font-weight: bold;
+        margin-bottom: 6px;
+        font-size: 14px;
+    }
+
+    .thumb-video-pdf {
+        width: 100%;
+        max-width: 260px;
+        height: auto;
+        border-radius: 6px;
+    }
+
+    .url-video-pdf {
+        margin-top: 6px;
+        font-size: 11px;
+        word-break: break-all;
+    }
+}
+
     
 
 /* ===================================================
@@ -4500,6 +4566,148 @@ function pegarVideo(chave) {
     return item.masculino || item.feminino || "";
 }
 
+
+
+
+function normalizarIdOuUrlVideo(entrada) {
+    if (!entrada) return "";
+    let valor = String(entrada).trim();
+
+    // Tenta decodificar Base64 caso venha codificado como no seu introSeDisponivel
+    if (!valor.includes("http") && !valor.includes("/") && !valor.includes("=") && !valor.includes("?")) {
+        try {
+            const decod = atob(valor);
+            if (decod && /^[A-Za-z0-9_-]{6,}$/.test(decod.trim())) {
+                valor = decod.trim();
+            }
+        } catch (e) {}
+    }
+
+    if (valor.includes("youtu.be/")) {
+        return valor.split("youtu.be/")[1].split(/[?&/]/)[0];
+    }
+    if (valor.includes("v=")) {
+        return valor.split("v=")[1].split(/[?&]/)[0];
+    }
+    if (valor.includes("/embed/") || valor.includes("/shorts/")) {
+        const parte = valor.split(/\/embed\/|\/shorts\//)[1];
+        return parte ? parte.split(/[?&/]/)[0] : "";
+    }
+
+    return valor;
+}
+
+function coletarListaDeVideosParaPDF(res) {
+    const lista = [];
+
+    const adicionarVideo = (titulo, rawVideo) => {
+        const id = normalizarIdOuUrlVideo(rawVideo);
+        if (!id) return;
+        lista.push({
+            titulo: titulo,
+            id: id,
+            url: `https://www.youtube.com/watch?v=${id}`,
+            thumb: `https://img.youtube.com/vi/${id}/hqdefault.jpg`
+        });
+    };
+
+    // Vídeos fixos / clipes / sumário se quiser incluir junto
+    adicionarVideo("Introdução - Potenciais do Momento", "S3dDSUkyUUtUTlU");
+
+    if (typeof textos !== "undefined" && textos.videos) {
+        const mapaPartes = [
+            ["parte1", "Parte 1"],
+            ["parte2", "Parte 2"],
+            ["parte3", "Parte 3"],
+            ["parte4", "Parte 4"],
+            ["parte5", "Parte 5"],
+            ["parte6", "Parte 6"],
+            ["parte7", "Parte 7"],
+            ["parte8", "Parte 8"],
+            ["parte9", "Parte 9"],
+            ["parte10", "Parte 10"],
+            ["nomesIdentidade", "Nome Social, Assinatura e Nome de Casamento"]
+        ];
+        mapaPartes.forEach(([chave, rotulo]) => {
+            if (textos.videos[chave]) {
+                adicionarVideo(rotulo, textos.videos[chave]);
+            }
+        });
+    }
+
+    // Se já houver cards renderizados na tela de vídeos, reaproveita os links/títulos presentes
+    if (res) {
+        if (typeof textos !== "undefined" && textos.introducoes) {
+            Object.entries(textos.introducoes).forEach(([chave, val]) => {
+                const raw = (typeof val === "object" && val !== null) ? val.videoID : val;
+                if (raw) adicionarVideo(`Introdução - ${chave}`, raw);
+            });
+        }
+    }
+
+    return lista;
+}
+
+function renderizarPDFVideos(res) {
+    let area = document.getElementById("area-pdf-videos");
+    if (!area) {
+        area = document.createElement("div");
+        area.id = "area-pdf-videos";
+        area.className = "area-pdf-videos";
+        document.body.appendChild(area);
+    }
+
+    const videos = coletarListaDeVideosParaPDF(res);
+
+    const cards = videos.map(v => `
+        <div class="card-video-pdf">
+            <div class="titulo-video-pdf">${v.titulo}</div>
+            <a href="${v.url}" target="_blank" rel="noopener noreferrer">
+                <img src="${v.thumb}" alt="${v.titulo}" class="thumb-video-pdf" />
+            </a>
+            <div class="url-video-pdf">
+                <a href="${v.url}" target="_blank" rel="noopener noreferrer">${v.url}</a>
+            </div>
+        </div>
+    `).join("");
+
+    area.innerHTML = `
+        <div class="cabecalho-pdf-videos">
+            <h2>Vídeos do Mapa — Numerologia do Instinto Superior</h2>
+            <p>Clique na imagem (thumb) de qualquer vídeo para abrir diretamente no YouTube.</p>
+        </div>
+        <div class="grid-pdf-videos">
+            ${cards || "<p>Nenhum vídeo encontrado para gerar o PDF.</p>"}
+        </div>
+    `;
+}
+
+function imprimirPDFVideos() {
+    const objRes = (typeof res !== "undefined") ? res : null;
+    renderizarPDFVideos(objRes);
+
+    document.body.classList.remove("imprimindo-mapa");
+    document.body.classList.add("imprimindo-videos");
+
+    window.print();
+
+    setTimeout(() => {
+        document.body.classList.remove("imprimindo-videos");
+    }, 500);
+}
+
+function imprimirPDFMapa() {
+    document.body.classList.remove("imprimindo-videos");
+    document.body.classList.add("imprimindo-mapa");
+
+    window.print();
+
+    setTimeout(() => {
+        document.body.classList.remove("imprimindo-mapa");
+    }, 500);
+}
+
+
         
         
 function gerarMapaCompleto(generoAtual) {
@@ -4847,6 +5055,10 @@ let html = `
 
 <button id="btn-pdf-premium" class="btn-pdf no-print" onclick="window.print(); registrarDownloadRealizado();" disabled style="filter: grayscale(100%); opacity: 0.5; cursor: allowed;">
     📥 BAIXAR SEU PDF PREMIUM
+</button>
+
+<button id="btn-pdf-videos" class="btn-pdf no-print" onclick="imprimirPDFVideos(); registrarDownloadRealizado();" disabled style="filter: grayscale(100%); opacity: 0.5;">
+    🎬 BAIXAR PDF DE VÍDEOS
 </button>
 
 
