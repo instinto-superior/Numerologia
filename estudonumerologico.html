@@ -8339,13 +8339,13 @@ document.addEventListener("DOMContentLoaded", function() {
     // nós limpamos a trava antiga automaticamente para liberar o novo preenchimento!
     if (ultimoUsuarioSalvo && ultimoUsuarioSalvo !== currentUser) {
         console.log("Novo acesso detectado! Limpando dados do perfil anterior...");
-        localStorage.removeItem('mapa_genero');
+       // localStorage.removeItem('mapa_genero');
         localStorage.removeItem('mapa_nome');
         localStorage.removeItem('mapa_data');
         localStorage.removeItem('mapa_usuario_ativo');
     }
 
-    const salvoGenero = localStorage.getItem('mapa_genero');
+   // const salvoGenero = localStorage.getItem('mapa_genero');
     const salvoNome = localStorage.getItem('mapa_nome');
     const salvoData = localStorage.getItem('mapa_data');
 
