@@ -1110,7 +1110,10 @@ input[type="text"], select {
     }
 }
 
-    
+.btn-pdf {
+    display: block;
+    margin: 12px auto; /* espaço em cima e embaixo de cada botão */
+}    
 
 /* ===================================================
    OCULTAR TEXTOS NA TELA E EXIBIR APENAS NO PDF
@@ -5053,11 +5056,11 @@ let html = `
 
 
 
-<button id="btn-pdf-premium" class="btn-pdf" onclick="baixarPDFMapa();" disabled style="filter: grayscale(100%); opacity: 0.5; cursor: not-allowed; margin-bottom: 14px;">
+<button id="btn-pdf-premium" class="btn-pdf" onclick="document.body.classList.remove('imprimindo-videos'); document.body.classList.add('imprimindo-mapa'); window.print(); registrarDownloadRealizado();" disabled style="filter: grayscale(100%); opacity: 0.5; margin-bottom: 14px;">
     📥 BAIXAR SEU PDF PREMIUM (MAPA)
 </button>
 
-<button id="btn-pdf-videos" class="btn-pdf" onclick="baixarPDFVideos();" disabled style="filter: grayscale(100%); opacity: 0.5; cursor: not-allowed; margin-top: 14px;">
+<button id="btn-pdf-videos" class="btn-pdf" onclick="if(typeof renderizarPDFVideos==='function'){renderizarPDFVideos(typeof res!=='undefined'?res:null);} document.body.classList.remove('imprimindo-mapa'); document.body.classList.add('imprimindo-videos'); window.print(); registrarDownloadRealizado();" disabled style="filter: grayscale(100%); opacity: 0.5; margin-top: 14px;">
     🎬 BAIXAR PDF DE VÍDEOS
 </button>
 
