@@ -8328,7 +8328,7 @@ function verificarLiberacaoMenu(diasPassados) {
 <script>
 // --- TRAVA DE PERFIL INTELIGENTE (COM SUPORTE A RENOVAÇÃO) ---
 document.addEventListener("DOMContentLoaded", function() {
-    // Pegamos o usuário atual da URL (ex: c_h_mantovanni_gmail_com7309242)
+    // Pegamos o usuário atual da URL 
     const urlParams = new URLSearchParams(window.location.search);
     const currentUser = urlParams.get('user');
 
@@ -8339,19 +8339,19 @@ document.addEventListener("DOMContentLoaded", function() {
     // nós limpamos a trava antiga automaticamente para liberar o novo preenchimento!
     if (ultimoUsuarioSalvo && ultimoUsuarioSalvo !== currentUser) {
         console.log("Novo acesso detectado! Limpando dados do perfil anterior...");
-       // localStorage.removeItem('mapa_genero');
+        localStorage.removeItem('mapa_genero');
         localStorage.removeItem('mapa_nome');
         localStorage.removeItem('mapa_data');
         localStorage.removeItem('mapa_usuario_ativo');
     }
 
-   // const salvoGenero = localStorage.getItem('mapa_genero');
+    const salvoGenero = localStorage.getItem('mapa_genero');
     const salvoNome = localStorage.getItem('mapa_nome');
     const salvoData = localStorage.getItem('mapa_data');
 
     if (salvoNome && salvoData) {
          Preenche os campos com os dados salvos da primeira vez
-        //const inputGenero = document.getElementById('generoTexto');
+        const inputGenero = document.getElementById('generoTexto');
         const inputNome = document.getElementById('nome');
         const inputData = document.getElementById('data');
 
