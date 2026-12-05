@@ -867,6 +867,311 @@ a, img, audio { border: none !important; outline: none !important; text-decorati
     transform: rotate(180deg);
 }
 
+@media print {
+    .btn-video-toggle {
+        display: none !important;
+    }
+}
+
+    
+  /* Exemplo de como costuma estar no seu código */
+input[type="text"], select {
+    width: 100%;
+    padding: 12px; /* ou a altura que você usa */
+    margin-bottom: 15px;
+    border: 2px solid #d97a1e; /* sua cor de borda */
+    border-radius: 5px;
+    background-color: #EBEBEB;
+    color: #000000;
+    font-size: 16px;
+    /* Adicione isso abaixo para o select ocupar o mesmo comportamento */
+    box-sizing: border-box; 
+}  
+
+
+
+
+    /* Esconde o link na tela normal */
+    .link-pdf-apenas { display: none !important; }
+
+    /* Quando mandar imprimir ou gerar PDF, faz a mágica */
+    @media print {
+        .video-container { display: none !important; } /* Esconde o vídeo que não funciona no papel */
+        .link-pdf-apenas { display: block !important; } /* Mostra o link no papel */
+    }
+
+
+@media print {
+    /* Esconde o botão que você clica na tela */
+    .btn-sintese {
+        display: none !important;
+    }
+
+    /* Garante que o link do PDF apareça */
+    .link-pdf-apenas {
+        display: block !important;
+    }
+}
+
+
+.menu-abas-vertical {
+    display: flex;
+    flex-direction: column; /* Força o empilhamento vertical */
+    width: 210% !important;     /* Força a largura máxima */
+    max-width: 100% !important; /* Garante que não ultrapasse a tela */
+    background: #d97a1e;    /* Cor de fundo para destacar */
+    
+    padding: 10px;
+    margin-top: 20px;       /* Distância do relatório acima */
+    border-top: 2px solid #000;
+    font-size: 24px; 
+}
+
+.menu-abas-vertical button {
+    /* Faz o botão ocupar toda a largura disponível do container pai */
+    width: 100%; 
+    
+    /* Define o tamanho da fonte (ex: 16px, 1.2rem, etc) */
+    font-size: 22px; 
+    color: #000000;
+    padding: 15px;
+    margin: 5px 0;
+    text-align: center; /* Se quiser alinhar à esquerda, troque para 'left' */
+    background: #d97a1e;
+    border: 1px solid #000;
+    cursor: pointer;
+    
+    /* Importante para que o padding não faça o botão ultrapassar o limite do container */
+    box-sizing: border-box; 
+}
+    
+
+/* 1. Garante que qualquer div que contenha aba OCUPE O ESPAÇO TOTAL */
+.conteudo-aba {
+    width: 210mm !important;     /* Força a largura máxima */
+    max-width: 210mm !important; /* Garante que não ultrapasse a tela */
+    display: none;              /* O padrão é escondido */
+    box-sizing: border-box;     /* Importante: para o padding não estourar a tela */
+    padding: 0;
+    margin: 0;
+}
+
+/* 2. Quando a aba estiver ativa, ela TEM que ser um bloco que ocupa a tela */
+.conteudo-aba.ativa {
+    display: block !important;
+}
+
+
+/* Media query para dispositivos móveis */
+@media (max-width: 768px) {
+    .menu-abas button {
+        width: 210% !important;  
+        font-size: 18px; 
+        display: block !important;     /* Garante que ocupe a linha inteira */
+        box-sizing: border-box;        /* Garante que padding não quebre o layout */
+        padding: 15px !important;      /* Ajuste confortável para o toque do dedo */
+        margin: 5px 0 !important;      /* Espaçamento entre eles */
+        text-align: center;            /* Centraliza o texto */
+    }
+}
+    
+/* 3. MANTÉM A ESTRUTURA PARA IMPRESSÃO (NÃO MEXA) */
+@media print {
+    .menu-abas { display: none !important; }
+    .conteudo-aba { display: block !important; width: 210mm !important; }
+}
+/* PDF */
+@media print {
+    .menu-abas { display: none !important; }
+    .conteudo-aba { display: block !important; } /* Mostra tudo no PDF */
+    #capa-numerologica, #conteudo-relatorio { width: 210mm !important; }
+}
+
+    /* Esconde o container travado por padrão, evita que ele apareça antes do tempo */
+    #container-travado { display: none; }
+
+
+
+ /* --- ESTILOS DA CENTRAL DE VÍDEOS PERSONALIZADA --- */
+
+#grid-videos-centralizado {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.video-card-central {
+    background: #1a1a1a;
+    border: 2px solid #d4af37;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.video-card-central:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+}
+
+.video-card-central img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}   
+
+
+
+.secao-videos {
+    margin-top: 25px;
+    margin-bottom: 35px;
+}
+
+.secao-videos h3 {
+    color: #d4af37;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    border-bottom: 1px solid rgba(212, 175, 55, 0.35);
+    padding-bottom: 6px;
+}
+
+.grid-videos-secao {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-top: 15px;
+}
+
+
+
+.area-pdf-videos {
+    display: none;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    /* PDF do Mapa: esconde a área de vídeos */
+    body.imprimindo-mapa .area-pdf-videos {
+        display: none !important;
+    }
+
+    /* PDF de Vídeos: esconde o conteúdo do mapa e mostra só a área de vídeos */
+    body.imprimindo-videos #resultado,
+    body.imprimindo-videos .conteudo-aba {
+        display: none !important;
+    }
+
+
+/* Esconde a área do PDF de vídeos na visualização normal da tela */
+.area-pdf-videos {
+    display: none;
+}
+
+@media print {
+    body.imprimindo-videos .area-pdf-videos {
+        display: block;
+        width: 100%;
+        padding: 10px 14px;
+        box-sizing: border-box;
+        background: #ffffff;
+        color: #111111;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body.imprimindo-videos .cabecalho-pdf-videos {
+        margin-bottom: 18px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #827108;
+        text-align: center;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    body.imprimindo-videos .cabecalho-pdf-videos h2 {
+        margin: 0 0 6px 0;
+        font-size: 20px;
+        color: #111111;
+    }
+
+    body.imprimindo-videos .cabecalho-pdf-videos p {
+        margin: 0;
+        font-size: 12px;
+        color: #444444;
+    }
+
+    /* 2 colunas dão espaço confortável para títulos com datas sem espremer */
+    body.imprimindo-videos .grid-pdf-videos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        align-items: stretch;
+    }
+
+    body.imprimindo-videos .card-video-pdf {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 1.5px solid #c9a838;
+        border-radius: 8px;
+        padding: 10px;
+        background: #fafafa;
+        box-sizing: border-box;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        min-width: 0;
+    }
+
+    body.imprimindo-videos .secao-video-pdf {
+        font-size: 10px;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #827108;
+        margin-bottom: 4px;
+    }
+
+    body.imprimindo-videos .titulo-video-pdf {
+        font-size: 12px;
+        font-weight: bold;
+        line-height: 1.35;
+        color: #111111;
+        margin-bottom: 8px;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    body.imprimindo-videos .thumb-video-pdf {
+        width: 100%;
+        height: 115px;
+        object-fit: cover;
+        border-radius: 5px;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    body.imprimindo-videos .url-video-pdf {
+        font-size: 10px;
+        line-height: 1.25;
+        color: #2b4c7e;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+    }
+
+    body.imprimindo-videos .url-video-pdf a {
+        color: #2b4c7e;
+        text-decoration: none;
+    }
+}
+
+
+
+    
+
 /* Garante que o botão também suma na impressão */
 .area-pdf-videos {
     display: none;
