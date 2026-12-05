@@ -2952,7 +2952,7 @@ const sigla = planosOrdenados.map(p => {
 <p><strong>Fundamento e Origem:</strong> Obtido através do mapeamento e soma integral das letras do nome completo, categorizadas em quatro dimensões fundamentais: Físico, Mental, Emocional e Intuitivo. O cálculo avalia a densidade de ocorrência em cada campo, classificando a intensidade de cada pilar (fraca, média ou forte) e identificando a polaridade comportamental dominante (criativa, neutra ou indecisa) conforme a maior concentração de atributos específicos daquela categoria.</p>
 
 <p><strong>Perfil e Identidade Estática:</strong> Os 4 Pilares do Instinto Natural revelam como a energia pessoal está distribuída entre as dimensões da ação, do pensamento, do sentimento e da percepção. Essa estrutura fixa indica a forma espontânea e automatizada de interagir com o mundo, mapeando potenciais de excelência, pontos de desequilíbrio e os mecanismos comportamentais que orientam a resposta diante dos desafios da vida.</p>
-`)}    ${idVideoIntropilares ? gerarPlayerYouTube(atob(idVideoIntropilares)) : ""}
+`)}    
             </div>
 
             <div style="text-align: center; margin: 30px 0;">
@@ -2970,12 +2970,14 @@ const sigla = planosOrdenados.map(p => {
                         <div style="margin: 5px 0 0 0; font-size: 14px; color: #555;">${aplicarFiltroTexto(perfilNatInfo.conteudo)}</div>
                     </div>
                 </div>
-                ${(perfilNatInfo.videoID && perfilNatInfo.videoID.trim() !== "") ? `<div style="margin-top: 20px;">${gerarPlayerYouTube(atob(perfilNatInfo.videoID))}</div>` : ""}
+               
             </div>
 
             <!-- BARRAS DE PROGRESSO -->
             <div style="margin: 25px 0; background: #fff; padding: 20px; border-radius: 8px;">
-                <div class="evitar-corte">`;
+                <div class="evitar-corte">`;  
+    //${idVideoIntropilares ? gerarPlayerYouTube(atob(idVideoIntropilares)) : ""}
+    // ${(perfilNatInfo.videoID && perfilNatInfo.videoID.trim() !== "") ? `<div style="margin-top: 20px;">${gerarPlayerYouTube(atob(perfilNatInfo.videoID))}</div>` : ""}
 
     for(let p in dados.soma) {
         let porcentagem = (dados.soma[p] / ref) * 100;
@@ -3012,7 +3014,7 @@ const sigla = planosOrdenados.map(p => {
                 
                 <div class="texto-res">${aplicarFiltroTexto(dadosSintese.conteudo)}</div>
                 
-                ${(dadosSintese.videoID && dadosSintese.videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(atob(dadosSintese.videoID))}</div>` : ""}
+                
 
                 <div style="margin-top:25px; background:var(--dark); color:var(--gold); padding:20px; border-radius:8px; text-align:center;">
                     <strong style="text-transform: uppercase;"> Diretriz de Equilíbrio: </strong><br>
@@ -3020,7 +3022,7 @@ const sigla = planosOrdenados.map(p => {
                         Utilize a energia do pilar <strong>${nomesAmigaveis[_p1.chave]}</strong> para sustentar o pilar <strong>${nomesAmigaveis[_p4.chave]}</strong>.
                     </span>
                 </div>
-            </div>`;
+            </div>`;   //${(dadosSintese.videoID && dadosSintese.videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(atob(dadosSintese.videoID))}</div>` : ""}
 
     // 6. TEXTOS INDIVIDUAIS DOS PLANOS
     for(let p in dados.soma) {
@@ -3048,9 +3050,9 @@ let int = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "m
                         ${aplicarFiltroTexto(conteudoTexto)}
                     </div>
 
-                    ${(videoID && videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(atob(videoID))}</div>` : ""}
+                    
                 </div>
-            `;
+            `;  //${(videoID && videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(atob(videoID))}</div>` : ""}
         }
     }
 
@@ -3186,7 +3188,7 @@ const siglaMomento = planosOrdenados.map(p => {
 
 <p><strong>Clima Operacional e Movimento:</strong> O Status dos 4 Pilares do Instinto revela como a energia pessoal está organizada e ativada no presente momento. Diferente da estrutura estática de nascimento, este indicador mapeia um estado transitório — apontando quais dimensões estão operando com maior intensidade no ciclo atual, onde residem os pontos de atrito momentâneos e como essa configuração temporária interage com os padrões fixos da identidade para guiar decisões e ações imediatas.</p>
 
-                ${idVideoIntrooilaresmome ? gerarPlayerYouTube(window.desembaralharID(idVideoIntrooilaresmome)) : ""}
+               
             </div>
 
             <div style="text-align: center; margin: 30px 0;">
@@ -3204,7 +3206,7 @@ const siglaMomento = planosOrdenados.map(p => {
                         <div style="margin: 5px 0 0 0; font-size: 14px; color: #555;">${aplicarFiltroTexto(textoPerfilAtual)}</div>
                     </div>
                 </div>
-                ${(videoPerfilAtual && videoPerfilAtual.trim() !== "") ? `<div style="margin-top:15px;">${gerarPlayerYouTube(window.desembaralharID(videoPerfilAtual))}</div>` : ""}
+                
             </div>
 
             <!-- 2. SÍNTESE DOS PILARES -->
@@ -3226,7 +3228,9 @@ const siglaMomento = planosOrdenados.map(p => {
 
             <!-- BARRA DOS GRÁFICOS -->
             <div style="margin: 25px 0; background: #fff; padding: 20px; border-radius: 8px;">
-                <div class="evitar-corte">`; 
+                <div class="evitar-corte">`;    
+        //${(videoPerfilAtual && videoPerfilAtual.trim() !== "") ? `<div style="margin-top:15px;">${gerarPlayerYouTube(window.desembaralharID(videoPerfilAtual))}</div>` : ""}
+        //${idVideoIntrooilaresmome ? gerarPlayerYouTube(window.desembaralharID(idVideoIntrooilaresmome)) : ""}
 
         for(let p in somaMomento) {
             let porcentagem = (somaMomento[p] / ref) * 100;
@@ -3279,9 +3283,9 @@ const siglaMomento = planosOrdenados.map(p => {
                             ${aplicarFiltroTexto(conteudoTexto)}
                         </div>
 
-                        ${(videoID && videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(window.desembaralharID(videoID))}</div>` : ""}
+                        
                     </div>
-                `;
+                `;  //${(videoID && videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(window.desembaralharID(videoID))}</div>` : ""}
             }
         }
 
@@ -3307,7 +3311,7 @@ const siglaMomento = planosOrdenados.map(p => {
 
 <p><strong>Clima Operacional e Movimento:</strong> Os Ciclos de Trânsito refletem as mudanças internas, o ritmo de amadurecimento e as influências comportamentais ativas em cada fase da vida. Diferente dos indicadores fixos da identidade, este mapeamento identifica qual frequência nominal está em operação no momento presente, alternando períodos de maior intensidade prática com fases de recolhimento ou ajuste estratégico.</p>
 
-                ${idVideoIntrotransito ? gerarPlayerYouTube(window.desembaralharID(idVideoIntrotransito)) : ""}
+              
             </div> 
 
             <div class="grupo-respostas-bloco pula-pagina">
@@ -3321,10 +3325,13 @@ const siglaMomento = planosOrdenados.map(p => {
                         ${(dadosTransito && dadosTransito.conteudo) ? aplicarFiltroTexto(dadosTransito.conteudo) : "<p>Conteúdo não disponível.</p>"}
                     </div> 
                     
-                    ${(dadosTransito && dadosTransito.videoID && dadosTransito.videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(window.desembaralharID(dadosTransito.videoID))}</div>` : ""}
+                   
                 </div> 
             </div>
-        </div>`;
+        </div>`;    //${(dadosTransito && dadosTransito.videoID && dadosTransito.videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(window.desembaralharID(dadosTransito.videoID))}</div>` : ""}
+
+
+        //  ${idVideoIntrotransito ? gerarPlayerYouTube(window.desembaralharID(idVideoIntrotransito)) : ""}
 
         // 5. GRÁFICOS FINAIS
         const statusParaGrafico = {
@@ -5881,7 +5888,7 @@ let html = `
 
 
 
-<div class="no-print" style="display: flex; flex-direction: column; align-items: center; gap: 70px; margin: 20px auto;">
+<div class="no-print" style="display: flex; flex-direction: column; align-items: center; gap: 70px; margin: 80px auto;">
     <button id="btn-pdf-premium" class="btn-pdf" onclick="document.body.classList.remove('imprimindo-videos'); document.body.classList.add('imprimindo-mapa'); window.print(); registrarDownloadRealizado();" disabled style="display: block; filter: grayscale(100%); opacity: 0.5;">
         📥 BAIXAR SEU PDF PREMIUM (MAPA)
     </button>
@@ -7059,7 +7066,7 @@ listaPremium.forEach(chave => {
         
         <div class="intro-texto">
             ${aplicarFiltroTexto(conteudoIntro || "")}
-            ${videoIntro ? gerarPlayerYouTube(videoIntro) : ""}
+           
         </div>
         
         <div class="evitar-corte texto-res">
@@ -7069,7 +7076,7 @@ listaPremium.forEach(chave => {
     </div>
     `;
 });
-
+ //${videoIntro ? gerarPlayerYouTube(videoIntro) : ""}
   // ${video ? gerarPlayerYouTube(video) : ""} 
 
 
@@ -7179,11 +7186,11 @@ html += `
 <div class="page">
     <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
     <div class="intro-texto">${aplicarFiltroTexto(conteudoIntroInc || "")}
-    ${videoIntroInc ? gerarPlayerYouTube(videoIntroInc) : ""}
+   
     </div>
     ${conteudoInclinacoes}
 </div>
-`;
+`; //${videoIntroInc ? gerarPlayerYouTube(videoIntroInc) : ""}
 // ==========================================
 
 
@@ -7246,7 +7253,7 @@ html += `
 
 <p><strong>Perfil e Identidade Estática:</strong> Este resultado destaca, em sua maior parte, a habilidade natural que mais se sobressai na sua estrutura comportamental — uma aptidão prática que tende a fluir com facilidade no dia a dia — acompanhada apenas de um pequeno ponto de atenção para evitar qualquer excesso pontual.</p>
             `} 
-            ${idVideoIntrohabilidade ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(idVideoIntrohabilidade)}</div>` : ""}
+            
         </div>
 
         ${listaNumerosHabilidade.length > 0 ? blocosResultadosHTML : `
@@ -7257,7 +7264,7 @@ html += `
     </div>
 `;
 
-
+//${idVideoIntrohabilidade ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(idVideoIntrohabilidade)}</div>` : ""}
 
 const nInicio = res.equilibrio.inicio;
 const nFim = res.equilibrio.fim;
@@ -7295,10 +7302,11 @@ const htmlEquil = `
     <div class="grupo-respostas-bloco pula-pagina">
         <div class="secao-resultado">
             ${textoCombinacaoSeguro}
-            ${idVideoCombinacao ? gerarPlayerYouTube(idVideoCombinacao) : ""}
+            
         </div>
     </div>
 `;
+    //${idVideoCombinacao ? gerarPlayerYouTube(idVideoCombinacao) : ""}
 
 const textoFormatado = aplicarFiltroTexto(htmlEquil);
 
@@ -7400,13 +7408,14 @@ html += `
         
         <div class="intro-texto">
             ${aplicarFiltroTexto(conteudoIntrograficos || "")}
-            ${videoIntrograficos ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrograficos)}</div>` : ""}
+           
         </div>
 
        ${gerarTodosOsGraficos(res, res.deficiencias, res.desafios[3], regenteVida, dadosNegativas.nums)}
     </div>
 `;
  html += '</div>'; 
+    // ${videoIntrograficos ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrograficos)}</div>` : ""}
 
 
 
@@ -7460,9 +7469,10 @@ html += `
         <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
         <div class="intro-texto">
             ${aplicarFiltroTexto(conteudoIntrofra || "")} 
-            ${videoIntrofra ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrofra)}</div>` : ""}
+            
         </div>
 `;
+    //${videoIntrofra ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrofra)}</div>` : ""}
 
 if (res.deficiencias && res.deficiencias.length > 0) {
     html += `<div class="grupo-respostas-bloco pula-pagina">`;
@@ -7511,14 +7521,15 @@ html += `
     <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
     <div class="intro-texto">
         ${aplicarFiltroTexto(conteudoIntrosub || "")}  
-        ${videoIntrosub ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrosub)}</div>` : ""}
+        
     </div>
     <div class="evitar-corte texto-res" style="margin-top: 20px;">
         ${conteudoSub ? aplicarFiltroTexto(conteudoSub) : "<p>Dados não localizados.</p>"}
         
     </div>
 </div>
-`;   //${videoSub ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoSub)}</div>` : ""}
+`;   //${videoIntrosub ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrosub)}</div>` : ""}
+    //${videoSub ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoSub)}</div>` : ""}
 
 
 // ==========================================
@@ -7550,7 +7561,7 @@ html += `
         <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
         <div class="intro-texto">
             ${aplicarFiltroTexto(conteudoIntrodeficits || "")}
-            ${videoIntrodeficits ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrodeficits)}</div>` : ""}
+            
         </div>
         
         <div class="texto-res pula-pagina" style="margin-top: 20px;"> 
@@ -7558,7 +7569,9 @@ html += `
            
         </div>
         <hr style="border:0; border-top:1px solid #ffffff">
-`;  // ${videoDeficitRec ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoDeficitRec)}</div>` : ""}
+`;  
+    //${videoIntrodeficits ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntrodeficits)}</div>` : ""}
+    // ${videoDeficitRec ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoDeficitRec)}</div>` : ""}
 
 if (res.deficitsOcultos && res.deficitsOcultos.length > 0) {
     res.deficitsOcultos.forEach(d => {
@@ -7613,7 +7626,7 @@ html += `
 
             <p>Ao dominar esta lição central, você deixa de ser refém das circunstancias para se tornar o arquiteto consciente do seu destino. A integração bem-sucedida desta energia é o que garante que sua caminhada seja leve e produtiva, transformando fraquezas em diferenciais de caráter. Este é o convite final da numerologia: converter o seu maior desafio na sua maior realização, vivendo em total harmonia com as leis que regem o seu universo pessoal.</p>
             
-            ${idVideoIntrodesafio ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(idVideoIntrodesafio)}</div>` : ""} 
+            
         </div>
         
         <div class="evitar-corte texto-res" style="margin-top: 20px;">
@@ -7621,7 +7634,9 @@ html += `
            
         </div>
     </div>
-`;   //${videoDesafio3 ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoDesafio3)}</div>` : ""}
+`;   
+    //${idVideoIntrodesafio ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(idVideoIntrodesafio)}</div>` : ""} 
+    //${videoDesafio3 ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoDesafio3)}</div>` : ""}
 
    html += '</div>';   
     html += '<div id="tela-parte4" class="conteudo-aba">';   
@@ -7679,14 +7694,16 @@ html += `
     <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
     <div class="intro-texto">
         ${aplicarFiltroTexto(conteudoIntroCaminhodeVida || "")}
-        ${videoIntroCaminhodeVida ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroCaminhodeVida)}</div>` : ""}
+        
     </div>
     <div class="evitar-corte texto-res" style="margin-top: 20px;">
         ${textoCaminho ? aplicarFiltroTexto(textoCaminho) : "<p>Dados não encontrados.</p>"}
        
     </div>
 </div>
-`;   //${videoCaminho ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoCaminho)}</div>` : ""}
+`;  
+    //${videoIntroCaminhodeVida ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroCaminhodeVida)}</div>` : ""}
+    //${videoCaminho ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoCaminho)}</div>` : ""}
 
 
 // ==========================================
@@ -7717,14 +7734,16 @@ html += `
     <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
     <div class="intro-texto">
         ${aplicarFiltroTexto(conteudoIntroPropósito || "")}
-        ${videoIntroPropósito ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroPropósito)}</div>` : ""}
+        
     </div>
     <div class="evitar-corte texto-res" style="margin-top: 20px;">
         ${textoPropósito ? aplicarFiltroTexto(textoPropósito) : "<p>Dados não encontrados.</p>"} 
         
     </div>
 </div>
-`;    //${videoPropósito ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoPropósito)}</div>` : ""}
+`;    
+    //${videoIntroPropósito ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroPropósito)}</div>` : ""}
+    //${videoPropósito ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoPropósito)}</div>` : ""}
 
 
 // ==========================================
@@ -7747,13 +7766,15 @@ html += `
     <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
     <div class="intro-texto">
         ${aplicarFiltroTexto(introProfissionalTexto || "")}
-        ${idVideoProfissao ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(idVideoProfissao)}</div>` : ""}
+       
     </div>
     <div class="evitar-corte texto-res" style="margin-top: 20px;">
         ${blocoProfissionalHTML || ""}
     </div>
 </div>
 `;
+
+    // ${idVideoProfissao ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(idVideoProfissao)}</div>` : ""}
     
 
 
@@ -7823,13 +7844,16 @@ html += `
     <h2 class="titulo-topico" style="border-bottom: 1px solid var(--gold);">${tituloMat}</h2>
     <div class="intro-texto">
         ${aplicarFiltroTexto(conteudoIntroMaturidade || "")}
-        ${videoIntroMaturidade ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroMaturidade)}</div>` : ""}
+        
     </div>
     <div class="texto-res" style="margin-top: 20px;">
         ${conteudoMaturidade ? aplicarFiltroTexto(conteudoMaturidade) : "<p>Conteúdo de maturidade não encontrado.</p>"}
        
     </div>
-</div>`;  //${videoMaturidade ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoMaturidade)}</div>` : ""}
+</div>`;  
+    
+    //${videoIntroMaturidade ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroMaturidade)}</div>` : ""}
+    //${videoMaturidade ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoMaturidade)}</div>` : ""}
 
 
 // ==========================================
@@ -7853,9 +7877,9 @@ html += `
         <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
         <div class="intro-texto">
             ${aplicarFiltroTexto(conteudoIntroo || "")}
-            ${videoIntroo ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroo)}</div>` : ""}
+            
         </div>`;
-
+//${videoIntroo ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroo)}</div>` : ""}
     // Loop pelas fases de cada seção
     for (let i in res[sec]) {
         if (sec === "desafios" && i == 3) continue; // Pula o Desafio Principal que já é exibido em bloco próprio
@@ -7998,9 +8022,11 @@ html += `
    
     <div class="intro-texto" style="margin-bottom: 1px; font-style:arial; color:#555;">
         ${aplicarFiltroTexto(conteudoIntroano || "")}
-        ${videoIntroano ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroano)}</div>` : ""}
+        
     </div>
 </div>`;
+
+    //${videoIntroano ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroano)}</div>` : ""}
 
 // Título e Conteúdo: Ciclo Atual
 html += `
@@ -8180,7 +8206,7 @@ html += `
     
     <div class="intro-texto">
         ${aplicarFiltroTexto(conteudoIntroRel || "")}
-        ${videoIntroRel ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroRel)}</div>` : ""}
+       
     </div>
 
     <div class="evitar-corte texto-res" style="margin-top: 20px;">
@@ -8188,7 +8214,9 @@ html += `
        
     </div>
 </div>
-`;    //${videoRel ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoRel)}</div>` : ""}
+`;    
+    // ${videoIntroRel ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroRel)}</div>` : ""}
+    //${videoRel ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoRel)}</div>` : ""}
 
 
 // ==========================================
@@ -8402,11 +8430,13 @@ let htmlPiramide = `
     
     <div class="intro-texto">
         ${aplicarFiltroTexto(conteudoIntroPiramide || "")}
-        ${videoIntroPiramide ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroPiramide)}</div>` : ""}
+       
     </div>
 
     <div class="container-piramide">
         <div class="piramide">`;
+
+    // ${videoIntroPiramide ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroPiramide)}</div>` : ""}
 
     // --- LINHA DO NOME NO TOPO ---
 const letrasNomeTopo = nomeRaw.toUpperCase().replace(/\s+/g, '').split('');
@@ -8483,7 +8513,7 @@ htmlPiramide += `
 
 <p>Compreender o seu Regente é compreender o fundamento da sua identidade energética. Ele revela talentos naturais, tendências comportamentais e a forma como a sua presença influencia o ambiente ao redor, sendo a base sobre a qual todo o restante da análise da Pirâmide da Vida se apoia.</p>`}
 
-    ${idVideoIntroRegente ? gerarPlayerYouTube(idVideoIntroRegente) : ""}
+    
 </div>
 
 <div class="bloco-regente evitar-corte" style="margin-top: 50px; padding-top: 20px; border-top: 1px inset #fff;">
@@ -8491,7 +8521,10 @@ htmlPiramide += `
         ${aplicarFiltroTexto(textos.RegenteVida[regenteVida].conteudo)}
        
     </div>
-</div>`;   //${idVideoRegente ? gerarPlayerYouTube(idVideoRegente) : ""}
+</div>`;   
+    
+    //${idVideoIntroRegente ? gerarPlayerYouTube(idVideoIntroRegente) : ""}
+    //${idVideoRegente ? gerarPlayerYouTube(idVideoRegente) : ""}
 
 // --- BLOQUEIOS / VULNERABILIDADES ---
 if (dadosNegativas.detalhes.length > 0) {
@@ -8514,10 +8547,10 @@ if (dadosNegativas.detalhes.length > 0) {
 
     <p style="margin-bottom: 20px;">Portanto, encare este estudo das sequências de bloqueios como um manual de instruções para lidar com suas partes mais complexas e desafiadoras. À medida que você domina essas vibrações, a resistência diminui e a sua vida passa a fluir com uma leveza que antes parecia inalcançável. A transmutação dessas energias é o que diferencia o ser que é refém do acaso daquele que se torna o mestre de sua própria vibração. Com paciência e disciplina, cada sequência negativa é gradualmente convertida em uma fonte de sabedoria prática, tornando sua jornada muito mais assertiva, próspera e livre das amarras que impedem a sua máxima performance humana e espiritual.</p>
     `}   
-        ${idVideoIntroBloqueios ? gerarPlayerYouTube(idVideoIntroBloqueios) : ""}
+       
     </div>
     <h2 style="color:red; margin-top:30px; border-bottom: 2px #ffffff; padding-bottom:10px; text-align: left;"> </h2>
-    `;
+    `;  //${idVideoIntroBloqueios ? gerarPlayerYouTube(idVideoIntroBloqueios) : ""}
 
     dadosNegativas.detalhes.forEach(neg => {
         let idadeInicio = 0;
@@ -8552,9 +8585,9 @@ if (dadosNegativas.detalhes.length > 0) {
                 <p style="margin-top: 8px;">
                     ${aplicarFiltroTexto(textos.SeqNegVida[neg.numero].conteudo)}
                 </p>
-                ${videoNegativo ? gerarPlayerYouTube(videoNegativo) : ""}
+                
             </div>
-        </div>`;
+        </div>`; //${videoNegativo ? gerarPlayerYouTube(videoNegativo) : ""}
     });
 }
 
@@ -8568,8 +8601,8 @@ if (listaEspeciais.length > 0) {
     <p>Segundo a visão desses outros estudiosos, essas sequências representariam períodos dentro da Pirâmide da Vida em que determinadas energias numéricas se intensificariam, influenciando tendências e comportamentos. Para quem segue essa linha de estudo, esses momentos apontariam para campos de maior probabilidade onde certas experiências poderiam se manifestar.</p>
     <p>Cada número, nessa perspectiva, carregaria uma vibração própria, ativando cenários que dialogariam com aquela energia. A inclusão deste tópico visa oferecer a você uma visão mais ampla das teorias existentes na numerologia, embora elas não sejam utilizadas por mim em minhas análises.</p>
     <p>Dessa forma, estas sequências funcionam como marcadores de tempo conforme a interpretação de outros profissionais, permitindo que você tenha acesso a essa teoria, mesmo que ela não seja o foco do meu atendimento ou do meu sistema de análise.</p>
-        ${idVideoIntroEspeciais ? gerarPlayerYouTube(idVideoIntroEspeciais) : ""}
-    </div>`;
+        
+    </div>`; //${idVideoIntroEspeciais ? gerarPlayerYouTube(idVideoIntroEspeciais) : ""}
     
     listaEspeciais.forEach(esp => {
         let idadeInicio = 0; let duracaoTotal = 0;
@@ -8616,8 +8649,8 @@ htmlPiramide += `<div class="intro-texto" style="margin-bottom: 20px;">
 
         <p><strong>Ponto de atenção (Gestão de Fluxo):</strong> Por ser uma potência de alta vazão e conclusão, os benefícios desse período tendem a ter caráter <em>passageiro</em> se não forem bem administrados. A mesma dinâmica que facilita a entrada ou o desbloqueio de recursos pode fazer com que eles se dispersem rapidamente. O aproveitamento real desse padrão depende exclusivamente da sua capacidade de decisão, contenção e direcionamento estratégico no momento em que a oportunidade surgir.</p>
    
-        ${idVideoIntroFinanceiros ? gerarPlayerYouTube(idVideoIntroFinanceiros) : ""}
-    </div>`;
+       
+    </div>`; // ${idVideoIntroFinanceiros ? gerarPlayerYouTube(idVideoIntroFinanceiros) : ""}
     
     listaFin.forEach(fin => {
         let idadeInicio = 0; let duracaoTotal = 0;
@@ -8693,9 +8726,9 @@ while (idadeAcumulada < 100) {
 
             <div class="texto-res" style="${potenciaAtivaAgora ? 'color:#000; font-weight:500;' : 'color:#222;'}">
                 ${aplicarFiltroTexto(textoParaExibir)}
-                ${videoParaExibir ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoParaExibir)}</div>` : ""}
+               
             </div>     
-        </div>`;
+        </div>`;  // ${videoParaExibir ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoParaExibir)}</div>` : ""}
     
     idadeAcumulada = idadeFim;
     indiceLoop++;
@@ -8733,13 +8766,15 @@ htmlPiramide += `
         "Assim como as notas determinam o ritmo da música, as letras de seu nome determinam o ritmo de sua vida." <br>
         — <b>Professor e Físico Reinaldo Martins Garcia</b>
     </p>
-        ${idVideoIntroPotencias ? gerarPlayerYouTube(idVideoIntroPotencias) : ""}
+       
     </div>
       
     ${htmlCaixinhas} 
     ${htmlPotenciasCalculadas}
 </div>
 `;
+
+    // ${idVideoIntroPotencias ? gerarPlayerYouTube(idVideoIntroPotencias) : ""}
 
 // --- FINALMENTE: JUNTA A PIRÂMIDE NO CORPO DO RELATÓRIO ---
 html += htmlPiramide;
