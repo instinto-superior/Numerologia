@@ -1528,7 +1528,14 @@ input[type="text"], select {
     }
 }
 
-    
+  @media print {
+    body.imprimindo-mapa .bloco-central-videos,
+    body.imprimindo-mapa #central-videos-organizada,
+    body.imprimindo-mapa .secao-videos,
+    body.imprimindo-mapa .area-pdf-videos {
+        display: none !important;
+    }
+}  
     
     </style>
 
