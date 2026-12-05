@@ -4502,232 +4502,13 @@ function montarBlocoUnicoDeVideos(res) {
         }
     };
 
-    // Coleta os itens desmontados de Plano Natural e Plano Momento (se os dados/funções existirem)
-    const itensPlanosNatural = [];
-    const itensPlanosMomento = [];
+    const videosNatural = [];
+    const videosMomento = [];
 
-    try {
-        const campoGenero = document.getElementById("generoTexto");
-        const formatoGenero = campoGenero ? campoGenero.value : "masculino";
-
-        // --- 1. PLANO DE EXPRESSÃO NATURAL ---
-        const idIntroNatural = "Q1ExYmNHSWNYX3c";
-        itensPlanosNatural.push({
-            titulo: "Introdução - Plano de Expressão Natural",
-            videoIDDireto: decodificarIDSeguro(idIntroNatural)
-        });
-
-        const nomeBase = res.nome || res.nomeCompleto || "";
-        if (nomeBase && typeof calcularDadosPlanos === "function") {
-            const dadosNat = calcularDadosPlanos(nomeBase);
-            const nomesAmigaveis = {
-                fisico: "Físico",
-                mental: "Mental",
-                emocional: "Emocional",
-                intuitivo: "Intuitivo"
-            };
-
-            const perfisNat = (formatoGenero === "feminino")
-                ? { criativo: "Q1ExYmNHSWNYX3c", indeciso: "Q1ExYmNHSWNYX3c", neutro: "Q1ExYmNHSWNYX3c" }
-                : { criativo: "Q1ExYmNHSWNYX3c", indeciso: "Q1ExYmNHSWNYX3c", neutro: "Q1ExYmNHSWNYX3c" };
-
-            const idPerfilNat = perfisNat[dadosNat.dominantePerfil];
-            if (idPerfilNat) {
-                itensPlanosNatural.push({
-                    titulo: `Perfil Nativo (${dadosNat.dominantePerfil})`,
-                    videoIDDireto: decodificarIDSeguro(idPerfilNat)
-                });
-            }
-
-            const planosOrdenados = Object.entries(dadosNat.soma || {})
-                .map(([chave, valor]) => ({ chave, valor, vib: reduzirPuro(valor) }))
-                .sort((a, b) => b.valor - a.valor);
-
-            if (planosOrdenados.length > 0) {
-                const _p1 = planosOrdenados[0];
-                const _p4 = planosOrdenados[3] || planosOrdenados[planosOrdenados.length - 1];
-                const ref = _p1.valor || 1;
-                const todosEquilibrados = (_p4.valor / ref) >= 0.85;
-                const mapSigla = { forte: "F", medio: "M", fraco: "Fr" };
-
-                const sigla = planosOrdenados.map(p => {
-                    const r = p.valor / ref;
-                    const intKey = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
-                    return `${p.chave.toUpperCase()}(${mapSigla[intKey]})`;
-                }).join("-");
-
-                if (typeof textosSinteseExpressao !== "undefined") {
-                    const sintNat = textosSinteseExpressao[sigla] || textosSinteseExpressao["padrao"];
-                    if (sintNat && sintNat.videoID) {
-                        itensPlanosNatural.push({
-                            titulo: `Síntese Natural (${sigla})`,
-                            videoIDDireto: decodificarIDSeguro(sintNat.videoID)
-                        });
-                    }
-                }
-
-                if (typeof textosPlanos !== "undefined") {
-                    for (let p in dadosNat.soma) {
-                        const r = dadosNat.soma[p] / ref;
-                        const int = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
-                        const vFinalNatural = reduzirPuro(dadosNat.soma[p]);
-                        const objIndiv = textosPlanos?.[p]?.[int]?.[vFinalNatural];
-                        if (objIndiv && objIndiv.videoID) {
-                            itensPlanosNatural.push({
-                                titulo: `Natural - ${nomesAmigaveis[p] || p} (${int} ${vFinalNatural})`,
-                                videoIDDireto: decodificarIDSeguro(objIndiv.videoID)
-                            });
-                        }
-                    }
-                }
-            }
-        }
-
-        // --- 2. PLANOS DE MOMENTO (CICLO ATUAL E PRÓXIMO CICLO) ---
-        const nomeMom = res.nome || res.nomeCompleto || "";
-        const dataMom = res.dataNascimento || res.data || "";
-
-        if (nomeMom && dataMom && typeof tratarNomeParaCalculo === "function") {
-            const nomeParaCalculo = tratarNomeParaCalculo(nomeMom);
-            const agora = new Date();
-            const anoBase = agora.getFullYear();
-            const partesData = dataMom.split("/");
-            const dtNasci = new Date(partesData[2], partesData[1] - 1, partesData[0]);
-
-            const perfisMom = (formatoGenero === "feminino")
-                ? { criativo: "Q1ExYmNHSWNYX3c", indeciso: "Q1ExYmNHSWNYX3c", neutro: "Q1ExYmNHSWNYX3c" }
-                : { criativo: "bmFOdmhBYmhncFk", indeciso: "bmFOdmhBYmhncFk", neutro: "bmFOdmhBYmhncFk" };
-
-            const montarCicloDesmontado = (anoReferencia, rotuloCiclo) => {
-                let inicioCiclo = new Date(anoReferencia, dtNasci.getMonth(), dtNasci.getDate());
-                if (agora < inicioCiclo && anoReferencia === anoBase) {
-                    inicioCiclo.setFullYear(anoReferencia - 1);
-                }
-                const indiceAno = inicioCiclo.getFullYear() - dtNasci.getFullYear();
-
-                // Introdução dos 4 Pilares do Momento
-                itensPlanosMomento.push({
-                    titulo: `Introdução - ${rotuloCiclo} (${indiceAno} anos)`,
-                    videoIDDireto: decodificarIDSeguro("z1nW3rmNeEI")
-                });
-
-                const partes = nomeParaCalculo.toUpperCase().trim().split(/\s+/);
-                const timelines = partes.map(p => {
-                    const t = [];
-                    for (let l of p) {
-                        const v = calcularValorLetra(l);
-                        for (let i = 0; i < v; i++) t.push(l);
-                    }
-                    return t;
-                });
-
-                let somaMomento = { fisico: 0, mental: 0, emocional: 0, intuitivo: 0 };
-                let contPerfilMomento = { criativo: 0, indeciso: 0, neutro: 0 };
-
-                timelines.forEach((t) => {
-                    const letraAtiva = t[indiceAno % t.length];
-                    if (letraAtiva) {
-                        const plano = descobrirPlano(letraAtiva);
-                        if (plano) somaMomento[plano] += calcularValorLetra(letraAtiva);
-                        const letraBase = letraAtiva.normalize("NFD")[0].toUpperCase();
-                        if (typeof tabelaExpressao !== "undefined" && tabelaExpressao[letraBase]) {
-                            contPerfilMomento[tabelaExpressao[letraBase]]++;
-                        }
-                    }
-                });
-
-                const dominanteMomento = Object.keys(contPerfilMomento)
-                    .reduce((a, b) => contPerfilMomento[a] >= contPerfilMomento[b] ? a : b);
-
-                if (perfisMom[dominanteMomento]) {
-                    itensPlanosMomento.push({
-                        titulo: `${rotuloCiclo} - Perfil de Ação (${dominanteMomento})`,
-                        videoIDDireto: decodificarIDSeguro(perfisMom[dominanteMomento])
-                    });
-                }
-
-                const nomesAmigaveis = {
-                    fisico: "Físico",
-                    mental: "Mental",
-                    emocional: "Emocional",
-                    intuitivo: "Intuitivo"
-                };
-
-                const planosOrdenados = Object.entries(somaMomento)
-                    .map(([chave, valor]) => ({ chave, valor, vib: reduzirPuro(valor) }))
-                    .sort((a, b) => b.valor - a.valor);
-
-                const _p1 = planosOrdenados[0];
-                const _p4 = planosOrdenados[3] || planosOrdenados[planosOrdenados.length - 1];
-                const ref = _p1 ? (_p1.valor || 1) : 1;
-                const todosEquilibrados = _p4 ? ((_p4.valor / ref) >= 0.85) : false;
-                const mapSiglaMomento = { forte: "F", medio: "M", fraco: "Fr" };
-
-                const siglaMomento = planosOrdenados.map(p => {
-                    const r = p.valor / ref;
-                    const intKey = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
-                    return `${p.chave.toUpperCase()}(${mapSiglaMomento[intKey]})`;
-                }).join("-");
-
-                if (typeof textosSinteseExpressaomomento !== "undefined") {
-                    const sintMom = textosSinteseExpressaomomento[siglaMomento] || textosSinteseExpressaomomento["padrao"];
-                    if (sintMom && sintMom.videoID) {
-                        itensPlanosMomento.push({
-                            titulo: `${rotuloCiclo} - Síntese (${siglaMomento})`,
-                            videoIDDireto: decodificarIDSeguro(sintMom.videoID)
-                        });
-                    }
-                }
-
-                if (typeof textosPlanosMomento !== "undefined") {
-                    for (let p in somaMomento) {
-                        const r = somaMomento[p] / ref;
-                        const int = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
-                        const vFinal = reduzirPuro(somaMomento[p]);
-                        const objIndiv = textosPlanosMomento?.[p]?.[int]?.[vFinal];
-                        if (objIndiv && objIndiv.videoID) {
-                            itensPlanosMomento.push({
-                                titulo: `${rotuloCiclo} - ${nomesAmigaveis[p] || p} (${int} ${vFinal})`,
-                                videoIDDireto: decodificarIDSeguro(objIndiv.videoID)
-                            });
-                        }
-                    }
-                }
-
-                // Introdução dos Ciclos de Trânsito e Vídeo do Trânsito
-                itensPlanosMomento.push({
-                    titulo: `Introdução - Ciclos de Trânsito (${rotuloCiclo})`,
-                    videoIDDireto: decodificarIDSeguro("CQ1bcGIcX_w")
-                });
-
-                const letrasAno = timelines.map(t => t[indiceAno % t.length]);
-                const vTransitoCalculado = reduzirPuro(
-                    letrasAno.reduce((s, l) => s + calcularValorLetra(l), 0)
-                );
-                const dadosTransito = window.TextosTransito ? window.TextosTransito[vTransitoCalculado] : null;
-                if (dadosTransito && dadosTransito.videoID) {
-                    itensPlanosMomento.push({
-                        titulo: `${rotuloCiclo} - Ciclo Transitório (${vTransitoCalculado})`,
-                        videoIDDireto: decodificarIDSeguro(dadosTransito.videoID)
-                    });
-                }
-            };
-
-            montarCicloDesmontado(anoBase, "4 Pilares do Instinto");
-            montarCicloDesmontado(anoBase + 1, "Próximo Ciclo dos 4 Pilares");
-        }
-    } catch (err) {
-        console.warn("Aviso ao montar vídeos de planos no bloco único:", err);
-    }
-
-    const videosIntro = [
-        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" },
-        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" },
-        ...itensPlanosNatural,
-        ...itensPlanosMomento
-    ];
-
-    const videosResultados = [
+    // =========================================================================
+    // 1. TUDO O QUE É NATURAL (Estrutura / Identidade / Planos Naturais)
+    // =========================================================================
+    videosNatural.push(
         ...introSeDisponivel("dia", "Dia de Nascimento"),
         { titulo: "Dia de Nascimento", valor: res.dia, objeto: textos.dia },
 
@@ -4753,13 +4534,11 @@ function montarBlocoUnicoDeVideos(res) {
         ...(Array.isArray(res.inclinacoes) && res.inclinacoes.length > 0
             ? (() => {
                 let inclinacoesParaVideos = res.inclinacoes;
-
                 const mapaContagem = res.contagem || (typeof contagem !== "undefined" ? contagem : null);
 
                 if (mapaContagem && typeof mapaContagem === "object") {
                     const frequencias = res.inclinacoes.map(num => Number(mapaContagem[num] || 0));
                     const maiorFreq = Math.max(...frequencias);
-
                     if (maiorFreq > 0) {
                         inclinacoesParaVideos = res.inclinacoes.filter(num => Number(mapaContagem[num] || 0) === maiorFreq);
                     }
@@ -4794,37 +4573,14 @@ function montarBlocoUnicoDeVideos(res) {
         ...introSeDisponivel("subconsciente", "Subconsciente"),
         { titulo: "Subconsciente", valor: res.subconsciente, objeto: textos.subconsciente },
 
-        ...introSeDisponivel("ciclos", "Ciclos de Vida"),
-        { titulo: "1° Ciclo de Vida", valor: res.ciclos?.[1], objeto: textos.ciclos },
-        { titulo: "2° Ciclo de Vida", valor: res.ciclos?.[2], objeto: textos.ciclos },
-        { titulo: "3° Ciclo de Vida", valor: res.ciclos?.[3], objeto: textos.ciclos },
-
-        ...introSeDisponivel("momentos", "Momentos Decisivos"),
-        { titulo: "1° Momento Decisivo", valor: res.momentos?.[1], objeto: textos.momentos },
-        { titulo: "2° Momento Decisivo", valor: res.momentos?.[2], objeto: textos.momentos },
-        { titulo: "3° Momento Decisivo", valor: res.momentos?.[3], objeto: textos.momentos },
-        { titulo: "4° Momento Decisivo", valor: res.momentos?.[4], objeto: textos.momentos },
-
-        ...introSeDisponivel("desafios", "Desafios"),
-        { titulo: "1° Desafio", valor: res.desafios?.[1], objeto: textos.desafios },
-        { titulo: "2° Desafio", valor: res.desafios?.[2], objeto: textos.desafios },
+        // Desafio Principal pertence à estrutura natural
         { titulo: "Desafio Principal", valor: res.desafios?.[3], objeto: textos.desafios },
-
-        ...introSeDisponivel("anoPessoal", "Ano Pessoal"),
-        { titulo: "Ano Pessoal", valor: res.anoPessoal, objeto: textos.anoPessoal },
-        { titulo: "Próximo Ano Pessoal", valor: res.proximoAnoPessoal, objeto: textos.proximoAnoPessoal },
 
         ...introSeDisponivel("planos", "Pilar de Dominância Natural"),
         { titulo: "Pilar de dominância Natural", valor: res.planoDominanteNome, objeto: textos.planos || {} },
 
         ...introSeDisponivel("perfilNativo", "Expressão Nativa Natural"),
         { titulo: "Expressão Nativa Natural", valor: res.perfilNativoTexto, objeto: textos.perfilNativo || {} },
-
-        ...introSeDisponivel("transitos", "Trânsito Atual"),
-        { titulo: "Trânsito Atual", valor: res.transitoFinal, objeto: textos.transitos || {} },
-
-        ...introSeDisponivel("regentePiramide", "Regente da Matriz"),
-        { titulo: "Regente da Matriz", valor: res.regentePiramide, objeto: textos.regentePiramide || {} },
 
         ...introSeDisponivel("deficiencias", "Fraqueza"),
         ...(Array.isArray(res.deficiencias)
@@ -4843,6 +4599,254 @@ function montarBlocoUnicoDeVideos(res) {
                 objeto: textos.deficitsOcultos || textos.deficitRecorrente
             }))
             : [])
+    );
+
+    // Adiciona vídeos do Plano de Expressão Natural dentro do bloco Natural
+    try {
+        const campoGenero = document.getElementById("generoTexto");
+        const formatoGenero = campoGenero ? campoGenero.value : "masculino";
+        const nomeBase = res.nome || res.nomeCompleto || document.getElementById("nome")?.value || "";
+
+        videosNatural.push({
+            titulo: "Introdução - Plano de Expressão Natural",
+            videoIDDireto: decodificarIDSeguro("Q1ExYmNHSWNYX3c")
+        });
+
+        if (nomeBase && typeof calcularDadosPlanos === "function") {
+            const dadosNat = calcularDadosPlanos(nomeBase);
+            const nomesAmigaveis = {
+                fisico: "Físico",
+                mental: "Mental",
+                emocional: "Emocional",
+                intuitivo: "Intuitivo"
+            };
+
+            const perfisNat = (formatoGenero === "feminino")
+                ? { criativo: "Q1ExYmNHSWNYX3c", indeciso: "Q1ExYmNHSWNYX3c", neutro: "Q1ExYmNHSWNYX3c" }
+                : { criativo: "Q1ExYmNHSWNYX3c", indeciso: "Q1ExYmNHSWNYX3c", neutro: "Q1ExYmNHSWNYX3c" };
+
+            if (perfisNat[dadosNat.dominantePerfil]) {
+                videosNatural.push({
+                    titulo: `Perfil Nativo (${dadosNat.dominantePerfil})`,
+                    videoIDDireto: decodificarIDSeguro(perfisNat[dadosNat.dominantePerfil])
+                });
+            }
+
+            const planosOrdenados = Object.entries(dadosNat.soma || {})
+                .map(([chave, valor]) => ({ chave, valor, vib: reduzirPuro(valor) }))
+                .sort((a, b) => b.valor - a.valor);
+
+            if (planosOrdenados.length > 0) {
+                const _p1 = planosOrdenados[0];
+                const _p4 = planosOrdenados[3] || planosOrdenados[planosOrdenados.length - 1];
+                const ref = _p1.valor || 1;
+                const todosEquilibrados = (_p4.valor / ref) >= 0.85;
+                const mapSigla = { forte: "F", medio: "M", fraco: "Fr" };
+
+                const sigla = planosOrdenados.map(p => {
+                    const r = p.valor / ref;
+                    const intKey = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
+                    return `${p.chave.toUpperCase()}(${mapSigla[intKey]})`;
+                }).join("-");
+
+                if (typeof textosSinteseExpressao !== "undefined") {
+                    const sintNat = textosSinteseExpressao[sigla] || textosSinteseExpressao["padrao"];
+                    if (sintNat && sintNat.videoID) {
+                        videosNatural.push({
+                            titulo: `Síntese Natural (${sigla})`,
+                            videoIDDireto: decodificarIDSeguro(sintNat.videoID)
+                        });
+                    }
+                }
+
+                if (typeof textosPlanos !== "undefined") {
+                    for (let p in dadosNat.soma) {
+                        const r = dadosNat.soma[p] / ref;
+                        const int = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
+                        const vFinalNatural = reduzirPuro(dadosNat.soma[p]);
+                        const objIndiv = textosPlanos?.[p]?.[int]?.[vFinalNatural];
+                        if (objIndiv && objIndiv.videoID) {
+                            videosNatural.push({
+                                titulo: `Natural - ${nomesAmigaveis[p] || p} (${int} ${vFinalNatural})`,
+                                videoIDDireto: decodificarIDSeguro(objIndiv.videoID)
+                            });
+                        }
+                    }
+                }
+            }
+        }
+    } catch (err) {
+        console.warn("Aviso ao montar vídeos naturais:", err);
+    }
+
+    // =========================================================================
+    // 2. TUDO O QUE É TEMPO / MOMENTO (Ciclos, Desafios 1 e 2, Ano, Trânsito)
+    // =========================================================================
+    videosMomento.push(
+        ...introSeDisponivel("ciclos", "Ciclos de Vida"),
+        { titulo: "1° Ciclo de Vida", valor: res.ciclos?.[1], objeto: textos.ciclos },
+        { titulo: "2° Ciclo de Vida", valor: res.ciclos?.[2], objeto: textos.ciclos },
+        { titulo: "3° Ciclo de Vida", valor: res.ciclos?.[3], objeto: textos.ciclos },
+
+        ...introSeDisponivel("momentos", "Momentos Decisivos"),
+        { titulo: "1° Momento Decisivo", valor: res.momentos?.[1], objeto: textos.momentos },
+        { titulo: "2° Momento Decisivo", valor: res.momentos?.[2], objeto: textos.momentos },
+        { titulo: "3° Momento Decisivo", valor: res.momentos?.[3], objeto: textos.momentos },
+        { titulo: "4° Momento Decisivo", valor: res.momentos?.[4], objeto: textos.momentos },
+
+        ...introSeDisponivel("desafios", "Desafios"),
+        { titulo: "1° Desafio", valor: res.desafios?.[1], objeto: textos.desafios },
+        { titulo: "2° Desafio", valor: res.desafios?.[2], objeto: textos.desafios },
+
+        ...introSeDisponivel("anoPessoal", "Ano Pessoal"),
+        { titulo: "Ano Pessoal", valor: res.anoPessoal, objeto: textos.anoPessoal },
+        { titulo: "Próximo Ano Pessoal", valor: res.proximoAnoPessoal, objeto: textos.proximoAnoPessoal },
+
+        ...introSeDisponivel("transitos", "Trânsito Atual"),
+        { titulo: "Trânsito Atual", valor: res.transitoFinal, objeto: textos.transitos || {} }
+    );
+
+    // Adiciona vídeos dos Planos de Momento (apenas ciclo atual) dentro do bloco Momento
+    try {
+        const campoGenero = document.getElementById("generoTexto");
+        const formatoGenero = campoGenero ? campoGenero.value : "masculino";
+        const nomeMom = res.nome || res.nomeCompleto || document.getElementById("nome")?.value || "";
+        const dataMom = res.dataNascimento || res.data || document.getElementById("dataNascimento")?.value || "";
+
+        if (nomeMom && dataMom && typeof tratarNomeParaCalculo === "function") {
+            const nomeParaCalculo = tratarNomeParaCalculo(nomeMom);
+            const agora = new Date();
+            const anoBase = agora.getFullYear();
+            const partesData = dataMom.split("/");
+            const dtNasci = new Date(partesData[2], partesData[1] - 1, partesData[0]);
+
+            const perfisMom = (formatoGenero === "feminino")
+                ? { criativo: "Q1ExYmNHSWNYX3c", indeciso: "Q1ExYmNHSWNYX3c", neutro: "Q1ExYmNHSWNYX3c" }
+                : { criativo: "bmFOdmhBYmhncFk", indeciso: "bmFOdmhBYmhncFk", neutro: "bmFOdmhBYmhncFk" };
+
+            const montarCicloMomento = (anoReferencia, rotuloCiclo) => {
+                let inicioCiclo = new Date(anoReferencia, dtNasci.getMonth(), dtNasci.getDate());
+                if (agora < inicioCiclo && anoReferencia === anoBase) {
+                    inicioCiclo.setFullYear(anoReferencia - 1);
+                }
+                const indiceAno = inicioCiclo.getFullYear() - dtNasci.getFullYear();
+
+                videosMomento.push({
+                    titulo: `Introdução - ${rotuloCiclo} (${indiceAno} anos)`,
+                    videoIDDireto: decodificarIDSeguro("z1nW3rmNeEI")
+                });
+
+                const partes = nomeParaCalculo.toUpperCase().trim().split(/\s+/);
+                const timelines = partes.map(p => {
+                    const t = [];
+                    for (let l of p) {
+                        const v = calcularValorLetra(l);
+                        for (let i = 0; i < v; i++) t.push(l);
+                    }
+                    return t;
+                });
+
+                let somaMomento = { fisico: 0, mental: 0, emocional: 0, intuitivo: 0 };
+                let contPerfilMomento = { criativo: 0, indeciso: 0, neutro: 0 };
+
+                timelines.forEach((t) => {
+                    const letraAtiva = t[indiceAno % t.length];
+                    if (letraAtiva) {
+                        const plano = descobrirPlano(letraAtiva);
+                        if (plano) somaMomento[plano] += calcularValorLetra(letraAtiva);
+                        const letraBase = letraAtiva.normalize("NFD")[0].toUpperCase();
+                        if (typeof tabelaExpressao !== "undefined" && tabelaExpressao[letraBase]) {
+                            contPerfilMomento[tabelaExpressao[letraBase]]++;
+                        }
+                    }
+                });
+
+                const dominanteMomento = Object.keys(contPerfilMomento)
+                    .reduce((a, b) => contPerfilMomento[a] >= contPerfilMomento[b] ? a : b);
+
+                if (perfisMom[dominanteMomento]) {
+                    videosMomento.push({
+                        titulo: `${rotuloCiclo} - Perfil de Ação (${dominanteMomento})`,
+                        videoIDDireto: decodificarIDSeguro(perfisMom[dominanteMomento])
+                    });
+                }
+
+                const nomesAmigaveis = {
+                    fisico: "Físico",
+                    mental: "Mental",
+                    emocional: "Emocional",
+                    intuitivo: "Intuitivo"
+                };
+
+                const planosOrdenados = Object.entries(somaMomento)
+                    .map(([chave, valor]) => ({ chave, valor, vib: reduzirPuro(valor) }))
+                    .sort((a, b) => b.valor - a.valor);
+
+                const _p1 = planosOrdenados[0];
+                const _p4 = planosOrdenados[3] || planosOrdenados[planosOrdenados.length - 1];
+                const ref = _p1 ? (_p1.valor || 1) : 1;
+                const todosEquilibrados = _p4 ? ((_p4.valor / ref) >= 0.85) : false;
+                const mapSiglaMomento = { forte: "F", medio: "M", fraco: "Fr" };
+
+                const siglaMomento = planosOrdenados.map(p => {
+                    const r = p.valor / ref;
+                    const intKey = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
+                    return `${p.chave.toUpperCase()}(${mapSiglaMomento[intKey]})`;
+                }).join("-");
+
+                if (typeof textosSinteseExpressaomomento !== "undefined") {
+                    const sintMom = textosSinteseExpressaomomento[siglaMomento] || textosSinteseExpressaomomento["padrao"];
+                    if (sintMom && sintMom.videoID) {
+                        videosMomento.push({
+                            titulo: `${rotuloCiclo} - Síntese (${siglaMomento})`,
+                            videoIDDireto: decodificarIDSeguro(sintMom.videoID)
+                        });
+                    }
+                }
+
+                if (typeof textosPlanosMomento !== "undefined") {
+                    for (let p in somaMomento) {
+                        const r = somaMomento[p] / ref;
+                        const int = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
+                        const vFinal = reduzirPuro(somaMomento[p]);
+                        const objIndiv = textosPlanosMomento?.[p]?.[int]?.[vFinal];
+                        if (objIndiv && objIndiv.videoID) {
+                            videosMomento.push({
+                                titulo: `${rotuloCiclo} - ${nomesAmigaveis[p] || p} (${int} ${vFinal})`,
+                                videoIDDireto: decodificarIDSeguro(objIndiv.videoID)
+                            });
+                        }
+                    }
+                }
+
+                videosMomento.push({
+                    titulo: `Introdução - Ciclos de Trânsito (${rotuloCiclo})`,
+                    videoIDDireto: decodificarIDSeguro("CQ1bcGIcX_w")
+                });
+
+                const letrasAno = timelines.map(t => t[indiceAno % t.length]);
+                const vTransitoCalculado = reduzirPuro(
+                    letrasAno.reduce((s, l) => s + calcularValorLetra(l), 0)
+                );
+                const dadosTransito = window.TextosTransito ? window.TextosTransito[vTransitoCalculado] : null;
+                if (dadosTransito && dadosTransito.videoID) {
+                    videosMomento.push({
+                        titulo: `${rotuloCiclo} - Ciclo Transitório (${vTransitoCalculado})`,
+                        videoIDDireto: decodificarIDSeguro(dadosTransito.videoID)
+                    });
+                }
+            };
+
+            montarCicloMomento(anoBase, "4 Pilares do Instinto (Momento)");
+            // montarCicloMomento(anoBase + 1, "Próximo Ciclo dos 4 Pilares");
+        }
+    } catch (err) {
+        console.warn("Aviso ao montar vídeos de momento:", err);
+    }
+
+    const videosIntro = [
+        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" },
+        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" }
     ];
 
     const videosClipes = [
@@ -4850,10 +4854,10 @@ function montarBlocoUnicoDeVideos(res) {
     ];
 
     renderizarCardsEmGrid(videosIntro, "grid-videos-intro");
-    renderizarCardsEmGrid(videosResultados, "grid-videos-resultados");
+    renderizarCardsEmGrid(videosNatural, "grid-videos-natural");
+    renderizarCardsEmGrid(videosMomento, "grid-videos-momento");
     renderizarCardsEmGrid(videosClipes, "grid-videos-clipes");
-}
-        
+} 
 
 function abrirAba(idAba) {
     // 1. Esconde todas as abas
@@ -6479,6 +6483,16 @@ html += `
         <section class="secao-videos">
             <h3>Vídeos de Introdução</h3>
             <div id="grid-videos-intro" class="grid-videos-secao"></div>
+        </section>
+
+        <section class="secao-videos">
+            <h3>Vídeos — Estrutura Natural</h3>
+            <div id="grid-videos-natural" class="grid-videos-secao"></div>
+        </section>
+
+        <section class="secao-videos">
+            <h3>Vídeos — Momento, Ciclos e Tempo</h3>
+            <div id="grid-videos-momento" class="grid-videos-secao"></div>
         </section>
 
         <section class="secao-videos">
