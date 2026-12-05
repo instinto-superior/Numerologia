@@ -4825,7 +4825,36 @@ function imprimirPDFMapa() {
 }
 
 
-        
+function extrairIdYouTubeSeguro(entrada) {
+    if (!entrada || typeof entrada !== "string") return "";
+    let valor = entrada.trim();
+
+    // Se tiver espaço ou quebras de linha, é texto corrido e não ID/URL de vídeo
+    if (/\s/.test(valor)) return "";
+
+    if (!valor.includes("http") && !valor.includes("/") && !valor.includes("=") && !valor.includes("?")) {
+        try {
+            const decod = atob(valor).trim();
+            if (decod && !/\s/.test(decod)) {
+                valor = decod;
+            }
+        } catch (e) {}
+    }
+
+    let idCandidato = valor;
+
+    if (valor.includes("youtu.be/")) {
+        idCandidato = valor.split("youtu.be/")[1].split(/[?&/]/)[0];
+    } else if (valor.includes("v=")) {
+        idCandidato = valor.split("v=")[1].split(/[?&]/)[0];
+    } else if (valor.includes("/embed/") || valor.includes("/shorts/")) {
+        const parte = valor.split(/\/embed\/|\/shorts\//)[1];
+        idCandidato = parte ? parte.split(/[?&/]/)[0] : "";
+    }
+
+    // ID padrão do YouTube tem apenas caracteres seguros (sem aspas, espaços ou texto)
+    return /^[A-Za-z0-9_-]{6,20}$/.test(idCandidato) ? idCandidato : "";
+}        
         
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
