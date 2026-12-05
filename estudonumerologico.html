@@ -4970,35 +4970,55 @@ const videosMatriz = [];
                 }
             }
 
-            // 5. Potências Numéricas (sem repetir o mesmo número)
+// 5. Potências Numéricas (linear, repetindo com idade, tempo e datas)
+videosMatriz.push({
+    titulo: "Introdução - Potências Numéricas",
+    videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
+});
+
+const dataPotRaw = dataExterno || res.dataNascimento || res.data || document.getElementById("data")?.value || "";
+const partesPot = dataPotRaw.split("/");
+
+if (
+    typeof topo === "function" &&
+    Array.isArray(piramide) &&
+    piramide[0] &&
+    partesPot.length === 3
+) {
+    const diaPot = parseInt(partesPot[0], 10);
+    const mesPot = parseInt(partesPot[1], 10);
+    const anoPot = parseInt(partesPot[2], 10);
+    const dtNasciPot = new Date(anoPot, mesPot - 1, diaPot);
+
+    const potenciasTopoLista = topo(piramide[0]) || [];
+    let idadeAcum = 0;
+    let idxLoop = 0;
+
+    while (idadeAcum < 100 && potenciasTopoLista.length > 0) {
+        const p = potenciasTopoLista[idxLoop % potenciasTopoLista.length];
+        const duracaoAnos = parseInt(String(p)[0], 10) || 1;
+
+        const idadeIni = idadeAcum;
+        const idadeFim = idadeAcum + duracaoAnos;
+
+        const dtIniPot = new Date(dtNasciPot.getFullYear() + idadeIni, dtNasciPot.getMonth(), dtNasciPot.getDate());
+        const dtFimPot = new Date(dtNasciPot.getFullYear() + idadeFim, dtNasciPot.getMonth(), dtNasciPot.getDate());
+
+        const dadoPot = (typeof textos !== "undefined" && textos.Potencias) ? textos.Potencias[p] : null;
+        const rawPot = (typeof dadoPot === "object" && dadoPot !== null) ? dadoPot.videoID : null;
+        const idPot = resolverIDVideoMomento(rawPot);
+
+        if (idPot) {
             videosMatriz.push({
-                titulo: "Introdução - Potências Numéricas",
-                videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
+                titulo: `Potência ${p} — ${duracaoAnos} anos (dos ${idadeIni} aos ${idadeFim} anos: ${dtIniPot.toLocaleDateString("pt-BR")} até ${dtFimPot.toLocaleDateString("pt-BR")})`,
+                videoIDDireto: idPot
             });
-
-            if (typeof topo === "function" && Array.isArray(piramide) && piramide[0]) {
-                const potenciasTopoLista = topo(piramide[0]) || [];
-                const potenciasVistas = new Set();
-
-                potenciasTopoLista.forEach(p => {
-                    if (!potenciasVistas.has(p)) {
-                        potenciasVistas.add(p);
-                        const dadoPot = (typeof textos !== "undefined" && textos.Potencias) ? textos.Potencias[p] : null;
-                        const rawPot = (typeof dadoPot === "object" && dadoPot !== null) ? dadoPot.videoID : null;
-                        const idPot = resolverIDVideoMomento(rawPot);
-                        if (idPot) {
-                            videosMatriz.push({
-                                titulo: `Potência ${p}`,
-                                videoIDDireto: idPot
-                            });
-                        }
-                    }
-                });
-            }
         }
-    } catch (errMatriz) {
-        console.warn("Aviso ao montar vídeos da Matriz:", errMatriz);
+
+        idadeAcum = idadeFim;
+        idxLoop++;
     }
+}
 
     
     const videosIntro = [
