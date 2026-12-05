@@ -2743,10 +2743,11 @@ function gerarTodosOsGraficosMomento(
                         </div>
                         <div style="font-size: 18px; line-height: 1.6; color: #333; text-align: justify; max-width: 95%; margin: 0 auto;">
                             <p style="margin:0;">Os <b>Potenciais do Momento</b> revelam como suas habilidades naturais estão sendo filtradas pelo ciclo atual. Esta análise indica quais talentos estão mais vibrantes e quais exigem mais atenção agora, servindo como um guia prático para este período específico.</p>
-                            ${idVideoIntrograficosMom ? gerarPlayerYouTube(idVideoIntrograficosMom) : ""}
+                            
                         </div>
                     </div>
-                `;
+                `;  
+                //${idVideoIntrograficosMom ? gerarPlayerYouTube(idVideoIntrograficosMom) : ""}
             }
 
             html += `
@@ -3216,7 +3217,7 @@ const siglaMomento = planosOrdenados.map(p => {
                 </div>
                 <div class="texto-res">${aplicarFiltroTexto(dadosSinteseMomento.conteudo)}</div>
                 
-                ${(dadosSinteseMomento.videoID && dadosSinteseMomento.videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(window.desembaralharID(dadosSinteseMomento.videoID))}</div>` : ""}
+               
 
                 <div style="margin-top:25px; background:var(--dark); color:var(--gold); padding:20px; border-radius:8px; text-align:center;">
                     <strong style="text-transform: uppercase;"> Diretriz de Equilíbrio: </strong><br>
@@ -3229,6 +3230,7 @@ const siglaMomento = planosOrdenados.map(p => {
             <!-- BARRA DOS GRÁFICOS -->
             <div style="margin: 25px 0; background: #fff; padding: 20px; border-radius: 8px;">
                 <div class="evitar-corte">`;    
+        // ${(dadosSinteseMomento.videoID && dadosSinteseMomento.videoID.trim() !== "") ? `<div style="margin-top:20px;">${gerarPlayerYouTube(window.desembaralharID(dadosSinteseMomento.videoID))}</div>` : ""}
         //${(videoPerfilAtual && videoPerfilAtual.trim() !== "") ? `<div style="margin-top:15px;">${gerarPlayerYouTube(window.desembaralharID(videoPerfilAtual))}</div>` : ""}
         //${idVideoIntrooilaresmome ? gerarPlayerYouTube(window.desembaralharID(idVideoIntrooilaresmome)) : ""}
 
@@ -7228,10 +7230,10 @@ const blocosResultadosHTML = listaNumerosHabilidade.map((num) => {
             <div class="evitar-corte texto-res">
                 ${aplicarFiltroTexto(textoNum)}
             </div>
-            ${idVideoNum ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(idVideoNum)}</div>` : ""}
+            
         </div>
     `;
-}).join("");
+}).join("");  //${idVideoNum ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(idVideoNum)}</div>` : ""}
 
 tituloBonito = "Habilidades Especiais";
 
