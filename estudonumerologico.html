@@ -1196,6 +1196,38 @@ input[type="text"], select {
     }
 }
 
+
+@media (max-width: 768px) {
+    #status-acesso {
+        width: calc(100% - 24px) !important;
+        max-width: 520px !important;
+        margin: 20px auto !important;
+        box-sizing: border-box !important;
+    }
+
+    #btn-pdf-premium,
+    #btn-pdf-videos,
+    .btn-pdf {
+        position: static !important;
+        display: block !important;
+        width: fit-content !important;
+        max-width: calc(100% - 24px) !important;
+        margin-left: auto !important;
+        margin-right: auto !important;
+    }
+
+    #btn-pdf-premium {
+        margin-top: 16px !important;
+        margin-bottom: 24px !important;
+    }
+
+    #btn-pdf-videos {
+        margin-top: 24px !important;
+        margin-bottom: 24px !important;
+    }
+}
+
+
     
 /* ===================================================
    OCULTAR TEXTOS NA TELA E EXIBIR APENAS NO PDF
