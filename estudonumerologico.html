@@ -1115,6 +1115,88 @@ input[type="text"], select {
     margin: 12px auto; /* espaço em cima e embaixo de cada botão */
 }    
 
+
+/* Espaçamento e posição dos botões de PDF na tela */
+.btn-pdf {
+    position: static !important;
+    display: block !important;
+    margin: 28px auto !important;
+}
+
+.area-pdf-videos {
+    display: none;
+}
+
+@media print {
+    .no-print,
+    .btn-pdf {
+        display: none !important;
+    }
+
+    /* Modo PDF do Mapa: esconde a área de vídeos */
+    body.imprimindo-mapa .area-pdf-videos {
+        display: none !important;
+    }
+
+    /* Modo PDF de Vídeos: esconde o mapa/abas e mostra só a área de vídeos */
+    body.imprimindo-videos #resultado,
+    body.imprimindo-videos #conteudo-relatorio,
+    body.imprimindo-videos .relatorio-premium,
+    body.imprimindo-videos .conteudo-aba,
+    body.imprimindo-videos .conteudo-aba.ativa {
+        display: none !important;
+    }
+
+    body.imprimindo-videos .area-pdf-videos {
+        display: block !important;
+        width: 100% !important;
+        max-width: 210mm !important;
+        margin: 0 auto !important;
+        padding: 15px !important;
+        background: #ffffff !important;
+        color: #111111 !important;
+    }
+
+    .cabecalho-pdf-videos {
+        text-align: center;
+        margin-bottom: 18px;
+    }
+
+    .grid-pdf-videos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .card-video-pdf {
+        border: 1px solid #bbb;
+        border-radius: 8px;
+        padding: 10px;
+        text-align: center;
+        break-inside: avoid;
+    }
+
+    .titulo-video-pdf {
+        font-weight: bold;
+        margin-bottom: 6px;
+        font-size: 14px;
+    }
+
+    .thumb-video-pdf {
+        width: 100%;
+        max-width: 260px;
+        height: auto;
+        border-radius: 6px;
+    }
+
+    .url-video-pdf {
+        margin-top: 6px;
+        font-size: 11px;
+        word-break: break-all;
+    }
+}
+
+    
 /* ===================================================
    OCULTAR TEXTOS NA TELA E EXIBIR APENAS NO PDF
    =================================================== */
