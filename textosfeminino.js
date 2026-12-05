@@ -2029,7 +2029,7 @@ CaminhodeVida: {
     <p>Ao longo da trajetória, você perceberá que a vida não lhe entrega caminhos prontos; ela lhe entrega o terreno virgem para que você construa a sua própria estrada. O sucesso para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, está na coragem de ser a primeira a agir, mesmo sem garantias. Você encontrará realização ao ocupar cargos de comando ou ao empreender, pois sua mente funciona melhor quando tem a liberdade de ditar as regras do jogo e inovar processos estagnados.</p>
     <p><strong>Potencial de Expansão (Polaridade Positiva):</strong> Quando você opera no ápice desta vibração, manifesta uma autoconfiança magnética, originalidade criativa e uma resiliência que inspira outros a saírem da inércia. É a líder que desbrava e prospera pela própria competência.</p>
     <p><strong>Desafios de Ajuste (Polaridade Negativa):</strong> O excesso dessa energia pode gerar comportamentos egocêntricos, autoritarismo ou uma impaciência agressiva com quem não acompanha seu ritmo. O isolamento por orgulho é o principal obstáculo a ser monitorado nesta rota.</p>`,
-  videoID: "z1nW3rmNeEI"
+  videoID: "cUpRSnR3eXRUejA"
     },
     2: {
      conteudo:`<h3>Caminho de Vida 2 - A Trilha da Cooperação e do Equilíbrio Sistêmico</h3>
@@ -2037,7 +2037,7 @@ CaminhodeVida: {
     <p>A vida trará situações onde a força bruta falhará, mas o tato social e a mediação vencerão. Você descobrirá que sua maior influência ocorre nos bastidores, como a conselheira estratégica ou a parceira ideal. O sucesso virá através da habilidade de perceber nuances e detalhes que escapam à maioria, permitindo que você ajuste as engrenagens da vida para que tudo flua sem atritos desnecessários.</p>
     <p><strong>Potencial de Expansão (Polaridade Positiva):</strong> No seu melhor, você é a mestra da diplomacia, possuindo uma intuição aguçada, paciência pedagógica e um senso de justiça que pacifica qualquer conflito. É a alma que traz coesão e segurança aos grupos.</p>
     <p><strong>Desafios de Ajuste (Polaridade Negativa):</strong> O risco aqui é a anulação pessoal em favor do outro, a indecisão crônica ou a hipersensibilidade emocional. Pode haver uma tendência à dependência ou ao uso de manipulação emocional sutil para evitar confrontos diretos.</p>`,
-  videoID: "z1nW3rmNeEI"
+  videoID: "bWdBc0N6N21QNk0"
     },
     3: {
      conteudo:`<h3>Caminho de Vida 3 - A Estrada da Comunicação e Expansão Criativa</h3>
@@ -2045,7 +2045,7 @@ CaminhodeVida: {
     <p>Durante a jornada, a rotina e o silêncio serão seus maiores desafios. A vida o empurrará para o palco — seja ele artístico, educacional ou comercial — exigindo que você use seu magnetismo pessoal para motivar o coletivo. O sucesso para você está na coragem de expressar sua verdade sem filtros excessivos, utilizando o bom humor e a criatividade como ferramentas de solução para problemas complexos.</p>
     <p><strong>Potencial de Expansão (Polaridade Positiva):</strong> Você manifesta um brilho intelectual invejável, otimismo contagiante e uma versatilidade que permite transitar em qualquer esfera social. É a figura feminina que traz leveza e soluções criativas onde havia tédio ou rigidez.</p>
     <p><strong>Desafios de Ajuste (Polaridade Negativa):</strong> A dispersão de energia é o grande perigo. Pode haver uma tendência à superficialidade, à fofoca ou ao desperdício de talentos em prazeres imediatos. O medo da crítica pode gerar uma máscara social que esconde sua real profundidade.</p>`,
-  videoID: "z1nW3rmNeEI"
+  videoID: "U0l1aDNtaVk4cWs"
     },
     4: {
      conteudo:`<h3>Caminho de Vida 4 - A Trilha da Estrutura e Estabilidade Prática</h3>
@@ -2053,7 +2053,7 @@ CaminhodeVida: {
     <p>Você entenderá que o progresso real não vem de saltos de sorte, mas de uma sequência técnica de esforços bem aplicados. O sucesso está ligado à sua capacidade de ser o porto seguro para si mesma e para os outros, criando bases financeiras e familiares indestrutíveis. A vida testará sua resistência, mas recompensará sua lealdade e seu caráter inabalável com prestígio e autoridade sólida.</p>
     <p><strong>Potencial de Expansão (Polaridade Positiva):</strong> No ápice, você é o pilar da integridade, possuindo uma eficiência técnica absoluta, honestidade inquestionável e uma capacidade de trabalho que gera patrimônios duradouros. É a rocha firme que sustenta as estruturas sociais ao seu redor.</p>
     <p><strong>Desafios de Ajuste (Polaridade Negativa):</strong> A rigidez mental e o medo da mudança podem torná-lo uma pessoa turrona ou limitada. Pode haver uma tendência ao excesso de trabalho (workaholic) ou a uma visão de mundo excessivamente pessimista e focada apenas nas dificuldades.</p>`,
-  videoID: "z1nW3rmNeEI"
+  videoID: "MHJheGxGUENYeGc"
     },
     5: {
      conteudo:`<h3>Caminho de Vida 5 - A Estrada da Adaptabilidade e Liberdade Dinâmica</h3>
