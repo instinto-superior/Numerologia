@@ -5374,6 +5374,21 @@ function imprimirPDFVideos() {
         document.body.classList.remove("imprimindo-videos");
     }, 1500);
 }
+
+
+
+function imprimirPDFMapa() {
+    document.body.classList.remove("imprimindo-videos");
+    document.body.classList.add("imprimindo-mapa");
+
+    window.print();
+
+    setTimeout(() => {
+        document.body.classList.remove("imprimindo-mapa");
+    }, 1500);
+}
+
+        
         
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
