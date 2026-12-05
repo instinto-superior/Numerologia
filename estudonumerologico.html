@@ -1067,137 +1067,107 @@ input[type="text"], select {
         display: none !important;
     }
 
-    body.imprimindo-videos .area-pdf-videos {
-        display: block !important;
-    }
 
-    .cabecalho-pdf-videos {
-        text-align: center;
-        margin-bottom: 18px;
-    }
-
-    .grid-pdf-videos {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 14px;
-    }
-
-    .card-video-pdf {
-        border: 1px solid #bbb;
-        border-radius: 8px;
-        padding: 10px;
-        text-align: center;
-        break-inside: avoid;
-    }
-
-    .titulo-video-pdf {
-        font-weight: bold;
-        margin-bottom: 6px;
-        font-size: 14px;
-    }
-
-    .thumb-video-pdf {
-        width: 100%;
-        max-width: 260px;
-        height: auto;
-        border-radius: 6px;
-    }
-
-    .url-video-pdf {
-        margin-top: 6px;
-        font-size: 11px;
-        word-break: break-all;
-    }
-}
-
-.btn-pdf {
-    display: block;
-    margin: 12px auto; /* espaço em cima e embaixo de cada botão */
-}    
-
-
-/* Espaçamento e posição dos botões de PDF na tela */
-.btn-pdf {
-    position: static !important;
-    display: block !important;
-    margin: 28px auto !important;
-}
-
+/* Esconde a área do PDF de vídeos na visualização normal da tela */
 .area-pdf-videos {
     display: none;
 }
 
 @media print {
-    .no-print,
-    .btn-pdf {
-        display: none !important;
-    }
-
-    /* Modo PDF do Mapa: esconde a área de vídeos */
-    body.imprimindo-mapa .area-pdf-videos {
-        display: none !important;
-    }
-
-    /* Modo PDF de Vídeos: esconde o mapa/abas e mostra só a área de vídeos */
-    body.imprimindo-videos #resultado,
-    body.imprimindo-videos #conteudo-relatorio,
-    body.imprimindo-videos .relatorio-premium,
-    body.imprimindo-videos .conteudo-aba,
-    body.imprimindo-videos .conteudo-aba.ativa {
-        display: none !important;
-    }
-
     body.imprimindo-videos .area-pdf-videos {
-        display: block !important;
-        width: 100% !important;
-        max-width: 210mm !important;
-        margin: 0 auto !important;
-        padding: 15px !important;
-        background: #ffffff !important;
-        color: #111111 !important;
+        display: block;
+        width: 100%;
+        padding: 10px 14px;
+        box-sizing: border-box;
+        background: #ffffff;
+        color: #111111;
+        font-family: Arial, Helvetica, sans-serif;
     }
 
-    .cabecalho-pdf-videos {
-        text-align: center;
+    body.imprimindo-videos .cabecalho-pdf-videos {
         margin-bottom: 18px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #827108;
+        text-align: center;
+        break-after: avoid;
+        page-break-after: avoid;
     }
 
-    .grid-pdf-videos {
+    body.imprimindo-videos .cabecalho-pdf-videos h2 {
+        margin: 0 0 6px 0;
+        font-size: 20px;
+        color: #111111;
+    }
+
+    body.imprimindo-videos .cabecalho-pdf-videos p {
+        margin: 0;
+        font-size: 12px;
+        color: #444444;
+    }
+
+    /* 2 colunas dão espaço confortável para títulos com datas sem espremer */
+    body.imprimindo-videos .grid-pdf-videos {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 14px;
+        align-items: stretch;
     }
 
-    .card-video-pdf {
-        border: 1px solid #bbb;
+    body.imprimindo-videos .card-video-pdf {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 1.5px solid #c9a838;
         border-radius: 8px;
         padding: 10px;
-        text-align: center;
+        background: #fafafa;
+        box-sizing: border-box;
         break-inside: avoid;
+        page-break-inside: avoid;
+        min-width: 0;
     }
 
-    .titulo-video-pdf {
+    body.imprimindo-videos .secao-video-pdf {
+        font-size: 10px;
         font-weight: bold;
-        margin-bottom: 6px;
-        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #827108;
+        margin-bottom: 4px;
     }
 
-    .thumb-video-pdf {
+    body.imprimindo-videos .titulo-video-pdf {
+        font-size: 12px;
+        font-weight: bold;
+        line-height: 1.35;
+        color: #111111;
+        margin-bottom: 8px;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    body.imprimindo-videos .thumb-video-pdf {
         width: 100%;
-        max-width: 260px;
-        height: auto;
-        border-radius: 6px;
+        height: 115px;
+        object-fit: cover;
+        border-radius: 5px;
+        display: block;
+        margin-bottom: 8px;
     }
 
-    .url-video-pdf {
-        margin-top: 6px;
-        font-size: 11px;
+    body.imprimindo-videos .url-video-pdf {
+        font-size: 10px;
+        line-height: 1.25;
+        color: #2b4c7e;
+        overflow-wrap: anywhere;
         word-break: break-all;
     }
+
+    body.imprimindo-videos .url-video-pdf a {
+        color: #2b4c7e;
+        text-decoration: none;
+    }
 }
-
-
-
 
 
     
