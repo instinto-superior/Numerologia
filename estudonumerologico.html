@@ -4457,7 +4457,34 @@ function renderizarCardsEmGrid(listaItens, idGrid) {
     });
 }
 
-function montarBlocoUnicoDeVideos(res) {
+
+
+function resolverIDVideoMomento(raw) {
+    if (!raw || typeof raw !== "string") return "";
+    const limpo = raw.trim();
+    if (!limpo) return "";
+
+    if (limpo.includes("youtube.com") || limpo.includes("youtu.be")) {
+        const match = limpo.match(/(?:v=|\/)([0-9A-Za-z_-]{11})/);
+        return match ? match[1] : "";
+    }
+
+    if (typeof window.desembaralharID === "function") {
+        const desembaralhado = String(window.desembaralharID(limpo) || "").trim();
+        if (desembaralhado.length >= 10) return desembaralhado;
+    }
+
+    if (limpo.length >= 10 && !limpo.includes("=")) return limpo;
+
+    try {
+        const dec = String(atob(limpo) || "").trim();
+        return dec.length >= 10 ? dec : limpo;
+    } catch (e) {
+        return limpo;
+    }
+}
+
+function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
     if (!res) return;
 
     const introSeDisponivel = (chave, tituloCustomizado) => {
@@ -4605,7 +4632,7 @@ function montarBlocoUnicoDeVideos(res) {
     try {
         const campoGenero = document.getElementById("generoTexto");
         const formatoGenero = campoGenero ? campoGenero.value : "masculino";
-        const nomeBase = res.nome || res.nomeCompleto || document.getElementById("nome")?.value || "";
+        const nomeBase = nomeExterno || res.nome || res.nomeCompleto || document.getElementById("nome")?.value || "";
 
         videosNatural.push({
             titulo: "Introdução - Plano de Expressão Natural",
@@ -4710,8 +4737,16 @@ function montarBlocoUnicoDeVideos(res) {
     try {
         const campoGenero = document.getElementById("generoTexto");
         const formatoGenero = campoGenero ? campoGenero.value : "masculino";
-        const nomeMom = res.nome || res.nomeCompleto || document.getElementById("nome")?.value || "";
-        const dataMom = res.dataNascimento || res.data || document.getElementById("dataNascimento")?.value || "";
+        const nomeMom = nomeExterno || res.nome || res.nomeCompleto || document.getElementById("nome")?.value || "";
+        const dataMom = dataExterno || res.dataNascimento || res.data || document.getElementById("dataNascimento")?.value || "";
+
+        const tabExpressao = (typeof tabelaExpressao !== "undefined") ? tabelaExpressao : window.tabelaExpressao;
+        const tabSinteseMom = (typeof textosSinteseExpressaomomento !== "undefined")
+            ? textosSinteseExpressaomomento
+            : (window.textosSinteseExpressaomomento || window.textosSinteseExpressaoMomento);
+        const tabPlanosMom = (typeof textosPlanosMomento !== "undefined")
+            ? textosPlanosMomento
+            : (window.textosPlanosMomento || window.textosPlanosmomento);
 
         if (nomeMom && dataMom && typeof tratarNomeParaCalculo === "function") {
             const nomeParaCalculo = tratarNomeParaCalculo(nomeMom);
@@ -4733,7 +4768,7 @@ function montarBlocoUnicoDeVideos(res) {
 
                 videosMomento.push({
                     titulo: `Introdução - ${rotuloCiclo} (${indiceAno} anos)`,
-                    videoIDDireto: decodificarIDSeguro("z1nW3rmNeEI")
+                    videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
                 });
 
                 const partes = nomeParaCalculo.toUpperCase().trim().split(/\s+/);
@@ -4755,8 +4790,8 @@ function montarBlocoUnicoDeVideos(res) {
                         const plano = descobrirPlano(letraAtiva);
                         if (plano) somaMomento[plano] += calcularValorLetra(letraAtiva);
                         const letraBase = letraAtiva.normalize("NFD")[0].toUpperCase();
-                        if (typeof tabelaExpressao !== "undefined" && tabelaExpressao[letraBase]) {
-                            contPerfilMomento[tabelaExpressao[letraBase]]++;
+                        if (tabExpressao && tabExpressao[letraBase]) {
+                            contPerfilMomento[tabExpressao[letraBase]]++;
                         }
                     }
                 });
@@ -4767,7 +4802,7 @@ function montarBlocoUnicoDeVideos(res) {
                 if (perfisMom[dominanteMomento]) {
                     videosMomento.push({
                         titulo: `${rotuloCiclo} - Perfil de Ação (${dominanteMomento})`,
-                        videoIDDireto: decodificarIDSeguro(perfisMom[dominanteMomento])
+                        videoIDDireto: resolverIDVideoMomento(perfisMom[dominanteMomento])
                     });
                 }
 
@@ -4794,26 +4829,26 @@ function montarBlocoUnicoDeVideos(res) {
                     return `${p.chave.toUpperCase()}(${mapSiglaMomento[intKey]})`;
                 }).join("-");
 
-                if (typeof textosSinteseExpressaomomento !== "undefined") {
-                    const sintMom = textosSinteseExpressaomomento[siglaMomento] || textosSinteseExpressaomomento["padrao"];
+                if (tabSinteseMom) {
+                    const sintMom = tabSinteseMom[siglaMomento] || tabSinteseMom["padrao"];
                     if (sintMom && sintMom.videoID) {
                         videosMomento.push({
                             titulo: `${rotuloCiclo} - Síntese (${siglaMomento})`,
-                            videoIDDireto: decodificarIDSeguro(sintMom.videoID)
+                            videoIDDireto: resolverIDVideoMomento(sintMom.videoID)
                         });
                     }
                 }
 
-                if (typeof textosPlanosMomento !== "undefined") {
+                if (tabPlanosMom) {
                     for (let p in somaMomento) {
                         const r = somaMomento[p] / ref;
                         const int = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
                         const vFinal = reduzirPuro(somaMomento[p]);
-                        const objIndiv = textosPlanosMomento?.[p]?.[int]?.[vFinal];
+                        const objIndiv = tabPlanosMom?.[p]?.[int]?.[vFinal];
                         if (objIndiv && objIndiv.videoID) {
                             videosMomento.push({
                                 titulo: `${rotuloCiclo} - ${nomesAmigaveis[p] || p} (${int} ${vFinal})`,
-                                videoIDDireto: decodificarIDSeguro(objIndiv.videoID)
+                                videoIDDireto: resolverIDVideoMomento(objIndiv.videoID)
                             });
                         }
                     }
@@ -4821,7 +4856,7 @@ function montarBlocoUnicoDeVideos(res) {
 
                 videosMomento.push({
                     titulo: `Introdução - Ciclos de Trânsito (${rotuloCiclo})`,
-                    videoIDDireto: decodificarIDSeguro("CQ1bcGIcX_w")
+                    videoIDDireto: resolverIDVideoMomento("CQ1bcGIcX_w")
                 });
 
                 const letrasAno = timelines.map(t => t[indiceAno % t.length]);
@@ -4832,7 +4867,7 @@ function montarBlocoUnicoDeVideos(res) {
                 if (dadosTransito && dadosTransito.videoID) {
                     videosMomento.push({
                         titulo: `${rotuloCiclo} - Ciclo Transitório (${vTransitoCalculado})`,
-                        videoIDDireto: decodificarIDSeguro(dadosTransito.videoID)
+                        videoIDDireto: resolverIDVideoMomento(dadosTransito.videoID)
                     });
                 }
             };
@@ -4857,7 +4892,7 @@ function montarBlocoUnicoDeVideos(res) {
     renderizarCardsEmGrid(videosNatural, "grid-videos-natural");
     renderizarCardsEmGrid(videosMomento, "grid-videos-momento");
     renderizarCardsEmGrid(videosClipes, "grid-videos-clipes");
-} 
+}
 
 function abrirAba(idAba) {
     // 1. Esconde todas as abas
@@ -5458,11 +5493,10 @@ if (dadosCientificos && Array.isArray(dadosCientificos.numeros) && dadosCientifi
 
     const dadosNegativas = detectarNegativas(piramideVida);
 
-    if (typeof res !== 'undefined') {
-        setTimeout(() => {
-            montarBlocoUnicoDeVideos(res);
-        }, 100);
-    }
+
+montarBlocoUnicoDeVideos(res, nomeRaw, dataRaw);
+
+    
 
 
 
