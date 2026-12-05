@@ -7342,7 +7342,7 @@ const textoIntroEquil = introEquilObj.conteudo || "";
 const idVideoIntroequil = decodificarVideoID(introEquilObj.videoID || null);
 const idVideoCombinacao = decodificarVideoID(blocoCombinado && blocoCombinado.video);
 
-const txtIntroEquil = renderizarBlocoComVideo(textoIntroEquil, idVideoIntroequil);
+const txtIntroEquil = renderizarBlocoComVideo(textoIntroEquil, null);
 const textoCombinacaoSeguro = blocoCombinado && blocoCombinado.texto ? blocoCombinado.texto : "";
 
 const htmlEquil = `
