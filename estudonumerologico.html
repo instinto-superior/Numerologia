@@ -4718,7 +4718,7 @@ function resolverIDVideoMomento(raw) {
 function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
     if (!res) return;
 
-    const introSeDisponivel = (chave, tituloCustomizado) => {
+    const clipeSeDisponivel = (chave, tituloCustomizado) => {
         const itemIntro = (typeof textos !== "undefined" && textos.introducoes)
             ? textos.introducoes[chave]
             : null;
@@ -4743,7 +4743,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
             || chave;
 
         return [{
-            titulo: `Introdução - ${nomeSecao}`,
+            titulo: `Clipe - ${nomeSecao}`,
             videoIDDireto: idDecodificado
         }];
     };
@@ -4767,28 +4767,28 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
     // 1. TUDO O QUE É NATURAL (Estrutura / Identidade / Planos Naturais)
     // =========================================================================
     videosNatural.push(
-        ...introSeDisponivel("dia", "Dia de Nascimento"),
+        ...clipeSeDisponivel("dia", "Dia de Nascimento"),
         { titulo: "Dia de Nascimento", valor: res.dia, objeto: textos.dia },
 
-        ...introSeDisponivel("essencia", "Essência"),
+        ...clipeSeDisponivel("essencia", "Essência"),
         { titulo: "Essência", valor: res.essencia, objeto: textos.essencia },
 
-        ...introSeDisponivel("talento", "Talento Oculto"),
+        ...clipeSeDisponivel("talento", "Talento Oculto"),
         { titulo: "Talento Oculto", valor: res.talento, objeto: textos.talento },
 
-        ...introSeDisponivel("motivacao", "Motivação"),
+        ...clipeSeDisponivel("motivacao", "Motivação"),
         { titulo: "Motivação", valor: res.motivacao, objeto: textos.motivacao },
 
-        ...introSeDisponivel("influencia", "Influência"),
+        ...clipeSeDisponivel("influencia", "Influência"),
         { titulo: "Influência", valor: res.influencia, objeto: textos.influencia },
 
-        ...introSeDisponivel("comportamento", "Comportamento"),
+        ...clipeSeDisponivel("comportamento", "Comportamento"),
         { titulo: "Comportamento", valor: res.comportamento, objeto: textos.comportamento },
 
-        ...introSeDisponivel("Personalidade", "Personalidade"),
+        ...clipeSeDisponivel("Personalidade", "Personalidade"),
         { titulo: "Personalidade", valor: res.Personalidade, objeto: textos.Personalidade },
 
-        ...introSeDisponivel("inclinacoes", "Inclinações"),
+        ...clipeSeDisponivel("inclinacoes", "Inclinações"),
         ...(Array.isArray(res.inclinacoes) && res.inclinacoes.length > 0
             ? (() => {
                 let inclinacoesParaVideos = res.inclinacoes;
@@ -4810,37 +4810,37 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
             })()
             : []),
 
-        ...introSeDisponivel("CaminhodeVida", "Caminho de Vida"),
+        ...clipeSeDisponivel("CaminhodeVida", "Caminho de Vida"),
         { titulo: "Caminho de Vida", valor: res.CaminhodeVida, objeto: textos.CaminhodeVida || textos.caminhodevida },
 
-        ...introSeDisponivel("Relacionamento", "Relacionamento"),
+        ...clipeSeDisponivel("Relacionamento", "Relacionamento"),
         { titulo: "Relacionamento", valor: res.Relacionamento, objeto: textos.Relacionamento },
 
-        ...introSeDisponivel("Propósito", "Propósito"),
+        ...clipeSeDisponivel("Propósito", "Propósito"),
         { titulo: "Propósito", valor: res.Propósito, objeto: textos.proposito || {} },
 
-        ...introSeDisponivel("Maturidade", "Maturidade"),
+        ...clipeSeDisponivel("Maturidade", "Maturidade"),
         { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
 
-        ...introSeDisponivel("equilibrio", "Como Começa / Como Termina"),
-        { titulo: "Como Começa", valor: res.equilibrio?.combinacoes, objeto: textos.combinacoes },
+        ...clipeSeDisponivel("equilibrio", "Número do Equilíbrio"),
+        { titulo: "Equilíbrio", valor: res.equilibrio?.combinacoes, objeto: textos.combinacoes },
 
-        ...introSeDisponivel("deficitRecorrente", "Déficit Recorrente"),
+        ...clipeSeDisponivel("deficitRecorrente", "Déficit Recorrente"),
         { titulo: "Déficit Recorrente", valor: res.deficitRecorrente, objeto: textos.deficitRecorrente },
 
-        ...introSeDisponivel("subconsciente", "Subconsciente"),
+        ...clipeSeDisponivel("subconsciente", "Subconsciente"),
         { titulo: "Subconsciente", valor: res.subconsciente, objeto: textos.subconsciente },
 
         // Desafio Principal pertence à estrutura natural
         { titulo: "Desafio Principal", valor: res.desafios?.[3], objeto: textos.desafios },
 
-        ...introSeDisponivel("planos", "Pilar de Dominância Natural"),
+        ...clipeSeDisponivel("planos", "Pilar de Dominância Natural"),
         { titulo: "Pilar de dominância Natural", valor: res.planoDominanteNome, objeto: textos.planos || {} },
 
-        ...introSeDisponivel("perfilNativo", "Expressão Nativa Natural"),
+        ...clipeSeDisponivel("perfilNativo", "Expressão Nativa Natural"),
         { titulo: "Expressão Nativa Natural", valor: res.perfilNativoTexto, objeto: textos.perfilNativo || {} },
 
-        ...introSeDisponivel("deficiencias", "Fraqueza"),
+        ...clipeSeDisponivel("deficiencias", "Fraqueza"),
         ...(Array.isArray(res.deficiencias)
             ? res.deficiencias.map(num => ({
                 titulo: "Fraqueza",
@@ -4849,7 +4849,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
             }))
             : []),
 
-        ...introSeDisponivel("deficitsOcultos", "Déficit Oculto"),
+        ...clipeSeDisponivel("deficitsOcultos", "Déficit Oculto"),
         ...(Array.isArray(res.deficitsOcultos)
             ? res.deficitsOcultos.map(num => ({
                 titulo: "Déficit Oculto",
@@ -4866,7 +4866,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         const nomeBase = nomeExterno || res.nome || res.nomeCompleto || document.getElementById("nome")?.value || "";
 
         videosNatural.push({
-            titulo: "Introdução - Plano de Expressão Natural",
+            titulo: "Clipe - Plano de Expressão Natural",
             videoIDDireto: decodificarIDSeguro("Q1ExYmNHSWNYX3c")
         });
 
@@ -4941,26 +4941,26 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
     // 2. TUDO O QUE É TEMPO / MOMENTO (Ciclos, Desafios 1 e 2, Ano, Trânsito)
     // =========================================================================
     videosMomento.push(
-        ...introSeDisponivel("ciclos", "Ciclos de Vida"),
+        ...clipeSeDisponivel("ciclos", "Ciclos de Vida"),
         { titulo: "1° Ciclo de Vida", valor: res.ciclos?.[1], objeto: textos.ciclos },
         { titulo: "2° Ciclo de Vida", valor: res.ciclos?.[2], objeto: textos.ciclos },
         { titulo: "3° Ciclo de Vida", valor: res.ciclos?.[3], objeto: textos.ciclos },
 
-        ...introSeDisponivel("momentos", "Momentos Decisivos"),
+        ...clipeSeDisponivel("momentos", "Momentos Decisivos"),
         { titulo: "1° Momento Decisivo", valor: res.momentos?.[1], objeto: textos.momentos },
         { titulo: "2° Momento Decisivo", valor: res.momentos?.[2], objeto: textos.momentos },
         { titulo: "3° Momento Decisivo", valor: res.momentos?.[3], objeto: textos.momentos },
         { titulo: "4° Momento Decisivo", valor: res.momentos?.[4], objeto: textos.momentos },
 
-        ...introSeDisponivel("desafios", "Desafios"),
+        ...clipeSeDisponivel("desafios", "Desafios"),
         { titulo: "1° Desafio", valor: res.desafios?.[1], objeto: textos.desafios },
         { titulo: "2° Desafio", valor: res.desafios?.[2], objeto: textos.desafios },
 
-        ...introSeDisponivel("anoPessoal", "Ano Pessoal"),
+        ...clipeSeDisponivel("anoPessoal", "Ano Pessoal"),
         { titulo: "Ano Pessoal", valor: res.anoPessoal, objeto: textos.anoPessoal },
         { titulo: "Próximo Ano Pessoal", valor: res.proximoAnoPessoal, objeto: textos.proximoAnoPessoal },
 
-        ...introSeDisponivel("transitos", "Trânsito Atual"),
+        ...clipeSeDisponivel("transitos", "Trânsito Atual"),
         { titulo: "Trânsito Atual", valor: res.transitoFinal, objeto: textos.transitos || {} }
     );
 
@@ -4998,7 +4998,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
                 const indiceAno = inicioCiclo.getFullYear() - dtNasci.getFullYear();
 
                 videosMomento.push({
-                    titulo: `Introdução - ${rotuloCiclo} (${indiceAno} anos)`,
+                    titulo: `Clipe - ${rotuloCiclo} (${indiceAno} anos)`,
                     videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
                 });
 
@@ -5086,7 +5086,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
                 }
 
                 videosMomento.push({
-                    titulo: `Introdução - Ciclos de Trânsito (${rotuloCiclo})`,
+                    titulo: `Clipe - Ciclos de Trânsito (${rotuloCiclo})`,
                     videoIDDireto: resolverIDVideoMomento("CQ1bcGIcX_w")
                 });
 
@@ -5110,7 +5110,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         console.warn("Aviso ao montar vídeos de momento:", err);
     }
 
-const videosMatriz = [];
+    const videosMatriz = [];
 
     // =========================================================================
     // 3. MATRIZ DA VIDA (Sem Sequências Especiais)
@@ -5123,7 +5123,7 @@ const videosMatriz = [];
             const piramide = gerarPiramide(nomeMatriz);
             const regente = res.regentePiramide || (Array.isArray(piramide) && piramide.length > 0 ? piramide.at(-1)[0] : null);
 
-            // 1. Introdução da Pirâmide
+            // 1. Clipe da Pirâmide
             const introPir = (typeof textos !== "undefined" && textos.introducoes && (textos.introducoes.piramide || textos.introducoes.Piramide))
                 ? (textos.introducoes.piramide || textos.introducoes.Piramide)
                 : null;
@@ -5131,14 +5131,14 @@ const videosMatriz = [];
             const idIntroPir = resolverIDVideoMomento(rawIntroPir);
             if (idIntroPir) {
                 videosMatriz.push({
-                    titulo: "Introdução - Pirâmide da Vida",
+                    titulo: "Clipe - Pirâmide da Vida",
                     videoIDDireto: idIntroPir
                 });
             }
 
-            // 2. Introdução e Vídeo do Regente da Matriz
+            // 2. Clipe e Vídeo do Regente da Matriz
             videosMatriz.push({
-                titulo: "Introdução - Regente da Matriz",
+                titulo: "Clipe - Regente da Matriz",
                 videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
             });
             if (regente && typeof textos !== "undefined" && textos.RegenteVida && textos.RegenteVida[regente]?.videoID) {
@@ -5155,7 +5155,7 @@ const videosMatriz = [];
             const negInfo = (typeof detectarNegativas === "function") ? detectarNegativas(piramide) : null;
             if (negInfo && Array.isArray(negInfo.detalhes) && negInfo.detalhes.length > 0) {
                 videosMatriz.push({
-                    titulo: "Introdução - Vulnerabilidades e Bloqueios",
+                    titulo: "Clipe - Vulnerabilidades e Bloqueios",
                     videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
                 });
 
@@ -5185,7 +5185,7 @@ const videosMatriz = [];
                 : [];
             if (Array.isArray(finLista) && finLista.length > 0) {
                 videosMatriz.push({
-                    titulo: "Introdução - Fluxos Financeiros",
+                    titulo: "Clipe - Fluxos Financeiros",
                     videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
                 });
 
@@ -5201,67 +5201,67 @@ const videosMatriz = [];
                 }
             }
 
-// 5. Potências Numéricas (linear, repetindo com idade, tempo e datas)
-        videosMatriz.push({
-            titulo: "Introdução - Potências Numéricas",
-            videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
-        });
+            // 5. Potências Numéricas (linear, repetindo com idade, tempo e datas)
+            videosMatriz.push({
+                titulo: "Clipe - Potências Numéricas",
+                videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
+            });
 
-        const dataPotRaw = dataExterno || res.dataNascimento || res.data || document.getElementById("data")?.value || "";
-        const partesPot = dataPotRaw.split("/");
+            const dataPotRaw = dataExterno || res.dataNascimento || res.data || document.getElementById("data")?.value || "";
+            const partesPot = dataPotRaw.split("/");
 
-        if (
-            typeof topo === "function" &&
-            Array.isArray(piramide) &&
-            piramide[0] &&
-            partesPot.length === 3
-        ) {
-            const diaPot = parseInt(partesPot[0], 10);
-            const mesPot = parseInt(partesPot[1], 10);
-            const anoPot = parseInt(partesPot[2], 10);
-            const dtNasciPot = new Date(anoPot, mesPot - 1, diaPot);
+            if (
+                typeof topo === "function" &&
+                Array.isArray(piramide) &&
+                piramide[0] &&
+                partesPot.length === 3
+            ) {
+                const diaPot = parseInt(partesPot[0], 10);
+                const mesPot = parseInt(partesPot[1], 10);
+                const anoPot = parseInt(partesPot[2], 10);
+                const dtNasciPot = new Date(anoPot, mesPot - 1, diaPot);
 
-            const potenciasTopoLista = topo(piramide[0]) || [];
-            let idadeAcum = 0;
-            let idxLoop = 0;
+                const potenciasTopoLista = topo(piramide[0]) || [];
+                let idadeAcum = 0;
+                let idxLoop = 0;
 
-            while (idadeAcum < 100 && potenciasTopoLista.length > 0) {
-                const p = potenciasTopoLista[idxLoop % potenciasTopoLista.length];
-                const duracaoAnos = parseInt(String(p)[0], 10) || 1;
+                while (idadeAcum < 100 && potenciasTopoLista.length > 0) {
+                    const p = potenciasTopoLista[idxLoop % potenciasTopoLista.length];
+                    const duracaoAnos = parseInt(String(p)[0], 10) || 1;
 
-                const idadeIni = idadeAcum;
-                const idadeFim = idadeAcum + duracaoAnos;
+                    const idadeIni = idadeAcum;
+                    const idadeFim = idadeAcum + duracaoAnos;
 
-                const dtIniPot = new Date(dtNasciPot.getFullYear() + idadeIni, dtNasciPot.getMonth(), dtNasciPot.getDate());
-                const dtFimPot = new Date(dtNasciPot.getFullYear() + idadeFim, dtNasciPot.getMonth(), dtNasciPot.getDate());
+                    const dtIniPot = new Date(dtNasciPot.getFullYear() + idadeIni, dtNasciPot.getMonth(), dtNasciPot.getDate());
+                    const dtFimPot = new Date(dtNasciPot.getFullYear() + idadeFim, dtNasciPot.getMonth(), dtNasciPot.getDate());
 
-                const dadoPot = (typeof textos !== "undefined" && textos.Potencias) ? textos.Potencias[p] : null;
-                const rawPot = (typeof dadoPot === "object" && dadoPot !== null) ? dadoPot.videoID : null;
-                const idPot = resolverIDVideoMomento(rawPot);
+                    const dadoPot = (typeof textos !== "undefined" && textos.Potencias) ? textos.Potencias[p] : null;
+                    const rawPot = (typeof dadoPot === "object" && dadoPot !== null) ? dadoPot.videoID : null;
+                    const idPot = resolverIDVideoMomento(rawPot);
 
-                if (idPot) {
-                    videosMatriz.push({
-                        titulo: `Potência ${p} — ${duracaoAnos} anos (dos ${idadeIni} aos ${idadeFim} anos: ${dtIniPot.toLocaleDateString("pt-BR")} até ${dtFimPot.toLocaleDateString("pt-BR")})`,
-                        videoIDDireto: idPot
-                    });
+                    if (idPot) {
+                        videosMatriz.push({
+                            titulo: `Potência ${p} — ${duracaoAnos} anos (dos ${idadeIni} aos ${idadeFim} anos: ${dtIniPot.toLocaleDateString("pt-BR")} até ${dtFimPot.toLocaleDateString("pt-BR")})`,
+                            videoIDDireto: idPot
+                        });
+                    }
+
+                    idadeAcum = idadeFim;
+                    idxLoop++;
                 }
-
-                idadeAcum = idadeFim;
-                idxLoop++;
             }
-        }
         }
     } catch (errMatriz) {
         console.warn("Aviso ao montar vídeos da Matriz:", errMatriz);
     }
 
     const videosIntro = [
-        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" },
-        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" }
+        { titulo: "Clipe - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" },
+        { titulo: "Clipe - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" }
     ];
 
     const videosClipes = [
-        { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" }
+        { titulo: "Clipe - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" }
     ];
 
     renderizarCardsEmGrid(videosIntro, "grid-videos-intro");
@@ -6923,35 +6923,40 @@ html += '</div>';
 
 html += '<div id="tela-videos-exclusivos" class="conteudo-aba" style="padding: 20px; background: #000; color: #fff;">';
 html += `
-    <div class="separador-luxo">
-        <div class="caixa-interna">
-            <h2>Central de Vídeos Personalizada</h2>
+    <div class="bloco-central-videos">
+        <div class="separador-luxo">
+            <div class="caixa-interna">
+                <h2>Central de Vídeos Personalizada</h2>
+            </div>
         </div>
-    </div>
-    <p style="text-align: center; color: #d4af37; margin-bottom: 20px;">Todos os vídeos do seu mapa reunidos em um só lugar:</p>
+        <p style="text-align: center; color: #d4af37; margin-bottom: 20px;">Todos os vídeos do seu mapa reunidos em um só lugar:</p>
 
-    <div id="central-videos-organizada">
-        <section class="secao-videos">
-            <h3>Vídeos de Introdução</h3>
-            <div id="grid-videos-intro" class="grid-videos-secao"></div>
-        </section>
+        <div id="central-videos-organizada">
+            <section class="secao-videos">
+                <h3>Clipes</h3>
+                <div id="grid-videos-intro" class="grid-videos-secao"></div>
+            </section>
 
-        <section class="secao-videos">
-            <h3>Vídeos — Estrutura Natural</h3>
-            <div id="grid-videos-natural" class="grid-videos-secao"></div>
-        </section>
+            <section class="secao-videos">
+                <h3>Vídeos — Estrutura Natural</h3>
+                <div id="grid-videos-natural" class="grid-videos-secao"></div>
+            </section>
 
-        <section class="secao-videos">
-            <h3>Vídeos — Momento, Ciclos e Tempo</h3>
-            <div id="grid-videos-momento" class="grid-videos-secao"></div>
-        </section>
+            <section class="secao-videos">
+                <h3>Vídeos — Momento, Ciclos e Tempo</h3>
+                <div id="grid-videos-momento" class="grid-videos-secao"></div>
+            </section>
 
+            <section class="secao-videos">
+                <h3>Vídeos — Matriz, Bloqueios, Fluxos e Potências</h3>
+                <div id="grid-videos-matriz" class="grid-videos-secao"></div>
+            </section>
 
-
-<section class="secao-videos">
-    <h3>Vídeos — Matriz, Bloqueios, Fluxos e Potências</h3>
-    <div id="grid-videos-matriz" class="grid-videos-secao"></div>
-</section>
+            <section class="secao-videos">
+                <h3>Clipes Especiais</h3>
+                <div id="grid-videos-clipes" class="grid-videos-secao"></div>
+            </section>
+        </div>
     </div>
 </div>`;
     
