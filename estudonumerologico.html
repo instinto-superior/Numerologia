@@ -1490,6 +1490,45 @@ input[type="text"], select {
         display: block !important;
     }
 }*/
+
+
+
+@media print {
+    /* Esconde tudo que é do bloco único de vídeos e da área de PDF de vídeos no PDF do mapa */
+    body.imprimindo-mapa .area-pdf-videos,
+    body.imprimindo-mapa .bloco-unico-videos,
+    body.imprimindo-mapa .secao-videos,
+    body.imprimindo-mapa .grid-videos-secao,
+    body.imprimindo-mapa #grid-videos-centralizado,
+    body.imprimindo-mapa .video-card-central,
+    body.imprimindo-mapa .video-container,
+    body.imprimindo-mapa .player-youtube,
+    body.imprimindo-mapa .youtube-player,
+    body.imprimindo-mapa .btn-video-toggle,
+    body.imprimindo-mapa iframe[src*="youtube.com"],
+    body.imprimindo-mapa iframe[src*="youtu.be"],
+    body.imprimindo-mapa iframe[src*="youtube-nocookie.com"] {
+        display: none !important;
+    }
+
+    /* No PDF de vídeos, esconde o mapa e mostra só a área de vídeos */
+    body.imprimindo-videos #resultado,
+    body.imprimindo-videos #conteudo-relatorio,
+    body.imprimindo-videos #capa-numerologica,
+    body.imprimindo-videos .relatorio-premium,
+    body.imprimindo-videos .conteudo-aba,
+    body.imprimindo-videos .conteudo-aba.ativa,
+    body.imprimindo-videos .menu-abas,
+    body.imprimindo-videos .menu-abas-vertical {
+        display: none !important;
+    }
+
+    body.imprimindo-videos .area-pdf-videos {
+        display: block !important;
+    }
+}
+
+    
     
     </style>
 
