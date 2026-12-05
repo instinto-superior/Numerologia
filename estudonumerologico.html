@@ -4879,6 +4879,128 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         console.warn("Aviso ao montar vídeos de momento:", err);
     }
 
+const videosMatriz = [];
+
+    // =========================================================================
+    // 3. MATRIZ DA VIDA (Sem Sequências Especiais)
+    // =========================================================================
+    try {
+        const nomeMatriz = nomeExterno || res.nome || res.nomeCompleto || res.nomeRaw || document.getElementById("nome")?.value || "";
+        const dataMatriz = dataExterno || res.dataNascimento || res.data || document.getElementById("data")?.value || "";
+
+        if (nomeMatriz && typeof gerarPiramide === "function") {
+            const piramide = gerarPiramide(nomeMatriz);
+            const regente = res.regentePiramide || (Array.isArray(piramide) && piramide.length > 0 ? piramide.at(-1)[0] : null);
+
+            // 1. Introdução da Pirâmide
+            const introPir = (typeof textos !== "undefined" && textos.introducoes && (textos.introducoes.piramide || textos.introducoes.Piramide))
+                ? (textos.introducoes.piramide || textos.introducoes.Piramide)
+                : null;
+            const rawIntroPir = (typeof introPir === "object" && introPir !== null) ? introPir.videoID : introPir;
+            const idIntroPir = resolverIDVideoMomento(rawIntroPir);
+            if (idIntroPir) {
+                videosMatriz.push({
+                    titulo: "Introdução - Pirâmide da Vida",
+                    videoIDDireto: idIntroPir
+                });
+            }
+
+            // 2. Introdução e Vídeo do Regente da Matriz
+            videosMatriz.push({
+                titulo: "Introdução - Regente da Matriz",
+                videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
+            });
+            if (regente && typeof textos !== "undefined" && textos.RegenteVida && textos.RegenteVida[regente]?.videoID) {
+                const idReg = resolverIDVideoMomento(textos.RegenteVida[regente].videoID);
+                if (idReg) {
+                    videosMatriz.push({
+                        titulo: `Regente da Matriz (${regente})`,
+                        videoIDDireto: idReg
+                    });
+                }
+            }
+
+            // 3. Vulnerabilidades / Bloqueios
+            const negInfo = (typeof detectarNegativas === "function") ? detectarNegativas(piramide) : null;
+            if (negInfo && Array.isArray(negInfo.detalhes) && negInfo.detalhes.length > 0) {
+                videosMatriz.push({
+                    titulo: "Introdução - Vulnerabilidades e Bloqueios",
+                    videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
+                });
+
+                const bloqueiosVistos = new Set();
+                negInfo.detalhes.forEach(neg => {
+                    if (!bloqueiosVistos.has(neg.numero)) {
+                        bloqueiosVistos.add(neg.numero);
+                        const rawBloq = (typeof textos !== "undefined" && textos.SeqNegVida && textos.SeqNegVida[neg.numero])
+                            ? textos.SeqNegVida[neg.numero].videoID
+                            : null;
+                        const idBloq = resolverIDVideoMomento(rawBloq);
+                        if (idBloq) {
+                            videosMatriz.push({
+                                titulo: `Bloqueio n° ${neg.numero}`,
+                                videoIDDireto: idBloq
+                            });
+                        }
+                    }
+                });
+            }
+
+            // (Sequências Especiais intencionalmente excluídas)
+
+            // 4. Fluxos Financeiros
+            const finLista = (typeof detectarFinanceirasIndependentes === "function")
+                ? detectarFinanceirasIndependentes(piramide)
+                : [];
+            if (Array.isArray(finLista) && finLista.length > 0) {
+                videosMatriz.push({
+                    titulo: "Introdução - Fluxos Financeiros",
+                    videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
+                });
+
+                const rawFin = (typeof textos !== "undefined" && textos.SeqFinanceira && textos.SeqFinanceira[999])
+                    ? textos.SeqFinanceira[999].videoID
+                    : null;
+                const idFin = resolverIDVideoMomento(rawFin);
+                if (idFin) {
+                    videosMatriz.push({
+                        titulo: "Fluxo Financeiro (999)",
+                        videoIDDireto: idFin
+                    });
+                }
+            }
+
+            // 5. Potências Numéricas (sem repetir o mesmo número)
+            videosMatriz.push({
+                titulo: "Introdução - Potências Numéricas",
+                videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
+            });
+
+            if (typeof topo === "function" && Array.isArray(piramide) && piramide[0]) {
+                const potenciasTopoLista = topo(piramide[0]) || [];
+                const potenciasVistas = new Set();
+
+                potenciasTopoLista.forEach(p => {
+                    if (!potenciasVistas.has(p)) {
+                        potenciasVistas.add(p);
+                        const dadoPot = (typeof textos !== "undefined" && textos.Potencias) ? textos.Potencias[p] : null;
+                        const rawPot = (typeof dadoPot === "object" && dadoPot !== null) ? dadoPot.videoID : null;
+                        const idPot = resolverIDVideoMomento(rawPot);
+                        if (idPot) {
+                            videosMatriz.push({
+                                titulo: `Potência ${p}`,
+                                videoIDDireto: idPot
+                            });
+                        }
+                    }
+                });
+            }
+        }
+    } catch (errMatriz) {
+        console.warn("Aviso ao montar vídeos da Matriz:", errMatriz);
+    }
+
+    
     const videosIntro = [
         { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" },
         { titulo: "Introdução - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" }
@@ -6536,15 +6658,12 @@ html += `
             <div id="grid-videos-momento" class="grid-videos-secao"></div>
         </section>
 
-        <section class="secao-videos">
-            <h3>Vídeos de Resultados</h3>
-            <div id="grid-videos-resultados" class="grid-videos-secao"></div>
-        </section>
 
-        <section class="secao-videos">
-            <h3>Vídeos de Clipes</h3>
-            <div id="grid-videos-clipes" class="grid-videos-secao"></div>
-        </section>
+
+<section class="secao-videos">
+    <h3>Vídeos — Matriz, Bloqueios, Fluxos e Potências</h3>
+    <div id="grid-videos-matriz" class="grid-videos-secao"></div>
+</section>
     </div>
 </div>`;
     
