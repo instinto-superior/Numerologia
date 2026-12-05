@@ -1315,7 +1315,149 @@ input[type="text"], select {
     }
 }
 
-    
+/* ==========================================================
+   SEPARAÇÃO DEFINITIVA: MAPA/TEXTO vs. PDF DE VÍDEOS
+   ========================================================== */
+
+/* Esconde a área do catálogo de vídeos na tela normal */
+.area-pdf-videos {
+    display: none;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+
+    /* 1. PDF NORMAL DO MAPA (body.imprimindo-mapa):
+          Esconde vídeos, players e botões de vídeo nas introduções/resultados */
+    body.imprimindo-mapa .area-pdf-videos,
+    body.imprimindo-mapa .video-container,
+    body.imprimindo-mapa .video-introducao,
+    body.imprimindo-mapa .video-wrapper,
+    body.imprimindo-mapa #videoExplicativo,
+    body.imprimindo-mapa .player-relatorio,
+    body.imprimindo-mapa .player-youtube,
+    body.imprimindo-mapa .youtube-player,
+    body.imprimindo-mapa .btn-video-toggle,
+    body.imprimindo-mapa iframe[src*="youtube.com"],
+    body.imprimindo-mapa iframe[src*="youtu.be"],
+    body.imprimindo-mapa iframe[src*="youtube-nocookie.com"],
+    body.imprimindo-mapa .intro-texto iframe,
+    body.imprimindo-mapa .intro-secao iframe,
+    body.imprimindo-mapa .texto-res iframe,
+    body.imprimindo-mapa .bloco-potencia iframe,
+    body.imprimindo-mapa .bloco-regente iframe,
+    body.imprimindo-mapa .evitar-corte iframe {
+        display: none !important;
+    }
+
+    /* 2. PDF SÓ DOS VÍDEOS (body.imprimindo-videos):
+          Esconde o mapa/introduções/resultados e exibe só os vídeos */
+    body.imprimindo-videos #resultado,
+    body.imprimindo-videos #conteudo-relatorio,
+    body.imprimindo-videos #capa-numerologica,
+    body.imprimindo-videos .relatorio-premium,
+    body.imprimindo-videos .conteudo-aba,
+    body.imprimindo-videos .conteudo-aba.ativa,
+    body.imprimindo-videos .menu-abas,
+    body.imprimindo-videos .menu-abas-vertical {
+        display: none !important;
+    }
+
+    body.imprimindo-videos .area-pdf-videos {
+        display: block !important;
+        width: 100%;
+        padding: 10px 14px;
+        box-sizing: border-box;
+        background: #ffffff;
+        color: #111111;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body.imprimindo-videos .cabecalho-pdf-videos {
+        margin-bottom: 18px;
+        padding-bottom: 10px;
+        border-bottom: 2px solid #827108;
+        text-align: center;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    body.imprimindo-videos .cabecalho-pdf-videos h2 {
+        margin: 0 0 6px 0;
+        font-size: 20px;
+        color: #111111;
+    }
+
+    body.imprimindo-videos .cabecalho-pdf-videos p {
+        margin: 0;
+        font-size: 12px;
+        color: #444444;
+    }
+
+    body.imprimindo-videos .grid-pdf-videos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+        align-items: stretch;
+    }
+
+    body.imprimindo-videos .card-video-pdf {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        border: 1.5px solid #c9a838;
+        border-radius: 8px;
+        padding: 10px;
+        background: #fafafa;
+        box-sizing: border-box;
+        break-inside: avoid;
+        page-break-inside: avoid;
+        min-width: 0;
+    }
+
+    body.imprimindo-videos .secao-video-pdf {
+        font-size: 10px;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        color: #827108;
+        margin-bottom: 4px;
+    }
+
+    body.imprimindo-videos .titulo-video-pdf {
+        font-size: 12px;
+        font-weight: bold;
+        line-height: 1.35;
+        color: #111111;
+        margin-bottom: 8px;
+        overflow-wrap: anywhere;
+        word-break: break-word;
+    }
+
+    body.imprimindo-videos .thumb-video-pdf {
+        width: 100%;
+        height: 115px;
+        object-fit: cover;
+        border-radius: 5px;
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    body.imprimindo-videos .url-video-pdf {
+        font-size: 10px;
+        line-height: 1.25;
+        color: #2b4c7e;
+        overflow-wrap: anywhere;
+        word-break: break-all;
+    }
+
+    body.imprimindo-videos .url-video-pdf a {
+        color: #2b4c7e;
+        text-decoration: none;
+    }
+}    
 /* ===================================================
    OCULTAR TEXTOS NA TELA E EXIBIR APENAS NO PDF
    =================================================== */
