@@ -5494,9 +5494,16 @@ if (dadosCientificos && Array.isArray(dadosCientificos.numeros) && dadosCientifi
     const dadosNegativas = detectarNegativas(piramideVida);
 
 
+res.nome = nomeRaw;
+res.dataNascimento = dataRaw;
+
 montarBlocoUnicoDeVideos(res, nomeRaw, dataRaw);
 
-    
+if (typeof res !== 'undefined') {
+    setTimeout(() => {
+        montarBlocoUnicoDeVideos(res, nomeRaw, dataRaw);
+    }, 100);
+}
 
 
 
