@@ -5353,7 +5353,9 @@ function renderizarPDFVideos(res) {
 }
 
 function imprimirPDFVideos() {
-    const objRes = (typeof res !== "undefined") ? res : null;
+    const objRes = (typeof res !== "undefined" && res)
+        ? res
+        : (window.res || null);
 
     if (typeof montarBlocoUnicoDeVideos === "function" && objRes) {
         const nomeAtual = objRes.nome || objRes.nomeRaw || document.getElementById("nome")?.value || "";
@@ -5370,8 +5372,8 @@ function imprimirPDFVideos() {
 
     setTimeout(() => {
         document.body.classList.remove("imprimindo-videos");
-    }, 500);
-}   
+    }, 1500);
+}
         
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
