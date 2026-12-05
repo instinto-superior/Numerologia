@@ -5072,78 +5072,129 @@ function pegarVideo(chave) {
 
 
 
-function normalizarIdOuUrlVideo(entrada) {
-    if (!entrada) return "";
-    let valor = String(entrada).trim();
+function extrairIdYouTubeSeguro(entrada) {
+    if (!entrada || typeof entrada !== "string") return "";
+    let valor = entrada.trim();
 
-    // Tenta decodificar Base64 caso venha codificado como no seu introSeDisponivel
+    if (/\s/.test(valor)) return "";
+
+    if (typeof window.desembaralharID === "function") {
+        const desembaralhado = String(window.desembaralharID(valor) || "").trim();
+        if (/^[A-Za-z0-9_-]{6,20}$/.test(desembaralhado)) {
+            return desembaralhado;
+        }
+    }
+
     if (!valor.includes("http") && !valor.includes("/") && !valor.includes("=") && !valor.includes("?")) {
         try {
-            const decod = atob(valor);
-            if (decod && /^[A-Za-z0-9_-]{6,}$/.test(decod.trim())) {
-                valor = decod.trim();
+            const decod = atob(valor).trim();
+            if (decod && !/\s/.test(decod)) {
+                valor = decod;
             }
         } catch (e) {}
     }
 
+    let idCandidato = valor;
+
     if (valor.includes("youtu.be/")) {
-        return valor.split("youtu.be/")[1].split(/[?&/]/)[0];
-    }
-    if (valor.includes("v=")) {
-        return valor.split("v=")[1].split(/[?&]/)[0];
-    }
-    if (valor.includes("/embed/") || valor.includes("/shorts/")) {
+        idCandidato = valor.split("youtu.be/")[1].split(/[?&/]/)[0];
+    } else if (valor.includes("v=")) {
+        idCandidato = valor.split("v=")[1].split(/[?&]/)[0];
+    } else if (valor.includes("/embed/") || valor.includes("/shorts/")) {
         const parte = valor.split(/\/embed\/|\/shorts\//)[1];
-        return parte ? parte.split(/[?&/]/)[0] : "";
+        idCandidato = parte ? parte.split(/[?&/]/)[0] : "";
     }
 
-    return valor;
+    return /^[A-Za-z0-9_-]{6,20}$/.test(idCandidato) ? idCandidato : "";
+}
+
+function normalizarIdOuUrlVideo(entrada) {
+    return extrairIdYouTubeSeguro(entrada);
 }
 
 function coletarListaDeVideosParaPDF(res) {
     const lista = [];
+    const vistosPorSecao = new Set();
 
-    const adicionarVideo = (titulo, rawVideo) => {
-        const id = normalizarIdOuUrlVideo(rawVideo);
-        if (!id) return;
+    const adicionarVideo = (titulo, rawVideo, secao = "Geral") => {
+        const id = extrairIdYouTubeSeguro(rawVideo);
+        if (!id || id === "dQw4w9WgXcQ") return;
+
+        const tituloLimpo = (titulo || "Vídeo do Mapa").trim();
+        const chaveUnica = `${secao}::${tituloLimpo}::${id}`;
+        if (vistosPorSecao.has(chaveUnica)) return;
+        vistosPorSecao.add(chaveUnica);
+
         lista.push({
-            titulo: titulo,
+            secao: secao,
+            titulo: tituloLimpo,
             id: id,
             url: `https://www.youtube.com/watch?v=${id}`,
             thumb: `https://img.youtube.com/vi/${id}/hqdefault.jpg`
         });
     };
 
-    // Vídeos fixos / clipes / sumário se quiser incluir junto
-    adicionarVideo("Introdução - Potenciais do Momento", "S3dDSUkyUUtUTlU");
+    const gridsConfig = [
+        { idGrid: "grid-videos-intro", secao: "Introdução" },
+        { idGrid: "grid-videos-natural", secao: "Estrutura Natural" },
+        { idGrid: "grid-videos-momento", secao: "Momento, Ciclos e Tempo" },
+        { idGrid: "grid-videos-matriz", secao: "Matriz, Bloqueios, Fluxos e Potências" },
+        { idGrid: "grid-videos-clipes", secao: "Clipes" }
+    ];
 
-    if (typeof textos !== "undefined" && textos.videos) {
-        const mapaPartes = [
-            ["parte1", "Parte 1"],
-            ["parte2", "Parte 2"],
-            ["parte3", "Parte 3"],
-            ["parte4", "Parte 4"],
-            ["parte5", "Parte 5"],
-            ["parte6", "Parte 6"],
-            ["parte7", "Parte 7"],
-            ["parte8", "Parte 8"],
-            ["parte9", "Parte 9"],
-            ["parte10", "Parte 10"],
-            ["nomesIdentidade", "Nome Social, Assinatura e Nome de Casamento"]
-        ];
-        mapaPartes.forEach(([chave, rotulo]) => {
-            if (textos.videos[chave]) {
-                adicionarVideo(rotulo, textos.videos[chave]);
+    gridsConfig.forEach(({ idGrid, secao }) => {
+        const gridEl = document.getElementById(idGrid);
+        if (!gridEl) return;
+
+        const cards = gridEl.querySelectorAll(".video-card-central");
+        cards.forEach(card => {
+            const tituloEl = card.querySelector("h3");
+            const tituloCard = tituloEl ? tituloEl.textContent.trim() : secao;
+
+            let rawFonte = "";
+            if (card.tagName === "A" && card.href) {
+                rawFonte = card.href;
+            } else {
+                const imgEl = card.querySelector("img");
+                if (imgEl && imgEl.src) {
+                    const matchThumb = imgEl.src.match(/\/vi\/([A-Za-z0-9_-]{6,20})\//);
+                    if (matchThumb) rawFonte = matchThumb[1];
+                }
             }
-        });
-    }
 
-    // Se já houver cards renderizados na tela de vídeos, reaproveita os links/títulos presentes
-    if (res) {
-        if (typeof textos !== "undefined" && textos.introducoes) {
+            adicionarVideo(tituloCard, rawFonte, secao);
+        });
+    });
+
+    // Fallback caso algum grid ainda não tenha sido populado
+    if (lista.length === 0) {
+        adicionarVideo("Introdução - Potenciais do Momento", "S3dDSUkyUUtUTlU", "Introdução");
+
+        if (typeof textos !== "undefined" && textos.videos) {
+            const mapaPartes = [
+                ["parte1", "Parte 1"],
+                ["parte2", "Parte 2"],
+                ["parte3", "Parte 3"],
+                ["parte4", "Parte 4"],
+                ["parte5", "Parte 5"],
+                ["parte6", "Parte 6"],
+                ["parte7", "Parte 7"],
+                ["parte8", "Parte 8"],
+                ["parte9", "Parte 9"],
+                ["parte10", "Parte 10"],
+                ["nomesIdentidade", "Nome Social, Assinatura e Nome de Casamento"]
+            ];
+            mapaPartes.forEach(([chave, rotulo]) => {
+                if (textos.videos[chave]) {
+                    adicionarVideo(rotulo, textos.videos[chave], "Partes do Mapa");
+                }
+            });
+        }
+
+        if (res && typeof textos !== "undefined" && textos.introducoes) {
             Object.entries(textos.introducoes).forEach(([chave, val]) => {
                 const raw = (typeof val === "object" && val !== null) ? val.videoID : val;
-                if (raw) adicionarVideo(`Introdução - ${chave}`, raw);
+                if (raw) adicionarVideo(`Introdução - ${chave}`, raw, "Introdução");
             });
         }
     }
@@ -5164,6 +5215,7 @@ function renderizarPDFVideos(res) {
 
     const cards = videos.map(v => `
         <div class="card-video-pdf">
+            <div class="secao-video-pdf">${v.secao}</div>
             <div class="titulo-video-pdf">${v.titulo}</div>
             <a href="${v.url}" target="_blank" rel="noopener noreferrer">
                 <img src="${v.thumb}" alt="${v.titulo}" class="thumb-video-pdf" />
@@ -5187,6 +5239,13 @@ function renderizarPDFVideos(res) {
 
 function imprimirPDFVideos() {
     const objRes = (typeof res !== "undefined") ? res : null;
+
+    if (typeof montarBlocoUnicoDeVideos === "function" && objRes) {
+        const nomeAtual = objRes.nome || objRes.nomeRaw || document.getElementById("nome")?.value || "";
+        const dataAtual = objRes.dataNascimento || objRes.data || document.getElementById("data")?.value || "";
+        montarBlocoUnicoDeVideos(objRes, nomeAtual, dataAtual);
+    }
+
     renderizarPDFVideos(objRes);
 
     document.body.classList.remove("imprimindo-mapa");
@@ -5197,50 +5256,7 @@ function imprimirPDFVideos() {
     setTimeout(() => {
         document.body.classList.remove("imprimindo-videos");
     }, 500);
-}
-
-function imprimirPDFMapa() {
-    document.body.classList.remove("imprimindo-videos");
-    document.body.classList.add("imprimindo-mapa");
-
-    window.print();
-
-    setTimeout(() => {
-        document.body.classList.remove("imprimindo-mapa");
-    }, 500);
-}
-
-
-function extrairIdYouTubeSeguro(entrada) {
-    if (!entrada || typeof entrada !== "string") return "";
-    let valor = entrada.trim();
-
-    // Se tiver espaço ou quebras de linha, é texto corrido e não ID/URL de vídeo
-    if (/\s/.test(valor)) return "";
-
-    if (!valor.includes("http") && !valor.includes("/") && !valor.includes("=") && !valor.includes("?")) {
-        try {
-            const decod = atob(valor).trim();
-            if (decod && !/\s/.test(decod)) {
-                valor = decod;
-            }
-        } catch (e) {}
-    }
-
-    let idCandidato = valor;
-
-    if (valor.includes("youtu.be/")) {
-        idCandidato = valor.split("youtu.be/")[1].split(/[?&/]/)[0];
-    } else if (valor.includes("v=")) {
-        idCandidato = valor.split("v=")[1].split(/[?&]/)[0];
-    } else if (valor.includes("/embed/") || valor.includes("/shorts/")) {
-        const parte = valor.split(/\/embed\/|\/shorts\//)[1];
-        idCandidato = parte ? parte.split(/[?&/]/)[0] : "";
-    }
-
-    // ID padrão do YouTube tem apenas caracteres seguros (sem aspas, espaços ou texto)
-    return /^[A-Za-z0-9_-]{6,20}$/.test(idCandidato) ? idCandidato : "";
-}        
+}   
         
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
