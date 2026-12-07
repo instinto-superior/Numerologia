@@ -2143,7 +2143,7 @@ Propósito: {
     <p>O seu propósito nesta existência, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é o desenvolvimento de uma autoconfiança inabalável e a manifestação da liderança consciente. Você veio ao mundo para aprender a usar o seu imenso poder pessoal com a missão sagrada de nunca mais permitir que sua voz seja silenciada ou que sua vontade seja subjugada por terceiros.</p>
     <p>Sua missão envolve ser um exemplo vivo de coragem e originalidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você deve aprender a equilibrar o forte impulso de independência com a sabedoria de que a liderança se torna magnífica quando beneficia o coletivo. Realizar este propósito significa chegar ao final da jornada com a certeza de que você foi protagonista de cada capítulo escrito.</p>
     <p>Você veio para ser o motor de arranque de grandes ideias, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Ao longo da vida, você descobrirá que os desafios que exigem solitude são oportunidades para fortalecer sua identidade única. O cumprimento desta missão traz a você a verdadeira liberdade de ser quem se é, deixando um legado de bravura e conquistas inquestionáveis.</p>`,
-   videoID: "z1nW3rmNeEI"
+   videoID: "a09CT1dzbGNhcTA"
     },
  
     2: {
@@ -2151,7 +2151,7 @@ Propósito: {
     <p>O seu propósito de vida, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é tornar-se uma maestria viva da diplomacia e da cooperação. Você veio com a missão de curar divisões, unir pessoas e mostrar que a verdadeira força reside na suavidade e na empatia profunda aplicada à resolução de conflitos humanos.</p>
     <p>Você realiza seu propósito quando consegue criar harmonia onde antes havia caos, <strong>MASCULINO-FEMININO-NEUTRO</strong>, agindo muitas vezes nos bastidores com uma eficácia silenciosa. Cumprir esta missão significa ensinar que o amor e a sensibilidade não são sinais de fraqueza, mas os únicos caminhos reais para a construção de uma sociedade mais justa.</p>
     <p>Ao abraçar este propósito, você descobre que sua capacidade de unir é um talento raro, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua missão é ser a ponte que conecta diferentes visões. No final da trajetória, sua satisfação virá da serenidade que semeou nos corações alheios. Você é o bálsamo para o mundo, manifestando a unidade através da gentileza.</p>`,
-   videoID: "https://www.youtube.com/embed/"
+   videoID: "UVhwbVFPOVFuaDA"
     },
  
     3: {
@@ -2159,7 +2159,7 @@ Propósito: {
     <p>O seu propósito nesta vida, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é a expansão da alegria e da expressão criativa da alma. Você veio para ser um canal de luz, utilizando suas palavras e seu carisma para elevar a vibração de todos ao seu redor. Sua missão é combater o pessimismo através do entusiasmo e da imaginação fértil.</p>
     <p>Você deve aprender a comunicar a verdade de forma que inspire esperança, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você realiza seu propósito quando se permite brilhar sem medo, usando o dom da palavra para motivar grupos. Cumprir a missão significa provar que a expressão autêntica é a chave para a liberdade interior e para o sucesso pleno.</p>
     <p>Você veio para ser a voz que motiva e o sorriso que acolhe, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Ao longo da jornada, você descobrirá que sua criatividade é uma ferramenta poderosa de transformação social. O seu propósito é deixar um legado de otimismo e inspiração, ajudando a humanidade a ver o mundo sob uma perspectiva muito mais brilhante.</p>`,
-   videoID: "https://www.youtube.com/embed/"
+   videoID: "Wk1Wc2NXQUlHOE0"
     },
  
     4: {
@@ -2167,7 +2167,7 @@ Propósito: {
     <p>O seu propósito de vida, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é a manifestação da ordem e da segurança estrutural. Você veio com a missão de trazer estrutura para o caos, agindo com uma integridade e disciplina que servem de exemplo inquestionável. Sua missão envolve o trabalho dedicado e a responsabilidade prática sobre a matéria.</p>
     <p>Você realiza seu propósito quando constrói algo duradouro, <strong>MASCULINO-FEMININO-NEUTRO</strong>, seja uma família estruturada ou uma carreira baseada em valores inabaláveis. Cumprir a missão significa ser a rocha firme onde os outros podem apoiar as esperanças, provando que a liberdade real é fruto de uma fundação bem feita e de um caráter honesto.</p>
     <p>Nesta existência, você é a figura construtora por excelência, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O propósito traz a satisfação do dever cumprido e o respeito universal. Ao final da jornada, seu legado será a estrutura inabalável que deixará para as futuras gerações, sendo reconhecido(a) como quem trouxe estabilidade e progresso real para o mundo.</p>`,
-   videoID: "https://www.youtube.com/embed/"
+   videoID: "bE1TSklVQ1dnZ1U"
     },
 
     5: {
@@ -2175,7 +2175,7 @@ Propósito: {
     <p>O seu propósito nesta existência, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é a exploração profunda da liberdade e do progresso através da renovação constante. Você veio para ser um(a) agente de mudança, desafiando tradições obsoletas e mostrando que a evolução depende da capacidade de adaptação e curiosidade.</p>
     <p>Você deve aprender a viver sem amarras que impeçam seu crescimento, inspirando os outros a buscarem a própria autonomia, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Realizar este propósito significa ser o movimento em meio à estagnação. Você veio para ensinar que a vida é uma aventura e que a verdadeira segurança reside na sua habilidade de se reinventar.</p>
     <p>Ao longo da vida, você descobrirá que seu propósito é trazer frescor para tudo o que toca, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O cumprimento desta missão exige coragem para seguir caminhos não convencionais. Ao final, você terá libertado mentes e aberto horizontes, deixando um legado de liberdade de pensamento e uma trajetória marcada pela plenitude.</p>`,
-   videoID: "https://www.youtube.com/embed/"
+   videoID: "MmRfUVpJR3RndG8"
     },
 
     6: {
@@ -2183,7 +2183,7 @@ Propósito: {
     <p>O seu propósito de vida, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é o exercício do amor incondicional e da cura emocional através da harmonia. Você veio com a missão sagrada de ser a proteção e o equilíbrio, criando espaços de beleza e justiça onde as pessoas possam se sentir seguras, amadas e valorizadas.</p>
     <p>Você realiza seu propósito quando transforma um ambiente comum em um verdadeiro lar espiritual, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Cumprir a missão significa ser o pilar afetivo do seu círculo social, ensinando que a compaixão e a responsabilidade mútua são as forças que mantêm a humanidade unida contra a indiferença.</p>
     <p>Ao abraçar este propósito, você encontra satisfação na gratidão de quem ajudou a proteger, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua missão é ser a personificação da ética aplicada ao amor. No final da trajetória, você será celebrado(a) como a figura que trouxe harmonia e justiça, deixando um legado de afeto e sabedoria emocional inquestionável.</p>`,
-   videoID: "https://www.youtube.com/embed/"
+   videoID: "YUtkYmlvS3dwRWs"
     },
 
     7: {
@@ -2191,7 +2191,7 @@ Propósito: {
     <p>O seu propósito nesta existência, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é a busca incansável pela verdade absoluta e pelo autoconhecimento profundo. Você veio para ser um(a) investigador(a) da alma ou dos mistérios ocultos, desenvolvendo uma sabedoria que serve de guia para quem busca respostas além do óbvio material.</p>
     <p>Você realiza seu propósito quando atinge a maestria intelectual ou espiritual em seu campo, <strong>MASCULINO-FEMININO-NEUTRO</strong>, tornando-se uma autoridade respeitada pela profundidade do seu pensamento. Você veio para ensinar que o silêncio e a reflexão são portais necessários para o poder real e para o discernimento elevado.</p>
     <p>Sua missão é ser mestre da verdade, enxergando o que está oculto e revelando o caminho da sabedoria, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Ao longo da jornada, você descobrirá que seu propósito traz uma paz que não depende de aplausos. Seu legado será a clareza que trouxe para mentes confusas e a profundidade que adicionou ao saber humano.</p>`,
-   videoID: "https://www.youtube.com/embed/"
+   videoID: "WVNuQko1UWRxT28"
     },
 
 
@@ -2200,7 +2200,7 @@ Propósito: {
     <p>O seu propósito de vida, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é a manifestação da abundância e do poder executivo equilibrado. Você veio com a missão de gerir grandes recursos e liderar organizações com uma autoridade que promova o progresso material e a estabilidade de todos os envolvidos.</p>
     <p>Você realiza seu propósito quando cria riqueza e sucesso que beneficiam uma rede inteira de pessoas, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Cumprir a missão significa ser o motor da prosperidade, ensinando que o poder, quando usado com disciplina, é uma ferramenta sagrada de transformação da realidade física e social.</p>
     <p>Nesta jornada, você descobrirá que o propósito exige resiliência para lidar com as responsabilidades do topo, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Seu legado será a prosperidade que semeou e a justiça que aplicou na gestão da vida, sendo reconhecido(a) como uma figura vitoriosa que soube equilibrar o ter com o ser.</p>`,
-   videoID: "https://www.youtube.com/embed/"
+   videoID: "azRTbWVycFFnd0E"
     },
 
     9: {
@@ -2208,7 +2208,7 @@ Propósito: {
     <p>O seu propósito nesta existência, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é a conclusão de um ciclo evolutivo através do humanitarismo e do amor universal. Você veio com a missão de servir à humanidade, oferecendo sua sabedoria e compaixão para aliviar o fardo alheio e elevar a consciência ética do planeta.</p>
     <p>Você realiza seu propósito quando se torna um exemplo vivo de generosidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, inspirando multidões a buscarem um sentido espiritual para a vida. Você veio para mostrar que a verdadeira grandeza reside na entrega aos ideais superiores e que o amor incondicional é a única força capaz de gerar paz.</p>
     <p>Sua missão é ser a luz no fim do caminho, apontando para um novo recomeço através da conclusão digna de velhos paradigmas, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Ao final da trajetória, seu legado será a transformação operada nos corações e a consciência de que você deixou o mundo significativamente melhor e mais iluminado.</p>`,
-   videoID: "https://www.youtube.com/embed/"
+   videoID: "VUstVVBjSms1dFU"
     },
 
     11:{
