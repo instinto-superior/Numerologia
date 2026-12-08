@@ -3836,7 +3836,7 @@ deficiencias: {
      conteudo:`<h3>Altruísmo e Consciência Universal - Lição 9</h3>
     <p>Esta vibração representa uma convocação da alma para uma conscientização profunda sobre o significado maior da sua existência na Terra, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você deve aprender a agir com uma compaixão que ultrapasse as fronteiras do seu círculo íntimo, enxergando a vida sob um prisma universal e altruísta, muito além dos seus interesses egoicos ou imediatos.</p>
     <p>Haverá momentos em que a vida pedirá que você sacrifique ambições pessoais menores em benefício de um bem coletivo ou de uma causa nobre. Esta é uma chamada para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, despertar sua sensibilidade e compartilhar a dor e a alegria do próximo com solidariedade real. A lição definitiva é o aprendizado do perdão total e da entrega generosa ao fluxo do universo. Ao abraçar esse amor universal sem condições, você transmuta qualquer sofrimento passado em sabedoria pura, alcançando a paz indescritível de quem compreendeu e vive o mais elevado de todos os sentimentos humanos.</p>`,
-       videoID: "z1nW3rmNeEI"
+       videoID: "WVRWRHVfSWQ4Ulk"
     }
 },
 
