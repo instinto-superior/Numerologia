@@ -41,10 +41,19 @@ BibliotecaVideos= {
 textos = {
 
 
- videos: {
-        parte1: "GbAwPhMaHy4",
-        parte2: "",
-        parte3: "GbAwPhMaHy4",
+textos = {
+    introProfissional:{conteudo: `
+        <div style="margin-bottom: 15px; text-align: justify; line-height: 1.3;">
+            <p>A realização profissional ganha mais clareza quando se observa o cruzamento de quatro pontos fundamentais do seu perfil: o <strong>Dia de Nascimento</strong>, o <strong>Caminho de Vida</strong>, a <strong>Personalidade</strong> e o <strong>Propósito</strong>. A junção desses quatro resultados aponta caminhos práticos e amplia o leque de direções possíveis, reunindo áreas de atuação, profissões e formações que fazem mais sentido com a sua estrutura.</p>
+            <p style="margin-top: 8px;">Abaixo você encontra as orientações e possibilidades que surgem dessa combinação, pensadas para ajudar na escolha de caminhos mais coerentes com o que move a sua atuação no dia a dia.</p>
+        </div>  
+    `,videoID: "bmFOdmhBYmhncFk"
+    },
+
+videos: {
+        parte1: "https://www.youtube.com/watch?v=...",
+        parte2: "https://www.youtube.com/watch?v=...",
+        parte3: "https://www.youtube.com/watch?v=...",
         parte4: "https://www.youtube.com/watch?v=...",
         parte5: "https://www.youtube.com/watch?v=...",
         parte6: "https://www.youtube.com/watch?v=...",
