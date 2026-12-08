@@ -7793,19 +7793,14 @@ html += `
 
 // ==========================================
 // 3. DIRECIONAMENTO PROFISSIONAL
-    const introProfissionalTexto = `
-        <div style="margin-bottom: 15px; text-align: justify; line-height: 1.3;">
-            <p>A verdadeira realização profissional não acontece por acaso, mas através do alinhamento preciso entre sua <strong>Engenharia de Personalidade</strong> e as demandas concretas do mundo material...</p>
-        </div>
-    `;
+const dadosIntroProfissional = textos.introProfissional || {};
+const introProfissionalTexto = dadosIntroProfissional.conteudo || "";
+const idVideoProfissao = dadosIntroProfissional.videoID 
+    ? window.desembaralharID(dadosIntroProfissional.videoID) 
+    : "";
 
-    const aptidao = calcularAptidaoProfissional(res); 
-    const blocoProfissionalHTML = calcularAptidaoProfissional(res);
-    const htmlProfissao = calcularAptidaoProfissional(res);
-const idVideoProfissaoEmbaralhado = "Q1ExYmNHSWNYX3c="; 
-const idVideoProfissao = window.desembaralharID(idVideoProfissaoEmbaralhado);
-
-tituloBonito = "Direcionamento Profissional";
+const blocoProfissionalHTML = calcularAptidaoProfissional(res);
+const tituloBonito = "Direcionamento Profissional";
 
 html += `
 <div class="separador-luxo">
@@ -7817,8 +7812,7 @@ html += `
 <div class="page">
     <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloBonito}</h2>
     <div class="intro-texto">
-        ${aplicarFiltroTexto(introProfissionalTexto || "")}
-       
+        ${aplicarFiltroTexto(introProfissionalTexto)}
     </div>
     <div class="evitar-corte texto-res" style="margin-top: 20px;">
         ${blocoProfissionalHTML || ""}
