@@ -3788,56 +3788,56 @@ deficiencias: {
      conteudo:`<h3>Iniciativa e Independência - Lição 1</h3>
     <p>A ausência desta vibração no seu mapa, querida <strong>MASCULINO-FEMININO-NEUTRO</strong>, é um aviso claro de que você precisa, mais do que nunca, despertar sua iniciativa própria e aprender a caminhar com uma determinação inabalável, daquelas que não aceitam um "não" como resposta final. Sua força de vontade precisa ser lapidada no fogo das suas experiências diárias. Em momentos decisivos da sua jornada, a vida vai exigir que você sustente uma independência absoluta e tenha a coragem de defender suas verdades, mesmo que se veja sozinha contra a maré.</p>
     <p>Esse percurso trará para perto de você pessoas de postura extremamente obstinada e até autoritárias, gerando embates que servirão como o treino perfeito para você aprender a se posicionar com firmeza. É fundamental que você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, pratique a autovalorização ética, construindo uma autoconfiança real que nasça de dentro para fora. Até que esta lição seja totalmente integrada, você poderá se pegar em estados de indecisão paralisante ou dependendo do aplauso alheio para dar passos simples. A sua virada de chave acontece quando você assume o comando absoluto da sua história, deixando de esperar a aprovação externa para alcançar os objetivos grandiosos que sua alma almeja. Lembre-se sempre: a líder que você tanto busca seguir deve ser, antes de tudo, você mesma.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "QnF2T2VDYV9xTWc"
     },
     2:{
      conteudo: `<h3>Diplomacia e Cooperação - Lição 2</h3>
     <p>Esta lição aponta que você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, precisa aprender a exercer a diplomacia e a flexibilidade como uma verdadeira mestra, compreendendo o valor inestimável de atuar em parceria sem a necessidade de buscar holofotes ou alimentar vaidades. A energia do universo pede que você desenvolva uma postura de acolhimento e cooperação genuína, tornando-se aquela presença sensível, intuitiva e equilibrada que consegue ler o ambiente e perceber as nuances silenciosas das necessidades das pessoas ao seu redor.</p>
     <p>O seu grande trunfo aqui será a capacidade de observar o cenário com sabedoria e oferecer caminhos que unam ideias totalmente divergentes em torno de um propósito comum. Enquanto esta lição não for assimilada, você poderá enfrentar desafios incômodos em seus relacionamentos, buscando um isolamento defensivo por medo da rejeição ou de confrontos, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Ao dominar essa deficiência, você descobrirá que cooperar não apaga o seu brilho, mas sim multiplica suas forças através da harmonia. O seu verdadeiro poder agora reside na habilidade de ser o elo forte que une as pessoas, transformando cada conexão em uma aliança estratégica, respeitosa e duradoura.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "WW16UnVmbkc0UzQ"
     },
     3: {
      conteudo:`<h3>Autoexpressão e Leveza - Lição 3</h3>
     <p>A falta desta energia revela uma autocrítica severa e, às vezes, esmagadora, onde você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, acaba impondo a si mesma padrões de perfeição que nenhuma mulher na Terra conseguiria atingir. Existe uma tendência velada de se achar inadequada em alguns aspectos, o que acaba travando a sua autoexpressão e sufocando a sua criatividade natural. Você precisará aprender a vencer as amarras da timidez e, acima de tudo, confiar na beleza única e na potência da sua própria voz.</p>
     <p>A vida está fazendo um convite amoroso para que você resgate uma postura muito mais alegre, fluida e leve, demonstrando maturidade para ouvir críticas sem se colocar imediatamente na defensiva ou se sentir diminuída. Até que essa qualidade seja totalmente integrada à sua alma, você poderá manter um comportamento arredio ou sério demais por medo do julgamento alheio, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Superar esse bloqueio significa abraçar a sua humanidade com todas as suas cores, acertos e imperfeições. Ao se libertar do peso de ter que ser perfeita, você se tornará uma presença magnética e encantadora, capaz de tocar o mundo apenas pela verdade de ser quem você é.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "aUhHSWRUNDNZWjg"
     },
     4: {
      conteudo:`<h3>Disciplina e Método Prático - Lição 4</h3>
     <p>Esta lição exige que você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, estabeleça uma abordagem metódica, disciplinada e realista diante da vida, criando a base de concreto que falta para que os seus projetos saiam de vez do plano das ideias. Sem essa estrutura mental e prática, você poderá experimentar uma sensação constante de desorientação, como se estivesse sempre correndo exausta sem sair do lugar. A vida pede que você traga um pragmatismo cirúrgico para cada pequena decisão do seu dia.</p>
     <p>Aprender a honrar métodos, organizar sua rotina e assumir responsabilidades com constância é o seu único caminho seguro para a estabilidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Até que este aprendizado seja concluído, você estará vulnerável a imprevistos causados pela simples negligência com detalhes técnicos ou pela falta de um planejamento financeiro e temporal estratégico. A superação desta deficiência exige dedicação naquelas obrigações diárias que parecem monótonas, mas que são os tijolos do seu futuro. Ao integrar a disciplina, você para de apenas sonhar e passa a edificar resultados concretos, sólidos e blindados sobre rocha firme, tornando-se a única arquiteta da sua própria prosperidade.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "Z0Nackx3RU15Mnc"
     },
     5: {
      conteudo:`<h3>Adaptabilidade e Ousadia - Lição 5</h3>
     <p>O seu grande aprendizado aqui, <strong>MASCULINO-FEMININO-NEUTRO</strong>, foca na superação daquele medo miúdo que tenta travar os seus passos e na necessidade vital de ousar e arriscar mais. Você precisa combater com inteligência a tendência à rigidez mental ou o apego excessivo a zonas de conforto que já não oferecem espaço para o seu crescimento. Seu desenvolvimento pleno acontecerá quando você dominar a arte de ser maleável e adaptável às mudanças repentinas do destino, transformando cada imprevisto em uma oportunidade de ouro.</p>
     <p>É preciso compreender profundamente que a liberdade real caminha de mãos dadas com o autocontrole e a responsabilidade. Até que esta lição seja integrada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você poderá conviver com uma instabilidade profissional ou emocional que esvazia suas energias, tentando agradar a todos pelo receio de não ser aceita. A chave da sua virada é abraçar o movimento da vida com inteligência tática, dominando impulsos destrutivos e extraindo sabedoria de cada novidade. Ao fazer isso, você se torna capaz de navegar por qualquer reviravolta com a agilidade de uma mulher que sabe que o futuro pertence às que ousam evoluir.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "ZkV5MktHYUZhanM"
     },
     6: {
      conteudo:`<h3>Compromisso e Afeto Real - Lição 6</h3>
     <p>Esta lição aponta para a necessidade sagrada de superar suas barreiras com o compromisso afetivo e a entrega emocional profunda, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O convite aqui é para baixar a guarda, permitir-se demonstrar sentimentos reais e estabelecer vínculos que não sejam baseados apenas na utilidade ou na lógica, mas no carinho sincero e na troca verdadeira. O seu grande desafio é pacificar suas instabilidades internas para conseguir oferecer proteção e acolhimento de forma compreensiva aos que cercam sua vida.</p>
     <p>É fundamental que você passe a enxergar as obrigações familiares e comunitárias não como um fardo pesado, mas como parte essencial para a evolução da sua alma. Até que este aprendizado se consolide, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você poderá enfrentar um sentimento incômodo de solidão, sem entender por que seus laços parecem superficiais ou não evoluem. A superação exige que você aprenda a aceitar as pessoas com todas as imperfeições que elas carregam, sem a necessidade de consertá-las. Ao integrar o afeto real, você descobrirá que sua maior força nasce da capacidade de cuidar e de se permitir ser cuidada, em um equilíbrio perfeito, amoroso e maduro.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "RDd0RkFwMV9WWHM"
     },
     7:{
      conteudo: `<h3>Profundidade e Sabedoria - Lição 7</h3>
     <p>A ausência desta vibração indica que você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, precisa aprofundar seus conhecimentos com urgência, fugindo da armadilha perigosa de aceitar informações rasas ou respostas prontas como verdades absolutas. Uma visão superficial da realidade impedirá que você experimente o tamanho do seu gigantesco potencial intelectual e intuitivo. Você deve aprender a exercer uma autocrítica construtiva e buscar a raiz, o porquê de todas as coisas.</p>
     <p>Mas atenção: não permita que essa busca por respostas transforme sua introspecção em um muro de gelo que a afasta e isola do convívio humano, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Até que esta lição seja assimilada, você poderá sofrer com a falta de foco prático em suas realizações, fugindo das responsabilidades do mundo real ao se refugiar em distrações fúteis ou pensamentos vagos. O seu caminho exige que você busque a especialização técnica e a sociabilidade ao mesmo tempo. Ao transformar o mistério em clareza através do estudo analítico e da reflexão, você se tornará uma presença capaz de manifestar conquistas que serão profundamente respeitadas pela verdade e autoridade que carregam.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "bzhjZTZFNmRLakE"
     },
     8:{
      conteudo: `<h3>Prudência e Gestão da Matéria - Lição 8</h3>
     <p>Este aprendizado foca na sua necessidade de desenvolver uma prudência impecável na gestão do poder material e dos seus recursos financeiros, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Embora você possua um talento magnético natural para atrair grandes oportunidades de negócios, poderá enfrentar altos e baixos financeiros exaustivos se não aplicar cautela, ética rigorosa e método no manuseio de cada centavo e de cada influência que conquistar.</p>
     <p>É vital que você reconheça o valor real da matéria e exerça sua autoridade com absoluta justiça, honestidade e equilíbrio. Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é chamada a ser uma gestora altamente eficiente, utilizando sua inteligência estratégica para criar abundância sem desperdícios e sem cair na armadilha da ganância cega. Até que esta lição esteja perfeitamente integrada, sua capacidade de julgamento sobre parcerias e investimentos pode correr riscos. Ao dominar essa deficiência, você conquista a liderança definitiva sobre o plano material, garantindo que o seu sucesso financeiro seja o reflexo sólido da sua retidão de caráter e do seu poder de realização.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "NEdaYmMzSTNWTjg"
     },
     9: {
      conteudo:`<h3>Altruísmo e Consciência Universal - Lição 9</h3>
     <p>Esta vibração representa uma convocação imensa da alma para que você amplie a sua visão sobre o significado maior da sua existência no mundo, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A vida pede que você aprenda a agir com uma compaixão generosa, daquelas que ultrapassam as fronteiras do seu círculo íntimo, enxergando a dor e a necessidade do outro sob um prisma universal e desapegado, indo muito além de interesses egoicos ou imediatos.</p>
     <p>Haverá momentos em que o universo pedirá que você abra mão de pequenas vantagens pessoais em benefício de um bem maior ou de uma causa que impacte vidas. Esta é a sua chamada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, para despertar sua sensibilidade mais pura e compartilhar solidariedade real com o próximo. A lição definitiva aqui é o exercício do perdão total e da entrega confiante ao fluxo da vida. Ao abraçar esse amor universal sem impor condições ou cobranças, você transmuta qualquer ferida do passado em sabedoria pura, alcançando a paz indescritível de quem compreendeu e vive o mais elevado de todos os sentimentos humanos.</p>`,
      
- videoID: "F8bg1CTQ9HI"
+ videoID: "U01Td25LTnpOTEE"
     },
     },
 
