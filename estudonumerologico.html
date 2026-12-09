@@ -4788,6 +4788,29 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         ...clipeSeDisponivel("Personalidade", "Personalidade"),
         { titulo: "Personalidade", valor: res.Personalidade, objeto: textos.Personalidade },
 
+
+                ...clipeSeDisponivel("inclinacoes", "Inclinações"),
+        ...(Array.isArray(res.inclinacoes) && res.inclinacoes.length > 0
+            ? (() => {
+                let inclinacoesParaVideos = res.inclinacoes;
+                const mapaContagem = res.contagem || (typeof contagem !== "undefined" ? contagem : null);
+
+                if (mapaContagem && typeof mapaContagem === "object") {
+                    const frequencias = res.inclinacoes.map(num => Number(mapaContagem[num] || 0));
+                    const maiorFreq = Math.max(...frequencias);
+                    if (maiorFreq > 0) {
+                        inclinacoesParaVideos = res.inclinacoes.filter(num => Number(mapaContagem[num] || 0) === maiorFreq);
+                    }
+                }
+
+                return inclinacoesParaVideos.map(num => ({
+                    titulo: "Inclinacao",
+                    valor: num,
+                    objeto: textos.inclinacoes || {}
+                }));
+            })()
+            : []),
+        
         // Habilidades Especiais — Clipe de Introdução (estrutura natural)
         ...(() => {
             const idIntroHab = typeof idVideoIntrohabilidade !== "undefined"
@@ -4833,27 +4856,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
             }).filter(Boolean);
         })(),
         
-        ...clipeSeDisponivel("inclinacoes", "Inclinações"),
-        ...(Array.isArray(res.inclinacoes) && res.inclinacoes.length > 0
-            ? (() => {
-                let inclinacoesParaVideos = res.inclinacoes;
-                const mapaContagem = res.contagem || (typeof contagem !== "undefined" ? contagem : null);
 
-                if (mapaContagem && typeof mapaContagem === "object") {
-                    const frequencias = res.inclinacoes.map(num => Number(mapaContagem[num] || 0));
-                    const maiorFreq = Math.max(...frequencias);
-                    if (maiorFreq > 0) {
-                        inclinacoesParaVideos = res.inclinacoes.filter(num => Number(mapaContagem[num] || 0) === maiorFreq);
-                    }
-                }
-
-                return inclinacoesParaVideos.map(num => ({
-                    titulo: "Inclinacao",
-                    valor: num,
-                    objeto: textos.inclinacoes || {}
-                }));
-            })()
-            : []),
 
                 ...clipeSeDisponivel("equilibrio", "Número do Equilíbrio"),
         { titulo: "Equilíbrio", valor: res.equilibrio?.combinacoes, objeto: textos.combinacoes },
