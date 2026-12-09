@@ -5699,55 +5699,55 @@ deficits: {
      conteudo:`<h3>Egoísmo - Déficit de Comportamento 1</h3>
         <p>Este déficit, <strong>MASCULINO-FEMININO-NEUTRO</strong>, está profundamente ligado ao princípio universal de causa e efeito: tudo o que se manifesta hoje em sua jornada é o eco de escolhas passadas. Em algum ponto da sua trajetória de alma, você pode ter agido com intolerância, tentando impor sua vontade a qualquer custo para benefício próprio. É vital compreender que a vida é um espelho reativo; se houve injustiça no passado, o presente exigirá que você confronte essas sombras e assuma sua responsabilidade.</p>
         <p><strong>Influência:</strong> Você poderá ser exposto(a) a situações de grande desgaste emocional, onde sua autoconfiança será testada ao limite. <strong>MASCULINO-FEMININO-NEUTRO</strong>, prepare-se para lidar com pessoas falsas ou injustas, pois elas são o reflexo da energia que você precisa transmutar. Para evitar sofrimentos inúteis, seja o(a) primeiro(a) a praticar a justiça e a tolerância absoluta. O segredo da sua cura é a construção de uma imagem verdadeira e transparente, banindo qualquer artifício de falsidade do seu caminho profissional ou pessoal. Ao dominar seus impulsos e agir com retidão, você limpa esse registro e abre as portas para uma prosperidade legítima e duradoura.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "S1BMY2F5dmFUWHc"
     },
     2: {
      conteudo:`<h3>Crueldade - Déficit de Comportamento 2</h3>
         <p>Em algum momento da sua existência, <strong>MASCULINO-FEMININO-NEUTRO</strong>, houve um uso equivocado do poder pessoal, que pode ter se manifestado como vingança, crueldade ou abusos emocionais contra outros. Esta lição atual vem para ensinar que a compaixão não é fraqueza, mas a tecnologia mais avançada da alma para cooperar e unir. Ser compassivo(a) permitirá que você ocupe um lugar de honra no coração das pessoas, trazendo um senso de equilíbrio que talvez tenha faltado em seus ciclos anteriores.</p>
         <p><strong>Influência:</strong> Sob esta vibração, você poderá se sentir explorado(a) ou submetido(a) a situações onde seu valor não é reconhecido, gerando uma baixa autoestima e um medo paralisante da solidão. <strong>MASCULINO-FEMININO-NEUTRO</strong>, o pessimismo pode tentar nublar sua visão, tornando as decisões difíceis. Sua grande virada de chave reside em apoiar sua criatividade na ética mais rigorosa possível. Busque sempre o resultado onde todos ganham; ao se tornar um(a) agente da harmonia e do respeito mútuo, você dissolve as amarras desse déficit e resgata sua verdadeira dignidade.</p>`,
-  videoID: "Q1ExYmNHSWNYX3c"
+  videoID: "RjByVmJvNXh3ODA"
     },
     3: {
      conteudo:`<h3>Exibicionismo - Déficit de Comportamento 3</h3>
         <p>Esta energia indica que, em algum momento, você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, pode ter se deixado levar por uma necessidade narcisista de ser o centro das atenções, agindo de forma oportunista ou superficial. O foco excessivo nas próprias prioridades, ignorando o impacto de suas ações nos outros, criou um padrão de ciúme e insensibilidade que agora precisa ser equilibrado com urgência através da lealdade e do compromisso real.</p>
         <p><strong>Influência:</strong> Você enfrentará desafios que testarão sua persistência e foco, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Procrastinar e deixar projetos pela metade será sua maior tentação, e a sensação de que nada se conclui pode gerar dramas desnecessários em seus relacionamentos. Para encontrar a felicidade plena, você deve abraçar a disciplina como um mantra diário. Desenvolva a concentração e a habilidade de seguir em frente mesmo diante das críticas. Quando você troca o palco do ego pela construção sólida de resultados úteis ao coletivo, seu magnetismo se torna real e seu sucesso deixa de ser uma aparência para se tornar um legado inabalável.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "czB5azNVbDZwcE0"
     },
     4: {
      conteudo:`<h3>Irresponsabilidade - Déficit de Comportamento 4</h3>
         <p>Este déficit revela que, em ciclos passados, você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, pode ter negligenciado responsabilidades fundamentais em troca de prazeres imediatos ou por pura preguiça. A omissão e a indiferença diante do dever podem ter causado danos a você ou a terceiros, criando uma dívida com a ordem e a estrutura do mundo material. Agora, a vida convoca você para o resgate da sua utilidade e produtividade.</p>
         <p><strong>Influência:</strong> Você poderá sentir limitações físicas ou financeiras que parecem surgir do nada, acompanhadas de uma insatisfação constante e falta de disposição. <strong>MASCULINO-FEMININO-NEUTRO</strong>, o caminho para a sua libertação é a organização meticulosa do seu trabalho e da sua vida pessoal. Enfrente seus medos de frente e aprenda a administrar o estresse com tolerância. Ao se tornar a pessoa em quem todos podem confiar, você transmuta a antiga irresponsabilidade em uma reputação de ouro. A vitória virá através do suor honesto e do prazer de construir algo com método e persistência.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "RzJFNi11Y1YwRFU"
     },
     5: {
      conteudo:`<h3>Impulsividade - Déficit de Comportamento 5</h3>
         <p>A vida é feita de mudanças, mas o seu déficit, <strong>MASCULINO-FEMININO-NEUTRO</strong>, sugere que em algum momento você buscou a liberdade de forma inconsequente, correndo riscos desnecessários e se entregando a excessos ligados aos sentidos ou vícios. Esse desperdício de energia vital resultou em uma perda de controle sobre o próprio destino, algo que você está aqui para aprender a gerir com inteligência e limites claros agora.</p>
         <p><strong>Influência:</strong> Você será testado(a) em sua integridade moral e moralidade com frequência. Situações de frustração extrema podem levar ao desequilíbrio emocional, fazendo com que você se sinta incompreendido(a) pelo mundo. <strong>MASCULINO-FEMININO-NEUTRO</strong>, sua personalidade pode tender a comportamentos viciantes se você não vigiar seus impulsos. A grande lição é a paciência: reconheça seus limites e respeite as restrições impostas pela realidade. Quando você domina seus sentidos em vez de ser escravizado(a) por eles, sua sede de liberdade se transforma em sabedoria nômade e poder de adaptação extraordinário.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "ZEJYQnpMVUFuODQ"
     },
     6: {
      conteudo:`<h3>Avarento - Déficit de Comportamento 6</h3>
         <p>Em algum ponto da sua jornada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a arrogância e o desejo de levar vantagem sobre os outros falaram mais alto. Pode ter havido uma intromissão excessiva na vida alheia com o intuito de controlar ou impor seus próprios valores, agindo com mesquinhez emocional ou material. Este déficit pede que você saia da zona de conforto do ego e aprenda a olhar para o próximo com um olhar de igualdade e serviço desinteressado.</p>
         <p><strong>Influência:</strong> Prepare-se para situações onde será necessário sacrificar seu próprio conforto em benefício de terceiros, enfrentando muitas vezes a ingratidão como prova de fogo. Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, poderá ter dificuldade em avaliar quem realmente merece sua confiança, atraindo oportunistas que espelham sua antiga vibração. A cura reside em interagir com as pessoas sem presunção e sem tentar controlar suas vidas. Ao oferecer suporte sem exigir nada em troca, você dissolve a avareza da alma e atrai relacionamentos profundos, honestos e genuinamente prósperos.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "SXpHUDJXZ3JORTg"
     },
     7: {
      conteudo:`<h3>Preconceitos - Déficit de Comportamento 7</h3>
         <p>A indiferença e a intolerância foram sombras em sua trajetória, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você pode ter agido de forma fria e cínica, dando um valor exagerado às aparências e futilidades enquanto ignorava a dor ou os interesses alheios. A desonestidade intelectual, escolhendo verdades "convenientes", pode ter causado sofrimento a pessoas próximas apenas para satisfazer sua vaidade intelectual ou estética.</p>
         <p><strong>Influência:</strong> Esta energia atrairá situações que ferirão diretamente seu orgulho, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Decepções com amizades desleais serão frequentes até que você aprenda a enxergar além da superfície. Você poderá se sentir vazio(a) ou dependente da aprovação de quem você nem respeita. O antídoto é a humildade radical: seja livre de preconceitos e aja com uma justiça que não busca aplausos. Quando você troca a vaidade pela busca da verdade real e da conexão espiritual profunda, sua baixa autoestima dá lugar a uma autoconfiança inabalável baseada na sabedoria divina.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "alQ3Skl0VXYtczA"
     },
     8: {
      conteudo:`<h3>Ganância - Déficit de Comportamento 8</h3>
         <p>Este déficit indica que a raiva, a agressividade e a ganância descontrolada podem ter guiado suas decisões no passado, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O desejo de possuir tudo sem nunca desfrutar de nada criou um ciclo de insatisfação crônica. Você pode ter usado seu poder para oprimir em vez de realizar, focando apenas no acúmulo material sem considerar o fator humano ou espiritual envolvido nas suas conquistas.</p>
         <p><strong>Influência:</strong> Você poderá passar por períodos de privação financeira ou limitações materiais severas que testarão sua força de vontade. <strong>MASCULINO-FEMININO-NEUTRO</strong>, a sensação de não conseguir se realizar profissionalmente pode ser frustrante. A lição de ouro é o equilíbrio e a moderação: aprenda a controlar seus impulsos e entenda que o dinheiro é uma energia de troca, não um fim em si mesmo. Quando você compreende que as pessoas confiam no que você é, e não no que você tem, o fluxo da abundância volta a correr em sua direção de forma limpa, justa e duradoura.</p>`,
-  videoID: "Q1ExYmNHSWNYX3c"
+  videoID: "Zkh6QUdHWk1Vbzg"
     },
     9: {
      conteudo:`<h3>Vaidade - Déficit de Comportamento 9</h3>
         <p>Em algum momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a arrogância de se sentir superior aos demais levou você a ofender ou humilhar aqueles que considerava "inferiores". Esse idealismo distorcido e a dureza de coração podem ter gerado um comportamento vingativo contra quem ousasse desafiar sua vontade. Este déficit é uma convocação direta para a prática da humildade e do altruísmo universal.</p>
         <p><strong>Influência:</strong> Prepare-se para enfrentar perdas afetivas ou materiais que parecerão injustas, mas que servem para esvaziar seu ego e preencher sua alma com humanidade. <strong>MASCULINO-FEMININO-NEUTRO</strong>, o sentimento de vazio interior só será curado quando você começar a compartilhar suas conquistas e a beneficiar genuinamente quem cruza seu caminho. Seja solidário(a), compreensivo(a) e aja com uma justiça que acolhe. Ao transformar a vaidade em serviço humanitário, você transmuta sua dívida em luz e se torna um canal de sabedoria e paz para o mundo inteiro.</p>`,
-       videoID: "Q1ExYmNHSWNYX3c"
+       videoID: "UHlGWlg1ZnNtRjg"
     }
 
     
