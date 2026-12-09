@@ -3263,7 +3263,7 @@ desafios: {
   1: {
     0: {
      conteudo:`<h3>O Desafio da Escolha na Juventude - 0</h3><br>
-     <p style="margin-bottom: 20px;">Nesta primeira fase da sua jornada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o chamado "desafio zero" indica que não existe uma parede fixa do lado de fora bloqueando o caminho, mas sim a tarefa de aprender a lidar com várias direções possíveis. Durante a juventude e a transição para a maioridade, o foco é entender quem você é e o que quer construir antes de ficar preso(a) à indecisão ou ao que os outros esperam. O risco aqui não é errar, mas ficar travado(a) sem escolher ou repetir caminhos no automático sem assumir a própria direção.</p>
+     <p style="margin-bottom: 20px;">Nesta primeira fase da sua jornada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o chamado "desafio zero" indica que não existe uma parede fixa do lado de fora bloqueando o caminho, mas sim a tarefa de aprender a lidar com várias direções possíveis. Durante a juventude e a transição para a maioridade, o foco é entender quem você é e o que quer construir antes de ficar preso na indecisão ou ao que os outros esperam. O risco aqui não é errar, mas ficar travado sem escolher ou repetir caminhos no automático sem assumir a própria direção.</p>
      <p style="margin-bottom: 20px;">O foco para você agora é desenvolver firmeza para tomar decisões e avançar para onde precisa chegar. Para atravessar essa fase de indefinição, <strong>MASCULINO-FEMININO-NEUTRO</strong>, vale observar e construir estes pontos práticos:</p>
    <br>
     <p>1. Construir uma independência firme nas suas escolhas.</p>
@@ -3278,9 +3278,9 @@ desafios: {
     },
     1: {
      conteudo:`<h3>Desafio da Individualidade e Independência - 1</h3>
-     <p style="margin-bottom: 20px;">Logo cedo, essa fase coloca você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, diante do desafio de conquistar autonomia e tomar a frente das próprias escolhas. Esse desafio de momento foca em sair da dependência excessiva e ter coragem para se posicionar. Podem surgir situações em que sua vontade é testada por figuras de autoridade ou pelo ambiente. A parede aqui aparece quando o receio de parecer diferente ou o medo de decidir sozinho(a) faz você repetir o hábito de ceder ou esperar aprovação.</p>
+     <p style="margin-bottom: 20px;">Logo cedo, essa fase coloca você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, diante do desafio de conquistar autonomia e tomar a frente das próprias escolhas. Esse desafio de momento foca em sair da dependência excessiva e ter coragem para se posicionar. Podem surgir situações em que sua vontade é testada por figuras de autoridade ou pelo ambiente. A parede aqui aparece quando o receio de parecer diferente ou o medo de decidir sozinho faz você repetir o hábito de ceder ou esperar aprovação.</p>
      <p style="margin-bottom: 20px;">É comum sentir dúvida no começo ao dar o primeiro passo por conta própria, com receio de julgamento ou de errar. Ainda assim, <strong>MASCULINO-FEMININO-NEUTRO</strong>, esse período pede que você construa confiança própria sem depender de aplausos constantes. Ajustar esse padrão significa transformar a hesitação em iniciativa prática para assumir melhor o próprio rumo.</p>
-     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para resolver tudo sozinho(a) e a falta de pausas no dia a dia. Ajustar o ritmo de descanso ajuda a manter o equilíbrio.</p>`,  videoID: " "
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para resolver tudo sozinho e a falta de pausas no dia a dia. Ajustar o ritmo de descanso ajuda a manter o equilíbrio.</p>`,  videoID: " "
     },
 
     2: {
@@ -3292,7 +3292,7 @@ desafios: {
 
     3: {
      conteudo:`<h3>Desafio da Expressão e Foco Criativo - 3</h3><br>
-     <p style="margin-bottom: 20px;">Este desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, mexe com a forma como você se expressa e mantém o foco no que importa. Você pode ter boas ideias e facilidade para conversar, mas acabar dispersando energia em conversas soltas, adiamentos ou atividades sem conclusão. A parede aqui surge quando a insegurança de se expor ou o medo de ser mal interpretado(a) faz você repetir o padrão de adiar ou espalhar atenção.</p>
+     <p style="margin-bottom: 20px;">Este desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, mexe com a forma como você se expressa e mantém o foco no que importa. Você pode ter boas ideias e facilidade para conversar, mas acabar dispersando energia em conversas soltas, adiamentos ou atividades sem conclusão. A parede aqui surge quando a insegurança de se expor ou o medo de ser mal interpretado faz você repetir o padrão de adiar ou espalhar atenção.</p>
      <p style="margin-bottom: 20px;">Mesmo que exista receio de julgamento ou falta de ritmo em algum momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o ponto central é dar direção prática ao que você comunica e produz. Organizar a mente e concluir o que começa evita o desgaste da dispersão. Com mais foco e clareza, suas ideias ganham mais força no dia a dia.</p>
      <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de estímulos, a dispersão mental e a tensão por correr atrás de muitas frentes ao mesmo tempo. Priorizar uma coisa de cada vez ajuda a manter o ritmo.</p>`,  videoID: " "
     },
@@ -3301,35 +3301,35 @@ desafios: {
      conteudo:`<h3>Desafio da Disciplina e Estrutura Prática - 4</h3><br>
      <p style="margin-bottom: 20px;">Este primeiro desafio de momento pede que você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encare a organização e a constância que sustentam resultados reais. Nessa fase, rotinas, regras e tarefas repetitivas podem parecer pesadas, levando à tentação de adiar ou procurar atalhos rápidos. A parede aqui se forma quando a falta de método ou a resistência ao esforço contínuo faz você recomeçar sem consolidar bases.</p>
      <p style="margin-bottom: 20px;">Durante esse período, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a paciência com processos e o cuidado com os detalhes entram em teste. O ajuste prático está em criar hábitos simples e sustentáveis em vez de exigir tudo de uma vez. Com organização e constância, você evita travamentos e constrói avanços mais seguros.</p>
-     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atento(a) à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos na rotina.</p>`,  videoID: " "
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atento à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos na rotina.</p>`,  videoID: " "
     },
 
     5: {
      conteudo:`<h3>Desafio da Inquietude e Autocontrole - 5</h3><br>
-     <p style="margin-bottom: 20px;">A busca por movimento e liberdade pode ser forte, mas neste desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o excesso de inquietação pode virar uma parede. O obstáculo aparece quando você quer mudar de direção toda vez que o entusiasmo inicial diminui ou quando a rotina aperta. Em estudos, relações ou projetos, o padrão repetitivo aqui é começar animado(a) e deixar várias coisas pelo meio do caminho.</p>
+     <p style="margin-bottom: 20px;">A busca por movimento e liberdade pode ser forte, mas neste desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o excesso de inquietação pode virar uma parede. O obstáculo aparece quando você quer mudar de direção toda vez que o entusiasmo inicial diminui ou quando a rotina aperta. Em estudos, relações ou projetos, o padrão repetitivo aqui é começar animado e deixar várias coisas pelo meio do caminho.</p>
      <p style="margin-bottom: 20px;">Esse período convida você a praticar constância e conclusão, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Assumir compromissos escolhidos com critério não tira a liberdade; ajuda a sustentar o avanço sem viver mudando tudo do zero. Unir versatilidade com autocontrole permite evoluir sem perder o rumo.</p>
      <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de agitação, a pressa e a falta de sono ou pausa regular. Reduzir os excessos do dia a dia ajuda a manter a cabeça mais centrada.</p>`,  videoID: " "
     },
 
     6: {
      conteudo:`<h3>Desafio do Equilíbrio e Responsabilidade Afetiva - 6</h3><br>
-     <p style="margin-bottom: 20px;">Fique atento(a) à cobrança excessiva e ao hábito de tentar resolver tudo pelos outros, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Neste desafio de momento, pode surgir o peso de assumir problemas da família ou de pessoas próximas que não cabem a você resolver sozinho(a). A parede aqui se forma quando a exigência consigo mesmo(a) ou a vontade de controlar o jeito dos outros gera desgaste e frustração repetida.</p>
+     <p style="margin-bottom: 20px;">Fique atento à cobrança excessiva e ao hábito de tentar resolver tudo pelos outros, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Neste desafio de momento, pode surgir o peso de assumir problemas da família ou de pessoas próximas que não cabem a você resolver sozinho. A parede aqui se forma quando a exigência consigo mesmo ou a vontade de controlar o jeito dos outros gera desgaste e frustração repetida.</p>
      <p style="margin-bottom: 20px;">O ajuste que ajuda neste período, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é apoiar sem tentar controlar escolhas ou caminhos alheios. Respeitar os próprios limites e os da outra pessoa evita sobrecarga. Com equilíbrio e menos cobrança rígida, as relações e a rotina ficam mais leves.</p>
      <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>`,  videoID: "z1nW3rmNeEI"
     },
 
     7: {
      conteudo:`<h3>Desafio da Introspecção e Conexão Humana - 7</h3><br>
-     <p style="margin-bottom: 20px;">Neste primeiro desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a dificuldade de se abrir ou o excesso de análise podem virar uma parede de isolamento. Quando esse padrão predomina, você pode se fechar no silêncio, desconfiar demais ou evitar conversas mais próximas. O risco aqui é ficar distante das pessoas e repetir o hábito de carregar tudo sozinho(a).</p>
+     <p style="margin-bottom: 20px;">Neste primeiro desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a dificuldade de se abrir ou o excesso de análise podem virar uma parede de isolamento. Quando esse padrão predomina, você pode se fechar no silêncio, desconfiar demais ou evitar conversas mais próximas. O risco aqui é ficar distante das pessoas e repetir o hábito de carregar tudo sozinho.</p>
      <p style="margin-bottom: 20px;">Durante essa fase, <strong>MASCULINO-FEMININO-NEUTRO</strong>, vale equilibrar o pensamento analítico com mais diálogo e abertura simples. Você não precisa se expor sem critério, mas também não precisa se isolar por receio de parecer vulnerável. Com mais troca real, o dia a dia fica mais equilibrado.</p>
-     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinho(a). Alternar reflexão com respiro e troca ajuda a manter o equilíbrio.</p>`,  videoID: " "
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinho. Alternar reflexão com respiro e troca ajuda a manter o equilíbrio.</p>`,  videoID: " "
     },
 
     8: {
      conteudo:`<h3>Desafio da Autoridade e Valores Materiais - 8</h3><br>
      <p style="margin-bottom: 20px;">Questões ligadas a dinheiro, trabalho, cobrança e posição podem ganhar destaque neste desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você pode lidar com situações que testam como lida com recursos, prazos e autoridade. A parede aqui surge quando o medo de perder espaço ou a pressão por resultado leva a atitudes duras demais ou a disputas desnecessárias.</p>
      <p style="margin-bottom: 20px;">Este período pede critério prático e equilíbrio na forma de conduzir decisões, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Firmeza com justiça e organização costuma gerar resultados mais estáveis do que impor tudo na força. Com mais clareza e ponderação, fica mais fácil lidar com responsabilidades sem perder o eixo.</p>
-     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atento(a) ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>`,  videoID: " "
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atento ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>`,  videoID: " "
     }
   },
         
@@ -3337,7 +3337,7 @@ desafios: {
 2: {
   0: {
      conteudo:`<h3>O Desafio da Escolha na Maturidade - 0</h3><br>
-    <p>Na fase adulta, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o desafio zero pede firmeza para manter clareza e direção nas escolhas em meio às demandas do dia a dia. Aqui, a questão deixa de ser apenas experimentar caminhos e passa a envolver sustentar coerência e foco quando surgem pressões profissionais, financeiras ou pessoais. O risco é ficar preso(a) na indecisão ou repetir escolhas no automático sem assumir o próprio rumo.</p>
+    <p>Na fase adulta, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o desafio zero pede firmeza para manter clareza e direção nas escolhas em meio às demandas do dia a dia. Aqui, a questão deixa de ser apenas experimentar caminhos e passa a envolver sustentar coerência e foco quando surgem pressões profissionais, financeiras ou pessoais. O risco é ficar preso na indecisão ou repetir escolhas no automático sem assumir o próprio rumo.</p>
     <p>Para avançar para onde você precisa chegar neste período, vale focar na constância e na clareza de critério, observando estes oito pontos práticos:</p>
    <br>
     <p>1. Sustentar uma independência firme frente às pressões externas.</p>
@@ -3352,15 +3352,15 @@ desafios: {
     },
   1: {
      conteudo:`<h3>Desafio da Autoridade e Protagonismo Original - 1</h3><br>
-   <p style="margin-bottom: 20px;">Este segundo desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, foca em assumir a própria direção e reduzir dependências que ainda travam o seu avanço. Na fase adulta, você pode enfrentar situações em que o ambiente ou grupos ao redor esperam conformidade, enquanto o momento pede mais iniciativa própria. A parede aqui surge quando o receio de assumir o leme sozinho(a) ou a busca por aprovação faz você repetir o hábito de ceder ou adiar decisões.</p>
+   <p style="margin-bottom: 20px;">Este segundo desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, foca em assumir a própria direção e reduzir dependências que ainda travam o seu avanço. Na fase adulta, você pode enfrentar situações em que o ambiente ou grupos ao redor esperam conformidade, enquanto o momento pede mais iniciativa própria. A parede aqui surge quando o receio de assumir o leme sozinho ou a busca por aprovação faz você repetir o hábito de ceder ou adiar decisões.</p>
    <p style="margin-bottom: 20px;">Neste período, pode ser necessário dar o primeiro passo ou sustentar uma postura própria mesmo sem apoio imediato de todos. <strong>MASCULINO-FEMININO-NEUTRO</strong>, basear suas decisões em critério próprio ajuda a sair do piloto automático. Quando você fortalece a iniciativa e a clareza de posição, esse obstáculo perde força e o avanço fica mais direto.</p>
-   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para resolver tudo sozinho(a) e a falta de pausas. Ajustar o ritmo de descanso ajuda a manter o equilíbrio.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para resolver tudo sozinho e a falta de pausas. Ajustar o ritmo de descanso ajuda a manter o equilíbrio.</p>
   `,  videoID: "z1nW3rmNeEI"
     },
 
   2: {
      conteudo:`<h3>Desafio da Diplomacia e Inteligência Emocional - 2</h3><br>
-   <p style="margin-bottom: 20px;">Nesta fase adulta, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o desafio de momento pede equilíbrio emocional e postura firme nas relações e negociações. Quando a sensibilidade pesa demais sem limite, a pessoa pode levar críticas ou atritos do dia a dia para o lado pessoal ou recuar diante de tensões naturais. A parede aqui aparece quando o medo de gerar desconforto faz você repetir o padrão de engolir opiniões e se anular.</p>
+   <p style="margin-bottom: 20px;">Nesta fase adulta, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o desafio de momento pede equilíbrio emocional e postura firme nas relações e negociações. Quando a sensibilidade pesa demais sem limite, você pode levar críticas ou atritos do dia a dia para o lado pessoal ou recuar diante de tensões naturais. A parede aqui aparece quando o medo de gerar desconforto faz você repetir o padrão de engolir opiniões e se anular.</p>
    <p style="margin-bottom: 20px;">O risco desse período é a passividade defensiva — calar o que importa ou ceder além da conta apenas para evitar conflito. <strong>MASCULINO-FEMININO-NEUTRO</strong>, cooperar e manter harmonia não exigem abrir mão do próprio espaço. Ao ajustar os limites e lidar com as tensões com mais calma, você evita o desgaste de repetir a submissão.</p>
    <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica prática é cuidar do acúmulo emocional, do hábito de absorver tensões do ambiente e do cansaço por tentar agradar a todos. Reservar momentos de calma e colocar limites ajuda bastante.</p>
   `,  videoID: " "
@@ -3378,7 +3378,7 @@ desafios: {
      conteudo:`<h3>Desafio da Constância e Estrutura Sólida - 4</h3><br>
    <p style="margin-bottom: 20px;">Construir bases estáveis e manter método na rotina são o ponto central agora, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Resistir à organização, adiar tarefas trabalhosas ou contar apenas com improviso costuma cobrar seu preço na fase adulta. A parede aqui surge quando a desorganização, a teimosia ou o cansaço levam você a negligenciar detalhes importantes e a repetir recomeços.</p>
    <p style="margin-bottom: 20px;">Rotina bem estruturada não trava o crescimento; ela dá suporte para sustentar o que você constrói, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O ajuste prático está em manter disciplina diária sem rigidez excessiva com as pessoas ao redor. Com método e constância, o avanço se torna mais seguro e previsível.</p>
-   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atento(a) à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos na rotina.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atento à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos na rotina.</p>
   `,  videoID: " "
     },
 
@@ -3392,7 +3392,7 @@ desafios: {
 
   6: {
      conteudo:`<h3>Desafio do Desprendimento e Apoio Equilibrado - 6</h3><br>
-  <p style="margin-bottom: 20px;">Neste segundo desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o foco está em evitar o controle excessivo e a cobrança dura sobre si e sobre os outros. Na fase adulta, tentar resolver tudo pelos próximos ou exigir que sigam exatamente o seu critério costuma gerar desgaste. A parede aqui se forma quando a necessidade de controlar ou a cobrança constante repete atritos e sobrecarga.</p>
+  <p style="margin-bottom: 20px;">Neste segundo desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o foco está em evitar o controle excessivo e a cobrança dura sobre si mesmo e sobre os outros. Na fase adulta, tentar resolver tudo pelos próximos ou exigir que sigam exatamente o seu critério costuma gerar desgaste. A parede aqui se forma quando a necessidade de controlar ou a cobrança constante repete atritos e sobrecarga.</p>
   <p style="margin-bottom: 20px;">Apoiar de forma saudável significa ajudar sem tentar ditar o caminho ou o ritmo da outra pessoa, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Equilibrar responsabilidade com flexibilidade reduz o peso de carregar problemas alheios. Com menos controle e mais diálogo, as relações tendem a ficar mais leves.</p>
   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>
   `,  videoID: "z1nW3rmNeEI"
@@ -3400,9 +3400,9 @@ desafios: {
 
   7: {
      conteudo:`<h3>Desafio da Conexão e Integração da Sabedoria - 7</h3><br>
-   <p style="margin-bottom: 20px;">Este segundo desafio de momento pede atenção ao isolamento e ao excesso de distância emocional durante os anos de trabalho e realização, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Fechar-se na própria análise ou tratar conversas e trocas como perda de tempo pode criar barreiras desnecessárias. A parede aqui aparece quando o distanciamento ou a desconfiança faz você repetir o hábito de carregar tudo sozinho(a).</p>
+   <p style="margin-bottom: 20px;">Este segundo desafio de momento pede atenção ao isolamento e ao excesso de distância emocional durante os anos de trabalho e realização, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Fechar-se na própria análise ou tratar conversas e trocas como perda de tempo pode criar barreiras desnecessárias. A parede aqui aparece quando o distanciamento ou a desconfiança faz você repetir o hábito de carregar tudo sozinho.</p>
    <p style="margin-bottom: 20px;">Equilibrar reflexão e critério com abertura para o diálogo ajuda a manter vínculos mais saudáveis, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Pedir ajuda ou compartilhar dúvidas no momento certo não diminui a sua capacidade. Quando você abre espaço para trocas reais, o percurso fica menos pesado.</p>
-   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinho(a). Alternar reflexão com respiro e troca ajuda a manter o equilíbrio.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinho. Alternar reflexão com respiro e troca ajuda a manter o equilíbrio.</p>
   `,  videoID: " "
     },
 
@@ -3410,7 +3410,7 @@ desafios: {
      conteudo:`<h3>Desafio da Liderança Ética e Poder Realizador - 8</h3><br>
    <p style="margin-bottom: 20px;">Lidar com autoridade, dinheiro, cobranças e tomada de decisão ganha peso neste desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Na fase adulta, situações de gestão e responsabilidade testam como você reage à pressão e ao controle. A parede aqui surge quando a dureza excessiva, a impaciência ou o receio de perder posição levam a atritos ou decisões precipitadas.</p>
   <p style="margin-bottom: 20px;">Conduzir responsabilidades com firmeza, clareza e justiça costuma sustentar melhores resultados no longo prazo, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Evitar extremos entre rigidez e hesitação ajuda a manter decisões mais consistentes. Com critério e equilíbrio na gestão, fica mais simples sustentar o ritmo.</p>
-  <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atento(a) ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>
+  <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atento ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>
   `,  videoID: " "
     }
 },
@@ -3418,8 +3418,8 @@ desafios: {
 3: {
   0: {
      conteudo:`<h3>O Desafio da Escolha e Autoconhecimento - 0</h3><br>
-    <p>Ter o "Desafio Zero" como guia para a vida inteira, <strong>MASCULINO-FEMININO-NEUTRO</strong>, significa que o seu obstáculo principal não está em uma parede fixa do lado de fora, mas na sua capacidade de fazer escolhas conscientes em qualquer fase. Não há um caminho único pronto para você; a jornada apresenta muitas direções possíveis, e o risco aqui é ficar preso(a) na indecisão ou na repetição de escolhas no automático sem assumir o próprio rumo.</p>
-    <p>O seu objetivo principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é construir uma postura firme para vencer a indecisão e a falta de constância. Você é o(a) principal responsável por direcionar suas escolhas e avançar para onde precisa chegar, apoiando-se nestes pontos práticos:</p>
+    <p>Ter o "Desafio Zero" como guia para a vida inteira, <strong>MASCULINO-FEMININO-NEUTRO</strong>, significa que o seu obstáculo principal não está em uma parede fixa do lado de fora, mas na sua capacidade de fazer escolhas conscientes em qualquer fase. Não há um caminho único pronto para você; a jornada apresenta muitas direções possíveis, e o risco aqui é ficar preso na indecisão ou na repetição de escolhas no automático sem assumir o próprio rumo.</p>
+    <p>O seu objetivo principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é construir uma postura firme para vencer a indecisão e a falta de constância. Você é o principal responsável por direcionar suas escolhas e avançar para onde precisa chegar, apoiando-se nestes pontos práticos:</p>
      <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
    <br>
@@ -3435,17 +3435,17 @@ desafios: {
     },
   1: {
      conteudo:`<h3>O Desafio da Independência e Autonomia - 1</h3><br>
-    <p>O seu desafio principal nesta jornada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, funciona como uma parede que se repete quando você cede à pressão externa ou evita tomar a frente das próprias decisões. Você tem condições de liderar o seu caminho, mas a tendência que costuma segurar o avanço é a dúvida sobre o próprio valor e a busca constante de aprovação antes de agir.</p>
-    <p>A lição central para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é fortalecer sua autonomia para não ficar dependente do aval dos outros nem travado(a) pelo receio de decidir sozinho(a). Reconhecer o próprio mérito ajuda a destravar esse padrão. Quando você passa a se posicionar com mais clareza e constância, essa parede deixa de segurar você atrás e abre espaço para chegar onde precisa.</p>
+    <p>O seu desafio principal nesta jornada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, funciona como uma parede que se repete quando você cede à pressão externa ou evita tomar a frente das próprias decisões. Você tem condições de liderar o seu caminho, mas a tendência que costuma segurar o seu avanço é a dúvida sobre o próprio valor e a busca constante de aprovação antes de agir.</p>
+    <p>A lição central para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é fortalecer sua autonomia para não ficar dependente do aval dos outros nem travado pelo receio de decidir sozinho. Reconhecer o próprio mérito ajuda a destravar esse padrão. Quando você passa a se posicionar com mais clareza e constância, essa parede deixa de segurar você atrás e abre espaço para chegar onde precisa.</p>
      <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para carregar tudo sozinho(a) e a falta de pausas. Ajustar o ritmo de descanso e evitar sobrecarregar a cabeça já ajuda a manter o equilíbrio.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para carregar tudo sozinho e a falta de pausas. Ajustar o ritmo de descanso e evitar sobrecarregar a cabeça já ajuda a manter o equilíbrio.</p>`,  videoID: " "
     },
 
   2: {
      conteudo:`<h3>O Desafio do Equilíbrio Emocional e Limites - 2</h3><br>
-    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: lidar com a sensibilidade e com a vontade de evitar conflitos sem se anular no processo. Quando esse padrão atua como uma parede, a pessoa tende a engolir o que sente, ceder além da conta e repetir ciclos de desgaste ou ressentimento silencioso em vez de colocar limites claros.</p>
+    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: lidar com a sensibilidade e com a vontade de evitar conflitos sem se anular no processo. Quando esse padrão atua como uma parede, você tende a engolir o que sente, ceder além da conta e repetir ciclos de desgaste ou ressentimento silencioso em vez de colocar limites claros.</p>
     <p>O ponto que você precisa ajustar, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é aprender a dizer "não" com educação e firmeza, sem culpa excessiva. Parcerias e relações funcionam melhor quando existe respeito mútuo e espaço para cada um. Ao desenvolver limites mais saudáveis, você quebra a repetição da submissão e ganha mais firmeza para seguir em frente.</p>
        <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
@@ -3465,12 +3465,12 @@ desafios: {
 
   4: {
      conteudo:`<h3>O Desafio da Disciplina e Constância - 4</h3><br>
-    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: lidar com a resistência à rotina, à organização e ao esforço contínuo necessário para construir resultados duradouros. Quando esse padrão funciona como uma parede, a pessoa tende a adiar tarefas trabalhosas, buscar atalhos rápidos ou perder o fôlego diante de processos que exigem método.</p>
+    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: lidar com a resistência à rotina, à organização e ao esforço contínuo necessário para construir resultados duradouros. Quando esse padrão funciona como uma parede, você tende a adiar tarefas trabalhosas, buscar atalhos rápidos ou perder o fôlego diante de processos que exigem método.</p>
     <p>O caminho para destravar isso, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é criar rotinas simples e sustentáveis em vez de exigir perfeição de uma hora para outra. Constância diária pesa muito mais do que picos de esforço seguidos de desânimo. Com método e paciência no processo, você consegue construir bases sólidas e avançar com segurança.</p>
       <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
       <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atento(a) à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos no dia a dia.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atento à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos no dia a dia.</p>`,  videoID: " "
     },
 
   5: {
@@ -3485,7 +3485,7 @@ desafios: {
 
   6: {
      conteudo:`<h3>O Desafio dos Limites e Aceitação - 6</h3><br>
-    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: evitar assumir o controle ou o peso de resolver a vida dos outros, bem como a cobrança excessiva sobre si e sobre quem está por perto. Quando esse padrão vira uma parede, você acaba se desgastando em problemas que não são só seus e repetindo ciclos de frustração por esperar que os outros ajam do seu jeito.</p>
+    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: evitar assumir o controle ou o peso de resolver a vida dos outros, bem como a cobrança excessiva sobre si mesmo e sobre quem está por perto. Quando esse padrão vira uma parede, você acaba se desgastando em problemas que não são só seus e repetindo ciclos de frustração por esperar que os outros ajam do seu jeito.</p>
     <p>O ajuste que destrava esse ponto, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é apoiar sem querer controlar o percurso do outro e aceitar que cada pessoa faz suas próprias escolhas. Cuidar bem não significa carregar tudo nas costas. Com mais equilíbrio e menos exigência rígida, as relações e a rotina ficam mais leves.</p>
       <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
@@ -3500,7 +3500,7 @@ desafios: {
       <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinho(a). Alternar momentos de reflexão com respiro e troca ajuda a manter o equilíbrio.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinho. Alternar momentos de reflexão com respiro e troca ajuda a manter o equilíbrio.</p>`,  videoID: " "
     },
 
   8: {
@@ -3510,7 +3510,7 @@ desafios: {
       <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atento(a) ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>`,
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atento ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>`,
      videoID: " "
     }
 }
