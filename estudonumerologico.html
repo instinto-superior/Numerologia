@@ -4817,7 +4817,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         { titulo: "Relacionamento", valor: res.Relacionamento, objeto: textos.Relacionamento },
 
         ...clipeSeDisponivel("Propósito", "Propósito"),
-        { titulo: "Propósito", valor: res.Propósito, objeto: textos.proposito || {} },
+        { titulo: "Propósito", valor: res.Propósito, objeto: textos.Propósito || {} },
 // Direcionamento Profissional (estrutura natural)
         ...(() => {
             const rawDirProf = (typeof textos !== "undefined" && textos.introProfissional)
