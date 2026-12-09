@@ -255,7 +255,7 @@ O propósito de vida também ajuda a compreender sua postura diante da família,
 Ao entender essa orientação, torna-se possível perceber com mais clareza como suas decisões afetam sua trajetória, explicando as causas de desafios, frustrações e obstáculos enfrentados ao longo do caminho.
   
 Desenvolver consciência sobre o propósito de vida permite tomar decisões mais alinhadas às necessidades reais da sua essência, facilitando a resolução de conflitos, o crescimento pessoal e a construção de uma vida mais coerente, produtiva e evolutiva.`,
-         videoID: "z1nW3rmNeEI"
+         videoID: "d215aVRBODBmdVE"
     },
         
         Maturidade: {
