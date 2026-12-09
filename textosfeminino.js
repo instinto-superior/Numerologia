@@ -3301,432 +3301,260 @@ momentos: {
  }, 
 
 desafios: {
-  // --- 1º DESAFIO (FASE INICIAL / JUVENTUDE) ---
+// --- 1º DESAFIO (FASE INICIAL / JUVENTUDE) ---
   1: {
-    0:{
-     conteudo: `<h3>O Desafio da Escolha na Juventude - 0</h3><br>
-     <p style="margin-bottom: 20px;">Nesta primeira fase da sua jornada, querida leitora, o chamado "desafio zero" indica que não existe um obstáculo externo fixo bloqueando seu caminho, mas sim a tarefa sagrada de aprender a navegar por um oceano de infinitas direções. Durante sua juventude e a transição para a maioridade, a sua maior prova será descobrir quem você é de verdade antes que o mundo tente lhe dizer quem ser. O risco aqui não é o erro, mas a paralisia diante de tantas descobertas e primeiras grandes escolhas que batem à sua porta.</p>
-     <p style="margin-bottom: 20px;">O foco para você agora é o cultivo de uma força de vontade inabalável para moldar o próprio destino com as mãos. Para superar essa fase de indefinição, o seu aprendizado exige que você domine as bases de todos os pilares da vida, preparando o terreno para o sucesso que virá a seguir:</p>
+    0: {
+     conteudo:`<h3>O Desafio da Escolha na Juventude - 0</h3><br>
+     <p style="margin-bottom: 20px;">Nesta primeira fase da sua jornada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o chamado "desafio zero" indica que não existe uma parede fixa do lado de fora bloqueando o caminho, mas sim a tarefa de aprender a lidar com várias direções possíveis. Durante a juventude e a transição para a maioridade, o foco é entender quem você é e o que quer construir antes de ficar presa à indecisão ou ao que os outros esperam. O risco aqui não é errar, mas ficar travada sem escolher ou repetir caminhos no automático sem assumir a própria direção.</p>
+     <p style="margin-bottom: 20px;">O foco para você agora é desenvolver firmeza para tomar decisões e avançar para onde precisa chegar. Para atravessar essa fase de indefinição, <strong>MASCULINO-FEMININO-NEUTRO</strong>, vale observar e construir estes pontos práticos:</p>
    <br>
-    <p>1. Cultivar uma independência inegociável.</p>
-    <p>2. Agir com diplomacia sem anular sua própria vontade.</p>
-    <p>3. Aprender a expressar sua verdade com clareza.</p>
-    <p>4. Manter a persistência mesmo quando o cansaço surgir.</p>
-    <p>5. Assumir a responsabilidade total pelas suas escolhas.</p>
-    <p>6. Dominar suas marés emocionais.</p>
-    <p>7. Ser tolerante com as imperfeições e vencer seus medos internos.</p>
-    <p>8. Buscar o equilíbrio justo em todas as suas ações.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p>1. Construir uma independência firme nas suas escolhas.</p>
+    <p>2. Agir com diplomacia sem abrir mão do seu próprio posicionamento.</p>
+    <p>3. Expressar o que você pensa e sente com clareza.</p>
+    <p>4. Manter a constância mesmo quando bater o cansaço.</p>
+    <p>5. Assumir a responsabilidade pelas suas decisões e resultados.</p>
+    <p>6. Lidar com as emoções com equilíbrio antes de reagir.</p>
+    <p>7. Cultivar paciência e enfrentar receios que travam o avanço.</p>
+    <p>8. Buscar equilíbrio e critério justo nas suas atitudes.</p>`,
+  videoID: " "
     },
     1: {
-     conteudo:`<h3>Desafio da Individualidade e Independência Feminina - 1</h3>
-     <p style="margin-bottom: 20px;">Logo cedo, a vida coloca você diante do desafio de conquistar sua própria pele. Este ciclo foca na superação das dependências e na coragem de ser quem você nasceu para ser. Prepare-se, pois você enfrentará situações onde sua vontade será testada por figuras de autoridade ou por ambientes que tentam ditar o seu passo. A sombra que tenta lhe perseguir é o medo de ser "a diferente" ou a tentação de se camuflar na multidão para não ter que carregar o peso de decidir por si só.</p>
-     <p style="margin-bottom: 20px;">É natural que você sinta uma hesitação inicial em dar o primeiro passo sozinha, temendo o julgamento alheio ou um tropeço solitário. No entanto, o universo está provocando você a sair debaixo das asas de terceiros e construir uma autoconfiança que não precise de aplausos para existir. Superar este desafio significa converter sua insegurança em iniciativa pura, permitindo que você se posicione com autoridade diante do mundo e segure as rédeas da sua história com firmeza e brio.</p>
-        
-   <br>
-    <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 1</h4>
-    <p><strong>Regiões Sensíveis: Cabeça, Coração e Sistema Respiratório</strong></p>
-    <p>Região da cabeça, coração, sistema circulatório e respiratório, alergias, ferimentos nos olhos, rosto, orelhas e maxilar, problemas circulatórios e cardíacos.</p>
-    <p>Especialmente em idades mais avançadas; anorexia, edema pulmonar, tosse, tuberculose. Na fase infantil: facilidade para urinar na cama.</p>`,
- videoID: "F8bg1CTQ9HI"
+     conteudo:`<h3>Desafio da Individualidade e Independência - 1</h3>
+     <p style="margin-bottom: 20px;">Logo cedo, essa fase coloca você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, diante do desafio de conquistar autonomia e tomar a frente das próprias escolhas. Esse desafio de momento foca em sair da dependência excessiva e ter coragem para se posicionar. Podem surgir situações em que sua vontade é testada por figuras de autoridade ou pelo ambiente. A parede aqui aparece quando o receio de parecer diferente ou o medo de decidir sozinha faz você repetir o hábito de ceder ou esperar aprovação.</p>
+     <p style="margin-bottom: 20px;">É comum sentir dúvida no começo ao dar o primeiro passo por conta própria, com receio de julgamento ou de errar. Ainda assim, <strong>MASCULINO-FEMININO-NEUTRO</strong>, esse período pede que você construa confiança própria sem depender de aplausos constantes. Ajustar esse padrão significa transformar a hesitação em iniciativa prática para assumir melhor o próprio rumo.</p>
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para resolver tudo sozinha e a falta de pausas no dia a dia. Ajustar o ritmo de descanso ajuda a manter o equilíbrio.</p>`,  videoID: " "
     },
+
     2: {
-     conteudo:`<h3>Desafio da Sensibilidade e Autoafirmação Determinada - 2</h3><br>
-     <p style="margin-bottom: 20px;">Sua sensibilidade é um dom maravilhoso, mas neste primeiro ciclo de vida, ela se apresenta como um desafio que exige equilíbrio. Você poderá sentir uma timidez que beira o isolamento ou uma vulnerabilidade excessiva diante das opiniões externas, o que cria uma tendência perigosa de concordar com tudo apenas para manter uma paz que, no fundo, é falsa. O grande obstáculo aqui é a autoanulação em favor de uma harmonia que sufoca seus próprios desejos.</p>
-    <p style="margin-bottom: 20px;">A vida espera que você desenvolva o tato social sem se tornar um eco das ideias dos outros. Entenda que ser cooperativa é bem diferente de ser submissa. Você precisará olhar de frente para o medo da rejeição e fortalecer sua musculatura emocional. O seu aprendizado central é unir a diplomacia à autovalorização, permitindo que você crie laços profundos e estáveis com as pessoas, mas sempre mantendo sua posição e seu valor inegociáveis.</p>
-   
-    <br>
-     <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 2</h4>
-     <p><strong>Regiões Sensíveis: Sistema Renal e Nervoso</strong></p>
-    <p>Região dos rims, estômago e sistema nervoso. Pode acarretar retenção de líquidos no corpo, afetar ainda o sistema linfático, estômago e intestino, manchas hepáticas, infecções urinárias, esclerose múltipla.</p>
-    <p>Distúrbios nos seios, excesso de peso, incontinência urinária, envelhecimento precoce. Problemas femininos em especial na fase da menopausa, perda de cabelos, facilidade para queimaduras.</p>`,
- videoID: "F8bg1CTQ9HI"
+     conteudo:`<h3>Desafio da Sensibilidade e Autoafirmação - 2</h3><br>
+     <p style="margin-bottom: 20px;">A sensibilidade pode ajudar na percepção das pessoas, <strong>MASCULINO-FEMININO-NEUTRO</strong>, mas neste primeiro desafio de momento ela pede equilíbrio para não virar uma parede de autoanulação. Você pode sentir timidez, retraimento ou excesso de sensibilidade ao que os outros dizem, repetindo o padrão de concordar com tudo só para evitar atrito. O problema aqui é engolir o que precisa dizer para manter uma paz apenas aparente.</p>
+     <p style="margin-bottom: 20px;">Esse período pede tato social sem virar reflexo automático da vontade alheia. <strong>MASCULINO-FEMININO-NEUTRO</strong>, cooperar é diferente de se anular. Encarar o receio de desagradar e fortalecer limites saudáveis ajuda a quebrar esse ciclo. O ajuste central é unir diplomacia com autorespeito para manter vínculos estáveis sem perder o seu lugar.</p>
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica prática é cuidar do acúmulo emocional, do hábito de absorver tensões do ambiente e do cansaço por tentar agradar a todos. Reservar momentos de calma e colocar limites ajuda bastante.</p>`,  videoID: " "
     },
+
     3: {
      conteudo:`<h3>Desafio da Expressão e Foco Criativo - 3</h3><br>
-     <p style="margin-bottom: 20px;">O desafio agora mexe com a sua voz e com a sua capacidade única de brilhar. Você tem muito a dizer, mas pode enfrentar uma dificuldade inicial em ser compreendida ou, por outro lado, acabar gastando seu precioso talento em conversas vazias e atividades que não levam a lugar nenhum. A sombra que tenta travar o seu progresso é o medo da exposição pública ou o receio do que vão pensar da sua arte e das suas ideias.</p>
-     <p style="margin-bottom: 20px;">Pode ser que você sinta bloqueios criativos que escondem sua essência do mundo, mas não se deixe enganar. Seu entusiasmo e sua alegria precisam de canais de expressão que produzam resultados reais, e não apenas barulho. Superar esse obstáculo exige que você organize sua mente e dê foco ao seu brilho. Ao vencer a dispersão típica da juventude, você se tornará uma mulher capaz de comunicar verdades poderosas com uma clareza e uma influência que poucas possuem.</p>
-       
-       <br>
-       <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-  
-    <h4>⚠️ Situação de Atenção: Número 3</h4>
-    <p><strong>Regiões Sensíveis: Garganta, Fígado e Vesícula</strong></p>
-    <p>Região da garganta, fígado, e vesícula são os mais críticos. Também podem ocorrer quadros de enxaquecas, problemas glandulares, em especial na tireóidea e na hipófise.</p>
-    <p>Oscilações na pressão arterial, furúnculos, hematomas, problemas nos ombros e dores ciáticas causados por tensão nervosa; problemas nas coxas e nos pés.</p>`,
- videoID: "F8bg1CTQ9HI"
+     <p style="margin-bottom: 20px;">Este desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, mexe com a forma como você se expressa e mantém o foco no que importa. Você pode ter boas ideias e facilidade para conversar, mas acabar dispersando energia em conversas soltas, adiamentos ou atividades sem conclusão. A parede aqui surge quando a insegurança de se expor ou o medo de ser mal interpretada faz você repetir o padrão de adiar ou espalhar atenção.</p>
+     <p style="margin-bottom: 20px;">Mesmo que exista receio de julgamento ou falta de ritmo em algum momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o ponto central é dar direção prática ao que você comunica e produz. Organizar a mente e concluir o que começa evita o desgaste da dispersão. Com mais foco e clareza, suas ideias ganham mais força no dia a dia.</p>
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de estímulos, a dispersão mental e a tensão por correr atrás de muitas frentes ao mesmo tempo. Priorizar uma coisa de cada vez ajuda a manter o ritmo.</p>`,  videoID: " "
     },
+
     4: {
      conteudo:`<h3>Desafio da Disciplina e Estrutura Prática - 4</h3><br>
-     <p style="margin-bottom: 20px;">Este primeiro grande desafio exige que você encare de frente a disciplina que a construção de um futuro sólido exige. Durante sua juventude, obrigações e rotinas podem parecer correntes pesadas, levando você a buscar atalhos perigosos ou a fugir de tarefas que exigem esforço contínuo. A armadilha aqui é a instabilidade; sem bases sólidas, qualquer construção desmorona, e a vida quer que você aprenda isso antes de dar passos maiores.</p>
-     <p style="margin-bottom: 20px;">Desde cedo, você será testada na sua persistência e na sua capacidade de lidar com o que é repetitivo e árduo. O aprendizado consiste em transformar a resistência ao trabalho em uma competência amplamente reconhecida. Você precisa dominar seu tempo e seus recursos com método. Ao superar essa tendência à procrastinação ou à desorganização, você emerge como uma mulher de confiança inabalável, alguém que o mundo olha e sabe que pode contar para edificar projetos que duram para sempre.</p>
-      
-      <br>
-       <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 4</h4>
-    <p><strong>Regiões Sensíveis: Estrutura Óssea e Psicossomática</strong></p>
-    <p>O “4” pode indicar doenças incomuns e de difícil diagnóstico, acidentes inesperados e ferimentos inexplicáveis, além de problemas de circulação sanguínea, anemia, hipoglicemia.</p>
-    <p>Problemas psicossomáticos, histeria, medos e fobias, perturbações mentais e emocionais; problemas ósseos em geral; nos dentes; espasmos e palpitações; úlceras, colites e distúrbios digestivos.</p>`,
- videoID: "F8bg1CTQ9HI"
+     <p style="margin-bottom: 20px;">Este primeiro desafio de momento pede que você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, encare a organização e a constância que sustentam resultados reais. Nessa fase, rotinas, regras e tarefas repetitivas podem parecer pesadas, levando à tentação de adiar ou procurar atalhos rápidos. A parede aqui se forma quando a falta de método ou a resistência ao esforço contínuo faz você recomeçar sem consolidar bases.</p>
+     <p style="margin-bottom: 20px;">Durante esse período, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a paciência com processos e o cuidado com os detalhes entram em teste. O ajuste prático está em criar hábitos simples e sustentáveis em vez de exigir tudo de uma vez. Com organização e constância, você evita travamentos e constrói avanços mais seguros.</p>
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atenta à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos na rotina.</p>`,  videoID: " "
     },
+
     5: {
-     conteudo:`<h3>Desafio da Inquietude e Autocontrole Consciente - 5</h3><br>
-     <p style="margin-bottom: 20px;">Liberdade é o seu oxigênio, mas neste ciclo, a busca desenfreada por ela pode se tornar sua maior inimiga. O desafio envolve lidar com uma inquietação interna que faz você querer mudar de direção toda vez que o entusiasmo inicial esfria. Seja em relacionamentos, estudos ou projetos, a sombra aqui é a superficialidade e a dificuldade de levar as coisas até o fim, criando uma trilha de começos sem conclusões.</p>
-     <p style="margin-bottom: 20px;">Você será colocada em situações que exigem constância e profundidade. A lição de ouro para a sua jornada é compreender que a liberdade real não é fugir de compromissos, mas ter o autocontrole necessário para escolher seus próprios caminhos e transformá-los em grandes conquistas. Ao desenvolver essa disciplina interior, sua versatilidade natural deixará de ser dispersão e se tornará uma adaptabilidade genial, permitindo que você evolua constantemente sem nunca perder o chão.</p>
-      
-       <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-   
-    <h4>⚠️ Situação de Atenção: Número 5</h4>
-    <p><strong>Regiões Sensíveis: Pulmões e Sistema Nervoso Central</strong></p>
-    <p>Problemas nos pulmões, aparelho respiratório, olhos e sistema nervoso. Ansiedade e alterações repentinas de humor, tensão nervosa, apneia.</p>
-    <p>Exaustão mental ou estafa; insônia, amnésia, paralisia facial, gagueira, acidentes graves por imprudência, vícios em geral (álcool e drogas), distúrbio nos órgãos reprodutores e problemas na tireoide.</p>`,
- videoID: "F8bg1CTQ9HI"
+     conteudo:`<h3>Desafio da Inquietude e Autocontrole - 5</h3><br>
+     <p style="margin-bottom: 20px;">A busca por movimento e liberdade pode ser forte, mas neste desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o excesso de inquietação pode virar uma parede. O obstáculo aparece quando você quer mudar de direção toda vez que o entusiasmo inicial diminui ou quando a rotina aperta. Em estudos, relações ou projetos, o padrão repetitivo aqui é começar animada e deixar várias coisas pelo meio do caminho.</p>
+     <p style="margin-bottom: 20px;">Esse período convida você a praticar constância e conclusão, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Assumir compromissos escolhidos com critério não tira a liberdade; ajuda a sustentar o avanço sem viver mudando tudo do zero. Unir versatilidade com autocontrole permite evoluir sem perder o rumo.</p>
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de agitação, a pressa e a falta de sono ou pausa regular. Reduzir os excessos do dia a dia ajuda a manter a cabeça mais centrada.</p>`,  videoID: " "
     },
+
     6: {
      conteudo:`<h3>Desafio do Equilíbrio e Responsabilidade Afetiva - 6</h3><br>
-     <p style="margin-bottom: 20px;">Cuidado com a armadilha do perfeccionismo e com o peso de carregar o mundo nas costas. Neste desafio, você pode sentir uma pressão esmagadora para resolver a vida de todos ao seu redor, assumindo fardos familiares e encargos emocionais que não pertencem à sua fase de vida. A sombra aqui é a cobrança ácida, tanto consigo mesma quanto com aquelas pessoas que você ama, tentando moldar os outros à sua imagem e semelhança.</p>
-     <p style="margin-bottom: 20px;">A vida está tentando lhe ensinar que o amor verdadeiro não controla, ele liberta. O seu desafio é aprender a oferecer suporte sem assumir a responsabilidade pelo destino alheio. Ao encontrar o equilíbrio perfeito entre o cuidado com o outro e o respeito à autonomia de cada um, você construirá relações sólidas e harmoniosas, baseadas em um afeto real que não sufoca, mas que nutre e fortalece todos os vínculos que você criar.</p>
-    
-        <br>
-    <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 6</h4>
-    <p><strong>Regiões Sensíveis: Coluna, Coração e Região Lombar</strong></p>
-    <p>Doenças renais, distúrbios pulmonares; irregularidades na circulação do sangue, hemofilia, palpitações cardíacas.</p>
-    <p>Quistos e tumores nos seios, colites, problemas na coluna em geral e dores lombares, problemas de próstata, excesso de peso, incontinência urinária, problemas cardíacos e na região do pescoço.</p>`,
- videoID: "F8bg1CTQ9HI"
+     <p style="margin-bottom: 20px;">Fique atenta à cobrança excessiva e ao hábito de tentar resolver tudo pelos outros, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Neste desafio de momento, pode surgir o peso de assumir problemas da família ou de pessoas próximas que não cabem a você resolver sozinha. A parede aqui se forma quando a exigência consigo mesma ou a vontade de controlar o jeito dos outros gera desgaste e frustração repetida.</p>
+     <p style="margin-bottom: 20px;">O ajuste que ajuda neste período, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é apoiar sem tentar controlar escolhas ou caminhos alheios. Respeitar os próprios limites e os da outra pessoa evita sobrecarga. Com equilíbrio e menos cobrança rígida, as relações e a rotina ficam mais leves.</p>
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>`,  videoID: "z1nW3rmNeEI"
     },
+
     7: {
      conteudo:`<h3>Desafio da Introspecção e Conexão Humana - 7</h3><br>
-     <p style="margin-bottom: 20px;">Seu desafio inicial pode se manifestar como um muro de isolamento intelectual e uma dificuldade latente de deixar as pessoas entrarem no seu mundo emocional. Com uma tendência a analisar tudo friamente, você pode acabar se escondendo no silêncio, desconfiando das intenções alheias e evitando a vulnerabilidade das trocas sociais. A sombra aqui é o cinismo ou a distância emocional que a afasta da imensa riqueza das conexões humanas.</p>
-     <p style="margin-bottom: 20px;">Neste ciclo, o convite é para equilibrar seu pensamento brilhante com a sua profunda sensibilidade feminina. O desafio é aprender a compartilhar suas descobertas e seus sentimentos sem o medo paralisante de parecer imperfeita. Ao derrubar esse muro de isolamento, sua sabedoria deixará de ser apenas teórica e se tornará humana e vibrante, permitindo que você se conecte com o mundo de uma forma profunda, técnica e, acima de tudo, real.</p>
-         
-        <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 7</h4>
-    <p><strong>Regiões Sensíveis: Sistema Imunológico e Mental</strong></p>
-    <p>Problemas glandulares, sistema nervoso, nos pés e o sistema linfático. Poderá haver certa vulnerabilidade à infecções, problemas de pele, como alergias em geral, coceiras.</p>
-    <p>Arteriosclerose, derrame cerebral, problemas mentais e cerebrais em geral, medos e fobias, depressão, síndrome do pânico, problemas de varizes e vícios em geral, em especial o alcoolismo.</p>`,
- videoID: "F8bg1CTQ9HI"
+     <p style="margin-bottom: 20px;">Neste primeiro desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a dificuldade de se abrir ou o excesso de análise podem virar uma parede de isolamento. Quando esse padrão predomina, você pode se fechar no silêncio, desconfiar demais ou evitar conversas mais próximas. O risco aqui é ficar distante das pessoas e repetir o hábito de carregar tudo sozinha.</p>
+     <p style="margin-bottom: 20px;">Durante essa fase, <strong>MASCULINO-FEMININO-NEUTRO</strong>, vale equilibrar o pensamento analítico com mais diálogo e abertura simples. Você não precisa se expor sem critério, mas também não precisa se isolar por receio de parecer vulnerável. Com mais troca real, o dia a dia fica mais equilibrado.</p>
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinha. Alternar reflexão com respiro e troca ajuda a manter o equilíbrio.</p>`,  videoID: " "
     },
+
     8: {
      conteudo:`<h3>Desafio da Autoridade e Valores Materiais - 8</h3><br>
-     <p style="margin-bottom: 20px;">Poder e realização financeira são os temas que vão testar você neste ciclo. Podem surgir experiências que coloquem à prova sua relação com a ambição, o status e o reconhecimento social. A armadilha aqui é oscilar entre o medo do fracasso material e uma obsessão desgastante por controle, onde o fim justifica os meios. É um período de aprendizado intenso sobre o peso e a medida das suas conquistas no mundo físico.</p>
-     <p style="margin-bottom: 20px;">A vida exige que você desenvolva um senso de justiça afiado e entenda que o sucesso sem ética é apenas uma ilusão passageira. Você aprenderá que a liderança que perdura é aquela que tem consciência do impacto social de cada decisão tomada. Ao superar este desafio de autoridade, você ganhará a maturidade necessária para administrar grandes recursos e altas responsabilidades com uma visão estratégica, equilibrada e, sobretudo, vitoriosa.</p>
-      
-      <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-   
-    <h4>⚠️ Situação de Atenção: Número 8</h4>
-    <p><strong>Regiões Sensíveis: Estômago, Articulações e Ossos</strong></p>
-    <p>Problemas de estômago e sistema nervoso, os pontos mais sensíveis, no entanto são: os joelhos, dentes, ossos e ligamentos.</p>
-    <p>Podem ocorrer doenças sanguíneas, tendência a se submeter a tratamento médico inadequado, problemas de fígado e baço; distúrbios no digestivo e intestino, estados de desânimo profundo, dores de cabeça frequentes, derrames, hérnia de disco, desmaios, hipertensão, apendicite, problemas na próstata, cirurgias frequentes e obesidade.</p>
-        `, videoID: "F8bg1CTQ9HI"
-    },
+     <p style="margin-bottom: 20px;">Questões ligadas a dinheiro, trabalho, cobrança e posição podem ganhar destaque neste desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você pode lidar com situações que testam como lida com recursos, prazos e autoridade. A parede aqui surge quando o medo de perder espaço ou a pressão por resultado leva a atitudes duras demais ou a disputas desnecessárias.</p>
+     <p style="margin-bottom: 20px;">Este período pede critério prático e equilíbrio na forma de conduzir decisões, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Firmeza com justiça e organização costuma gerar resultados mais estáveis do que impor tudo na força. Com mais clareza e ponderação, fica mais fácil lidar com responsabilidades sem perder o eixo.</p>
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atenta ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>`,  videoID: " "
+    }
   },
         
 // --- DESAFIO 2 (FASE ADULTA / REALIZAÇÃO) ---
 2: {
   0: {
-     conteudo:`<h3>O Desafio da Escolha na Maturidade Plena - 0</h3><br>
-    <p>Ao atingir o auge da sua vida adulta, o desafio zero se manifesta como uma convocação para que você mantenha o domínio absoluto sobre todas as engrenagens da sua existência. Nesta fase de maturidade plena, a escolha deixa de ser apenas sobre "o que ser" no futuro e passa a ser sobre como manter sua integridade e seu foco enquanto o mundo lá fora ruge. O seu grande teste agora consiste em permanecer em sintonia com seus valores de alma enquanto faz a gestão profissional das complexas responsabilidades que o cotidiano impõe.</p>
-    <p>Para atravessar este período com a vitória nas mãos, a vida exigirá que você demonstre uma maestria impecável em todas as frentes de ação, integrando com perfeição estes oito pilares fundamentais:</p>
+     conteudo:`<h3>O Desafio da Escolha na Maturidade - 0</h3><br>
+    <p>Na fase adulta, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o desafio zero pede firmeza para manter clareza e direção nas escolhas em meio às demandas do dia a dia. Aqui, a questão deixa de ser apenas experimentar caminhos e passa a envolver sustentar coerência e foco quando surgem pressões profissionais, financeiras ou pessoais. O risco é ficar presa na indecisão ou repetir escolhas no automático sem assumir o próprio rumo.</p>
+    <p>Para avançar para onde você precisa chegar neste período, vale focar na constância e na clareza de critério, observando estes oito pontos práticos:</p>
    <br>
-    <p>1. Sustentar uma independência inabalável frente às pressões externas.</p>
-    <p>2. Agir com a diplomacia de uma mestra e a força de uma cooperadora estratégica.</p>
-    <p>3. Expressar sua verdade de forma que ela se torne uma autoridade no ambiente.</p>
-    <p>4. Manter a persistência ferrenha, a dedicação e a disciplina como rotina.</p>
-    <p>5. Ser totalmente responsável pelos seus atos e manter-se autocentrada.</p>
-    <p>6. Exercer um controle absoluto sobre suas marés sentimentais.</p>
-    <p>7. Ser tolerante com o processo humano e esmagar seus medos remanescentes.</p>
-    <p>8. Zelar pelo equilíbrio e agir sempre sob a luz da justiça.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p>1. Sustentar uma independência firme frente às pressões externas.</p>
+    <p>2. Agir com diplomacia e firmeza prática nas negociações e parcerias.</p>
+    <p>3. Expressar o que você pensa e decide com clareza no ambiente.</p>
+    <p>4. Manter persistência, dedicação e disciplina na rotina.</p>
+    <p>5. Assumir responsabilidade pelos próprios atos e manter o eixo.</p>
+    <p>6. Lidar com as emoções com equilíbrio antes de reagir.</p>
+    <p>7. Cultivar paciência e enfrentar receios que travam decisões.</p>
+    <p>8. Buscar equilíbrio e critério justo nas atitudes.</p>`,
+  videoID: " "
     },
   1: {
      conteudo:`<h3>Desafio da Autoridade e Protagonismo Original - 1</h3><br>
-   <p style="margin-bottom: 20px;">Este seu segundo desafio foca na consolidação definitiva da sua autoridade pessoal. Chegou a hora de cortar qualquer fio invisível de dependência que ainda reste. Na fase adulta, você será colocada à prova: sua capacidade de se manter firme em suas convicções será testada justamente quando o seu círculo social ou profissional exigir conformidade e obediência. A sombra que tenta lhe travar é o receio profundo de assumir o leme total da própria vida, sem muletas ou botes de salvamento.</p>
-   <p style="margin-bottom: 20px;">Você precisará, mais do que nunca, exercitar a bravura de ser a voz dissidente e a primeira a iniciar projetos disruptivos. Entenda que seu sucesso agora depende da sua disposição em agir de forma soberana e solitária se for preciso. O seu grande salto de evolução será desvincular seu valor pessoal da aprovação de quem detém o poder. Ao vencer essa insegurança, você conquistará o respeito inquestionável ao seu redor, não pelo que você tem, mas pela autenticidade do seu caráter e pela coragem de quem não teme desbravar o desconhecido.</p>
-   
-     <br>
-         <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 1</h4>
-    <p><strong>Regiões Sensíveis: Cabeça, Coração e Sistema Respiratório</strong></p>
-    <p>Região da cabeça, coração, sistema circulatório e respiratório, alergias, ferimentos nos olhos, rosto, orelhas e maxilar, problemas circulatórios e cardíacos.</p>
-    <p>Especialmente em idades mais avançadas; anorexia, edema pulmonar, tosse, tuberculose. Na fase infantil: facilidade para urinar na cama.</p>`,
- videoID: "F8bg1CTQ9HI"
+   <p style="margin-bottom: 20px;">Este segundo desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, foca em assumir a própria direção e reduzir dependências que ainda travam o seu avanço. Na fase adulta, você pode enfrentar situações em que o ambiente ou grupos ao redor esperam conformidade, enquanto o momento pede mais iniciativa própria. A parede aqui surge quando o receio de assumir o leme sozinha ou a busca por aprovação faz você repetir o hábito de ceder ou adiar decisões.</p>
+   <p style="margin-bottom: 20px;">Neste período, pode ser necessário dar o primeiro passo ou sustentar uma postura própria mesmo sem apoio imediato de todos. <strong>MASCULINO-FEMININO-NEUTRO</strong>, basear suas decisões em critério próprio ajuda a sair do piloto automático. Quando você fortalece a iniciativa e a clareza de posição, esse obstáculo perde força e o avanço fica mais direto.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para resolver tudo sozinha e a falta de pausas. Ajustar o ritmo de descanso ajuda a manter o equilíbrio.</p>
+  `,  videoID: "z1nW3rmNeEI"
     },
+
   2: {
      conteudo:`<h3>Desafio da Diplomacia e Inteligência Emocional - 2</h3><br>
-   <p style="margin-bottom: 20px;">A vida agora sobe o tom e exige que você domine a diplomacia e a cooperação em um nível de inteligência emocional muito mais sofisticado. Durante esta fase de realização, a sombra da hipersensibilidade pode surgir como uma armadilha, fazendo você levar críticas profissionais para o lado pessoal ou recuar diante de tensões naturais do mercado. Você precisará aprender a arte suprema de negociar e ceder quando necessário, mas sem nunca, em hipótese alguma, anular a sua essência.</p>
-   <p style="margin-bottom: 20px;">O risco real aqui para você é o desenvolvimento de uma passividade defensiva — aquele silêncio de quem prefere não opinar só para não gerar desconforto. O universo a convoca para ser o ponto de equilíbrio, a mestra da harmonia, mas sem se tornar submissa aos caprichos alheios. Ao superar essa fragilidade emocional, você se transforma na peça-chave de qualquer organização ou família, sendo admirada pela capacidade quase mágica de unir forças opostas e criar paz onde antes só existia o caos.</p>
-
-    <br>
-    <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-   <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 2</h4>
-    <p><strong>Regiões Sensíveis: Sistema Renal e Nervoso</strong></p>
-    <p>Região dos rins, estômago e sistema nervoso. Pode acarretar retenção de líquidos no corpo, afetar ainda o sistema linfático, estômago e intestino, manchas hepáticas, infecções urinárias, esclerose múltipla.</p>
-    <p>Distúrbios nos seios, excesso de peso, incontinência urinária, envelhecimento precoce. Problemas femininos em especial na fase da menopausa, perda de cabelos, facilidade para queimaduras.</p>`,
- videoID: "F8bg1CTQ9HI"
+   <p style="margin-bottom: 20px;">Nesta fase adulta, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o desafio de momento pede equilíbrio emocional e postura firme nas relações e negociações. Quando a sensibilidade pesa demais sem limite, você pode levar críticas ou atritos do dia a dia para o lado pessoal ou recuar diante de tensões naturais. A parede aqui aparece quando o medo de gerar desconforto faz você repetir o padrão de engolir opiniões e se anular.</p>
+   <p style="margin-bottom: 20px;">O risco desse período é a passividade defensiva — calar o que importa ou ceder além da conta apenas para evitar conflito. <strong>MASCULINO-FEMININO-NEUTRO</strong>, cooperar e manter harmonia não exigem abrir mão do próprio espaço. Ao ajustar os limites e lidar com as tensões com mais calma, você evita o desgaste de repetir a submissão.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica prática é cuidar do acúmulo emocional, do hábito de absorver tensões do ambiente e do cansaço por tentar agradar a todos. Reservar momentos de calma e colocar limites ajuda bastante.</p>
+  `,  videoID: " "
     },
+
   3: {
      conteudo:`<h3>Desafio do Foco Comunicativo e Expressão Real - 3</h3><br>
-   <p style="margin-bottom: 20px;">Neste segundo ciclo de desafios, a vida exige que você traga um foco cirúrgico e uma profundidade rara à sua comunicação. Não há mais espaço para amadorismo ou dispersão criativa. Você pode se sentir tentada a manter uma vida social vibrante, porém superficial, o que neste momento pode ser o veneno que compromete sua reputação profissional. A sombra aqui é o uso da sua palavra apenas como uma ferramenta de vaidade, sem um propósito real que sustente suas falas.</p>
-   <p style="margin-bottom: 20px;">Chegou o momento de você se tornar a autoridade máxima naquilo que comunica. Isso exige a disciplina de mergulhar fundo nos temas antes de abrir a boca para o mundo. O seu desafio é vencer aquela autocrítica paralisante que impede sua autenticidade e, ao mesmo tempo, controlar o impulso de falar apenas por falar. Ao canalizar seu entusiasmo de forma produtiva e técnica, você transformará seu carisma natural em um motor de realização formidável, capaz de inspirar com uma clareza que só as grandes líderes possuem.</p>
- 
-    <br>
-      <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 3</h4>
-    <p><strong>Regiões Sensíveis: Garganta, Fígado e Vesícula</strong></p>
-    <p>Região da garganta, fígado, e vesícula são os mais críticos. Also podem ocorrer quadros de enxaquecas, problemas glandulares, em especial na tireóidea e na hipófise.</p>
-    <p>Oscilações na pressão arterial, furúnculos, hematomas, problemas nos ombros e dores ciáticas causados por tensão nervosa; problemas nas coxas e nos pés.</p>`,
- videoID: "F8bg1CTQ9HI"
+   <p style="margin-bottom: 20px;">Neste segundo desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a atenção se volta para a clareza do que você comunica e para o foco no que gera resultado prático. Dispersar energia em conversas soltas, frentes abertas demais ou adiamentos costuma atrasar o avanço nessa etapa. A parede aqui se forma quando a insegurança para se expor ou o hábito de falar sem concluir faz você repetir ciclos de dispersão.</p>
+   <p style="margin-bottom: 20px;">Este período pede objetividade e consistência antes de assumir novas frentes, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Organizar as ideias e dar acabamento ao que foi iniciado evita o desgaste de espalhar atenção em várias direções. Quando você direciona o foco com mais clareza, as entregas ganham mais consistência.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de estímulos, a dispersão mental e a tensão por correr atrás de muitas frentes ao mesmo tempo. Priorizar uma coisa de cada vez ajuda a manter o ritmo.</p>
+  `,  videoID: " "
     },
+
   4: {
      conteudo:`<h3>Desafio da Constância e Estrutura Sólida - 4</h3><br>
-   <p style="margin-bottom: 20px;">Focar na construção da sua estabilidade definitiva: esse é o seu lema agora. Você precisa superar qualquer resistência que ainda sinta em relação à ordem, ao método e à rotina. Na fase adulta, o universo avisa que você não pode mais contar apenas com a sorte ou com o talento bruto; a vida exige que você seja a própria estrutura que sustenta seus sonhos. A sombra aqui é a teimosia cega ou aquele cansaço mental que a leva a negligenciar detalhes técnicos que são cruciais para o seu progresso.</p>
-   <p style="margin-bottom: 20px;">Você terá que aprender a olhar para a rotina não como uma prisão, mas como a maior aliada do seu sucesso estrondoso. O seu desafio é manter a mente flexível enquanto ergue paredes rígidas e seguras, evitando que o excesso de senso de dever afaste as pessoas que você ama. Ao superar essa tendência à desorganização ou ao desânimo diante do trabalho pesado, você se tornará uma rocha de confiança inabalável, erguendo sua vida sobre fundamentos tão sólidos que nada no mundo será capaz de derrubar.</p>
-    
-    <br>
-      <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 4</h4>
-    <p><strong>Regiões Sensíveis: Estrutura Óssea e Psicossomática</strong></p>
-    <p>O “4” pode indicar doenças incomuns e de difícil diagnóstico, acidentes inesperados e ferimentos inexplicáveis, além de problemas de circulação sanguínea, anemia, hipoglicemia.</p>
-    <p>Problemas psicossomáticos, histeria, medos e fobias, perturbações mentais e emocionais; problemas ósseos em geral; nos dentes; espasmos e palpitações; úlceras, colites e distúrbios digestivos.</p>
-  `,
- videoID: "F8bg1CTQ9HI"
+   <p style="margin-bottom: 20px;">Construir bases estáveis e manter método na rotina são o ponto central agora, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Resistir à organização, adiar tarefas trabalhosas ou contar apenas com improviso costuma cobrar seu preço na fase adulta. A parede aqui surge quando a desorganização, a teimosia ou o cansaço levam você a negligenciar detalhes importantes e a repetir recomeços.</p>
+   <p style="margin-bottom: 20px;">Rotina bem estruturada não trava o crescimento; ela dá suporte para sustentar o que você constrói, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O ajuste prático está em manter disciplina diária sem rigidez excessiva com as pessoas ao redor. Com método e constância, o avanço se torna mais seguro e previsível.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atenta à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos na rotina.</p>
+  `,  videoID: " "
     },
+
   5: {
      conteudo:`<h3>Desafio do Autodomínio e Liberdade Consciente - 5</h3><br>
-   <p style="margin-bottom: 20px;">O seu desafio na maturidade é o controle absoluto daquela inquietude interna que sopra no seu ouvido pedindo mudanças drásticas sem motivo real. Você poderá sentir um desejo súbito de abandonar caminhos que levou anos para consolidar, apenas pelo prazer da adrenalina do novo. A sombra aqui é a falta de raízes e a dificuldade perigosa em aprofundar os compromissos que realmente importam para o seu futuro.</p>
-   <p style="margin-bottom: 20px;">O teste para você é saber usar sua versatilidade genial para inovar dentro das estruturas que você já conquistou, em vez de destruí-las para começar do zero repetidamente. Cultive o autodomínio sobre seus impulsos e evite excessos que possam manchar sua credibilidade duramente conquistada. O grande aprendizado para você agora é entender que a verdadeira liberdade não é a ausência de laços, mas sim o estado de consciência de quem escolhe onde quer estar e permanece lá por decisão própria e poder de vontade.</p>
-   
-     <br>
-      <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 5</h4>
-    <p><strong>Regiões Sensíveis: Pulmões e Sistema Nervoso Central</strong></p>
-    <p>Problemas nos pulmões, aparelho respiratório, olhos e sistema nervoso. Ansiedade e alterações repentinas de humor, tensão nervosa, apneia.</p>
-    <p>Exaustão mental ou estafa; insônia, amnésia, paralisia facial, gagueira, acidentes graves por imprudência, vícios em geral (álcool e drogas), distúrbio nos órgãos reprodutores e problemas na tireoide.</p>
-  `, videoID: "F8bg1CTQ9HI"
+   <p style="margin-bottom: 20px;">O desafio de momento na maturidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é conter a inquietação que leva a mudanças bruscas sem necessidade real. Surge com facilidade a vontade de romper caminhos já construídos só pela busca de novidade ou alívio rápido. A parede aqui aparece quando a falta de continuidade faz você abandonar compromissos importantes e repetir ciclos de recomeço.</p>
+   <p style="margin-bottom: 20px;">Usar a versatilidade para melhorar o que já existe costuma render mais do que derrubar tudo e começar do zero, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Manter autocontrole sobre impulsos e excessos ajuda a preservar o que foi conquistado. Escolher onde ficar e sustentar a decisão dá mais firmeza ao percurso.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de agitação, a pressa e a falta de sono ou pausa regular. Reduzir os excessos do dia a dia ajuda a manter a cabeça mais centrada.</p>
+  `,  videoID: " "
     },
 
   6: {
      conteudo:`<h3>Desafio do Desprendimento e Apoio Equilibrado - 6</h3><br>
-  <p style="margin-bottom: 20px;">Neste segundo ciclo, a vida a convoca para um nível superior de desprendimento: superar o perfeccionismo e o desejo quase obsessivo de controlar os passos de quem está sob sua proteção. Na fase adulta, o risco para você é se transformar em uma presença pesada e opressora, acreditando que só você detém a fórmula certa para a felicidade alheia. A sombra aqui é a cobrança ácida e a incapacidade de lidar com as falhas dos outros.</p>
-   <p style="margin-bottom: 20px;">Você precisará, com urgência, aprender a oferecer suporte real sem impor condições ou "pedágios" emocionais. O seu desafio é encontrar o equilíbrio fino entre o seu idealismo elevado e a realidade imperfeita das pessoas, transformando sua crítica em um acolhimento que realmente cura. Ao superar essa tendência ao controle, você se tornará uma presença magnética e harmonizadora, alguém que todas buscam pela sensação de justiça, paz e equilíbrio que você emana de forma natural e poderosa.</p>
-     
-   <br>
-      <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 6</h4>
-    <p><strong>Regiões Sensíveis: Coluna, Coração e Região Lombar</strong></p>
-    <p>Doenças renais, distúrbios pulmonares; irregularidades na circulação do sangue, hemofilia, palpitações cardíacas.</p>
-    <p>Quistos e tumores nos seios, colites, problemas na coluna em geral e dores lombares, problemas de próstata, excesso de peso, incontinência urinária, problemas cardíacos e na região do pescoço.</p>`,
- videoID: "F8bg1CTQ9HI"
+  <p style="margin-bottom: 20px;">Neste segundo desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o foco está em evitar o controle excessivo e a cobrança dura sobre si mesma e sobre os outros. Na fase adulta, tentar resolver tudo pelos próximos ou exigir que sigam exatamente o seu critério costuma gerar desgaste. A parede aqui se forma quando a necessidade de controlar ou a cobrança constante repete atritos e sobrecarga.</p>
+  <p style="margin-bottom: 20px;">Apoiar de forma saudável significa ajudar sem tentar ditar o caminho ou o ritmo da outra pessoa, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Equilibrar responsabilidade com flexibilidade reduz o peso de carregar problemas alheios. Com menos controle e mais diálogo, as relações tendem a ficar mais leves.</p>
+  <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>
+  `,  videoID: "z1nW3rmNeEI"
     },
+
   7: {
      conteudo:`<h3>Desafio da Conexão e Integração da Sabedoria - 7</h3><br>
-   <p style="margin-bottom: 20px;">Este seu segundo desafio foca na superação do isolamento mental e daquele ceticismo frio que pode endurecer sua alma durante os anos de luta e realização. Você poderá sentir uma tendência perigosa de se fechar em um casulo de especialização técnica, tratando as emoções e os mistérios da vida como distrações inúteis ou "fraquezas". A sombra aqui é o orgulho intelectual e o distanciamento gélido das relações humanas reais.</p>
-   <p style="margin-bottom: 20px;">O universo a desafia a permitir-se ser vulnerável e a compartilhar suas descobertas intelectuais com o mundo de forma generosa. Você será chamada a integrar sua mente analítica brilhante com uma espiritualidade prática e vivida, reconhecendo que a razão sozinha não explica a magia da existência. Ao derrubar esse muro de isolamento, você transformará seu conhecimento técnico em uma sabedoria profunda, conectada e extremamente influente, que servirá de guia para muitas outras buscadoras.</p>
-  
-   <br>
-      <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-   
-    <h4>⚠️ Situação de Atenção: Número 7</h4>
-    <p><strong>Regiões Sensíveis: Sistema Imunológico e Mental</strong></p>
-    <p>Problemas glandulares, system nervoso, nos pés e o sistema linfático. Poderá haver certa vulnerabilidade à infecções, problemas de pele, como alergias em geral, coceiras.</p>
-    <p>Arteriosclerose, derrame cerebral, problemas mentais e cerebrais em geral, medos e fobias, depressão, síndrome do pânico, problemas de varizes e vícios em geral, em especial o alcoolismo.</p>`,
- videoID: "F8bg1CTQ9HI"
+   <p style="margin-bottom: 20px;">Este segundo desafio de momento pede atenção ao isolamento e ao excesso de distância emocional durante os anos de trabalho e realização, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Fechar-se na própria análise ou tratar conversas e trocas como perda de tempo pode criar barreiras desnecessárias. A parede aqui aparece quando o distanciamento ou a desconfiança faz você repetir o hábito de carregar tudo sozinha.</p>
+   <p style="margin-bottom: 20px;">Equilibrar reflexão e critério com abertura para o diálogo ajuda a manter vínculos mais saudáveis, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Pedir ajuda ou compartilhar dúvidas no momento certo não diminui a sua capacidade. Quando você abre espaço para trocas reais, o percurso fica menos pesado.</p>
+   <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinha. Alternar reflexão com respiro e troca ajuda a manter o equilíbrio.</p>
+  `,  videoID: " "
     },
+
   8: {
      conteudo:`<h3>Desafio da Liderança Ética e Poder Realizador - 8</h3><br>
-   <p style="margin-bottom: 20px;">Chegou a hora de provar sua maestria sobre o poder, a autoridade e as leis sagradas da prosperidade material. Na maturidade, a vida exigirá que você lidere grandes frentes e administre recursos com uma eficiência executiva de alto nível. A sombra que a espreita é a ambição cega ou o medo paralisante de falhar financeiramente, o que pode levar você a agir com uma dureza excessiva ou com uma cautela que beira a estagnação.</p>
-  <p style="margin-bottom: 20px;">Você precisará compreender, no fundo da alma, que o poder é apenas uma ferramenta de justiça e que seu sucesso material só será eterno se estiver alinhado com uma ética inabalável. Ao superar essa tensão constante entre o "ter" e o "ser", você desenvolverá uma capacidade de realização extraordinária. Você será capaz de transmutar grandes visões em realidades físicas palpáveis, criando uma riqueza que transborda e gera prosperidade não só para você, mas para todas que tiverem a honra de estar sob sua liderança.</p>
-      
-     <br>
-      <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-     <p style="margin-bottom: 20px;"><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 8</h4>
-    <p><strong>Regiões Sensíveis: Estômago, Articulações e Ossos</strong></p>
-    <p>Problemas de estômago e sistema nervoso, os pontos mais sensíveis, no entanto são: os joelhos, dentes, ossos e ligamentos.</p>
-    <p>Podem ocorrer doenças sanguíneas, tendência a se submeter a tratamento médico inadequado, problemas de fígado e baço; distúrbios no digestivo e intestino, estados de desânimo profundo, dores de cabeça frequentes, derrames, hérnia de disco, desmaios, hipertensão, apendicite, problemas na próstata, cirurgias frequentes e obesidade.</p>
-  `, videoID: "F8bg1CTQ9HI"
-    },
+   <p style="margin-bottom: 20px;">Lidar com autoridade, dinheiro, cobranças e tomada de decisão ganha peso neste desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Na fase adulta, situações de gestão e responsabilidade testam como você reage à pressão e ao controle. A parede aqui surge quando a dureza excessiva, a impaciência ou o receio de perder posição levam a atritos ou decisões precipitadas.</p>
+  <p style="margin-bottom: 20px;">Conduzir responsabilidades com firmeza, clareza e justiça costuma sustentar melhores resultados no longo prazo, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Evitar extremos entre rigidez e hesitação ajuda a manter decisões mais consistentes. Com critério e equilíbrio na gestão, fica mais simples sustentar o ritmo.</p>
+  <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atenta ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>
+  `,  videoID: " "
+    }
 },
 // --- DESAFIO 3 (DESAFIO PRINCIPAL / LIÇÃO DE VIDA) ---
 3: {
   0: {
      conteudo:`<h3>O Desafio da Escolha e Autoconhecimento - 0</h3><br>
-    <p>Ter o "Desafio Zero" como guia para a vida inteira significa que o seu embate principal não está em um obstáculo externo, mas na sua capacidade soberana de fazer escolhas conscientes em qualquer idade. Não há um trilho único predefinido para você; sua existência será um mar de possibilidades onde todos os desafios podem se manifestar simultaneamente, exigindo que você mantenha uma vigilância constante para não se perder das suas próprias verdades de alma.</p>
-    <p>O seu objetivo maior é o desenvolvimento de um caráter inabalável. Você é a única responsável por vencer o desânimo e a indecisão através do domínio total sobre estes fundamentos da alma:</p>
-     <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+    <p>Ter o "Desafio Zero" como guia para a vida inteira, <strong>MASCULINO-FEMININO-NEUTRO</strong>, significa que o seu obstáculo principal não está em uma parede fixa do lado de fora, mas na sua capacidade de fazer escolhas conscientes em qualquer fase. Não há um caminho único pronto para você; a jornada apresenta muitas direções possíveis, e o risco aqui é ficar presa na indecisão ou na repetição de escolhas no automático sem assumir o próprio rumo.</p>
+    <p>O seu objetivo principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é construir uma postura firme para vencer a indecisão e a falta de constância. Você é a principal responsável por direcionar suas escolhas e avançar para onde precisa chegar, apoiando-se nestes pontos práticos:</p>
+     <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
    <br>
-    <p>1. Erigir uma independência que ninguém consiga dobrar.</p>
-    <p>2. Refinar sua diplomacia para cooperar sem jamais se apagar.</p>
-    <p>3. Dominar a arte de expressar sua essência com clareza.</p>
-    <p>4. Abraçar a disciplina como o caminho para a sua real liberdade.</p>
-    <p>5. Tomar para si a responsabilidade total pelo seu sucesso.</p>
-    <p>6. Tornar-se a mestra absoluta das suas próprias emoções.</p>
-    <p>7. Cultivar a tolerância e esmagar cada um de seus medos.</p>
-    <p>8. Agir sempre como o fiel da balança, mantendo o equilíbrio e a justiça.</p>`,
-  videoID: "F8bg1CTQ9HI"
+    <p>1. Construir uma independência firme nas suas decisões.</p>
+    <p>2. Agir com diplomacia sem abrir mão do seu próprio posicionamento.</p>
+    <p>3. Expressar o que você pensa e sente com clareza.</p>
+    <p>4. Manter a disciplina como base para ter mais liberdade prática.</p>
+    <p>5. Assumir a responsabilidade pelas suas escolhas e resultados.</p>
+    <p>6. Lidar com as emoções com equilíbrio antes de reagir.</p>
+    <p>7. Cultivar paciência e enfrentar receios que travam o avanço.</p>
+    <p>8. Buscar equilíbrio e critério justo nas suas atitudes.</p>`,
+   videoID: " Q1ExYmNHSWNYX3c"
     },
   1: {
-     conteudo:`<h3>O Desafio da Independência e Soberania Pessoal - 1</h3><br>
-    <p>O seu desafio principal nesta jornada é a conquista de uma independência absoluta e a superação daquela tendência silenciosa de se anular para caber nos moldes dos outros. Você nasceu para ser uma força única e pioneira, mas a sombra que tentará acompanhar seus passos é a dúvida de si mesma e a tentação de buscar validação externa para cada decisão tomada.</p>
-    <p>A grande lição de vida para você é construir um "eu" tão sólido que não tema a solidão que a liderança muitas vezes impõe. Você precisa integrar no seu íntimo que sua originalidade não é um defeito, mas seu maior trunfo estratégico. O seu embate principal é transformar a insegurança em uma coragem serena, agindo como a verdadeira arquiteta do seu próprio destino e provando ao mundo que o mérito individual é o único alicerce de um sucesso que realmente permanece.</p>
-     <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+     conteudo:`<h3>O Desafio da Independência e Autonomia - 1</h3><br>
+    <p>O seu desafio principal nesta jornada, <strong>MASCULINO-FEMININO-NEUTRO</strong>, funciona como uma parede que se repete quando você cede à pressão externa ou evita tomar a frente das próprias decisões. Você tem condições de liderar o seu caminho, mas a tendência que costuma segurar o seu avanço é a dúvida sobre o próprio valor e a busca constante de aprovação antes de agir.</p>
+    <p>A lição central para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é fortalecer sua autonomia para não ficar dependente do aval dos outros nem travada pelo receio de decidir sozinha. Reconhecer o próprio mérito ajuda a destravar esse padrão. Quando você passa a se posicionar com mais clareza e constância, essa parede deixa de segurar você atrás e abre espaço para chegar onde precisa.</p>
+     <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-    <p><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 1</h4>
-    <p><strong>Regiões Sensíveis: Cabeça, Coração e Sistema Respiratório</strong></p>
-    <p>Região da cabeça, coração, sistema circulatório e respiratório, alergias, ferimentos nos olhos, rosto, orelhas e maxilar, problemas circulatórios e cardíacos.</p>
-    <p>Especialmente em idades mais avançadas; anorexia, edema pulmonar, tosse, tuberculose. Na fase infantil: facilidade para urinar na cama.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para carregar tudo sozinha e a falta de pausas. Ajustar o ritmo de descanso e evitar sobrecarregar a cabeça já ajuda a manter o equilíbrio.</p>`,  videoID: " "
     },
+
   2: {
-     conteudo:`<h3>O Desafio do Equilíbrio Emocional e Autorespeito - 2</h3><br>
-    <p>Este é o seu grande mestre: a maestria sobre a sua sensibilidade e a cura definitiva da necessidade compulsiva de ser aceita por todos. Sua caminhada é desenhada por uma alma que capta as frequências do mundo com uma intensidade rara, e a sombra desse dom é a facilidade com que você se fere, tendendo a se fechar em silêncios defensivos e mágoas ocultas.</p>
-    <p>O desafio que você deve vencer é o de estabelecer limites de aço, aprendendo a dizer "não" com uma firmeza que não permita abusos. A lição final é entender que a união verdadeira só acontece entre seres inteiros, e nunca na dependência. Ao superar essa fragilidade, você emergirá como uma presença mediadora extraordinária, alguém que todos respeitam pela capacidade de acolher sem se perder e de unir sem jamais aprisionar a alma alheia.</p>
-       <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+     conteudo:`<h3>O Desafio do Equilíbrio Emocional e Limites - 2</h3><br>
+    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: lidar com a sensibilidade e com a vontade de evitar conflitos sem se anular no processo. Quando esse padrão atua como uma parede, você tende a engolir o que sente, ceder além da conta e repetir ciclos de desgaste ou ressentimento silencioso em vez de colocar limites claros.</p>
+    <p>O ponto que você precisa ajustar, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é aprender a dizer "não" com educação e firmeza, sem culpa excessiva. Parcerias e relações funcionam melhor quando existe respeito mútuo e espaço para cada um. Ao desenvolver limites mais saudáveis, você quebra a repetição da submissão e ganha mais firmeza para seguir em frente.</p>
+       <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
       <br>
-       <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-    <p><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-   
-    <h4>⚠️ Situação de Atenção: Número 2</h4>
-    <p><strong>Regiões Sensíveis: Sistema Renal e Nervoso</strong></p>
-    <p>Região dos rins, estômago e sistema nervoso. Pode acarretar retenção de líquidos no corpo, afetar ainda o sistema linfático, estômago e intestino, manchas hepáticas, infecções urinárias, esclerose múltipla.</p>
-    <p>Distúrbios nos seios, excesso de peso, incontinência urinária, envelhecimento precoce. Problemas femininos em especial na fase da menopausa, perda de cabelos, facilidade para queimaduras.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica prática é cuidar do acúmulo emocional, do hábito de absorver tensões do ambiente e do cansaço por tentar agradar a todos. Reservar momentos de calma e respeitar seus próprios limites faz diferença.</p>`,  videoID: " "
     },
+
   3: {
-     conteudo:`<h3>O Desafio da Expressão Autêntica e Foco Vital - 3</h3><br>
-    <p>O seu desafio principal é a superação da dispersão mental e o uso sagrado da sua comunicação para edificar e transformar, em vez de apenas distrair. Você recebeu o dom da palavra e do carisma, mas a sombra que tenta sabotar você é a superficialidade e o medo secreto de que sua verdade nua e crua não seja interessante o suficiente, o que a leva a usar máscaras sociais exaustivas.</p>
-    <p>Entenda de uma vez por todas: sua autoexpressão é uma responsabilidade técnica e espiritual com o mundo. Você precisará aprender a rir das adversidades sem jamais perder de vista a seriedade dos seus objetivos, transformando seu brilho natural em um veículo de luz real para as pessoas. O seu desafio é encontrar sua voz autêntica no meio do barulho do ego, tornando-se uma fonte de alegria genuína e profunda para quem cruzar o seu caminho.</p>
-  <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+     conteudo:`<h3>O Desafio da Expressão Clara e Foco - 3</h3><br>
+    <p>O seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é vencer a dispersão e usar a comunicação de forma objetiva, em vez de espalhar energia ou esconder o que importa atrás de aparências. A parede aqui costuma aparecer quando você adia conversas importantes, fala demais sem concluir ou deixa o receio de julgamento travar suas ideias.</p>
+    <p>O ajuste necessário, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é dar direção ao que você comunica e manter foco no que gera resultado real. Unir leveza com clareza ajuda a evitar o desgaste de tentar agradar ou entreter o tempo todo. Quando você organiza o foco e fala com mais objetividade, o caminho fica mais direto para alcançar o que busca.</p>
+  <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
   <br>
-       <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-    <p><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 3</h4>
-    <p><strong>Regiões Sensíveis: Garganta, Fígado e Vesícula</strong></p>
-    <p>Região da garganta, fígado, e vesícula são os mais críticos. Também podem ocorrer quadros de enxaquecas, problemas glandulares, em especial na tireóidea e na hipófise.</p>
-    <p>Oscilações na pressão arterial, furúnculos, hematomas, problemas nos ombros e dores ciáticas causados por tensão nervosa; problemas nas coxas e nos pés.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de estímulos, a dispersão mental e a tensão acumulada por correr atrás de muitas frentes ao mesmo tempo. Pausar e priorizar uma coisa de cada vez ajuda a manter o ritmo.</p>`,  videoID: " "
     },
+
   4: {
-     conteudo:`<h3>O Desafio da Disciplina e Construção de Legado - 4</h3><br>
-    <p>Esta é a lição definitiva da sua alma: transmutar qualquer resistência ao esforço em um prazer profundo pela construção de algo sólido. Ao longo da vida, você enfrentará a tentação da desorganização ou do desânimo diante do método, o que pode criar a ilusão amarga de que o seu talento não é reconhecido como deveria.</p>
-    <p>A sombra que você precisa vencer é a impaciência e a dificuldade em aceitar que os resultados grandiosos exigem tempo, dedicação e uma atenção cirúrgica aos detalhes. A vida vai cobrar de você o desenvolvimento de uma disciplina de ferro para lidar com a matéria. O seu desafio não é se tornar uma mulher rígida ou amargurada pelas obrigações, mas encontrar a verdadeira liberdade através da competência técnica, transformando seu trabalho diário em uma missão de honra que deixará marcas eternas.</p>
-      <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+     conteudo:`<h3>O Desafio da Disciplina e Constância - 4</h3><br>
+    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: lidar com a resistência à rotina, à organização e ao esforço contínuo necessário para construir resultados duradouros. Quando esse padrão funciona como uma parede, você tende a adiar tarefas trabalhosas, buscar atalhos rápidos ou perder o fôlego diante de processos que exigem método.</p>
+    <p>O caminho para destravar isso, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é criar rotinas simples e sustentáveis em vez de exigir perfeição de uma hora para outra. Constância diária pesa muito mais do que picos de esforço seguidos de desânimo. Com método e paciência no processo, você consegue construir bases sólidas e avançar com segurança.</p>
+      <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
       <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-    <p><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 4</h4>
-    <p><strong>Regiões Sensíveis: Estrutura Óssea e Psicossomática</strong></p>
-    <p>O “4” pode indicar doenças incomuns e de difícil diagnóstico, acidentes inesperados e ferimentos inexplicáveis, além de problemas de circulação sanguínea, anemia, hipoglicemia.</p>
-    <p>Problemas psicossomáticos, histeria, medos e fobias, perturbações mentais e emocionais; problemas ósseos em geral; nos dentes; espasmos e palpitações; úlceras, colites e distúrbios digestivos.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atenta à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos no dia a dia.</p>`,  videoID: " "
     },
+
   5: {
-     conteudo:`<h3>O Desafio do Autodomínio e Profundidade Interior - 5</h3><br>
-    <p>Seu desafio principal é conquistar o autodomínio sobre a inquietação de uma mente que busca a liberdade fora, sem perceber que ela só nasce do lado de dentro. Você sentirá impulsos frequentes de abandonar projetos sempre que a rotina bater à porta, o que pode transformar sua vida em uma colcha de retalhos de experiências inacabadas. A sombra aqui é a troca da profundidade por sensações passageiras.</p>
-    <p>A vida espera que você desenvolva a perseverança de ficar e agir exatamente quando a vontade for de fugir. O seu grande aprendizado é que o compromisso não é uma gaiola, mas a pista de decolagem para voos muito mais altos e seguros. Use sua versatilidade para inovar e gerar progresso real, transformando essa sua inquietação natural em um motor potente de evolução constante que entrega valor real ao mundo.</p>
-    <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+     conteudo:`<h3>O Desafio do Autodomínio e Continuidade - 5</h3><br>
+    <p>Seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é lidar com a inquietação e com a vontade de mudar de rumo toda vez que algo exige continuidade. A parede aqui se mostra quando você troca de projeto, de foco ou de decisão no impulso, repetindo começos cheios de energia que acabam ficando pelo meio do caminho.</p>
+    <p>O aprendizado prático, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é desenvolver constância mesmo quando a novidade passa. Compromisso bem escolhido não tira a liberdade; ele dá estrutura para você chegar mais longe sem recomeçar do zero toda hora. Ao unir adaptabilidade com foco, você transforma inquietação em avanço real.</p>
+    <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
    <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-    <p><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 5</h4>
-    <p><strong>Regiões Sensíveis: Pulmões e Sistema Nervoso Central</strong></p>
-    <p>Problemas nos pulmões, aparelho respiratório, olhos e sistema nervoso. Ansiedade e alterações repentinas de humor, tension nervosa, apneia.</p>
-    <p>Exaustão mental ou estafa; insônia, amnésia, paralisia facial, gagueira, acidentes graves por imprudência, vícios em geral (álcool e drogas), distúrbio nos órgãos reprodutores e problemas na tireoide.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de agitação, a pressa e a falta de sono ou pausa regular. Reduzir os excessos do dia a dia ajuda a manter a cabeça mais centrada.</p>`,  videoID: "Q1ExYmNHSWNYX3c"
     },
+
   6: {
-     conteudo:`<h3>O Desafio do Desapego e Aceitação Amorosa - 6</h3><br>
-    <p>Este é o seu desafio mestre: superar o idealismo crítico e conquistar um amor que acolhe a humanidade exatamente como ela é. A sombra que tenta desviar você do caminho é o desejo inconsciente de controlar o destino e as escolhas das pessoas que você ama para evitar que elas sofram — o que acaba gerando interferências e pesos que não são seus.</p>
-    <p>Você precisa integrar a lição do desapego amoroso: aceitar que cada alma tem o direito sagrado às suas próprias falhas e aprendizados. O seu desafio é encontrar harmonia dentro do caos e beleza na imperfeição alheia, transmutando seu elevado senso de dever em uma compaixão que não julga. Ao vencer essa tendência ao controle, você se tornará um pilar de equilíbrio e suporte tão puro que as pessoas mudarão ao seu lado apenas pelo exemplo da sua paz.</p>
-      <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+     conteudo:`<h3>O Desafio dos Limites e Aceitação - 6</h3><br>
+    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: evitar assumir o controle ou o peso de resolver a vida dos outros, bem como a cobrança excessiva sobre si mesma e sobre quem está por perto. Quando esse padrão vira uma parede, você acaba se desgastando em problemas que não são só seus e repetindo ciclos de frustração por esperar que os outros ajam do seu jeito.</p>
+    <p>O ajuste que destrava esse ponto, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é apoiar sem querer controlar o percurso do outro e aceitar que cada pessoa faz suas próprias escolhas. Cuidar bem não significa carregar tudo nas costas. Com mais equilíbrio e menos exigência rígida, as relações e a rotina ficam mais leves.</p>
+      <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-    <p><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 6</h4>
-    <p><strong>Regiões Sensíveis: Coluna, Coração e Região Lombar</strong></p>
-    <p>Doenças renais, distúrbios pulmonares; irregularidades na circulação do sangue, hemofilia, palpitações cardíacas.</p>
-    <p>Quistos e tumores nos seios, colites, problemas na coluna em geral e dores lombares, problemas de próstata, excesso de peso, incontinência urinária, problemas cardíacos e na região do pescoço.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço emocional por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>`,  videoID: " "
     },
+
   7: {
-     conteudo:`<h3>O Desafio da Entrega e Integração Humana - 7</h3><br>
-    <p>O seu desafio principal, a grande barreira desta existência para você, é o isolamento provocado por uma mente analítica e brilhante que teme a entrega emocional e os mistérios que a lógica não explica. Você sentirá o impulso constante de se refugiar na sua própria inteligência como se fosse um castelo fortificado contra as dores do mundo. A sombra aqui é o orgulho intelectual e a sensação de ser uma eterna estrangeira em qualquer lugar.</p>
-    <p>O universo desafia você a derrubar essas pontes levadiças e permitir que as pessoas conheçam suas dúvidas e fragilidades. Somente ao se mostrar humana você encontrará o pertencimento que tanto busca. Ao superar essa barreira de vidro, você integrará seu intelecto poderoso com uma espiritualidade vívida, tornando-se uma mulher capaz de guiar e inspirar através de uma sabedoria que une, finalmente, a razão e o sentimento.</p>
-      <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+     conteudo:`<h3>O Desafio da Abertura e Troca - 7</h3><br>
+    <p>O seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é não deixar que a análise excessiva ou a desconfiança criem uma parede de isolamento entre você e as outras pessoas. Quando esse padrão predomina, a tendência é se fechar no próprio canto, evitar pedir ajuda ou manter distância emocional mesmo quando seria bom compartilhar.</p>
+    <p>O passo prático para avançar, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é equilibrar o raciocínio e a reserva natural com um pouco mais de abertura e diálogo honesto. Você não precisa se expor sem critério, mas também não precisa carregar tudo isolada. Ao abrir espaço para trocas reais, o caminho fica menos pesado.</p>
+      <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-    <p><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 7</h4>
-    <p><strong>Regiões Sensíveis: Sistema Imunológico e Mental</strong></p>
-    <p>Problemas glandulares, sistema nervoso, nos pés e o sistema linfático. Poderá haver certa vulnerabilidade à infecções, problemas de pele, como alergias em geral, coceiras.</p>
-    <p>Arteriosclerose, derrame cerebral, problemas mentais e cerebrais em geral, medos e fobias, depressão, síndrome do pânico, problemas de varizes e vícios em geral, em especial o alcoolismo.</p>`,
- videoID: "F8bg1CTQ9HI"
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinha. Alternar momentos de reflexão com respiro e troca ajuda a manter o equilíbrio.</p>`,  videoID: " "
     },
+
   8: {
-     conteudo:`<h3>O Desafio da Justiça e Poder Realizador - 8</h3><br>
-    <p>Este é o seu desafio supremo: a maestria sobre o poder, a abundância e a justiça divina aplicada ao plano material. Ao longo da sua vida, você será colocada em situações de alta pressão que envolvem autoridade e gestão de grandes recursos. A sombra que a espreita é a disputa cega de ego ou o medo paralisante de perder o controle das situações, o que pode levá-la a atitudes de dureza excessiva.</p>
-    <p>Você precisa entender, no âmago do seu ser, que o poder verdadeiro só permanece quando nasce da integridade e do serviço ao coletivo. O seu desafio é equilibrar sua ambição legítima com uma consciência espiritual aguçada, agindo sempre com uma honestidade brutal e um senso de justiça que não se dobra. Ao dominar essa frequência, você manifestará a prosperidade real em sua vida e se tornará a administradora exemplar da abundância no mundo, criando realizações que duram por gerações.</p>
-      <p style="margin-top: 15px; background: #fff5f5; padding: 15px; border-radius: 8px; border: 1px solid #ffebeb; font-style: italic; font-size: 14px; color: #666;">    
-         Nota: Diferente dos desafios temporários, esta vibração exige atenção constante para o seu pleno alinhamento.</p>
+     conteudo:`<h3>O Desafio da Justiça e Gestão Equilibrada - 8</h3><br>
+    <p>Este é o seu desafio principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>: lidar com temas de poder, dinheiro, autoridade e cobrança de resultados sem cair na dureza excessiva nem na disputa por controle. A parede aqui surge quando a busca por retorno ou posição leva a atitudes rígidas, impaciência ou desgaste por querer mandar em tudo.</p>
+    <p>O que ajuda a superar esse padrão, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é unir firmeza e visão prática com critério justo e respeito aos limites. Decisões equilibradas costumam sustentar melhor os resultados ao longo do tempo do que o controle pela força. Com mais clareza e ponderação, fica mais fácil conduzir responsabilidades sem perder o eixo.</p>
+      <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
+         Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-        <h4>⚠️ Convergência de Desafios e Ciclos de Vida</h4>
-    <p><strong>Nota Importante:</strong> As análises abaixo tornam-se relevantes quando o número de um <strong>Desafio</strong> coincide com o número de um <strong>Ciclo de Vida</strong>, <strong>Momento Decisivo</strong> ou <strong>Caminho de Vida</strong>. Nestes períodos, o mapa indica situações que podem ocorrer e que exigem maior atenção.</p>
-    
-    <h4>⚠️ Situação de Atenção: Número 7</h4>
-    <p><strong>Regiões Sensíveis: Sistema Imunológico e Mental</strong></p>
-    <p>Problemas glandulares, sistema nervoso, nos pés e o sistema linfático. Poderá haver certa vulnerabilidade à infecções, problemas de pele, como alergias em geral, coceiras.</p>
-    <p>Arteriosclerose, derrame cerebral, problemas mentais e cerebrais em geral, medos e fobias, depressão, síndrome do pânico, problemas de varizes e vícios em geral, em especial o alcoolismo.</p>
-    `, videoID: "F8bg1CTQ9HI"
-    },
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atenta ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>`,
+     videoID: " "
+    }
 }
   },
 
