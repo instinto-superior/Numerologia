@@ -4788,6 +4788,51 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         ...clipeSeDisponivel("Personalidade", "Personalidade"),
         { titulo: "Personalidade", valor: res.Personalidade, objeto: textos.Personalidade },
 
+        // Habilidades Especiais — Clipe de Introdução (estrutura natural)
+        ...(() => {
+            const idIntroHab = typeof idVideoIntrohabilidade !== "undefined"
+                ? idVideoIntrohabilidade
+                : decodificarIDSeguro("WkRsS1JKVjUwalk=");
+
+            return idIntroHab
+                ? [{ titulo: "Clipe - Habilidades Especiais", videoIDDireto: idIntroHab }]
+                : [];
+        })(),
+
+        // Habilidades Especiais — Vídeos por resultado numérico
+        ...(() => {
+            const baseHabilidade = (typeof dadosHabilidade !== "undefined" && dadosHabilidade)
+                ? dadosHabilidade
+                : (typeof calcularHabilidadeEspecialCientifica === "function"
+                    ? calcularHabilidadeEspecialCientifica(
+                        nomeExterno || res.nome || res.nomeCompleto || document.getElementById("nome")?.value || ""
+                    )
+                    : null);
+
+            const numerosHab = baseHabilidade
+                ? (Array.isArray(baseHabilidade.numeros) && baseHabilidade.numeros.length > 0
+                    ? baseHabilidade.numeros
+                    : (baseHabilidade.numero !== undefined && baseHabilidade.numero !== null ? [baseHabilidade.numero] : []))
+                : [];
+
+            const genHab = (typeof generoAtual !== "undefined" && generoAtual)
+                ? generoAtual
+                : (document.getElementById("generoTexto")?.value || "masculino");
+
+            if (typeof buscarVideoID !== "function" || numerosHab.length === 0) return [];
+
+            return numerosHab.map((num) => {
+                const rawHab = buscarVideoID("talentosEspeciais", num, genHab);
+                const idHab = typeof resolverIDVideoMomento === "function"
+                    ? resolverIDVideoMomento(rawHab)
+                    : decodificarIDSeguro(rawHab);
+
+                return idHab
+                    ? { titulo: `Habilidade Especial (${num})`, videoIDDireto: idHab }
+                    : null;
+            }).filter(Boolean);
+        })(),
+        
         ...clipeSeDisponivel("inclinacoes", "Inclinações"),
         ...(Array.isArray(res.inclinacoes) && res.inclinacoes.length > 0
             ? (() => {
@@ -4810,14 +4855,19 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
             })()
             : []),
 
+                ...clipeSeDisponivel("equilibrio", "Número do Equilíbrio"),
+        { titulo: "Equilíbrio", valor: res.equilibrio?.combinacoes, objeto: textos.combinacoes },
+        
         ...clipeSeDisponivel("CaminhodeVida", "Caminho de Vida"),
         { titulo: "Caminho de Vida", valor: res.CaminhodeVida, objeto: textos.CaminhodeVida || textos.caminhodevida },
-
+     
+        ...clipeSeDisponivel("Propósito", "Propósito"),
+        { titulo: "Propósito", valor: res.Propósito, objeto: textos.Propósito || {} },
+      
         ...clipeSeDisponivel("Relacionamento", "Relacionamento"),
         { titulo: "Relacionamento", valor: res.Relacionamento, objeto: textos.Relacionamento },
 
-        ...clipeSeDisponivel("Propósito", "Propósito"),
-        { titulo: "Propósito", valor: res.Propósito, objeto: textos.Propósito || {} },
+  
 // Direcionamento Profissional (estrutura natural)
         ...(() => {
             const rawDirProf = (typeof textos !== "undefined" && textos.introProfissional)
@@ -4836,8 +4886,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         ...clipeSeDisponivel("Maturidade", "Maturidade"),
         { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
 
-        ...clipeSeDisponivel("equilibrio", "Número do Equilíbrio"),
-        { titulo: "Equilíbrio", valor: res.equilibrio?.combinacoes, objeto: textos.combinacoes },
+
 
         ...clipeSeDisponivel("deficitRecorrente", "Déficit Recorrente"),
         { titulo: "Déficit Recorrente", valor: res.deficitRecorrente, objeto: textos.deficitRecorrente },
