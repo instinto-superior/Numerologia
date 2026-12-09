@@ -4818,7 +4818,21 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
 
         ...clipeSeDisponivel("Propósito", "Propósito"),
         { titulo: "Propósito", valor: res.Propósito, objeto: textos.proposito || {} },
+// Direcionamento Profissional (estrutura natural)
+        ...(() => {
+            const rawDirProf = (typeof textos !== "undefined" && textos.introProfissional)
+                ? (typeof textos.introProfissional === "object"
+                    ? textos.introProfissional.videoID
+                    : textos.introProfissional)
+                : null;
+            const idDirProf = typeof resolverIDVideoMomento === "function"
+                ? resolverIDVideoMomento(rawDirProf)
+                : decodificarIDSeguro(rawDirProf);
 
+            return idDirProf
+                ? [{ titulo: "Clipe - Direcionamento Profissional", videoIDDireto: idDirProf }]
+                : [];
+        })(),
         ...clipeSeDisponivel("Maturidade", "Maturidade"),
         { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
 
