@@ -5601,55 +5601,55 @@ subconsciente: {
      conteudo:`<h3>Reação Fraca e Dispersa - Subconsciente 1</h3>
         <p>Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, possui certa dificuldade em antecipar crises inesperadas, e sua percepção instintiva pode falhar ao identificar a real gravidade de eventos imprevistos. Isso resulta em uma reação inicial dispersa e em uma nítida falta de iniciativa, deixando-o(a) momentaneamente impotente, confuso(a) e sem uma direção clara para onde seguir.</p>
         <p>Embora possua uma resistência vital impressionante, você tem um limite crítico de tolerância. Quando este ponto é atingido, sua postura muda drasticamente para um estado combativo e autoritário. Nesse estágio, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você se torna defensivo(a) e excessivamente crítico(a), passando a enxergar ameaças em todos os lugares, o que dificulta o recebimento de ajuda externa e retarda severamente sua recuperação emocional. Sua lição é aprender a agir com prontidão sem entrar em modo de guerra.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "VFR6RVdSdUpjWWM"
     },
     2: {
      conteudo:`<h3>Controlador e Individualista - Subconsciente 2</h3>
         <p>Apesar de sua flexibilidade habitual no dia a dia, momentos de crise profunda despertam em você um comportamento arredio e cauteloso, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Em situações de alta tensão, sua tendência instintiva é evitar o confronto direto a todo custo, mas isso pode dar lugar a uma postura arrogante ou dissimulada, utilizada como um mecanismo de defesa para proteger sua fragilidade interna.</p>
         <p>Se você sente que a derrota é inevitável, pode se abater rapidamente, tornando-se emocionalmente vulnerável e exigindo atenção excessiva dos que o(a) cercam. Sob pressão extrema, <strong>MASCULINO-FEMININO-NEUTRO</strong>, surge um forte impulso para tentar controlar o ambiente através da comoção ou do drama, podendo agir de forma fria ou até vingativa contra aqueles que você considera responsáveis pelo seu mal-estar momentâneo. O equilíbrio virá quando você aprender a enfrentar a realidade sem máscaras.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "SUJvc09ZbGZfX28"
     },
     3: {
      conteudo:`<h3>Impetuoso e Descontrolado - Subconsciente 3</h3>
         <p>Você transita muito bem na rotina comum, <strong>MASCULINO-FEMININO-NEUTRO</strong>, mas diante de desafios severos ou perdas súbitas, sua falta de firmeza interna se torna evidente. Sua abordagem nessas horas tende a ser indisciplinada e incoerente, o que dificulta uma leitura precisa da realidade e acaba gerando um pessimismo paralisante que drena sua força de ação.</p>
         <p>Em emergências, sua reação é frequentemente explosiva, teatral e desproporcional ao fato ocorrido. A confusão mental e a falta de foco podem levá-lo(a) a atitudes grosseiras ou a estados depressivos súbitos que bloqueiam sua criatividade. Para não sucumbir totalmente às dificuldades, você acaba dependendo crucialmente do apoio de figuras externas que lhe transmitam segurança e proteção emocional, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua evolução depende de encontrar essa segurança dentro de si mesmo(a), e não nos outros.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "aUpDc1FaZU5MckU"
     },
     4: {
      conteudo:`<h3>Hesitação e Rigidez - Subconsciente 4</h3>
         <p>Sua natureza é estável e sólida, <strong>MASCULINO-FEMININO-NEUTRO</strong>, mas seu apego excessivo a métodos, regras e sistemas conhecidos pode torná-lo(a) perigosamente lento(a) na resposta a eventos inesperados. Sob pressão, você corre o risco de se tornar uma pessoa inflexível, perdendo-se em detalhes irrelevantes e burocráticos enquanto a realidade exige decisões rápidas e práticas.</p>
         <p>A insegurança profunda o(a) torna teimoso(a) e resistente a qualquer mudança que não tenha sido planejada com antecedência. Se sentir que seu terreno seguro está ameaçado, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você pode se tornar um(a) contestador(a) implacável e excessivamente rigoroso(a), utilizando a crítica ácida como um escudo contra o desconhecido. O desafio é entender que a vida não pode ser totalmente controlada e que a verdadeira estabilidade vem da capacidade de se adaptar ao novo sem medo.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "bWhuckg4Tm5HeUE"
     },
     5: {
      conteudo:`<h3>Tensão e Impulsividade - Subconsciente 5</h3>
         <p>Você se adapta bem ao dinamismo, <strong>MASCULINO-FEMININO-NEUTRO</strong>, mas o caos absoluto tende a desestabilizar sua sensatez. Em crises agudas, sua reação instintiva costuma ser confusa e inconveniente, deixando-se guiar por instintos básicos de "luta ou fuga" e perdendo a capacidade de tomar decisões assertivas e lógicas.</p>
         <p>Há uma inclinação perigosa a dispersar energia em várias direções apenas para fugir do problema central que causa dor. Se a pressão se torna insuportável, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o desejo de gratificação instantânea pode levá-lo(a) a comportamentos de risco ou ao refúgio em vícios como forma de escape da realidade. Nestes momentos críticos, a intervenção de terceiros equilibrados é essencial para recuperar seu eixo, mas sua meta deve ser desenvolver o autocontrole para navegar nessas tormentas sozinho(a).</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "cllIaU5LMzZBMEk"
     },
     6: {
      conteudo:`<h3>Sensibilidade e Controle - Subconsciente 6</h3>
         <p>Em situações críticas, sua prioridade absoluta e quase obsessiva é o bem-estar alheio, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você demonstra uma calma aparente e um desejo genuíno de confortar a todos, muitas vezes assumindo responsabilidades pesadas que não lhe pertencem e negligenciando totalmente suas próprias necessidades básicas de saúde e descanso.</p>
         <p>Contudo, esse zelo excessivo pode se transformar em um comportamento intrusivo, sufocante e controlador. Ao tentar "salvar" a todos, você pode começar a ditar ordens autoritárias e ignorar completamente a autonomia das outras pessoas. Se não houver o reconhecimento ou a gratidão que você espera, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você pode oscilar para uma postura presunçosa ou mágoa profunda. Aprenda que ajudar é diferente de controlar, e que sua primeira responsabilidade em uma crise é estar bem para poder ser útil.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "WXgxQXNhNmVJTkU"
     },
     7: {
      conteudo:`<h3>Arredio e Evasivo - Subconsciente 7</h3>
         <p>Sua reação instintiva diante do inesperado ou do choque emocional é o retraimento absoluto, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você tende a analisar as crises de forma fria, distante e calculista, reprimindo suas emoções sob uma camada de gelo e buscando se afastar fisicamente ou emocionalmente do problema para evitar qualquer envolvimento direto.</p>
         <p>Se for forçado(a) ao confronto sem ter para onde fugir, você pode utilizar a ironia mordaz e a manipulação intelectual como ferramentas de defesa. Existe uma tendência latente em você de buscar culpados externos em vez de soluções práticas e, em estados de isolamento profundo, buscar consolo em hábitos solitários e destrutivos. <strong>MASCULINO-FEMININO-NEUTRO</strong>, fechar-se para o mundo não resolve a crise; sua evolução pede que você aprenda a compartilhar sua vulnerabilidade para encontrar a saída.</p>`,
-  videoID: "Q1ExYmNHSWNYX3c"
+  videoID: "czJZZGE5aU9QWE0"
     },
     8: {
      conteudo:`<h3>Eficiente e Autoritário - Subconsciente 8</h3>
         <p>Você costuma ser a figura máxima de estabilidade em qualquer emergência, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua reação é focada, organizada e extremamente honesta, assumindo o comando com uma objetividade e eficiência que impressionam. Você é, sem dúvida, a pessoa em quem todos confiam cegamente quando o sistema falha ou o caos se instala.</p>
         <p>No entanto, essa força descomunal pode se tornar esmagadora para os outros. Se for desafiado(a) em sua autoridade durante uma crise, você pode tentar se impor pela força bruta mental ou pela arrogância. Sua dificuldade em lidar com derrotas ou perdas materiais pode gerar explosões de raiva avassaladoras. <strong>MASCULINO-FEMININO-NEUTRO</strong>, o desafio é liderar com humanidade: entenda que em momentos de dor, as pessoas precisam de um guia forte, mas também de alguém que saiba acolher sem esmagar.</p>`,
-  videoID: "F8bg1CTQ9HI"
+  videoID: "a0xEMmdEbmh4Uk0"
     },
     9: {
      conteudo:`<h3>Apático e Distante - Subconsciente 9</h3>
         <p>Embora você seja um(a) grande estrategista na teoria, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você enfrenta dificuldades monumentais em administrar crises emocionais imediatas. Sua primeira reação automática tende a ser a apatia ou o afastamento egoísta, agindo com uma indiferença que pode ser dolorosa para quem espera seu apoio em momentos críticos.</p>
         <p>Ao se sentir ameaçado(a) ou injustiçado(a) em meio ao caos, seu lado mais sombrio emerge: você pode se tornar implacável e malicioso(a). Dificilmente perdoa ofensas reais ou imaginárias e pode dedicar uma energia preciosa a planos de retaliação em vez de focar na resolução do problema. <strong>MASCULINO-FEMININO-NEUTRO</strong>, sua tendência a se fechar em seu próprio mundo interno o(a) torna uma figura pouco confiável para o grupo em emergências. Sua meta é transformar essa apatia em compaixão ativa, agindo pelo bem comum mesmo quando sua alma quer fugir.</p>`,
-       videoID: "F8bg1CTQ9HI"
+       videoID: "QTdQQmpKQnkzcFU"
     }
 },
 talento: {     
