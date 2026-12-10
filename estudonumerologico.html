@@ -1601,64 +1601,46 @@ const tabela = {
             H:8, Q:8, Z:8, 
             I:9, R:9 
         };
-        const vogais = ["A","E","I","O","U","Y"];
+        const vogais = ["A","E","I","O","U"];
         
-        // Títulos amigáveis para cada estrutura
-        const titulosEstrutura = {
-            "FMMM": "Ponto de Equilíbrio",
-            "FFMM": "Dualidade de Potência",
-            "FFFM": "Tripé de Sustentação Ampla",
-            "FMMf": "Equilíbrio com Ponto de Resgate",
-            "Ffff": "Estrutura de Especialização",
-            "FFff": "Binário de Extremos",
-            "FMff": "Pico de Transição Dinâmica"
-        };
 
-        const mapaMatriz = { 
-            A:1, J:1, S:1, 
-            B:2, K:2, T:2, 
-            C:3, L:3, U:3, Ç:3, 
-            D:4, M:4, V:4, 
-            E:5, N:5, W:5, 
-            F:6, O:6, X:6, 
-            G:7, P:7, Y:7, 
-            H:8, Q:8, Z:8, 
-            I:9, R:9 
-        };
+
+
    
-// Tabelas para o Plano de Expressão
 // Tabelas para o Plano de Expressão (organizada por categoria)
 const tabelaExpressao = {
-    // --- CRIATIVO (iniciativa, projeção e abertura; inclui vogais A, E, I, O e impulsos R, Z, K) ---
-    'A': 'criativo', // 1 | Mental
-    'E': 'criativo', // 5 | Físico
-    'I': 'criativo', // 9 | Intuitivo
-    'O': 'criativo', // 6 | Emocional
-    'R': 'criativo', // 9 | Intuitivo
-    'Z': 'criativo', // 8 | Mental
-    'K': 'criativo', // 2 | Emocional
+    // --- CRIATIVO (atitude, iniciativa, expressão e abertura) ---
+    'E': 'criativo', // 5 puro | Físico
+    'A': 'criativo', // 1 puro | Mental
+    'C': 'criativo', // 3 puro | Emocional
+    'K': 'criativo', // 11->2 (1+1 força dupla) | Emocional
+    'L': 'criativo', // 12->3 (união expressiva) | Emocional
+    'O': 'criativo', // 15->6 | Emocional
+    'T': 'criativo', // 20->2 (expressão aberta) | Emocional
+    'I': 'criativo', // 9 puro | Intuitivo
+    'R': 'criativo', // 18->9 | Intuitivo
 
-    // --- NEUTRO (estabilidade, contenção e meio-termo; reúne toda a base 4 [D, M, V] e estruturais C, L, G) ---
-    'D': 'neutro',   // 4 | Físico
-    'M': 'neutro',   // 4 | Físico
-    'V': 'neutro',   // 4 | Físico
-    'C': 'neutro',   // 3 | Emocional
-    'L': 'neutro',   // 3 | Emocional
-    'G': 'neutro',   // 7 | Intuitivo
+    // --- INDECISO (dualidade, oposição, tensão e hesitação) ---
+    'N': 'indeciso', // 14->5 | Físico
+    'W': 'indeciso', // 23->5 | Físico
+    'H': 'indeciso', // 8 puro | Mental
+    'S': 'indeciso', // 19->10->1 | Mental
+    'Z': 'indeciso', // 26->8 | Mental
+    'B': 'indeciso', // 2 puro (dualidade) | Emocional
+    'F': 'indeciso', // 6 puro | Emocional
+    'U': 'indeciso', // 21->3 | Emocional
+    'X': 'indeciso', // 24->6 | Emocional
+    'Ç': 'indeciso', // 3 (derivada/hesitação) | Emocional
+    'P': 'indeciso', // 16->7 | Intuitivo
+    'Y': 'indeciso', // 25->7 | Intuitivo
 
-    // --- INDECISO (ponderação, oscilação e dúvida; reúne letras de análise/dualidade e letras de impulso restantes) ---
-    'W': 'indeciso', // 5 | Físico
-    'N': 'indeciso', // 5 | Físico
-    'H': 'indeciso', // 8 | Mental
-    'J': 'indeciso', // 1 | Mental
-    'S': 'indeciso', // 1 | Mental
-    'B': 'indeciso', // 2 | Emocional
-    'T': 'indeciso', // 2 | Emocional
-    'F': 'indeciso', // 6 | Emocional
-    'U': 'indeciso', // 3 | Emocional
-    'X': 'indeciso', // 6 | Emocional
-    'P': 'indeciso', // 7 | Intuitivo
-    'Y': 'indeciso'  // 7 | Intuitivo
+    // --- NEUTRO (estabilidade, contenção e equilíbrio; sem letras neutras no Emocional) ---
+    'D': 'neutro',   // 4 puro | Físico
+    'M': 'neutro',   // 13->4 | Físico
+    'V': 'neutro',   // 22->4 | Físico
+    'J': 'neutro',   // 10->1 | Mental
+    'Q': 'neutro',   // 17->8 | Mental
+    'G': 'neutro'    // 7 puro | Intuitivo
 };
 
 const gruposPlanos = {
@@ -1669,7 +1651,18 @@ const gruposPlanos = {
 };
 
 const coresPlanos = { fisico: "#ff4d4d", mental: "#4da6ff", emocional: "#33cc66", intuitivo: "#ffd633" };
-        
+
+                const mapaMatriz = { 
+            A:1, J:1, S:1, 
+            B:2, K:2, T:2, 
+            C:3, L:3, U:3, Ç:3, 
+            D:4, M:4, V:4, 
+            E:5, N:5, W:5, 
+            F:6, O:6, X:6, 
+            G:7, P:7, Y:7, 
+            H:8, Q:8, Z:8, 
+            I:9, R:9 
+        };
 let generoAtual = "masculino"; // Valor padrão
 
 // Função global blindada para desembaralhar Base64 sem quebrar com IDs normais do YouTube
