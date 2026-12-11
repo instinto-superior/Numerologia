@@ -324,7 +324,7 @@ Portanto, olhar de frente para as deficiências é o primeiro passo para uma vid
 Quando assumimos o trabalho de adquirir essas novas ferramentas, paramos de tentar resolver tudo apenas com os recursos que já conhecemos e passamos a construir uma base muito mais completa para crescer na profissão, na vida material, nos sentimentos e na realização interior. O esforço consciente sobre aquilo que ainda não temos é o que permite alcançar objetivos maiores e mais consistentes. Cada aprendizado conquistado amplia nosso alcance e nossa capacidade de realização.
 
 O avanço real acontece quando tratamos cada ausência no nome como uma oportunidade objetiva de aprendizado e construção de repertório. Ao adquirir e praticar cada ferramenta que antes não estava disponível, você ganha condições reais para alcançar metas internas, materiais e práticas com muito mais solidez. Esse processo de aprendizado contínuo é o que permite que a vida progrida por inteiro, transformando o que ainda não existia em uma nova capacidade conquistada pelo próprio esforço.`,
- videoID: "Q1ExYmNHSWNYX3c"
+ videoID: "U2drOVZFb0h3SW8"
     },
 
  
