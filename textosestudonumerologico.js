@@ -3431,7 +3431,7 @@ desafios: {
     <p>6. Lidar com as emoções com equilíbrio antes de reagir.</p>
     <p>7. Cultivar paciência e enfrentar receios que travam o avanço.</p>
     <p>8. Buscar equilíbrio e critério justo nas suas atitudes.</p>`,
-   videoID: " Q1ExYmNHSWNYX3c"
+   videoID: " MVZBS1hMZDlmbUE"
     },
   1: {
      conteudo:`<h3>O Desafio da Independência e Autonomia - 1</h3><br>
@@ -3440,7 +3440,8 @@ desafios: {
      <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para carregar tudo sozinho e a falta de pausas. Ajustar o ritmo de descanso e evitar sobrecarregar a cabeça já ajuda a manter o equilíbrio.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para carregar tudo sozinho e a falta de pausas. Ajustar o ritmo de descanso e evitar sobrecarregar a cabeça já ajuda a manter o equilíbrio.</p>`,  
+   videoID: " d3hNUjU3Y2RZTjg"
     },
 
   2: {
@@ -3450,7 +3451,8 @@ desafios: {
        <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
       <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica prática é cuidar do acúmulo emocional, do hábito de absorver tensões do ambiente e do cansaço por tentar agradar a todos. Reservar momentos de calma e respeitar seus próprios limites faz diferença.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica prática é cuidar do acúmulo emocional, do hábito de absorver tensões do ambiente e do cansaço por tentar agradar a todos. Reservar momentos de calma e respeitar seus próprios limites faz diferença.</p>`,  
+   videoID: "bU9HZWRHUVBGa0k "
     },
 
   3: {
@@ -3460,7 +3462,8 @@ desafios: {
   <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
   <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de estímulos, a dispersão mental e a tensão acumulada por correr atrás de muitas frentes ao mesmo tempo. Pausar e priorizar uma coisa de cada vez ajuda a manter o ritmo.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de estímulos, a dispersão mental e a tensão acumulada por correr atrás de muitas frentes ao mesmo tempo. Pausar e priorizar uma coisa de cada vez ajuda a manter o ritmo.</p>`, 
+   videoID: "WkM1UGJxVmd2MU0 "
     },
 
   4: {
@@ -3470,7 +3473,8 @@ desafios: {
       <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
       <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atento à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos no dia a dia.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto relevante do mapa, vale ficar atento à rigidez excessiva, à teimosia ou ao desgaste por acumular obrigações sem pausa. Equilibrar responsabilidade com descanso evita travamentos no dia a dia.</p>`, 
+   videoID: " UWxnM3RJeXRTQzg"
     },
 
   5: {
@@ -3480,7 +3484,8 @@ desafios: {
     <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
    <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de agitação, a pressa e a falta de sono ou pausa regular. Reduzir os excessos do dia a dia ajuda a manter a cabeça mais centrada.</p>`,  videoID: "Q1ExYmNHSWNYX3c"
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de agitação, a pressa e a falta de sono ou pausa regular. Reduzir os excessos do dia a dia ajuda a manter a cabeça mais centrada.</p>`, 
+   videoID: "TlFjMVk0RWxqQWM"
     },
 
   6: {
@@ -3490,7 +3495,8 @@ desafios: {
       <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço emocional por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço emocional por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>`,  
+   videoID: "NHNyMEdnY09pdmc "
     },
 
   7: {
@@ -3500,7 +3506,8 @@ desafios: {
       <p style="margin-top:15px; background:#fff5f5; padding:15px; border-radius:8px; border:1px solid #ffebeb; font-style:italic; font-size:14px; color:#666;">    
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
-    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinho. Alternar momentos de reflexão com respiro e troca ajuda a manter o equilíbrio.</p>`,  videoID: " "
+    <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número aparece em outra posição importante do mapa, vale observar o excesso de pensamento repetitivo, o isolamento prolongado e a tensão acumulada por segurar tudo sozinho. Alternar momentos de reflexão com respiro e troca ajuda a manter o equilíbrio.</p>`, 
+   videoID: "cHlNTlppaDlpWGc "
     },
 
   8: {
@@ -3511,7 +3518,7 @@ desafios: {
          Nota: Diferente dos desafios de momento, este padrão acompanha a jornada inteira e pede atenção contínua.</p>
      <br>
     <p><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outro ponto de peso do mapa, vale ficar atento ao excesso de pressão por resultados, à dificuldade de soltar o controle e ao cansaço por trabalhar sob tensão constante. Manter pausas e critério no dia a dia ajuda a sustentar o ritmo.</p>`,
-     videoID: " "
+     videoID: "MThOa2JtSTdLUmc "
     }
 }
   },
