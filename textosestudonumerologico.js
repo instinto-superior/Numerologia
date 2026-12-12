@@ -3274,7 +3274,7 @@ desafios: {
     <p>6. Lidar com as emoções com equilíbrio antes de reagir.</p>
     <p>7. Cultivar paciência e enfrentar receios que travam o avanço.</p>
     <p>8. Buscar equilíbrio e critério justo nas suas atitudes.</p>`,
-  videoID: " "
+  videoID: " ZTdRVi1kRDNHWlU"
     },
     1: {
      conteudo:`<h3>Desafio da Individualidade e Independência - 1</h3>
@@ -3315,7 +3315,8 @@ desafios: {
      conteudo:`<h3>Desafio do Equilíbrio e Responsabilidade Afetiva - 6</h3><br>
      <p style="margin-bottom: 20px;">Fique atento à cobrança excessiva e ao hábito de tentar resolver tudo pelos outros, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Neste desafio de momento, pode surgir o peso de assumir problemas da família ou de pessoas próximas que não cabem a você resolver sozinho. A parede aqui se forma quando a exigência consigo mesmo ou a vontade de controlar o jeito dos outros gera desgaste e frustração repetida.</p>
      <p style="margin-bottom: 20px;">O ajuste que ajuda neste período, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é apoiar sem tentar controlar escolhas ou caminhos alheios. Respeitar os próprios limites e os da outra pessoa evita sobrecarga. Com equilíbrio e menos cobrança rígida, as relações e a rotina ficam mais leves.</p>
-     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>`,  videoID: "z1nW3rmNeEI"
+     <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número coincide com outra área relevante do mapa, a dica é observar a sobrecarga de responsabilidades, a dificuldade de desconectar e o cansaço por querer dar conta de tudo. Dividir tarefas e respeitar seus limites ajuda bastante.</p>`,  
+     videoID: "ZTdRVi1kRDNHWlU"
     },
 
     7: {
@@ -3355,7 +3356,7 @@ desafios: {
    <p style="margin-bottom: 20px;">Este segundo desafio de momento, <strong>MASCULINO-FEMININO-NEUTRO</strong>, foca em assumir a própria direção e reduzir dependências que ainda travam o seu avanço. Na fase adulta, você pode enfrentar situações em que o ambiente ou grupos ao redor esperam conformidade, enquanto o momento pede mais iniciativa própria. A parede aqui surge quando o receio de assumir o leme sozinho ou a busca por aprovação faz você repetir o hábito de ceder ou adiar decisões.</p>
    <p style="margin-bottom: 20px;">Neste período, pode ser necessário dar o primeiro passo ou sustentar uma postura própria mesmo sem apoio imediato de todos. <strong>MASCULINO-FEMININO-NEUTRO</strong>, basear suas decisões em critério próprio ajuda a sair do piloto automático. Quando você fortalece a iniciativa e a clareza de posição, esse obstáculo perde força e o avanço fica mais direto.</p>
    <p style="margin-bottom: 12px;"><strong>Conselho de atenção (se coincidir com Ciclo, Momento Decisivo ou Caminho de Vida):</strong> quando esse número se repete em outra posição de peso do mapa, vale observar o excesso de tensão mental, a cobrança para resolver tudo sozinho e a falta de pausas. Ajustar o ritmo de descanso ajuda a manter o equilíbrio.</p>
-  `,  videoID: "z1nW3rmNeEI"
+  `,  videoID: "ZTdRVi1kRDNHWlU"
     },
 
   2: {
