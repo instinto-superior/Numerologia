@@ -4918,7 +4918,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
             }))
             : []),
 
-        ...clipeSeDisponivel("deficitsOcultos", "Déficit Oculto"),
+        ...clipeSeDisponivel("deficits", "Déficit "),
         ...(Array.isArray(res.deficitsOcultos)
             ? res.deficitsOcultos.map(num => ({
                 titulo: "Déficit Oculto",
