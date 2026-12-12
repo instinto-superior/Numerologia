@@ -290,7 +290,7 @@ inclinacoes: {
 <p style="margin-bottom: 8px;">Este indicador revela qual é a sua primeira reação — instintiva e imediata — diante de imprevistos que exigem decisões instantâneas. Ele permite analisar como você processa suas emoções no exato momento em que elas emergem, oferecendo um mapa do seu comportamento sob estresse.</p>
 
 <p style="margin-bottom: 8px;">Esses impulsos podem durar apenas uma fração de segundo, mas seu impacto pode ser profundo. Se não forem compreendidos, esses padrões podem gerar estados de estresse prolongado ou até mesmo levar a quadros de exaustão emocional. Conhecer seu subconsciente é o primeiro passo para transformar reações reativas em ações conscientes e seguras.</p>`,
-    videoID: "z1nW3rmNeEI"
+    videoID: "Q2ZFM00xcnp3Tk0"
     },
         
         anoPessoal: {
