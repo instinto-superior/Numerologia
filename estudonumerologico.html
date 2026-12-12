@@ -4956,6 +4956,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         { titulo: "Subconsciente", valor: res.subconsciente, objeto: textos.subconsciente },
 
         // Desafio Principal pertence à estrutura natural
+        ...clipeSeDisponivel("desafios", "Desafio Principal"),
         { titulo: "Desafio Principal", valor: res.desafios?.[3], objeto: textos.desafios },
 
         ...clipeSeDisponivel("planos", "Pilar de Dominância Natural"),
