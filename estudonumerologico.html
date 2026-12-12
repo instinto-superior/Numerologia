@@ -4862,51 +4862,56 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
 
 
                 ...clipeSeDisponivel("equilibrio", "Número do Equilíbrio"),
-      // Número do Equilíbrio — lê o vídeo embaralhado em window.bancoEquilibrioUnificado.combinacoes
+// Número do Equilíbrio — lê res.equilibrio.chave e res.equilibrio.videoID
         ...(() => {
-            const rawComb = res?.equilibrio?.combinacoes;
+            const eq = res?.equilibrio;
+            if (!eq) return [];
+
             const bancoComb = (typeof window !== "undefined" && window.bancoEquilibrioUnificado?.combinacoes)
                 ? window.bancoEquilibrioUnificado.combinacoes
                 : (typeof textos !== "undefined" ? textos.combinacoes : null);
 
-            if (!rawComb || !bancoComb) return [];
+            const chaveBase = eq.chave
+                || ((eq.inicio !== undefined && eq.fim !== undefined) ? `${eq.inicio}-${eq.fim}` : "");
 
-            const chavesCandidatas = Array.isArray(rawComb)
-                ? rawComb.flatMap(c => {
-                    const s = String(c).trim();
+            const chavesCandidatas = chaveBase
+                ? (() => {
+                    const s = String(chaveBase).trim();
                     const partes = s.split("-");
                     return partes.length === 2 ? [s, `${partes[1]}-${partes[0]}`] : [s];
-                })
-                : (() => {
-                    const s = String(rawComb).trim();
-                    const partes = s.split("-");
-                    return partes.length === 2 ? [s, `${partes[1]}-${partes[0]}`] : [s];
-                })();
+                })()
+                : [];
 
-            const resultados = [];
-            const vistas = new Set();
+            let rawID = eq.videoID || "";
+            let chaveUsada = chaveBase || "";
 
-            for (const chave of chavesCandidatas) {
-                if (vistas.has(chave)) continue;
-                vistas.add(chave);
-
-                const item = bancoComb[chave];
-                const rawID = (typeof item === "object" && item !== null) ? item.videoID : item;
-                if (!rawID) continue;
-
-                const idDec = typeof resolverIDVideoMomento === "function"
-                    ? resolverIDVideoMomento(rawID)
-                    : decodificarIDSeguro(rawID);
-
-                if (idDec) {
-                    resultados.push({
-                        titulo: `Equilíbrio (${chave})`,
-                        videoIDDireto: idDec
-                    });
+            if (!rawID && bancoComb) {
+                for (const ch of chavesCandidatas) {
+                    const itemBanco = bancoComb[ch];
+                    const idBanco = (typeof itemBanco === "object" && itemBanco !== null)
+                        ? itemBanco.videoID
+                        : itemBanco;
+                    if (idBanco) {
+                        rawID = idBanco;
+                        chaveUsada = ch;
+                        break;
+                    }
                 }
             }
 
-            return resultados;
+            if (!rawID) return [];
+
+            const idDec = typeof resolverIDVideoMomento === "function"
+                ? resolverIDVideoMomento(rawID)
+                : decodificarIDSeguro(rawID);
+
+            if (!idDec) return [];
+
+            const rotuloChave = chaveUsada ? ` (${chaveUsada})` : "";
+            return [{
+                titulo: `Equilíbrio${rotuloChave}`,
+                videoIDDireto: idDec
+            }];
         })(),
         
         ...clipeSeDisponivel("CaminhodeVida", "Caminho de Vida"),
