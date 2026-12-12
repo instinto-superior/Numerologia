@@ -3793,21 +3793,8 @@ const bancoMesPessoal = {
         afetivo: "O romantismo ganha um tom dramático e profundo. É hora de resolver crises antigas ou colocar um ponto final em relações que já terminaram de fato. Seja generoso e controle o sentimento de posse, entendendo que o amor real liberta em vez de prender.",
         profissional: "Favorável para concluir etapas de trabalho, finalizar contratos ou ensinar o que você sabe. Não é um bom momento para iniciar nada radicalmente novo, mas sim para dar o acabamento perfeito ao que já existe. Sua influência pode ajudar colegas de forma humanitária.",
         orientacoes: "Evite se fechar em um mundo de melancolia ou nostalgia pelo passado. Não resista aos finais necessários; deixe ir o que precisa ir para que o novo tenha espaço para entrar. Mantenha a vibração alta através da caridade e do desapego."
-    },
-    11: {
-        titulo: "Intuição e Inspiração",
-        pessoal: "Sua sensibilidade estará aguçada ao extremo, trazendo insights poderosos e uma conexão forte com o espiritual. Ideias brilhantes podem surgir 'do nada', iluminando sua mente. É um período de grande crescimento nervoso e psíquico que exige calma e meditação.",
-        afetivo: "Momento de profunda conexão espiritual e intelectual com o parceiro. Vocês podem sonhar juntos e planejar algo que transcenda o cotidiano. Para os solteiros, o encontro com uma 'alma afinada' é muito provável, baseada em valores e visões de mundo idênticas.",
-        profissional: "Sua criatividade atinge um nível magistral. É o mês ideal para aprimorar processos, usar a intuição para resolver problemas complexos e inspirar sua equipe. Projetos voltados para o bem comum ou que envolvam tecnologia e inovação estão sob excelentes auspícios.",
-        orientacoes: "Cuidado com o estresse e o esgotamento mental causado pelo excesso de estímulos. Evite o egoísmo ou a sensação de superioridade por suas ideias. Mantenha os pés no chão enquanto sua mente voa alto; não ignore as necessidades práticas da vida."
-    },
-    22: {
-        titulo: "Construção e Mestria",
-        pessoal: "Você detém uma força de realização gigantesca em mãos. Este mês permite que você transforme sonhos idealistas em estruturas sólidas e concretas. Sua visão será ampla, permitindo enxergar o potencial de grandes projetos e a melhor forma de executá-los para benefício de muitos.",
-        afetivo: "Busque o equilíbrio total entre seus grandes objetivos de vida e sua parceria. É um ótimo momento para construir algo juntos, como uma casa ou um negócio de família. Evite que a ambição ou o excesso de trabalho crie uma distância emocional entre você e quem ama.",
-        profissional: "Poder de realização em escala industrial. Trabalho duro será necessário, mas os resultados podem ser monumentais e duradouros. É o mês de deixar um legado, de pensar grande e de agir com a precisão de um mestre. Suas habilidades práticas estarão no ápice.",
-        orientacoes: "Não desperdice esse potencial gigante com preguiça ou medo da responsabilidade. Cuide rigorosamente da sua saúde física, pois a demanda de energia será alta. Mantenha a integridade ética acima de tudo; grandes poderes exigem grandes carácteres."
     }
+
 };
         
 function gerarCronogramaMensal(valorAnoPessoal, mesNascimento) {
@@ -3818,8 +3805,8 @@ function gerarCronogramaMensal(valorAnoPessoal, mesNascimento) {
     const nomesMeses = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"];
     let htmlGerado = "";
     
-    let anoBase = parseInt(valorAnoPessoal);
-    let mesPartida = parseInt(mesNascimento) - 1; 
+    let anoBase = parseInt(valorAnoPessoal, 10);
+    let mesPartida = parseInt(mesNascimento, 10) - 1; 
 
     for (let i = 0; i < 12; i++) {
         let indexMes = (mesPartida + i) % 12;
@@ -3827,8 +3814,8 @@ function gerarCronogramaMensal(valorAnoPessoal, mesNascimento) {
         let numeroMesCivil = indexMes + 1;
 
         let numMP = anoBase + numeroMesCivil;
-        while (numMP > 9 && numMP !== 11 && numMP !== 22) {
-            numMP = String(numMP).split('').reduce((a, b) => parseInt(a) + parseInt(b), 0);
+        while (numMP > 9) {
+            numMP = String(numMP).split('').reduce((a, b) => parseInt(a, 10) + parseInt(b, 10), 0);
         }
 
         const dados = bancoMesPessoal[numMP];
@@ -3861,7 +3848,6 @@ function gerarCronogramaMensal(valorAnoPessoal, mesNascimento) {
     }
     return htmlGerado;
 }
-
 function formatarNomeExibicao(nomeDigitado) {
     // Esta função coloca um espaço antes de qualquer letra maiúscula 
     // que esteja "grudada" em outra, exceto no início.
@@ -3871,17 +3857,16 @@ function formatarNomeExibicao(nomeDigitado) {
 }
 
 function calcularNumerosSocial(nome) {
-    const tabelaBase = {
-        'A': 1, 'B': 2, 'C': 3, 'D': 4, 'E': 5, 'F': 8, 'G': 3, 'H': 5,
-        'I': 1, 'J': 1, 'K': 2, 'L': 3, 'M': 4, 'N': 5, 'O': 7, 'P': 8,
-        'Q': 1, 'R': 2, 'S': 3, 'T': 4, 'U': 6, 'V': 6, 'W': 6, 'X': 6,
-        'Y': 1, 'Z': 7
+    const tabelaPitagorica = {
+        'A': 1, 'B': 2, 'C': 3, 'D': 4, 'E': 5, 'F': 6, 'G': 7, 'H': 8, 'I': 9,
+        'J': 1, 'K': 2, 'L': 3, 'M': 4, 'N': 5, 'O': 6, 'P': 7, 'Q': 8, 'R': 9,
+        'S': 1, 'T': 2, 'U': 3, 'V': 4, 'W': 5, 'X': 6, 'Y': 7, 'Z': 8
     };
 
     let totalMotivacao = 0;
     let totalInfluencia = 0;
 
-    const nomeLimpo = nome.trim().toUpperCase();
+    const nomeLimpo = (nome || "").trim().toUpperCase();
 
     for (let char of nomeLimpo) {
         if (char === " ") continue;
@@ -3889,8 +3874,8 @@ function calcularNumerosSocial(nome) {
         // Remove acentos e mantém somente a letra-base
         const base = char.normalize("NFD")[0];
 
-        if (tabelaBase[base]) {
-            const valorLetra = tabelaBase[base];
+        if (tabelaPitagorica[base]) {
+            const valorLetra = tabelaPitagorica[base];
 
             // Vogais = Motivação
             // Consoantes = Influência
@@ -3903,10 +3888,10 @@ function calcularNumerosSocial(nome) {
     }
 
     const reduzir = (num) => {
-        while (num > 9 && num !== 11 && num !== 22) {
+        while (num > 9) {
             num = String(num)
                 .split('')
-                .reduce((a, b) => parseInt(a) + parseInt(b), 0);
+                .reduce((a, b) => parseInt(a, 10) + parseInt(b, 10), 0);
         }
         return num;
     };
@@ -4051,22 +4036,68 @@ function obterLegendaVibração(diaNascimento) {
 }       
 
 
+function calcularValorPitagorico(letra) {
+    if (!letra) return 0;
+
+    const tabelaPitagorica = {
+        'A': 1, 'B': 2, 'C': 3, 'D': 4, 'E': 5, 'F': 6, 'G': 7, 'H': 8, 'I': 9,
+        'J': 1, 'K': 2, 'L': 3, 'M': 4, 'N': 5, 'O': 6, 'P': 7, 'Q': 8, 'R': 9,
+        'S': 1, 'T': 2, 'U': 3, 'V': 4, 'W': 5, 'X': 6, 'Y': 7, 'Z': 8
+    };
+
+    const base = letra.normalize("NFD")[0].toUpperCase();
+    let valor = tabelaPitagorica[base] || 0;
+
+    while (valor > 9) {
+        valor = String(valor)
+            .split('')
+            .reduce((acc, d) => acc + parseInt(d, 10), 0);
+    }
+
+    return valor;
+}
+
+// Mantém o nome antigo como apelido caso alguma parte do seu código chame calcularValorCabalisticoCompleto
+function calcularValorCabalisticoCompleto(letra) {
+    return calcularValorPitagorico(letra);
+}
+
+function reduzirUmANove(num) {
+    let n = parseInt(num, 10) || 0;
+    while (n > 9) {
+        n = String(n)
+            .split('')
+            .reduce((acc, d) => acc + parseInt(d, 10), 0);
+    }
+    return n;
+}
+
 function gerarAbaNomeCasado(nomeCasado, expOriginal, negativasOriginal) {
     if (!nomeCasado) return "";
+
+    const expOrigReduzido = reduzirUmANove(expOriginal);
 
     const nomeCasadoProc = tratarNomeParaCalculo(nomeCasado);
     let somaTotalCasado = 0;
     for (let l of nomeCasadoProc.toUpperCase()) {
-        somaTotalCasado += calcularValorLetra(l);
+        somaTotalCasado += calcularValorPitagorico(l);
     }
-    const expCasado = calcularNumerologia(somaTotalCasado, true);
+
+    const expCasadoBruto = typeof calcularNumerologia === "function"
+        ? calcularNumerologia(somaTotalCasado, false)
+        : somaTotalCasado;
+    const expCasado = reduzirUmANove(expCasadoBruto);
+
     const piramideCasado = gerarPiramide(nomeCasado);
     const negativasCasado = detectarNegativas(piramideCasado);
     
     // --- LÓGICA DE COMPARAÇÃO DE HARMONIA ---
- // O importante é esta linha aqui abaixo bater com o seu objeto:
-    const qtdOriginal = negativasOriginal.detalhes ? negativasOriginal.detalhes.length : 0;
-    const qtdCasado = negativasCasado.detalhes.length;
+    const qtdOriginal = negativasOriginal && Array.isArray(negativasOriginal.detalhes)
+        ? negativasOriginal.detalhes.length
+        : 0;
+    const qtdCasado = negativasCasado && Array.isArray(negativasCasado.detalhes)
+        ? negativasCasado.detalhes.length
+        : 0;
     
     let diagnosticoHarmonia = "";
     let estiloDiagnostico = "";
@@ -4087,15 +4118,17 @@ function gerarAbaNomeCasado(nomeCasado, expOriginal, negativasOriginal) {
             <strong>Estabilidade Vibracional:</strong> O novo nome manteve o mesmo nível de complexidade (total de ${qtdCasado} sequências).`;
     }
 
-    const chave = `de_${expOriginal}_para_${expCasado}`;
-    let textoTransicao = textos.TransicoesCasamento[chave] || "Análise de transição em processamento para esta frequência.";
+    const chave = `de_${expOrigReduzido}_para_${expCasado}`;
+    let textoTransicao = (textos.TransicoesCasamento && textos.TransicoesCasamento[chave])
+        || "Análise de transição em processamento para esta frequência.";
 
     textoTransicao = textoTransicao
-        .replace(/\${expOriginal}/g, expOriginal)
+        .replace(/\${expOriginal}/g, expOrigReduzido)
         .replace(/\${expCasado}/g, expCasado);
     
-           const idVideoCasadoEmbaralhado = "bmFOdmhBYmhncFk"; 
-const idVideoCasadoFinal = idVideoCasadoEmbaralhado ? atob(idVideoCasadoEmbaralhado) : null;    
+    const idVideoCasadoEmbaralhado = "bmFOdmhBYmhncFk"; 
+    const idVideoCasadoFinal = idVideoCasadoEmbaralhado ? atob(idVideoCasadoEmbaralhado) : null;    
+
     // INÍCIO DO HTML
     let html = `
     <div class="page" style="page-break-before: always; padding: 20px;">
@@ -4106,13 +4139,12 @@ const idVideoCasadoFinal = idVideoCasadoEmbaralhado ? atob(idVideoCasadoEmbaralh
         </div>
 
         <div class="intro-secao" style="margin-top: 20px; margin-bottom: 20px; text-align: justify; line-height: 1.4;">
-                        <p style="margin-bottom: 20px;">A inclusão de um sobrenome após o casamento é muito mais do que uma mudança civil; é uma profunda alteração na dinâmica vibracional que rege sua vida. Ao adotar um novo nome, você permite a entrada de novas frequências que podem preencher lacunas importantes em seu mapa natal. Por exemplo, a ausência de um número 7, que vibra a busca pelo conhecimento e a análise profunda, pode ser suprida pelo sobrenome do parceiro, conferindo-lhe uma nova percepção intelectual e maior capacidade de aprendizado que antes não eram naturais à sua personalidade original.</p>
+            <p style="margin-bottom: 20px;">A inclusão de um sobrenome após o casamento é muito mais do que uma mudança civil; é uma profunda alteração na dinâmica vibracional que rege sua vida. Ao adotar um novo nome, você permite a entrada de novas frequências que podem preencher lacunas importantes em seu mapa natal. Por exemplo, a ausência de um número 7, que vibra a busca pelo conhecimento e a análise profunda, pode ser suprida pelo sobrenome do parceiro, conferindo-lhe uma nova percepção intelectual e maior capacidade de aprendizado que antes não eram naturais à sua personalidade original.</p>
             <p style="margin-bottom: 20px;">Entretanto, essa expansão energética carrega consigo uma responsabilidade proporcional. O acréscimo de novas letras aumenta a carga numérica total, o que exige maior maturidade para lidar com as novas obrigações que surgem. É fundamental estar atento às sequências de bloqueios que podem ser formadas nessa nova configuração. Muitas vezes, um nome que antes era fluido pode passar a apresentar dificuldades de realização ou obstáculos repetitivos devido a conflitos entre as vibrações antigas e as novas, gerando desafios que antes não faziam parte da sua jornada.</p>
             <p style="margin-bottom: 20px;">Sob a ótica da Pirâmide Numerológica, nomes compostos ou mais curtos tendem a apresentar uma estrutura mais equilibrada e menos propensa a sequências negativas persistentes. Por isso, a análise cautelosa é um aviso necessário: nem sempre o acréscimo de nomes resulta em facilidades. Embora exista a possibilidade jurídica de reversão desse nome em caso de separação, o ideal é que a escolha seja consciente desde o início. Quando bem ajustado, o nome de casado torna-se um aliado poderoso, trazendo o combustível que faltava para sua evolução pessoal e harmonia conjugal.</p>
-            
         </div>
 
-          <div style="background: #fdfaf0; border-left: 5px solid #b8860b; padding: 20px; margin: 20px 0; border-radius: 4px;">
+        <div style="background: #fdfaf0; border-left: 5px solid #b8860b; padding: 20px; margin: 20px 0; border-radius: 4px;">
             <h3 style="color: #827108; margin-top: 0;">A Influência na sua Expressão</h3>
             <p style="line-height: 1.6; color: #333; font-size: 18px;">${aplicarFiltroTexto(textoTransicao)}</p>
         </div>
@@ -4120,14 +4152,14 @@ const idVideoCasadoFinal = idVideoCasadoEmbaralhado ? atob(idVideoCasadoEmbaralh
         <div style="padding: 15px; border-left: 6px solid; margin-bottom: 25px; border-radius: 4px; font-size: 16px; ${estiloDiagnostico}">
             ${diagnosticoHarmonia}
         </div>
+    `;
 
-      `;    html += renderizarBlocoComVideo(`
+    html += renderizarBlocoComVideo(`
         <div style="margin-top: 20px; text-align: center; color: #555; font-style: italic;">
             <p>Assista ao vídeo explicativo sobre como a mudança de nome afeta sua energia:</p>
         </div>
     `, idVideoCasadoFinal);
 
-    // CORREÇÃO AQUI: Adicionado o "html +=" que faltava para abrir a pirâmide
     html += `
         <div class="container-piramide" style="margin-top: 30px; width: 100%; display: flex; flex-direction: column; align-items: center;">
             <div class="piramide" style="display: table; margin: 0 auto; border-collapse: collapse;">`;
@@ -4170,31 +4202,6 @@ const idVideoCasadoFinal = idVideoCasadoEmbaralhado ? atob(idVideoCasadoEmbaralh
 
     html += `</div>`; // FECHA A PÁGINA
     return html;
-}
-
-function calcularValorCabalisticoCompleto(letra) {
-    if (!letra) return 0;
-
-    // Remove acentos/diacríticos e mantém a letra-base
-    const base = letra.normalize("NFD")[0].toUpperCase();
-
-    const valorBase = tabela[base] || 0;
-
-    if (!valorBase) return 0;
-
-    const resultadoBruto = valorBase;
-
-    function reduzir(n) {
-        if (n <= 9 || n === 11 || n === 22) return n;
-
-        const s = n.toString()
-            .split('')
-            .reduce((acc, d) => acc + parseInt(d), 0);
-
-        return reduzir(s);
-    }
-
-    return reduzir(resultadoBruto);
 }
 
 function obterChaveMestra(letraOriginal) {
