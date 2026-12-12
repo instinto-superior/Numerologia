@@ -333,7 +333,7 @@ O avanço real acontece quando tratamos cada ausência no nome como uma oportuni
 <p>Na visão da Numerologia Moderna, os aspectos cármicos atuam como alertas e motivadores. Eles indicam períodos onde efeitos inesperados podem surgir caso haja resistência em corrigir vícios de personalidade. A qualidade desse período — se será de expansão ou dificuldade — depende inteiramente da sua disposição em enfrentar e resolver essas questões pendentes.</p>
 
 <p>Para atingir o sucesso e a harmonia desejada, é indispensável alinhar seus valores e objetivos. Assumir o controle sobre a própria existência e comprometer-se verdadeiramente com o autodesenvolvimento é a única forma de transformar esses desafios em degraus para uma vida plena.</p>`,
- videoID: "Q1ExYmNHSWNYX3c"
+ videoID: "MTllYVBZUnpseGs"
     },
 
         
