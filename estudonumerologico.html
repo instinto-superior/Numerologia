@@ -4957,7 +4957,19 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
 
         // Desafio Principal pertence à estrutura natural
         ...clipeSeDisponivel("desafios", "Desafio Principal"),
-        { titulo: "Desafio Principal", valor: res.desafios?.[3], objeto: textos.desafios },
+      // Desafio Principal (fase 3)
+        ...(() => {
+            const val = res.desafios?.[3];
+            if (val === undefined || val === null) return [];
+            const item = textos?.desafios?.[3]?.[val] ?? textos?.desafios?.[val];
+            const rawID = (typeof item === "object" && item !== null) ? item.videoID : item;
+            const idDec = typeof resolverIDVideoMomento === "function"
+                ? resolverIDVideoMomento(rawID)
+                : decodificarIDSeguro(rawID);
+            return idDec
+                ? [{ titulo: `Desafio Principal (${val})`, videoIDDireto: idDec }]
+                : [];
+        })(),
 
         ...clipeSeDisponivel("planos", "Pilar de Dominância Natural"),
         { titulo: "Pilar de dominância Natural", valor: res.planoDominanteNome, objeto: textos.planos || {} },
@@ -5096,9 +5108,34 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         { titulo: "3° Momento Decisivo", valor: res.momentos?.[3], objeto: textos.momentos },
         { titulo: "4° Momento Decisivo", valor: res.momentos?.[4], objeto: textos.momentos },
 
-        ...clipeSeDisponivel("desafios", "Desafios"),
-        { titulo: "1° Desafio", valor: res.desafios?.[1], objeto: textos.desafios },
-        { titulo: "2° Desafio", valor: res.desafios?.[2], objeto: textos.desafios },
+        ...clipeSeDisponivel("desafios", "Desafios de Jornada"),
+   // 1° Desafio (fase 1)
+        ...(() => {
+            const val = res.desafios?.[1];
+            if (val === undefined || val === null) return [];
+            const item = textos?.desafios?.[1]?.[val] ?? textos?.desafios?.[val];
+            const rawID = (typeof item === "object" && item !== null) ? item.videoID : item;
+            const idDec = typeof resolverIDVideoMomento === "function"
+                ? resolverIDVideoMomento(rawID)
+                : decodificarIDSeguro(rawID);
+            return idDec
+                ? [{ titulo: `1° Desafio (${val})`, videoIDDireto: idDec }]
+                : [];
+        })(),
+
+        // 2° Desafio (fase 2)
+        ...(() => {
+            const val = res.desafios?.[2];
+            if (val === undefined || val === null) return [];
+            const item = textos?.desafios?.[2]?.[val] ?? textos?.desafios?.[val];
+            const rawID = (typeof item === "object" && item !== null) ? item.videoID : item;
+            const idDec = typeof resolverIDVideoMomento === "function"
+                ? resolverIDVideoMomento(rawID)
+                : decodificarIDSeguro(rawID);
+            return idDec
+                ? [{ titulo: `2° Desafio (${val})`, videoIDDireto: idDec }]
+                : [];
+        })(),
 
         ...clipeSeDisponivel("anoPessoal", "Ano Pessoal"),
         { titulo: "Ano Pessoal", valor: res.anoPessoal, objeto: textos.anoPessoal },
@@ -5404,9 +5441,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         { titulo: "Clipe - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" }
     ];
 
-    const videosClipes = [
-        { titulo: "Clipe - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" }
-    ];
+
 
     renderizarCardsEmGrid(videosIntro, "grid-videos-intro");
     renderizarCardsEmGrid(videosNatural, "grid-videos-natural");
@@ -5438,9 +5473,9 @@ function abrirAba(idAba) {
 
 
 const VIDEOS_SUMARIO = {
-  parte1: "S3dDSUkyUUtUTlU",
-  parte2: "S3dDSUkyUUtUTlU",
-  parte3: "S3dDSUkyUUtUTlU",
+  parte1: "V1A3MUJUSGktMUk",
+  parte2: "V1A3MUJUSGktMUk",
+  parte3: "V1A3MUJUSGktMUk",
   parte4: "S3dDSUkyUUtUTlU",
   parte5: "S3dDSUkyUUtUTlU",
   parte6: "S3dDSUkyUUtUTlU",
