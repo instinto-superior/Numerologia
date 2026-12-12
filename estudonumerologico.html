@@ -4862,7 +4862,52 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
 
 
                 ...clipeSeDisponivel("equilibrio", "Número do Equilíbrio"),
-        { titulo: "Equilíbrio", valor: res.equilibrio?.combinacoes, objeto: textos.combinacoes },
+      // Número do Equilíbrio — lê o vídeo embaralhado em window.bancoEquilibrioUnificado.combinacoes
+        ...(() => {
+            const rawComb = res?.equilibrio?.combinacoes;
+            const bancoComb = (typeof window !== "undefined" && window.bancoEquilibrioUnificado?.combinacoes)
+                ? window.bancoEquilibrioUnificado.combinacoes
+                : (typeof textos !== "undefined" ? textos.combinacoes : null);
+
+            if (!rawComb || !bancoComb) return [];
+
+            const chavesCandidatas = Array.isArray(rawComb)
+                ? rawComb.flatMap(c => {
+                    const s = String(c).trim();
+                    const partes = s.split("-");
+                    return partes.length === 2 ? [s, `${partes[1]}-${partes[0]}`] : [s];
+                })
+                : (() => {
+                    const s = String(rawComb).trim();
+                    const partes = s.split("-");
+                    return partes.length === 2 ? [s, `${partes[1]}-${partes[0]}`] : [s];
+                })();
+
+            const resultados = [];
+            const vistas = new Set();
+
+            for (const chave of chavesCandidatas) {
+                if (vistas.has(chave)) continue;
+                vistas.add(chave);
+
+                const item = bancoComb[chave];
+                const rawID = (typeof item === "object" && item !== null) ? item.videoID : item;
+                if (!rawID) continue;
+
+                const idDec = typeof resolverIDVideoMomento === "function"
+                    ? resolverIDVideoMomento(rawID)
+                    : decodificarIDSeguro(rawID);
+
+                if (idDec) {
+                    resultados.push({
+                        titulo: `Equilíbrio (${chave})`,
+                        videoIDDireto: idDec
+                    });
+                }
+            }
+
+            return resultados;
+        })(),
         
         ...clipeSeDisponivel("CaminhodeVida", "Caminho de Vida"),
         { titulo: "Caminho de Vida", valor: res.CaminhodeVida, objeto: textos.CaminhodeVida || textos.caminhodevida },
@@ -4919,14 +4964,31 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
 
         ...clipeSeDisponivel("deficits", "Déficit "),
               
-        { titulo: "Déficit Recorrente", valor: res.deficitRecorrente, objeto: textos.deficitRecorrente },
+// Déficit Recorrente (lê o vídeo embaralhado em textos.deficits[num])
+        ...(res.deficitRecorrente
+            ? (() => {
+                const rawID = textos?.deficits?.[res.deficitRecorrente]?.videoID;
+                const idDec = typeof resolverIDVideoMomento === "function"
+                    ? resolverIDVideoMomento(rawID)
+                    : decodificarIDSeguro(rawID);
+                return idDec
+                    ? [{ titulo: `Déficit Recorrente (${res.deficitRecorrente})`, videoIDDireto: idDec }]
+                    : [];
+            })()
+            : []),
+
+        // Déficits Ocultos (lê cada vídeo embaralhado em textos.deficits[num])
         ...(Array.isArray(res.deficitsOcultos)
-            ? res.deficitsOcultos.map(num => ({
-                titulo: "Déficit Oculto",
-                valor: num,
-                objeto: textos.deficitsOcultos || textos.deficitRecorrente
-            }))
-            : [])
+            ? res.deficitsOcultos.map(num => {
+                const rawID = textos?.deficits?.[num]?.videoID;
+                const idDec = typeof resolverIDVideoMomento === "function"
+                    ? resolverIDVideoMomento(rawID)
+                    : decodificarIDSeguro(rawID);
+                return idDec
+                    ? { titulo: `Déficit Oculto (${num})`, videoIDDireto: idDec }
+                    : null;
+            }).filter(Boolean)
+            : []),
     );
 
     // Adiciona vídeos do Plano de Expressão Natural dentro do bloco Natural
