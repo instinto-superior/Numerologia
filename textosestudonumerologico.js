@@ -377,7 +377,25 @@ Se o número do Momento Decisivo coincide com o número de uma de suas Fraquezas
          videoID: "bmFOdmhBYmhncFk"
     },
  
-        
+
+desafioPrincipal: {
+        conteudo: `
+            <p>O Desafio Principal — ou desafio natural — representa o obstáculo contínuo que acompanha a sua jornada desde o início até o fim, atuando também como o terceiro desafio do mapa. Diferente dos desafios de momento, que marcam etapas específicas, este é um padrão recorrente que tende a acompanhar você por toda a vida, funcionando como uma parede que exige ajuste de postura para você conseguir avançar para onde precisa chegar.</p>
+
+            <p>Na prática, ele costuma aparecer quando a pessoa fica repetindo os mesmos comportamentos ou respostas diante de certas situações, muitas vezes sem perceber ou sem querer enxergar o próprio padrão. Ele não é um déficit isolado de comportamento do dia a dia, mas sim um ponto de resistência constante que pede consciência e mudança de direção para que o seu caminho ganhe mais fluidez.</p>
+
+            <p>Lidar com esse desafio não exige nada místico, e sim observação prática e constância. Quando você reconhece o padrão que trava o seu avanço e passa a agir de forma diferente diante dele, aquela barreira deixa de ditar suas escolhas e passa a ser um ponto de clareza na sua tomada de decisão.</p>
+
+            <p>Muitas vezes, esse padrão se repete em situações semelhantes ao longo dos anos para testar paciência, critério e capacidade de ajuste. Ao encarar o que costuma ser evitado ou repetido no automático, você ganha mais autonomia para conduzir suas escolhas com os pés no chão.</p>
+
+            <p>Chegar onde você precisa exige perceber onde a repetição está segurando o movimento. Quando você ajusta esse padrão de forma consciente, o que antes parecia um muro difícil de ultrapassar passa a ser uma referência clara de amadurecimento e consistência ao longo de toda a vida.</p>
+        `,
+        videoID: "YjRHU1BFTmxwLVk"
+    },
+
+
+
+ 
 desafios: {
     conteudo: `<p>Os Desafios de Momento representam obstáculos específicos que acompanham fases definidas da sua linha do tempo. Diferente do Desafio Principal, que vale para a vida inteira, esses são pontos de atenção ligados a períodos determinados: o primeiro desafio acompanha a duração do primeiro ciclo, e o segundo desafio acompanha a duração do segundo ciclo.</p>
 
