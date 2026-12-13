@@ -397,7 +397,7 @@ Se o número do Momento Decisivo coincide com o número de uma de suas Fraquezas
 <p>Enfrentar essas fases com clareza permite que você não se sinta sobrecarregado pelas dificuldades do momento, sabendo que elas são passageiras e funcionais. Eles funcionam como "portais de competência" que precisam ser atravessados para que a vida flua com a naturalidade desejada. Ao identificar em qual ciclo de desafio você se encontra atualmente, torna-se muito mais fácil direcionar sua energia para resolver as pendências emocionais ou práticas que aquela frequência específica está exigindo de você no agora.</p>
 
 <p>Portanto, os Desafios Temporários são convites para uma transformação rápida e focada, garantindo que você não estagne em sua evolução pessoal. Ao dominar as lições de cada período, você constrói uma base sólida de resiliência que servirá de apoio para enfrentar o desafio principal de forma muito mais íntegra. Esta dinâmica de tempo e aprendizado é o que traz movimento à vida, transformando cada ciclo de anos em uma oportunidade única de se tornar uma versão mais completa, preparada e consciente de si mesmo.</p>`,
-             videoID: "z1nW3rmNeEI"
+             videoID: "dTY4eUVrOHdTb2s"
     },    
         // Nova chave para os Gráficos do Ano
     statusAnual: "O Status do Momento revela a configuração do seu plano de Expressão para o ano vigente. Diferente do seu Plano Natural, esta análise identifica quais áreas da sua vida estão recebendo carga extra de energia e quais exigem maior cautela estratégica no ciclo atual.",
