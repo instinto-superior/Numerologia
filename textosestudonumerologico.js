@@ -388,7 +388,7 @@ desafios: {
 <p>Enxergar esses desafios como fases delimitadas ajuda a não encarar uma dificuldade pontual como algo definitivo. Em vez de ficar preso na repetição automática, identificar qual desafio de momento está em cena ajuda você a direcionar o foco para o que precisa ser ajustado agora.</p>
 
 <p>Assim, os desafios de momento funcionam como referências práticas de cada etapa, apoiando o seu avanço enquanto o Desafio Principal segue presente ao longo de toda a trajetória. Observar os padrões de cada fase torna mais simples agir com clareza e seguir na direção que você busca.</p>`,
-    videoID: "Q1ExYmNHSWNYX3c"
+    videoID: "RmRDNU1iVGZSNTg"
 },
         // Nova chave para os Gráficos do Ano
 
