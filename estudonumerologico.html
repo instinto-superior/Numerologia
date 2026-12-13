@@ -4727,23 +4727,22 @@ function resolverIDVideoMomento(raw) {
 function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
     if (!res) return;
 
-    const clipeSeDisponivel = (chave, tituloCustomizado) => {
+const clipeSeDisponivel = (chave, tituloCustomizado) => {
         const itemIntro = (typeof textos !== "undefined" && textos.introducoes)
             ? textos.introducoes[chave]
             : null;
 
         const rawID = (typeof itemIntro === "object" && itemIntro !== null)
-            ? itemIntro.videoID
+            ? (itemIntro.videoID || itemIntro.idVideo || itemIntro.video)
             : itemIntro;
 
         if (!rawID) return [];
 
-        let idDecodificado = null;
-        try {
-            idDecodificado = atob(rawID);
-        } catch (e) {
-            idDecodificado = rawID;
-        }
+        const idDecodificado = typeof resolverIDVideoMomento === "function"
+            ? resolverIDVideoMomento(rawID)
+            : (typeof window.desembaralharID === "function"
+                ? window.desembaralharID(rawID)
+                : decodificarIDSeguro(rawID));
 
         if (!idDecodificado) return [];
 
@@ -4756,7 +4755,6 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
             videoIDDireto: idDecodificado
         }];
     };
-
     const decodificarIDSeguro = (raw) => {
         if (!raw || typeof raw !== "string") return "";
         const limpo = raw.trim();
@@ -4956,34 +4954,7 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         { titulo: "Subconsciente", valor: res.subconsciente, objeto: textos.subconsciente },
 
         // Desafio Principal pertence à estrutura natural
-const clipeSeDisponivel = (chave, tituloCustomizado) => {
-        const itemIntro = (typeof textos !== "undefined" && textos.introducoes)
-            ? textos.introducoes[chave]
-            : null;
-
-        const rawID = (typeof itemIntro === "object" && itemIntro !== null)
-            ? (itemIntro.videoID || itemIntro.idVideo || itemIntro.video)
-            : itemIntro;
-
-        if (!rawID) return [];
-
-        const idDecodificado = typeof resolverIDVideoMomento === "function"
-            ? resolverIDVideoMomento(rawID)
-            : (typeof window.desembaralharID === "function"
-                ? window.desembaralharID(rawID)
-                : decodificarIDSeguro(rawID));
-
-        if (!idDecodificado) return [];
-
-        const nomeSecao = tituloCustomizado
-            || (typeof nomesExibicao !== "undefined" && nomesExibicao[chave])
-            || chave;
-
-        return [{
-            titulo: `Clipe - ${nomeSecao}`,
-            videoIDDireto: idDecodificado
-        }];
-    };
+...clipeSeDisponivel("desafioPrincipal", "Desafio Principal"),
 // Desafio Principal (fase 3)
         ...(() => {
             const val = res.desafios?.[3];
