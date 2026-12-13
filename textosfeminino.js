@@ -400,7 +400,7 @@ desafioPrincipal: {
 
             <p>Chegar onde você precisa exige perceber onde a repetição está segurando o movimento. Quando você ajusta esse padrão de forma consciente, o que antes parecia um muro difícil de ultrapassar passa a ser uma referência clara de amadurecimento e consistência ao longo de toda a vida.</p>
         `,
-        videoID: "U2drOVZFb0h3SW8"
+        videoID: "YjRHU1BFTmxwLVk"
     },
 
 
