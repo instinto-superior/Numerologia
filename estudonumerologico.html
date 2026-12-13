@@ -4956,7 +4956,22 @@ function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
         { titulo: "Subconsciente", valor: res.subconsciente, objeto: textos.subconsciente },
 
         // Desafio Principal pertence à estrutura natural
-        ...clipeSeDisponivel("desafios", "Desafio Principal"),
+// Introdução — Desafio Principal (clipe fixo)
+        ...(() => {
+            const rawIntroPrincipal = (typeof idVideoIntrodesafioEmbaralhado !== "undefined")
+                ? idVideoIntrodesafioEmbaralhado
+                : "ejFuVzNybU5lRUk=";
+
+            const idIntroPrincipal = (typeof idVideoIntrodesafio !== "undefined" && idVideoIntrodesafio)
+                ? idVideoIntrodesafio
+                : (typeof window.desembaralharID === "function"
+                    ? window.desembaralharID(rawIntroPrincipal)
+                    : decodificarIDSeguro(rawIntroPrincipal));
+
+            return idIntroPrincipal
+                ? [{ titulo: "Clipe - Desafio Principal", videoIDDireto: idIntroPrincipal }]
+                : [];
+        })(),
 // Desafio Principal (fase 3)
         ...(() => {
             const val = res.desafios?.[3];
