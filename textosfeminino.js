@@ -3590,56 +3590,56 @@ anoPessoal: {
      conteudo: `<h3>Ano Pessoal 1 - O Plantio e a Nova Identidade</h3>
     <p>Este é o marco zero de um novo ciclo de nove anos para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, uma fase de renascimento absoluto onde a energia do pioneirismo deve ser sua bússola principal. A vida exige que você deixe para trás, sem olhar para trás, tudo o que foi concluído no ciclo anterior e assuma uma postura de liderança ativa sobre o próprio destino, agindo com uma audácia que você talvez nunca tenha experimentado antes.</p>
     <p>É o momento ideal para lançar projetos autorais, mudar radicalmente de carreira ou iniciar hábitos que transformem sua saúde e mentalidade. Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, sentirá um impulso vibrante para tomar decisões solitárias; não se assuste com isso, pois é o custo necessário para abrir trilhas que ninguém mais ousou trilhar. O foco deve ser o desenvolvimento do seu "eu" e a plantação rigorosa das sementes que deseja ver florescer na próxima década. Além disso, a vibração do 1 exige que você combata a procrastinação com fúria, pois o que não foi iniciado agora poderá levar outros nove anos para encontrar nova janela de oportunidade. Ao final deste período, você terá consolidado uma nova identidade, muito mais forte, decidida e respeitada por sua iniciativa indomável.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "Q3MzSDFtTHFwdVk"
     },
     2: {
      conteudo:`<h3>Ano Pessoal 2 - A Cooperação e a Gestação Estratégica</h3>
     <p>Após a intensidade do início do ciclo, este é o ano para você cultivar a paciência de uma mestra e a diplomacia de uma embaixadora, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A energia agora não é de ação direta ou força bruta, mas de fortalecimento dos bastidores, exigindo que você aprenda a trabalhar em parceria e a ouvir com atenção cirúrgica as necessidades alheias. As coisas podem parecer lentas na superfície, mas entenda que este é o seu tempo de germinação sagrada.</p>
     <p>É um período excelente para focar em relacionamentos, sociedades e no refinamento de detalhes que passaram despercebidos no ano anterior. Você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, será testada em sua capacidade de manter o equilíbrio emocional diante de atrasos burocráticos ou resistências alheias. Sua intuição estará aguçada como nunca, e o sucesso virá ao agir com sensibilidade e tato, evitando confrontos diretos que só desgastariam sua energia. Lembre-se que a suavidade é uma forma sofisticada de poder e que saber esperar o momento exato de agir é tão importante quanto a própria força. Ao final deste ciclo, sua rede de contatos e sua estabilidade emocional serão seus maiores ativos conquistados.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "cWpMSDgxaWNiMkk"
     },
     3: {
      conteudo:`<h3>Ano Pessoal 3 - A Expansão Criativa e o Magnetismo Social</h3>
     <p>Prepare-se, <strong>MASCULINO-FEMININO-NEUTRO</strong>, pois este é o seu ano de expansão social e da plena expressão dos seus talentos comunicativos para o mundo. Você sentirá uma necessidade vital de se comunicar, de aparecer e de circular em novos e influentes ambientes. A energia é de fertilidade e brilho solar, o que atrai para perto de você amizades poderosas e convites inesperados baseados puramente no seu magnetismo pessoal e na sua alegria de viver.</p>
     <p>O desafio central para você será manter o foco em meio a tanta estimulação e opções atraentes, evitando que sua energia preciosa se disperse em mil projetos inacabados ou conversas superficiais. Você deve usar este otimismo contagiante para abrir portas trancadas, mas precisa canalizar essa vitalidade para objetivos que tenham um significado real para o seu futuro. Aproveite para investir em sua imagem pública e em qualquer forma de arte ou oratória, pois o mundo está pronto para ouvir o que você tem a dizer. Ao final deste ano, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você terá expandido significativamente seu círculo de influência e descoberto facetas do seu gênio criativo que estavam adormecidas sob o peso das obrigações.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "OWIzdlJtQWwzVW8"
     },
     4:{
      conteudo: `<h3>Ano Pessoal 4 - A Estrutura, o Trabalho e os Fundamentos</h3>
     <p>Após a expansão e o brilho do ano anterior, a vida agora exige que você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, coloque os pés firmemente no chão e foque intensamente na organização e na disciplina prática. Este é o seu ano de construir a estrutura de concreto que sustentará todos os seus sonhos a longo prazo, exigindo atenção aos detalhes técnicos, às finanças e à saúde física com um rigor quase militar.</p>
     <p>Você sentirá o peso das responsabilidades aumentar, mas encare isso como um teste de resistência para provar sua capacidade de gestão. O sucesso para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, virá da constância e da honestidade de propósitos em cada pequena tarefa do cotidiano, por mais repetitiva que pareça. É o momento de regularizar documentos, reformar estruturas e solidificar sua reputação de pessoa confiável e trabalhadora. Não busque atalhos neste período, pois a vibração do 4 não tolera superficialidade; o que for construído com suor agora será inabalável por décadas. Ao concluir este período de esforço, você sentirá o orgulho profundo de ter erguido bases de aço para sua segurança e para o bem-estar da sua família.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "QVhjM0lkV1NrMEE"
     },
     5: {
      conteudo:`<h3>Ano Pessoal 5 - A Transição, a Versatilidade e a Liberdade</h3>
     <p>Prepare-se para uma montanha-russa de mudanças rápidas e uma sede de liberdade que impulsionará você para horizontes completamente novos, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Este é um período de transição intensidade, onde sua versatilidade será a melhor ferramenta para lidar com o inesperado que surgirá a cada esquina. Você poderá sentir uma inquietação quase elétrica, levando-a a querer mudar de casa, de emprego ou até de estilo de vida da noite para o dia.</p>
     <p>É o momento de viajar, aprender novas tecnologias e quebrar velhos dogmas que aprisionavam sua mente. O desafio central para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é não se perder na impulsividade ou em prazeres sensoriais que drenem sua energia sem construir nada. Aprenda a navegar na incerteza com inteligência estratégica, usando a curiosidade como o combustível para sua evolução pessoal e profissional. Este ano funciona como uma "limpeza de ventilação" na sua vida, jogando fora o que estagnou e trazendo ar fresco para seus pulmões. Ao final deste ciclo, você se sentirá uma pessoa muito mais desimpedida, moderna e pronta para abraçar as múltiplas e excitantes possibilidades do amanhã.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "cWVUcUhRODhUeFk"
     },
     6: {
      conteudo:`<h3>Ano Pessoal 6 - A Harmonia Familiar e a Responsabilidade Afetiva</h3>
     <p>O foco central deste ano para você é o seu porto seguro: o lar, a família e as responsabilidades afetivas que exigem equilíbrio e uma dedicação genuína, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você será chamada a atuar como a peça fundamental de coesão, agindo com uma maturidade emocional que traz paz aos ambientes e resolve pendências que se arrastavam há anos. É um período de ajustes domésticos, casamentos, nascimentos ou reconciliações poderosas.</p>
     <p>A energia favorece intensamente o cuidado com a estética do seu ambiente e o bem-estar de quem você ama. No entanto, o desafio para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é encontrar o ponto ideal entre o cuidado dedicado aos outros e a preservação da sua própria identidade, evitando se tornar uma "mártir" das necessidades alheias. Ofereça suporte, oriente e ame, mas não se anule emocionalmente no processo de salvar ninguém. Use esta vibração para embelezar sua vida e fortalecer seus laços comunitários. Ao concluir este período, você terá construído um legado de amor e respeito que consolidará sua posição como a figura essencial e respeitada para a harmonia do seu grupo social.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "NHJGNE8zZVlXNlE"
     },
     7:{
      conteudo: `<h3>Ano Pessoal 7 - A Introspecção, a Sabedoria e o Refinamento</h3>
     <p>Este é um ano de profunda introspecção e refinamento intelectual, onde a vida faz um convite irrecusável para você se afastar do barulho social e buscar respostas nas camadas mais profundas do seu ser, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você sentirá uma necessidade natural de silêncio, estudo e recolhimento produtivo, focando na especialização técnica dos seus conhecimentos ou na investigação de verdades espirituais e ocultas.</p>
     <p>É o período de ouro para se dedicar a cursos complexos, meditação ou escrita. O universo pede que você refine a qualidade do seu caráter e da sua mente antes de buscar novos resultados no mundo externo. O desafio para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é usar o tempo de solitude para se tornar uma autoridade na sua própria verdade, evitando que o isolamento se torne melancolia ou ceticismo exagerado. Trate este ano como um retiro espiritual necessário para o seu próximo grande salto. Ao final deste ciclo, você emergirá com uma clareza mental e uma sabedoria tão superiores que sua simples presença será capaz de impor distinção e respeito em qualquer lugar.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "RlZMc3hCOFR0V3c"
     },
     8: {
      conteudo:`<h3>Ano Pessoal 8 - A Colheita Material e o Poder Executivo</h3>
     <p>Este é o ano da sua grande colheita material e da manifestação plena do seu poder executivo na sociedade, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A vida agora para de pedir reflexão e passa a exigir ação pragmática, ambição ética e um foco absoluto em resultados tangíveis e lucrativos. Você terá oportunidades reais e concretas de expansão financeira, promoção na carreira e de assumir cargos de liderança que antes pareciam distantes.</p>
     <p>Seu poder de manifestação estará no auge absoluto, e a colheita será rigorosamente proporcional ao trabalho que você semeou nos anos anteriores. Você deve agir com uma autoconfiança inabalável, <strong>MASCULINO-FEMININO-NEUTRO</strong>, garantindo que todo o seu sucesso esteja ancorado na justiça e na correção de caráter. O grande desafio é gerir essas enormes responsabilidades e o fluxo de dinheiro sem se deixar cegar pelo ego ou pela ganância. Use sua autoridade para estruturar não apenas sua riqueza, mas também o progresso de quem trabalha com você. Ao concluir esta etapa, você terá alcançado um patamar de segurança financeira e influência que consolidará definitivamente sua posição de destaque no mundo material.</p>`,
- videoID: "F8bg1CTQ9HI"
+ videoID: "YUl4S1VFWFJpajg"
     },
     9: {
      conteudo:`<h3>Ano Pessoal 9 - A Finalização, a Limpeza e o Humanitarismo</h3>
     <p>Este é o ano da conclusão solene e do desapego sábio de absolutamente tudo o que não serve mais para o seu crescimento futuro, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você está encerrando um ciclo inteiro de nove anos e a vida agora exige que você finalize projetos pendentes, perdoe mágoas antigas e limpe os armários da alma. É um período de balanço emocional intenso, onde sua sensibilidade humanitária estará à flor da pele.</p>
     <p>O foco total deve ser a purificação interna para que o seu próximo ciclo comece com a leveza necessária, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você poderá enfrentar despedidas ou finalizações de ciclos que parecem desafiadoras no momento, mas entenda que são libertações necessárias para o seu novo "eu" que nascerá no ano que vem. O segredo para você é soltar o passado com gratidão, sem resistência, entendendo que o vazio que se cria agora é o espaço para as bênçãos gigantescas que virão. Dedique-se também a causas maiores e à ajuda ao próximo, pois a generosidade é o combustível que transmuta o carma neste período. Ao final deste ano, você se sentirá em um estado de plenitude e purificação, com a alma pronta para o glorioso renascimento que o aguarda.</p>`,
      
- videoID: "F8bg1CTQ9HI"
+ videoID: "Rjl4MGYydmtTOW8"
     },
     },
 
