@@ -2314,63 +2314,63 @@ Maturidade: {
     <p>A maturidade reserva para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, um período de renovado vigor, onde a independência conquistada se transforma em uma autoridade natural e serena. Nesta fase da vida, você não sente mais a necessidade de provar seu valor para o mundo, pois sua trajetória de conquistas fala por si mesma.</p>
     <p>O foco de <strong>MASCULINO-FEMININO-NEUTRO</strong> se volta para a consolidação da sua identidade como liderança. A vida trará oportunidades para que você atue como mentor(a) ou consultor(a), usando sua fibra moral para guiar outros. A maturidade para você não é um tempo de desaceleração, mas de um novo tipo de movimento: mais sábio e imensamente mais produtivo.</p>
     <p>Você colherá o respeito universal por ter tido a coragem de ser original, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O seu legado na maturidade é o de alguém que se tornou mestre do próprio destino, encerrando a jornada com a satisfação de quem deixou uma marca inconfundível na história, sendo reconhecido(a) como uma personalidade vitoriosa.</p>`,
-  videoID: "Q1ExYmNHSWNYX3c"
+  videoID: "WlRLckpoUW1Jazg"
     },
     2: {
      conteudo:`<h3>Maturidade 2 - O Legado da Harmonia e Cooperação</h3>
     <p>Na maturidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você colhe os frutos de uma vida semeada com gentileza e ética, encontrando-se em meio a uma rede de afeto e respeito mútuo. Esta fase traz uma compreensão profunda das relações humanas, conferindo a você a posição de figura central de equilíbrio no seu círculo social e familiar.</p>
     <p>Você descobrirá que sua força reside na parceria e que o sucesso nesta etapa vem da colaboração estratégica que você oferece e recebe, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo vê em você uma alma sábia que entende que a verdadeira paz é construída nos detalhes e na paciência. Seu legado será a prova de que a suavidade é capaz de vencer a dureza.</p>
     <p>Ao final, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você sentirá o conforto de uma vida bem vivida, marcada pela gratidão de todos que encontraram em você um porto seguro. A maturidade para você é um período de grande riqueza emocional, onde sua sensibilidade se torna a ferramenta mais poderosa para manter a união entre todos ao redor.</p>`,
-  videoID: " "
+  videoID: " N0J3dWJzZmdPX2s"
     },
     3: {
      conteudo:`<h3>Maturidade 3 - O Legado da Expressão e Alegria</h3>
     <p>A maturidade de <strong>MASCULINO-FEMININO-NEUTRO</strong> será marcada por uma explosão de criatividade e um brilho social que parece rejuvenescer a alma. Nesta fase, você se sentirá plenamente à vontade para expressar seus talentos sem as travas do julgamento, tornando-se uma figura de destaque na comunicação, nas artes ou na vida social.</p>
     <p>Você encontrará prazer em compartilhar sua sabedoria de forma lúdica, <strong>MASCULINO-FEMININO-NEUTRO</strong>, agindo como um farol de boas notícias. Sua vida social será rica e diversificada, servindo como prova de que a vitalidade mental não tem idade. O sucesso nesta etapa é medido pela quantidade de sorrisos que você foi capaz de despertar.</p>
     <p>Seu legado será uma trajetória de luz, onde a comunicação autêntica serviu de ponte para a felicidade coletiva, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você encerrará este ciclo como uma personalidade inesquecível, celebrada pela capacidade infinita de festejar a vida e de tornar o mundo um lugar muito mais criativo e luminoso.</p>`,
-  videoID: " "
+  videoID: "ZHoxYlJVMXpQZzQ "
     },
     4: {
      conteudo:`<h3>Maturidade 4 - O Legado da Realização e Segurança</h3>
     <p>A maturidade traz para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a consagração de uma vida dedicada ao trabalho honesto e à construção de bases inabaláveis. Nesta fase, você desfruta da segurança material e do prestígio moral que conquistou tijolo por tijolo. O seu legado é a solidez e a eficiência inquestionável.</p>
     <p>Você sentirá um profundo orgulho da sua trajetória de integridade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, sendo referência como autoridade em organização. O seu papel agora é garantir que o que foi construído permaneça e prospere, agindo com a sabedoria de quem conhece cada engrenagem da realidade prática e do sucesso duradouro.</p>
     <p>O mundo manifesta respeito por você como o exemplo máximo de dignidade e persistência, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Seu legado será a prova de que o esforço contínuo gera resultados eternos. Você encerrará esta jornada como a referência de segurança e honra que todos aspiram alcançar ao longo de uma vida de realizações.</p>`,
-  videoID: " "
+  videoID: "TF9PcFQ4cFZ2b2c "
     },
     5: {
      conteudo:`<h3>Maturidade 5 - O Legado da Versatilidade e Evolução</h3>
     <p>Na maturidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você experimentará uma liberdade sem precedentes e uma sede de renovação que o(a) manterá em conexão com o que há de mais moderno. Esta fase não é de aposentadoria, mas de reinvenção; você poderá mudar de rumo ou viajar com a agilidade de quem nunca parou de aprender.</p>
     <p>Você descobrirá que sua vasta experiência se tornou uma ferramenta de consultoria valiosa para processos de mudança, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A maturidade traz o prazer de ser uma alma livre, dona de uma inteligência rápida que não se deixa prender a rotinas estagnadas ou preconceitos obsoletos.</p>
     <p>Seu legado será uma história de coragem e movimento, provando que a vida é um campo infinito de possibilidades, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você terá reconhecimento como uma personalidade visionária, cuja trajetória inspirou outros a buscarem a própria liberdade e a nunca temerem o novo.</p>`,
-  videoID: " "
+  videoID: " NkFJM1RUVmhMWDQ"
     },
     6: {
      conteudo:`<h3>Maturidade 6 - O Legado do Acolhimento e Sabedoria</h3>
     <p>A maturidade reserva para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o papel de guia espiritual e social, sendo a figura central de acolhimento para todos ao redor. Nesta fase, você atinge o ápice da sabedoria emocional, transformando seu lar e sua comunidade em centros de harmonia e justiça benevolente.</p>
     <p>Você encontrará realização plena em atividades que envolvam o ensino, o cuidado ou a gestão harmoniosa de pessoas, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo vê em você a autoridade moral que traz equilíbrio e beleza para a vida. O sucesso nesta etapa é medido pela estabilidade e felicidade de quem você ama e protege.</p>
     <p>Seu legado será um rastro de paz e dignidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, provando que a responsabilidade e o afeto são os verdadeiros pilares de uma vida bem-sucedida. Você encerrará este ciclo em meio ao respeito e admiração profunda, sendo a personificação da harmonia universal em sua forma mais pura.</p>`,
-  videoID: " "
+  videoID: "SmxPQjBSbzRYV1U "
     },
     7: {
      conteudo:`<h3>Maturidade 7 - O Legado do Conhecimento e Verdade</h3>
     <p>Na maturidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você atinge um nível de maestria intelectual que o(a) coloca em um pedestal de respeito silencioso. Esta fase é marcada pelo aprofundamento dos estudos e pela consolidação da sabedoria, onde você se torna a referência absoluta em seu campo de especialização.</p>
     <p>Você encontrará prazer no aconselhamento profundo, compartilhando suas descobertas com quem está pronto para o entendimento, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo respeita sua discrição, sabendo que cada manifestação sua é uma pérola de lucidez. O sucesso nesta etapa é a paz de espírito e a clareza mental absoluta.</p>
     <p>Seu legado será a luz que você lançou sobre o que estava oculto, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você se consolida como uma autoridade inquestionável, cujo impacto na evolução da consciência humana será sentido por gerações, deixando uma marca de integridade e conexão profunda com as leis da existência.</p>`,
-  videoID: " "
+  videoID: " QWtCeU5WNGRGMUU"
     },
     8: {
      conteudo:`<h3>Maturidade 8 - O Legado do Comando e Prosperidade</h3>
     <p>A maturidade traz para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a plenitude do poder, do status e da realização material de larga escala. Nesta fase, você assume o controle total da sua influência social, agindo como uma liderança executiva que organiza o progresso e a abundância para si e para a coletividade.</p>
     <p>Você sentirá a satisfação de ter dominado as leis do mundo material sem perder sua integridade ética, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo o(a) vê como uma personalidade poderosa e resiliente, capaz de gerir crises com autoconfiança. O sucesso aqui é a colheita de uma vida de disciplina e ambição estratégica equilibrada.</p>
     <p>Seu legado será a prova de que a competência e o comando, quando voltados para o bem comum, são os motores da civilização, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você se torna uma figura icônica de vitória e eficiência, deixando um patrimônio moral e financeiro inatacável para aqueles que seguirem seus passos.</p>`,
-  videoID: " "
+  videoID: " ZWFTZjhVMUthSDQ"
     },
     9: {
      conteudo:`<h3>Maturidade 9 - O Legado da Transcendência e Humanitarismo</h3>
     <p>A maturidade de <strong>MASCULINO-FEMININO-NEUTRO</strong> é um período de transcendência, onde seu amor pela humanidade se manifesta em ações de grande impacto. Nesta fase, você se torna um(a) cidadão(ã) do mundo, agindo como uma ponte de cura e inspiração para pessoas de todas as origens e crenças.</p>
     <p>Você encontrará maior alegria em servir a causas globais ou na espiritualidade aplicada, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo vê em você uma luz guia, alguém cuja integridade serve de bússola para um futuro melhor. O sucesso nesta etapa não é medido por posses, mas pelo número de vidas que você conseguiu tocar e elevar.</p>
     <p>Seu legado será uma trajetória de amor incondicional, <strong>MASCULINO-FEMININO-NEUTRO</strong>, provando que a verdadeira grandeza reside na entrega ao próximo. Você encerrará esta jornada com a alma em paz, sendo a personalidade que verdadeiramente cumpriu a missão de iluminar e unir a existência humana.</p>`,
-  videoID: " "
+  videoID: " YTdLRTR0TUFsT0U"
     },
     11: {
      conteudo:`<h3>Maturidade 11 - O Legado da Intuição e Guia Espiritual</h3>
