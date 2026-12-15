@@ -2336,63 +2336,63 @@ Maturidade: {
     <p>A maturidade reserva para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, um período de renovado vigor e força interna. É uma fase, desenhada especialmente a partir dos seus 30 a 35 anos, onde a independência conquistada se transforma em uma autoridade feminina natural, serena e imponente. Nesta etapa da vida, você não sente mais a necessidade de provar o seu valor para o mundo ou para os outros, pois sua própria trajetória de superação fala por si mesma.</p>
     <p>O seu foco principal, <strong>MASCULINO-FEMININO-NEUTRO</strong>, se volta totalmente para a consolidação da sua identidade como uma mulher líder. A vida trará oportunidades maduras para que você atue como mentora ou consultora, usando sua firmeza moral para guiar sua família e abrir caminhos para outras pessoas. A maturidade para você não significa de forma alguma desacelerar, mas sim entrar em um novo tipo de movimento: muito mais sábio, focado e imensamente produtivo.</p>
     <p>Você colherá o respeito universal por ter tido a coragem de ser original e autêntica, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O seu legado nessa fase é o de uma mulher que se tornou senhora absoluta do próprio destino, encerrando os ciclos com a satisfação íntima de quem deixou uma marca inconfundível na história e construiu seus objetivos com total protagonismo.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "VXVmZWRZV3BtV1E "
     },
     2: {
      conteudo:`<h3>Maturidade 2 - O Legado do Acolhimento e da União</h3>
     <p>Na maturidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você colhe os frutos de uma vida semeada com gentileza, afeto e ética, encontrando-se no centro de uma linda rede de respeito mútuo. Essa fase, que ganha força após os seus 30 a 35 anos, traz uma compreensão profunda e aguçada das relações humanas, conferindo a você a posição de figura central de equilíbrio e harmonia no seu círculo familiar e social.</p>
     <p>Você descobrirá que sua maior força como mulher reside na cooperação e que o sucesso nesta etapa vem das parcerias afetivas e estratégicas que você constrói e nutre, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo passa a ver em você uma alma sábia que entende que a verdadeira paz é construída na paciência e nos detalhes do cuidado cotidiano. Seu legado será a prova viva de que a suavidade e o amor são capazes de vencer qualquer dureza.</p>
     <p>Ao final, você sentirá o conforto profundo de uma vida bem vivida, <strong>MASCULINO-FEMININO-NEUTRO</strong>, cercada pela gratidão de todos que encontraram no seu abraço e nos seus conselhos um porto seguro. A maturidade para você é um período de imensa riqueza emocional, onde sua sensibilidade feminina se torna a ferramenta mais poderosa para manter todos unidos e protegidos.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "T2VNaTFMeGhxSmM "
     },
     3: {
      conteudo:`<h3>Maturidade 3 - O Legado da Expressão e da Vitalidade</h3>
     <p>A maturidade será marcada para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, por uma linda explosão de criatividade, leveza e um brilho social que parece rejuvenescer a sua alma. Nessa fase da vida, que floresce intensamente a partir dos 30 a 35 anos, você se sentirá plenamente livre e à vontade para expressar seus talentos e sua verdade sem o peso do julgamento alheio, tornando-se uma referência de comunicação, arte ou dinamismo social.</p>
     <p>Você encontrará um prazer imenso em compartilhar sua sabedoria de forma envolvendo e lúdica, <strong>MASCULINO-FEMININO-NEUTRO</strong>, agindo como um farol de otimismo para sua família, amigas e ambiente de trabalho. Sua vida será rica em conexões, servindo como prova de que a vitalidade mental e o entusiasmo feminino não têm idade. O seu sucesso nesta etapa é medido diretamente pela quantidade de vidas que você consegue alegrar e inspirar.</p>
     <p>Seu legado será uma trajetória de pura luz, onde a sua comunicação autêntica serviu de ponte para a felicidade coletiva e para a realização dos seus sonhos mais vibrantes, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você viverá esse ciclo como uma personalidade inesquecível, celebrada pela capacidade infinita de celebrar a existência e de tornar o mundo ao seu redor um lugar muito mais luminoso.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "eW1FdG1BYmtiWlE "
     },
     4: {
      conteudo:`<h3>Maturidade 4 - O Legado da Estrutura e da Segurança Familiar</h3>
     <p>A maturidade traz para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a consagração de uma vida dedica ao trabalho honesto, à retidão e à construção de bases absolutamente inabaláveis. Ao entrar na fase dos 30 aos 35 anos, sua mente se volta fortemente para a estabilidade, para a proteção do seu lar e para a garantia de um futuro próspero. O seu legado é a solidez, a organização e a eficiência inquestionável.</p>
     <p>Você sentirá um profundo e legítimo orgulho da sua trajetória de integridade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, sendo a grande referência de porto seguro e autoridade moral para os seus familiares e parceiros de negócios. O seu papel agora é garantir que tudo o que foi construído com o seu suor permaneça e prospere, agindo com a sabedoria de quem conhece cada engrenagem da realidade prática e do sucesso duradouro.</p>
     <p>O mundo manifesta um respeito profundo por você como o exemplo máximo de dignidade e persistência feminina, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Seu legado será a prova concreta de que o esforço contínuo e o amor planejado geram resultados eternos. Você consolida essa jornada como a referência de segurança e honra que todos ao seu redor buscam espelhar.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "UFVWaGUzeE40LUk "
     },
     5: {
      conteudo:`<h3>Maturidade 5 - O Legado da Versatilidade e Expansão</h3>
     <p>Na maturidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você experimentará uma liberdade sem precedentes e uma sede de renovação que a manterá em total conexão com o que há de mais moderno e evolutivo. Essa fase, que ganha um impulso dinâmico a partir dos 30 a 35 anos, não é um período de estagnação, mas sim de uma linda reinvenção pessoal; você sentirá o desejo e a coragem de mudar de rumo, viajar ou empreender com a agilidade de quem nunca parou de aprender.</p>
     <p>Como uma mulher experiente, você descobrirá que sua bagagem de vida se tornou uma ferramenta de consultoria e orientação extremamente valiosa para processos de mudança e inovação, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A maturidade traz o prazer de ser uma alma livre, dona de uma inteligência rápida que recusa rotinas sufocantes ou preconceitos ultrapassados.</p>
     <p>Seu legado será uma história inspiradora de coragem e movimento, provando que a vida feminina é um campo infinito de possibilidades para quem ousa evoluir, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você conquistará o reconhecimento como uma mente visionária, cuja trajetória motiva outras mulheres a buscarem a própria independência e a nunca temerem o novo.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "b0NDUmh2NnJSN0E "
     },
     6: {
      conteudo:`<h3>Maturidade 6 - O Legado do Matriarcado e da Harmonia</h3>
     <p>A maturidade reserva para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, o papel sagrado de guia, protetora e conselheira, sendo a figura central de acolhimento para todos ao seu redor. Ao cruzar a linha dos 30 a 35 anos, seus instintos de cuidado florescem intensamente, transformando o seu lar, sua família e sua comunidade em verdadeiros centros de harmonia, amor e bem-estar.</p>
     <p>Você encontrará sua realização mais plena em atividades que envolvam o ensino, o aconselhamento ou a gestão harmoniosa e justa de pessoas, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo vê em você a autoridade amorosa que traz equilíbrio e beleza para a vida. O seu sucesso nesta etapa de vida é medido diretamente pela estabilidade, união e felicidade daqueles que você ama e protege com tanto zelo.</p>
     <p>Seu legado será um rastro inconfundível de paz, dignidade e afeto, <strong>MASCULINO-FEMININO-NEUTRO</strong>, provando que a responsabilidade familiar e o amor estruturado são os verdadeiros pilares de uma vida bem-sucedida. Você viverá esse ciclo colhendo admiração profunda, sendo a personificação do acolhimento em sua forma mais pura.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "Vy1fOVZvTmtlVEU "
     },
     7: {
      conteudo:`<h3>Maturidade 7 - O Legado da Sabedoria e do Autoconhecimento</h3>
     <p>Na maturidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>, você atinge um nível de maestria intelectual e intuitiva que a coloca em um pedestal de respeito silencioso e admiração. Essa fase, que se desenha com muita clareza a partir dos seus 30 a 35 anos, é profundamente marcada pelo aprofundamento dos estudos, pela busca espiritual e pela consolidação da sua sabedoria interior, tornando-se a autoridade máxima no seu campo de atuação.</p>
     <p>Você encontrará um prazer refinado no aconselhamento profundo, compartilhando suas percepções certeiras apenas com quem está realmente pronto para ouvir e evoluir, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo respeita a sua disposição mais reservada e o seu espaço, sabendo que cada palavra sua é uma pérola de lucidez e verdade. O seu sucesso aqui é a conquista da paz de espírito e da clareza mental absoluta.</p>
     <p>Seu legado será a luz que você lançou sobre os mistérios da mente e da alma, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você se consolida como uma mulher de integridade inatacável, cujo impacto na evolução e na orientação daqueles que a cercam será sentido por gerações, deixando uma marca de profunda conexão com as leis da existência.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "TFVsNXNjMjYyVFk "
     },
     8: {
      conteudo:`<h3>Maturidade 8 - O Legado da Prosperidade e do Poder Realizador</h3>
     <p>A maturidade traz para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, a plenitude do poder, do prestígio e da realização material em larga escala. Ao entrar na fase dos 30 aos 35 anos, sua ambição estratégica se alinha perfeitamente com a sua maturidade, fazendo com que você assuma o controle total da sua influência financeira e social, agindo como uma liderança executiva brilhante que organiza o progresso para si e para os seus.</p>
     <p>Você sentirá a imensa satisfação de ter dominado as leis do mundo material e conquistado sua independência financeira sem perder sua ética ou sua intuição feminina, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo a vê como uma mulher poderosa, firme e resiliente, perfeitamente capaz de gerir grandes responsabilidades e crises com total autoconfiança. O sucesso aqui é a colheita justa de uma vida de disciplina.</p>
     <p>Seu legado será a prova incontestável de que a competência e o comando, quando exercidos com justiça e visão, são capazes de erguer impérios e garantir a segurança de toda uma linhagem, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você se torna uma figura icônica de vitória, deixando um patrimônio moral e financeiro sólido para o futuro.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "RUdmOG4zLVVScDg "
     },
     9: {
      conteudo:`<h3>Maturidade 9 - O Legado do Humanitarismo e da Transcendência</h3>
     <p>A maturidade reserva para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, um período de profunda transcendência e generosidade, onde o seu amor pelo próximo e sua empatia se manifestam em ações de grande impacto emocional e social. A partir dos 30 a 35 anos, os objetivos puramente egoístas perdem o sentido, abrindo espaço para o seu desejo sincero de curar, ensinar e deixar um mundo significativamente melhor.</p>
     <p>Você encontrará sua maior alegria em servir a causas nobres, na espiritualidade aplicada ou na mentoria generosa, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O mundo vê na sua figura uma luz guia, alguém cuja integridade serve de bússola para quem está perdido. O seu sucesso nesta etapa não é medido por posses frias, mas sim pelo número de corações que você conseguiu tocar, acolher e elevar.</p>
     <p>Seu legado será uma trajetória impecável de amor incondicional e sabedoria altruísta, <strong>MASCULINO-FEMININO-NEUTRO</strong>, provando que a verdadeira grandeza de uma mulher reside na sua capacidade de entrega e cura. Você viverá essa jornada com a alma em paz, sendo celebrada por ter cumprido a missão de iluminar a existência ao seu redor.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "akwwMm9QX0JNTXM "
     },
     11: {
      conteudo:`<h3>Maturidade 11 - O Legado da Intuição e da Mentoria Espiritual</h3>
