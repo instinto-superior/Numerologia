@@ -380,7 +380,7 @@ Se o número do Momento Decisivo coincide com o número de Motivação, signific
   
 Se o número do Momento Decisivo coincide com o número de Personalidade significa que durante o período você poderá ter uma maior facilidade em encontrar sua vocação e ter ummelhor desenvolvimento pessoal.
   
-Se o número do Momento Decisivo coincide com o número do Propósito de Vida poderá ser mais fácil durante o período perceber e aproveitar melhor as oportunidades que facilitarão a realização de seus sonhos e projetos pessoais.
+Se o número do Momento Decisivo coincide com o número do Caminho de Vida poderá ser mais fácil durante o período perceber e aproveitar melhor as oportunidades que facilitarão a realização de seus sonhos e projetos pessoais.
   
 Se o número do Momento Decisivo coincide com o número de uma de suas Fraquezas e Inibições, você pode ter alguma dificuldade para lidar com questões relacionadas a essa necessidade específica até que aperfeiçoe suas habilidades ou supere alguma inibição.  `,
          videoID: "z1nW3rmNeEI"
