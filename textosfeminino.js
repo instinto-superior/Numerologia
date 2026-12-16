@@ -366,8 +366,7 @@ Perceba que quanto mais habilidades você tiver a sua disposição e quanto mais
  
         
         momentos: {
-     conteudo:`Os Momentos Decisivos representam períodos de virada, mudança e redefinição de direção na vida. Eles indicam fases em que decisões, oportunidades e acontecimentos tendem a provocar transformações
-importantes no caminho pessoal.
+     conteudo:`Os Momentos Decisivos representam períodos de virada, mudança e redefinição de direção na vida. Eles indicam fases em que decisões, oportunidades e acontecimentos tendem a provocar transformações importantes no caminho pessoal.
 
 Esses períodos funcionam como portais de crescimento e evolução.
 Durante cada momento decisivo, circunstâncias externas e escolhas internas se combinam para direcionar a trajetória da pessoa para novos aprendizados, responsabilidades e experiências.
