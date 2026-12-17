@@ -2592,7 +2592,7 @@ ciclos: {
       <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida foi marcado por uma necessidade visceral de autoafirmação e pelo despertar de uma independência precoce, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Desde os seus primeiros anos, você sentiu um forte impulso de trilhar o próprio caminho, enfrentando situações onde a coragem e a autoconfiança foram exigidas de você muito antes do esperado para a sua idade.</p>
       <p style="margin-bottom: 20px;">Durante este estágio fundamental da sua juventude, você aprendeu que a sua iniciativa era a ferramenta mais poderosa para abrir portas, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Este período exigiu que você confiasse plenamente nos seus próprios instintos e tomasse decisões sob pressão, agindo desde cedo como a única arquiteta de uma realidade que nascia de forma original e autônoma.</p>
       <p style="margin-bottom: 20px;">A sua grande lição central foi a superação do medo do isolamento em favor da liberdade de ser você mesma, autêntica e forte, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Cada obstáculo que você enfrentou serviu para lapidar a sua identidade única. Você emergiu deste ciclo com a autoridade de uma mulher que sabe exatamente do que é capaz, consolidando um espírito vencedor que não se curva diante das dificuldades.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "WHNZbTFVYXdCamM "
     },
       2: {
      conteudo:`<h3>1º Ciclo 2 - O Seu Aprendizado em Cooperação e Sensibilidade Feminina</h3>
@@ -2600,7 +2600,7 @@ videoID: "F8bg1CTQ9HI "
       <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida foi vivido sob a influência profunda da sua sensibilidade e da sua capacidade de cooperação, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Na sua juventude, você se destacou como uma menina e jovem atenta às necessidades alheias, agindo com uma diplomacia natural e um tato social raro, sempre buscando manter a harmonia e o equilíbrio nos seus ambientes.</p>
       <p style="margin-bottom: 20px;">Este período ensinou a você o valor inestimável da paciência e da escuta ativa, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você aprendeu a encontrar força atuando com maestria nos bastidores ou em parcerias estratégicas, onde sua capacidade de apoiar e nutrir projetos fortaleceu a sua própria base de segurança. O seu foco aqui foi entender que a união inteligente é o melhor caminho para o crescimento.</p>
       <p style="margin-bottom: 20px;">Ao navegar por este ciclo, você desenvolveu a habilidade de valorizar os detalhes sutis que a maioria das pessoas ignora, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A sua grande lição foi perceber que cooperar não significa ser passiva, mas sim fazer uma escolha consciente de poder. Você emergiu desta fase sabendo harmonizar qualquer ambiente, levando consigo a certeza de que as alianças certas guiam você ao sucesso.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "WE84TUh4SjAzakU "
     },
       3: {
      conteudo:`<h3>1º Ciclo 3 - A Eclosão da sua Criatividade e Magnetismo</h3>
@@ -2608,7 +2608,7 @@ videoID: "F8bg1CTQ9HI "
      <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida foi uma jornada vibrante, alegre e intensamente voltada para a sua autoexpressão, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Durante a sua juventude, você sentiu uma necessidade pulsante de compartilhar suas ideias e talentos, sendo logo reconhecida como uma presença carismática, dotada de uma imaginação fértil que coloria a realidade ao seu redor.</p>
       <p style="margin-bottom: 20px;">Este período foi um solo extremamente fértil para as suas descobertas, onde você aprendeu a usar o magnetismo da sua fala e o seu charme natural para abrir caminhos, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você vivenciou este ciclo com entusiasmo, entendendo que o seu brilho pessoal tinha o poder inerente de desarmar situações tensas e inspirar as pessoas.</p>
       <p style="margin-bottom: 20px;">Ao abraçar a sua natureza expansiva e comunicativa, você descobriu que a expressão autêntica é o seu maior trunfo social, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A estrada da juventude ensinou a você que a sua verdade é valiosa. Você concluiu este ciclo com uma mente cheia de ideias inovadoras, provando que a sua vida ganha sentido quando você se permite brilhar com voz e alegria.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "cE15eUFOSUpOS0k "
     },
       4: {
      conteudo:`<h3>1º Ciclo 4 - A Construção das suas Bases Sólidas e Disciplina</h3>
@@ -2616,7 +2616,7 @@ videoID: "F8bg1CTQ9HI "
       <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida foi pautado por uma autodisciplina admirável e um senso de dever muito claro, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Desde cedo, você demonstrou uma maturidade que surpreendia a todos, agindo com uma responsabilidade prática que trazia estabilidade e segurança para a sua família e para o seu círculo de convivência.</p>
       <p style="margin-bottom: 20px;">Este período foi a sua grande escola de resiliência, onde você aprendeu que nada de valor duradouro se conquista sem foco, organização e trabalho consistente, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você descobriu cedo que a ordem é a base do progresso, compreendendo que a sua segurança futura seria o fruto de um planejamento inteligente executado por você com total integridade.</p>
       <p style="margin-bottom: 20px;">Ao consolidar essa base de esforço estruturado, você desenvolveu um caráter inabalável, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A sua lição fundamental foi entender que a estabilidade não depende da sorte, mas sim da sua determinação aplicada diariamente. Você emergiu deste ciclo como uma mulher de palavra e de autoridade prática, pronta para edificar grandes projetos.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "Z3hpcjVxY0djeUU "
     },
       5: {
      conteudo:`<h3>1º Ciclo 5 - A sua Jornada de Liberdade, Mudança e Versatilidade</h3>
@@ -2624,7 +2624,7 @@ videoID: "F8bg1CTQ9HI "
       <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida foi marcado por uma versatilidade fascinante e uma curiosidade insaciável, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Durante a sua juventude, você sentiu um desejo magnético de explorar o mundo, conhecer o novo e experimentar diferentes facetas da existência, demonstrando uma recusa natural a qualquer tipo de rotina que tentasse te sufocar.</p>
       <p style="margin-bottom: 20px;">Este período desenvolveu em você uma agilidade mental invejável e um espírito intensamente livre, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você aprendeu a se comunicar com facilidade em qualquer ambiente, agindo com uma adaptabilidade camaleônica. O seu foco central foi o desenvolvimento da sua independência, questionando padrões antigos e tendo a audácia de abraçar o imprevisto.</p>
       <p style="margin-bottom: 20px;">Ao navegar por essa estrada cheia de novidades, você acumulou vivências que a tornaram uma mulher à frente do seu tempo, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A grande lição foi entender que a sua sabedoria vem da experimentação direta. Você concluiu este ciclo com uma visão ampla, pronta para lidar com as mudanças da vida com a calma de quem ama a liberdade.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "cEtzZmpGVnBGTE0 "
     },
       6: {
      conteudo:`<h3>1º Ciclo 6 - O Seu Despertar para a Responsabilidade e a Força do Cuidado</h3>
@@ -2632,7 +2632,7 @@ videoID: "F8bg1CTQ9HI "
       <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida foi profundamente voltado para as responsabilidades afetivas, o ambiente familiar e o cuidado zeloso com o próximo, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Desde cedo, você se viu assumindo papéis de proteção, apoio ou mediação, agindo com um senso de justiça e um afeto generoso que a transformaram no centro equilibrador do seu grupo.</p>
       <p style="margin-bottom: 20px;">Este período ensinou a você o valor inestimável do acolhimento e do serviço amoroso, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você refinou um olhar sensível para o bem-estar coletivo, buscando criar harmonia para aplacar as tensões do mundo exterior. O seu aprendizado central foi compreender que a sua realização pessoal está intimamente conectada à sua habilidade de transformar ambientes em espaços de paz.</p>
       <p style="margin-bottom: 20px;">Ao abraçar esse papel de guardiã e protetora, você construiu uma base de respeito que se tornou o seu maior patrimônio moral, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A sua lição fundamental foi a de que o amor é uma escolha ativa e realizadora. Você emergiu deste ciclo com uma maturidade emocional admirável, pronta para liderar através do afeto e da retidão.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "OUQwazhlSG9INlE "
     },
       7: {
      conteudo:`<h3>1º Ciclo 7 - O Seu Mergulho no Conhecimento, Intuição e Reflexão</h3>
@@ -2640,7 +2640,7 @@ videoID: "F8bg1CTQ9HI "
       <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida foi marcado por uma natureza introspectiva, seletiva e inteiramente voltada para a busca de respostas profundas, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Durante a sua juventude, você frequentemente preferiu o silêncio da reflexão, os livros e o prazer do estudo à agitação superficial, descobrindo que a sua mente analítica era capaz de ler as pessoas e perceber verdades ocultas.</p>
       <p style="margin-bottom: 20px;">Este período desenvolveu em você uma intuição poderosíssima e uma capacidade de observação extremamente aguçada, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você aprendeu cedo a valorizar a qualidade dos seus pensamentos, agindo com uma cautela sábia. O foco deste ciclo foi o seu autoconhecimento e a descoberta de que o seu saber especializado é a sua maior ferramenta de poder pessoal.</p>
       <p style="margin-bottom: 20px;">Ao cultivar esse refinamento mental, você preparou o terreno para se tornar uma especialista e referência naquilo que faz, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A lição foi entender que as grandes verdades exigem tempo e quietude. Você concluiu este ciclo com uma integridade intelectual inatacável, sabendo que o conhecimento é o seu caminho para o topo.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "b1pzTjJ6RTVYc1E "
     },
       8: {
      conteudo:`<h3>1º Ciclo 8 - A Lapidação da sua Liderança e Visão de Sucesso</h3>
@@ -2648,7 +2648,7 @@ videoID: "F8bg1CTQ9HI "
       <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida trouxe para você desafios e estímulos precoces relacionados ao mundo da realização material, do poder e da gestão estratégica, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Desde jovem, você demonstrou uma ambição saudável, uma mente prática e uma determinação incomum para conquistar o seu próprio espaço e ser reconhecida pela sua competência.</p>
       <p style="margin-bottom: 20px;">Este período ensinou a você que a sua força de vontade, quando unida à disciplina, é plenamente capaz de transformar seus objetivos em conquistas tangíveis, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você descobriu um talento nato para administrar situações complexas e assumir responsabilidades. O aprendizado central foi equilibrar a busca pela independência financeira com a sua integridade ética.</p>
       <p style="margin-bottom: 20px;">Ao consolidar essa mentalidade realizadora e forte, você desenvolveu uma resiliência impressionante, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A lição foi perceber que a sua capacidade de realização é uma ferramenta de transformação. Você emergiu deste ciclo pronta para comandar grandes destinos, consciente de que nasceu para concretizar obras de valor.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "QkFtcmVXMDlrOU0 "
     },
       9: {
      conteudo:`<h3>1º Ciclo 9 - A Descoberta da sua Sabedoria Generosa e Humanitária</h3>
@@ -2656,7 +2656,7 @@ videoID: "F8bg1CTQ9HI "
       <p style="margin-bottom: 20px;">O seu primeiro ciclo de vida foi marcado por uma sensibilidade extraordinária, idealismo e uma generosidade que chamava a atenção, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Durante a sua juventude, você demonstrou uma compreensão das dores e necessidades humanas que transcendia a sua idade, agindo com uma compaixão natural que a fazia se importar sinceramente com o bem-estar coletivo.</p>
       <p style="margin-bottom: 20px;">Este período trouxe para você lições profundas sobre desapego, tolerância e a arte do perdão, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você aprendeu a enxergar a vida a partir de uma perspectiva ampla e universal, desenvolvendo uma consciência ética refinada e compreendendo que você veio ao mundo para atuar como um canal de sabedoria e luz.</p>
       <p style="margin-bottom: 20px;">Ao abraçar essa natureza acolhedora e sábia, você conquistou o respeito e a admiração de pessoas de todas as origens, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A lição foi entender que o seu verdadeiro sucesso está ligado ao impacto positivo que você causa na vida alheia. Você concluiu este ciclo com uma alma madura, pronta para liderar pelo exemplo e pela generosidade.</p>`,
-videoID: "F8bg1CTQ9HI "
+videoID: "dFlOWUkxbXM3VGc "
     },
       11: {
      conteudo:`<h3>1º Ciclo 11 - O Despertar da sua Intuição Visionária e Inspiração</h3>
