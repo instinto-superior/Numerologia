@@ -5094,18 +5094,47 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
     // =========================================================================
     // 2. TUDO O QUE É TEMPO / MOMENTO (Ciclos, Desafios 1 e 2, Ano, Trânsito)
     // =========================================================================
-    videosMomento.push(
+
+
+const resolverSeguro = (raw) => {
+        if (!raw || typeof raw !== "string") return "";
+        const limpo = raw.trim();
+        if (!limpo) return "";
+        if (typeof resolverIDVideoMomento === "function") {
+            return resolverIDVideoMomento(limpo);
+        }
+        if (typeof window.desembaralharID === "function") {
+            return String(window.desembaralharID(limpo) || "").trim();
+        }
+        return decodificarIDSeguro(limpo);
+    };
+
+    const itemCiclo = (fase, num, titulo) => {
+        if (num === undefined || num === null) return [];
+        const rawID = textos?.ciclos?.[fase]?.[num]?.videoID;
+        const idDec = resolverSeguro(rawID);
+        return idDec ? [{ titulo, videoIDDireto: idDec }] : [];
+    };
+
+    const itemMomento = (fase, num, titulo) => {
+        if (num === undefined || num === null) return [];
+        const rawID = textos?.momentos?.[fase]?.[num]?.videoID;
+        const idDec = resolverSeguro(rawID);
+        return idDec ? [{ titulo, videoIDDireto: idDec }] : [];
+    };
+
+    
+videosMomento.push(
         ...clipeSeDisponivel("ciclos", "Ciclos de Vida"),
-        { titulo: "1° Ciclo de Vida", valor: res.ciclos?.[1], objeto: textos.ciclos },
-        { titulo: "2° Ciclo de Vida", valor: res.ciclos?.[2], objeto: textos.ciclos },
-        { titulo: "3° Ciclo de Vida", valor: res.ciclos?.[3], objeto: textos.ciclos },
+        ...itemCiclo(1, res.ciclos?.[1], "1° Ciclo de Vida"),
+        ...itemCiclo(2, res.ciclos?.[2], "2° Ciclo de Vida"),
+        ...itemCiclo(3, res.ciclos?.[3], "3° Ciclo de Vida"),
 
         ...clipeSeDisponivel("momentos", "Momentos Decisivos"),
-        { titulo: "1° Momento Decisivo", valor: res.momentos?.[1], objeto: textos.momentos },
-        { titulo: "2° Momento Decisivo", valor: res.momentos?.[2], objeto: textos.momentos },
-        { titulo: "3° Momento Decisivo", valor: res.momentos?.[3], objeto: textos.momentos },
-        { titulo: "4° Momento Decisivo", valor: res.momentos?.[4], objeto: textos.momentos },
-
+        ...itemMomento(1, res.momentos?.[1], "1° Momento Decisivo"),
+        ...itemMomento(2, res.momentos?.[2], "2° Momento Decisivo"),
+        ...itemMomento(3, res.momentos?.[3], "3° Momento Decisivo"),
+        ...itemMomento(4, res.momentos?.[4], "4° Momento Decisivo"),
         ...clipeSeDisponivel("desafios", "Desafios de Jornada"),
 // 1° Desafio de Jornada (fase 1)
         ...(() => {
