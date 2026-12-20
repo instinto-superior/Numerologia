@@ -3419,12 +3419,11 @@ function verificarGêneroEGerar() {
         
         
         
-function gerarMapaCompleto() {
+function gerarMapaCompleto(generoAtual) {
+if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
+    
     const nomeRaw = document.getElementById("nome").value.trim();
-       // NOVO: Captura o nome de casado
-   
     const dataRaw = document.getElementById("data").value; // Agora vem como DD/MM/AAAA
-// IMPLEMENTAÇÃO APENAS:
 
     if (!nomeRaw || !dataRaw) return alert("Por favor, preencha todos os dados.");
 
@@ -3435,322 +3434,302 @@ function gerarMapaCompleto() {
     var dia = parseInt(partes[0], 10);
     var mes = parseInt(partes[1], 10);
     var ano = parseInt(partes[2], 10);
-// --- CÁLCULO DE IDADE CRONOLÓGICA (ALINHAMENTO PREMIUM) ---
-const agora = new Date();
-const dtNasci = new Date(ano, mes - 1, dia); // Usa as variáveis que você já criou
 
-let idadeCronologica = agora.getFullYear() - dtNasci.getFullYear();
-if (agora < new Date(agora.getFullYear(), dtNasci.getMonth(), dtNasci.getDate())) {
-    idadeCronologica--; // Ainda não fez aniversário este ano
-}
-// ---------------------------------------------------------
-    // Agora o celular aceita QUALQUER dia (25, 26, 31...) porque é apenas TEXTO.
+    // --- CÁLCULO DE IDADE CRONOLÓGICA (ALINHAMENTO PREMIUM) ---
+    const agora = new Date();
+    const dtNasci = new Date(ano, mes - 1, dia); 
+
+    let idadeCronologica = agora.getFullYear() - dtNasci.getFullYear();
+    if (agora < new Date(agora.getFullYear(), dtNasci.getMonth(), dtNasci.getDate())) {
+        idadeCronologica--; 
+    }
     
-    var diaRed = reduzir(dia);
-    var mesRed = reduzir(mes);
-    var anoRed = reduzir(ano);
+    var diaRed = reduzirPuro(dia);
+    var mesRed = reduzirPuro(mes);
+    var anoRed = reduzirPuro(ano);
 
     let nomesArray = nomeRaw.toUpperCase().split(/\s+/);
 
-    // Variáveis de soma (Sua lógica original)
     let sV = 0, sC = 0, sE = 0;
     let contagem = {1:0,2:0,3:0,4:0,5:0,6:0,7:0,8:0,9:0};
     let usados = new Set();
-
-
-
     
-    
-    // O resto do seu código segue igual...
-// IMPLEMENTAÇÃO APENAS:
-const nomeParaCalculo = tratarNomeParaCalculo(nomeRaw);
+    const nomeParaCalculo = tratarNomeParaCalculo(nomeRaw);
         
-          // Adicione o toUpperCase() aqui também para a tabela reconhecer as letras!
-nomesArray = nomeParaCalculo.toUpperCase().split(/\s+/);
-            // Essência: 1ª letra de cada nome
-            nomesArray.forEach(n => { sE += calcularValorLetra(n[0]); });
-// COLE ESTE NOVO BLOCO:
-const radicaisWConsoante = ["WAGN", "WALD", "WAND", "WALT", "WALP", "WERNER", "WOLN", "WALM", "WALY"];
-const nomeBaseParaW = nomeRaw.toUpperCase().trim();
+    nomesArray = nomeParaCalculo.toUpperCase().split(/\s+/);
+    nomesArray.forEach(n => { sE += calcularValorLetra(n[0]); });
 
-for (let l of nomeRaw.toUpperCase()) {
-    const v = calcularValorLetra(l);
-    if (v > 0) {
-        const base = l.normalize("NFD")[0];
-        
-        if(tabela[base]) { 
-            contagem[tabela[base]]++; 
-            usados.add(tabela[base]); 
-        }
+    const radicaisWConsoante = ["WAGN", "WALD", "WAND", "WALT", "WALP", "WERNER", "WOLN", "WALM", "WALY"];
+    const nomeBaseParaW = nomeRaw.toUpperCase().trim();
 
-        let ehVogal = false;
-        if (vogais.includes(base)) {
-            ehVogal = true;
-        } 
-        else if (base === 'W') {
-            const temSomDeV = radicaisWConsoante.some(rad => nomeBaseParaW.startsWith(rad));
-            ehVogal = !temSomDeV; 
-        }
+    for (let l of nomeRaw.toUpperCase()) {
+        const v = calcularValorLetra(l);
+        if (v > 0) {
+            const base = l.normalize("NFD")[0];
+            
+            if(tabela[base]) { 
+                contagem[tabela[base]]++; 
+                usados.add(tabela[base]); 
+            }
 
-        if (ehVogal) {
-            sV += v;
-        } else {
-            sC += v;
+            let ehVogal = false;
+            if (vogais.includes(base)) {
+                ehVogal = true;
+            } 
+            else if (base === 'W') {
+                const temSomDeV = radicaisWConsoante.some(rad => nomeBaseParaW.startsWith(rad));
+                ehVogal = !temSomDeV; 
+            }
+
+            if (ehVogal) {
+                sV += v;
+            } else {
+                sC += v;
+            }
         }
     }
-}
 
-           // Onde era: const exp = reduzir(sV + sC);
-const exp = calcularNumerologia(sV + sC, true); // Aceita Mestre
+    // Ajustado para usar reduzirPuro:
+    const exp = reduzirPuro(sV + sC);
+    const mot = reduzirPuro(sV);
+    const faltantes = Object.keys(contagem).filter(k => contagem[k] === 0);
 
-// Onde era: const mot = reduzir(sV);
-const mot = calcularNumerologia(sV, true); // Aceita Mestre
-            const faltantes = Object.keys(contagem).filter(k => contagem[k] === 0);
+    // --- NOVO CÁLCULO DE DÉFICIT DE COMPORTAMENTO ---
+    const diaReduzido = reduzirPuro(dia); 
+    const cvCalculado = calcularCVLinear(dia, mes, ano);
 
-// --- NOVO CÁLCULO DE DÉFICIT DE COMPORTAMENTO ---
-const diaReduzido = reduzir(dia); 
-// Onde era: const cvCalculado = reduzir(dia + mes + ano);
-const cvCalculado = calcularCVLinear(dia, mes, ano);
+    // Ajustado para usar reduzirPuro:
+    const propCalculado = reduzirPuro(cvCalculado + exp);
 
-// Onde era: const propCalculado = reduzir(cvCalculado + exp);
-const propCalculado = calcularNumerologia(cvCalculado + exp, true); // Aceita Mestre
+    const pilaresOcultos = [propCalculado, cvCalculado, exp, mot];
+    let deficitsOcultos = [];
 
-// Usamos as variáveis locais porque o objeto 'res' ainda vai ser criado abaixo
-const pilaresOcultos = [propCalculado, cvCalculado, exp, mot];
-let deficitsOcultos = [];
+    pilaresOcultos.forEach((num, index) => {
+        if (pilaresOcultos.indexOf(num) !== index && !deficitsOcultos.includes(num)) {
+            deficitsOcultos.push(num);
+        }
+    });
 
-pilaresOcultos.forEach((num, index) => {
-    if (pilaresOcultos.indexOf(num) !== index && !deficitsOcultos.includes(num)) {
-        deficitsOcultos.push(num);
-    }
-});
+    let diaR = reduzirPuro(dia);
+    let mesR = reduzirPuro(mes);
+    let anoReferencia = (agora < new Date(agora.getFullYear(), mes - 1, dia)) ? agora.getFullYear() - 1 : agora.getFullYear();
+    let resultadoAnoPessoal = reduzirPuro(diaR + mesR + reduzirPuro(anoReferencia));
+    let vTransitoCalculado = "--";   
 
-let diaR = reduzir(dia);
-let mesR = reduzir(mes);
-// O Ano de referência para o Ano Pessoal depende se o aniversário já passou
-let anoReferencia = (agora < new Date(agora.getFullYear(), mes - 1, dia)) ? agora.getFullYear() - 1 : agora.getFullYear();
-let resultadoAnoPessoal = reduzir(diaR + mesR + reduzir(anoReferencia));
- let vTransitoCalculado = "--";   
-
-
-// --- LÓGICA DE EXECUÇÃO: EQUILÍBRIO (Início e Conclusão) ---
-
-// --- DENTRO DA gerarMapaCompleto ---
 let numInicio = 0; 
-let numFim = 0;
-let txtFinalInic = "";
-let txtFinalConc = "";
+    let numFim = 0;
+    let chaveCombinacao = "";
+    let combinacaoEquilibrio = null;
+    let txtFinalInic = "";
+    let txtFinalConc = "";
 
-if (nomesArray && nomesArray.length > 0) {
-    const letraInicio = nomesArray[0][0]; 
-    const letraFim = nomesArray[nomesArray.length - 1].slice(-1); 
+    if (nomesArray && nomesArray.length > 0) {
+        const letraInicio = nomesArray[0][0]; 
+        const letraFim = nomesArray[nomesArray.length - 1].slice(-1); 
 
-    // Pega as chaves completas: ex "3_intuitivo_neutro"
-    const chaveInic = obterChaveMestra(letraInicio);
-    const chaveConc = obterChaveMestra(letraFim);
+        numInicio = reduzirPuro(calcularValorCabalisticoCompleto(letraInicio));
+        numFim = reduzirPuro(calcularValorCabalisticoCompleto(letraFim));
+        chaveCombinacao = `${numInicio}-${numFim}`;
 
-    numInicio = calcularValorCabalisticoCompleto(letraInicio);
-    numFim = calcularValorCabalisticoCompleto(letraFim);
+        const mapaCombinacoes = (typeof bancoEquilibrioUnificado !== "undefined" && bancoEquilibrioUnificado)
+            ? bancoEquilibrioUnificado.combinacoes
+            : null;
 
-    // BUSCA NO BANCO (Verifique se o nome é bancoEquilibrio ou bancoEquilibrioUnificado)
-    // Adicionei um console.log para você ver no F12 se a chave está certa
-    console.log("Buscando chaves:", chaveInic, chaveConc);
-
-    if(typeof bancoEquilibrioUnificado !== 'undefined'){
-        txtFinalInic = bancoEquilibrioUnificado.inicio[chaveInic] || "Texto não encontrado para: " + chaveInic;
-        txtFinalConc = bancoEquilibrioUnificado.conclusao[chaveConc] || "Texto não encontrado para: " + chaveConc;
+        if (mapaCombinacoes && mapaCombinacoes[chaveCombinacao]) {
+            combinacaoEquilibrio = mapaCombinacoes[chaveCombinacao];
+            txtFinalInic = combinacaoEquilibrio.conteudo || "";
+            txtFinalConc = combinacaoEquilibrio.conteudo || "";
+        } else {
+            txtFinalInic = "Combinação não encontrada para: " + chaveCombinacao;
+            txtFinalConc = "Combinação não encontrada para: " + chaveCombinacao;
+        }
     }
+
+
+    
+    const dadosPlanosParaPainel = calcularDadosPlanos(nomeRaw);
+    const nomesAmigaveisPlanos = { fisico: "Físico", mental: "Mental", emocional: "Emocional", intuitivo: "Intuitivo" };
+    
+    const planoChaveDominante = Object.keys(dadosPlanosParaPainel.soma).reduce((a, b) => 
+        dadosPlanosParaPainel.soma[a] > dadosPlanosParaPainel.soma[b] ? a : b
+    );
+    const vPlanoDominanteNome = nomesAmigaveisPlanos[planoChaveDominante];
+
+    const idadeParaTrânsito = idadeCronologica; 
+    const partesDoNome = nomeParaCalculo.toUpperCase().split(/\s+/);
+    let somaTransitoFisico = 0;
+    partesDoNome.forEach(p => {
+        let t = [];
+        for(let l of p) { 
+            let v = calcularValorLetra(l); 
+            for(let i=0; i<v; i++) t.push(l); 
+        }
+        let letraAtiva = t[idadeParaTrânsito % t.length];
+        if(letraAtiva) somaTransitoFisico += calcularValorLetra(letraAtiva);
+    });
+    const vTrânsitoFinal = reduzirPuro(somaTransitoFisico);
+
+    const dadosPlanos = calcularDadosPlanos(nomeRaw); 
+    const perfilChave = dadosPlanos.dominantePerfil; 
+    const vPerfilNomes = {
+        criativo: "CRIATIVIDADE",
+        indeciso: "INDECISÃO",
+        neutro: "NEUTRALIDADE"
+    };
+    const valorPerfilNativoTexto = vPerfilNomes[perfilChave] || "Não Definido";
+
+    const piramideVida = gerarPiramide(nomeRaw);
+    const regenteVida = piramideVida.at(-1)[0];    
+
+const candidatosInclinacao = Object.keys(contagem)
+    .filter(num => contagem[num] >= 3)
+    .map(Number);
+
+let inclinacoesPrincipais = [];
+if (candidatosInclinacao.length > 0) {
+    const maiorFreqInclinacao = Math.max(...candidatosInclinacao.map(n => contagem[n] || 0));
+    inclinacoesPrincipais = candidatosInclinacao
+        .filter(n => (contagem[n] || 0) === maiorFreqInclinacao)
+        .sort((a, b) => a - b);
+}
+    
+    res = {
+        dia: dia,
+        mesNascimento: mes, 
+        motivacao: mot, 
+        influencia: reduzirPuro(sC), 
+        Personalidade: exp, 
+        comportamento: reduzirPuro(dia), 
+        CaminhodeVida: cvCalculado, 
+        "Propósito": propCalculado, 
+        Maturidade: propCalculado, 
+        Relacionamento: reduzirPuro(propCalculado), 
+        essencia: reduzirPuro(sE), 
+        talento: reduzirPuro(mot + exp), 
+        equilibrio: {
+            inicio: numInicio,
+            fim: numFim,
+            chave: chaveCombinacao,
+            txtFinalInic: txtFinalInic,
+            txtFinalConc: txtFinalConc,
+            conteudo: combinacaoEquilibrio ? combinacaoEquilibrio.conteudo : "",
+            videoID: combinacaoEquilibrio ? combinacaoEquilibrio.videoID : ""
+        },
+        
+        deficiencias: faltantes.map(d => reduzirPuro(d)), 
+        deficitRecorrente: reduzirPuro(dia), 
+        deficitsOcultos: deficitsOcultos.map(d => reduzirPuro(d)), 
+        inclinacoes: inclinacoesPrincipais,
+        subconsciente: 9 - faltantes.length,
+        
+        ciclos: {
+            1: reduzirPuro(mes), 
+            2: reduzirPuro(dia), 
+            3: reduzirPuro(ano)
+        },
+        
+        momentos: {
+            1: reduzirPuro(dia + mes), 
+            2: reduzirPuro(dia + ano), 
+            3: reduzirPuro(reduzirPuro(dia + mes) + reduzirPuro(dia + ano)), 
+            4: reduzirPuro(mes + ano)
+        },
+        
+        desafios: {
+            1: Math.abs(reduzirPuro(dia) - reduzirPuro(mes)), 
+            2: Math.abs(reduzirPuro(dia) - reduzirPuro(ano)), 
+            3: Math.abs(Math.abs(reduzirPuro(dia) - reduzirPuro(mes)) - Math.abs(reduzirPuro(dia) - reduzirPuro(ano)))
+        },
+        anoPessoal: resultadoAnoPessoal,
+        proximoAnoPessoal: reduzirPuro(resultadoAnoPessoal + 1),
+
+        planoDominanteNome: vPlanoDominanteNome,
+        perfilNativoTexto: valorPerfilNativoTexto,
+        transitoFinal: vTrânsitoFinal,
+        regentePiramide: regenteVida    
+    };
+
+
+
+if (res && typeof res === "object" && !res.nomeRaw) {
+    res.nomeRaw = nomeRaw;
 }
 
 
-
-const res = {
-    dia: dia,
-     mesNascimento: mes, 
-    motivacao: mot, // Já calculado com Mestre
-    influencia: calcularNumerologia(sC, false), // Personalidade/Influência aceita Mestre
-    Personalidade: exp, // Já calculado com Mestre
-    comportamento: calcularNumerologia(dia, false), // Comportamento reduz para 1-9
-    CaminhodeVida: cvCalculado, // Já calculado com Mestre
-    "Propósito": propCalculado, // Já calculado com Mestre
-    Maturidade: propCalculado, 
-    Relacionamento: calcularNumerologia(propCalculado, false), // Relacionamento SEMPRE reduz (1-9)
-    essencia: calcularNumerologia(sE, true), // Essência aceita Mestre
-    talento: calcularNumerologia(mot + exp, true), // Talento Oculto aceita Mestre
-     equilibrio: {  inicio: numInicio,  fim: numFim,   txtFinalInic: txtFinalInic,   txtFinalConc: txtFinalConc  },
     
+    res.numEquilibrioInicio = numInicio; 
+    res.numEquilibrioFim = numFim;
 
-    deficiencias: faltantes.map(d => reduzirPuro(d)), 
-    deficitRecorrente: calcularNumerologia(dia, false), 
-    deficitsOcultos: deficitsOcultos.map(d => reduzirPuro(d)), 
-    inclinacoes: Object.keys(contagem).filter(num => contagem[num] >= 3).map(Number).sort((a, b) => a - b),
-    subconsciente: 9 - faltantes.length,
-    
-    // CICLOS: Geralmente 1 a 9
-    ciclos: {
-        1: calcularNumerologia(mes, false), 
-        2: calcularNumerologia(dia, false), 
-        3: calcularNumerologia(ano, false)
-    },
-    
-    // MOMENTOS DECISIVOS (Pináculos): ACEITAM 11 e 22
-    momentos: {
-        1: calcularNumerologia(dia + mes, true), 
-        2: calcularNumerologia(dia + ano, true), 
-        3: calcularNumerologia(calcularNumerologia(dia + mes, true) + calcularNumerologia(dia + ano, true), true), 
-        4: calcularNumerologia(mes + ano, true)
-    },
-    
-// Cálculo dos Desafios (Garantindo resultado de 0 a 8)
-desafios: {
-    // Desafio 1: Diferença entre Dia e Mês (Reduzidos a 1-9)
-    1: Math.abs(reduzirPuro(dia) - reduzirPuro(mes)), 
-
-    // Desafio 2: Diferença entre Dia e Ano (Reduzidos a 1-9)
-    2: Math.abs(reduzirPuro(dia) - reduzirPuro(ano)), 
-
-    // Desafio 3: Diferença entre os resultados acima (Sempre 0 a 8)
-    3: Math.abs(Math.abs(reduzirPuro(dia) - reduzirPuro(mes)) - Math.abs(reduzirPuro(dia) - reduzirPuro(ano)))
-},
- anoPessoal: resultadoAnoPessoal,
- proximoAnoPessoal: reduzir(resultadoAnoPessoal + 1) 
-};
-
-
-    // ADICIONE ESTAS DUAS LINHAS ABAIXO:
-res.numEquilibrioInicio = numInicio; 
-res.numEquilibrioFim = numFim;
-
-
-// --- 1. PRIMEIRO: Calcula a Habilidade/Deficiência Científica ---
 const dadosCientificos = calcularHabilidadeEspecialCientifica(nomeRaw);
 
-// Criamos a variável vHabDefFinal que a lista está pedindo
-let vHabDefFinal = "Equilibrado"; 
-
-if (dadosCientificos) {
-    // IMPORTANTE: Use crases (backticks) para que o ${} funcione corretamente
-    vHabDefFinal = `${dadosCientificos.letraOriginal} (${dadosCientificos.numero})`;
+let vHabDefFinal = "Equilibrado";
+if (dadosCientificos && Array.isArray(dadosCientificos.numeros) && dadosCientificos.numeros.length > 0) {
+    // Ex.: "4 / 6" quando empatar, ou apenas "4" quando for único
+    vHabDefFinal = dadosCientificos.numeros.join(" / ");
 }
-const introProfissionalTexto = `
-    <div style="margin-bottom: 15px; text-align: justify; line-height: 1.3;">
-​<p>A verdadeira realização profissional não acontece por acaso, mas através do alinhamento preciso entre sua <strong>Engenharia de Personalidade</strong> e as demandas concretas do mundo material. Muitas vezes, a sensação de estagnação, o cansaço excessivo ou a invisibilidade no mercado são apenas os resultados diretos de atuar em frequências que não pertencem ao seu código original. Para que a prosperidade se manifeste, é indispensável que a sua ocupação seja o reflexo externo da sua estrutura numérica interna, permitindo que o trabalho deixe de ser um esforço de resistência e se torne um fluxo natural de expansão.</p>
-​<p>Nesta seção, decodificamos os pontos de convergência do seu mapa para identificar o seu <strong>"Locus de Potência"</strong>. O cálculo realizado não é genérico; ele cruza a força da sua Motivação, o propósito do seu Caminho de Vida, a capacidade de entrega da sua Expressão e, fundamentalmente, a <strong>Vibração do seu Dia de Nascimento</strong>. Este último elemento atua como o seu talento inato, a ferramenta prática que você trouxe para manejar a realidade. Ao unificar esses pilares, revelamos as áreas de atuação onde você encontrará o caminho de menor resistência para atingir o reconhecimento e a estabilidade financeira.</p>
-​<p>Apresentamos a seguir um mapeamento estratégico dividido em quatro eixos fundamentais: a sua <strong>Zona de Sucesso Absoluto</strong>, com as 30 profissões de maior ressonância com seu gráfico; o <strong>Guia de Formação Recomendada</strong>, indicando os caminhos acadêmicos ou técnicos mais eficazes; as opções de <strong>Entrada Imediata via CLT</strong>, para quem busca segurança e inserção rápida; e o seu <strong>Campo de Afinidade Cotidiana</strong>, que descreve as atividades onde sua energia melhor se adapta no dia a dia. Cada sugestão foi filtrada para garantir que sua base concreta de talentos esteja a serviço de resultados palpáveis.</p>
-​<p style="font-style: italic; color: #666;">Utilize este diagnóstico como uma bússola técnica para suas próximas escolhas de carreira, novos empreendimentos ou transições estratégicas, garantindo que cada passo esteja fundamentado em sua real matriz de sucesso.</p>
-    </div>
-`;
-// --- LOGICA DAS PROFISSÕES (ADICIONE ISSO LOGO APÓS O OBJETO 'res') ---
-const aptidao = calcularAptidaoProfissional(res); // Aqui calculamos os números repetidos
 
-const blocoProfissionalHTML = calcularAptidaoProfissional(res);
-const htmlProfissao = calcularAptidaoProfissional(res);
-// --- 1. CÁLCULOS DE APOIO (RODANDO ANTES DO PAINEL) ---
-const dadosDesejoObj = calcularDesejoOculto(nomeRaw);
-const nomeParaTalento = nomeRaw.split(' ')[0];
+
+
+   // const dadosDesejoObj = calcularDesejoOculto(nomeRaw);
+    const nomeParaTalento = nomeRaw.split(' ')[0];
    
-// Exemplo de uso:
+    const coresPlanosDinamicas = {
+        fisico: "#e74c3c",    
+        mental: "#3498db",    
+        emocional: "#2ecc71", 
+        intuitivo: "#b8860b"  
+    };
 
-// --- CÁLCULO DO PLANO DOMINANTE PARA O PAINEL ---
-// --- SEU BLOCO DE CÁLCULO ATUALIZADO COM CORES ---
-const dadosPlanosParaPainel = calcularDadosPlanos(nomeRaw);
-const nomesAmigaveisPlanos = { fisico: "Físico-Material", mental: "Mental-Racional", emocional: "Emocional-Afetivo", intuitivo: "Intuitivo-Percepção" };
+    const vCorPlanoDominante = coresPlanosDinamicas[planoChaveDominante]; 
 
-// Mapa de cores seguindo o padrão do seu relatório
-const coresPlanosDinamicas = {
-    fisico: "#e74c3c",    // Vermelho
-    mental: "#3498db",    // Azul
-    emocional: "#2ecc71", // Verde
-    intuitivo: "#b8860b"  // Dourado/Gold
-};
+    let vDeficitFinal = [res.deficitRecorrente, ...(res.deficitsOcultos || [])].filter(x => x).join(" · ") || "--";
+   // let vDesejoFinal = (dadosDesejoObj && dadosDesejoObj.numero) ? dadosDesejoObj.numero : "--";
 
-const planoChaveDominante = Object.keys(dadosPlanosParaPainel.soma).reduce((a, b) => 
-    dadosPlanosParaPainel.soma[a] > dadosPlanosParaPainel.soma[b] ? a : b
-);
+    const vTextosPerfil = {
+        criativo: ` <p>"Sua mente possui mais Criatividade"</p>`,
+        indeciso: ` <p>"A indecisão toma conta da sua expressão"</p>`,
+        neutro: ` <p>"Sua essência possui equilíbrio nas decisões"</p>`
+    };
 
-const vPlanoDominanteNome = nomesAmigaveisPlanos[planoChaveDominante];
-const vCorPlanoDominante = coresPlanosDinamicas[planoChaveDominante]; // <--- NOVA VARIÁVEL DE COR
+    const vCoresPerfil = {
+        criativo: "#827108", 
+        indeciso: "#e74c3c", 
+        neutro: "#7f8c8d"    
+    };
 
-// --- 2. CÁLCULO DO TRÂNSITO (EXTRAÇÃO MANUAL RÁPIDA) ---
-// Precisamos dessa lógica aqui para o valor aparecer no painel lá no topo
-const idadeParaTrânsito = idadeCronologica; 
-const partesDoNome = nomeParaCalculo.toUpperCase().split(/\s+/);
-let somaTransitoFisico = 0;
-partesDoNome.forEach(p => {
-    let t = [];
-    for(let l of p) { 
-        let v = calcularValorLetra(l); 
-        for(let i=0; i<v; i++) t.push(l); 
-    }
-    let letraAtiva = t[idadeParaTrânsito % t.length];
-    if(letraAtiva) somaTransitoFisico += calcularValorLetra(letraAtiva);
-});
-const vTrânsitoFinal = reduzirPuro(somaTransitoFisico); // Simplificado para o painel
-
-// --- 3. PREPARAÇÃO DE TEXTOS PARA O PAINEL ---
-let vDeficitFinal = [res.deficitRecorrente, ...(res.deficitsOcultos || [])].filter(x => x).join(" · ") || "--";
-let vDesejoFinal = (dadosDesejoObj && dadosDesejoObj.numero) ? dadosDesejoObj.numero : "--";
-
-// Executa o cálculo dos planos para obter o Perfil Nativo
-
-
-// 1. Cálculos do Plano e Perfil (Corrigido para não dar erro de 'not defined')
-const dadosPlanos = calcularDadosPlanos(nome.value || nome); // Mudei para 'dadosPlanos'
-const perfilChave = dadosPlanos.dominantePerfil; 
-
-// Objeto com os nomes traduzidos para exibição
-const vPerfilNomes = {
-    criativo: "CRIATIVO-PRODUTIVO",
-    indeciso: "INDECISO-CONFUSO",
-    neutro: "NEUTRO-EQUILIBRADO"
-};
-
-// Configuração Visual do Perfil (Cores e Textos)
-const vTextosPerfil = {
-    criativo: ` <p>"Sua mente possui mais Criatividade"</p>`,
-    indeciso: ` <p>"A indecisão toma conta da sua expressão"</p>`,
-    neutro: ` <p>"Sua essência possui equilíbrio nas decisões"</p>`
-};
-
-const vCoresPerfil = {
-    criativo: "#827108", // Dourado 
-    indeciso: "#e74c3c", // Vermelho
-    neutro: "#7f8c8d"    // Cinza
-};
-
-// AQUI ESTAVA O ERRO: Mudei para usar 'vPerfilNomes' que acabamos de criar acima
-const valorPerfilNativoTexto = vPerfilNomes[perfilChave] || "Não Definido";
-const vCorDoPerfilAtivo = vCoresPerfil[perfilChave] || "#d97a1e";
-const vTextoDescritivoAtivo = vTextosPerfil[perfilChave] || "";
-    
+    const vCorDoPerfilAtivo = vCoresPerfil[perfilChave] || "#d97a1e";
+    const vTextoDescritivoAtivo = vTextosPerfil[perfilChave] || "";
             
-// --- LÓGICA DE DATAS, IDADES E PERÍODOS (ESPELHADO NO ANTIGO) ---
-const anoNasc = ano; // Variável 'ano' que vem do split da data
-const cv = res. CaminhodeVida;
+    const anoNasc = ano; 
+    const cv = res.CaminhodeVida;
 
-// A idade de mudança principal (Maturidade)
-// O cálculo correto para travar a idade de transição:
-const fim1 = 37 - reduzirPuro(res.CaminhodeVida);
-const fim2 = fim1 + 27; // Ciclo 2 dura 27 anos
+    const fim1 = 37 - reduzirPuro(res.CaminhodeVida);
+    const fim2 = fim1 + 27; 
 
-const datasFases = {
-    ciclos: {
-        1: { idade: `0 a ${fim1} anos`, anos: `${anoNasc} a ${anoNasc + fim1}` },
-        2: { idade: `${fim1 + 1} a ${fim2} anos`, anos: `${anoNasc + fim1 + 1} a ${anoNasc + fim2}` },
-        3: { idade: `após ${fim2} anos`, anos: `de ${anoNasc + fim2} em diante` }
-    },
-    momentos: {
-        1: { idade: `0 a ${fim1} anos`, anos: `${anoNasc} a ${anoNasc + fim1}` },
-        2: { idade: `${fim1 + 1} a ${fim1 + 9} anos`, anos: `${anoNasc + fim1 + 1} a ${anoNasc + fim1 + 9}` },
-        3: { idade: `${fim1 + 10} a ${fim1 + 18} anos`, anos: `${anoNasc + fim1 + 10} a ${anoNasc + fim1 + 18}` },
-        4: { idade: `após ${fim1 + 18} anos`, anos: `de ${anoNasc + fim1 + 18} em diante` }
-    },
-    desafios: {
-        1: { idade: `0 a ${fim1} anos`, anos: `${anoNasc} a ${anoNasc + fim1}` },
-        2: { idade: `${fim1 + 1} a ${fim2} anos`, anos: `${anoNasc + fim1 + 1} a ${anoNasc + fim2}` },
-        3: { idade: ``, anos: `Acompanha toda a Vida` }
-    }
-};
+    const datasFases = {
+        ciclos: {
+            1: { idade: `0 a ${fim1} anos`, anos: `${anoNasc} a ${anoNasc + fim1}` },
+            2: { idade: `${fim1 + 1} a ${fim2} anos`, anos: `${anoNasc + fim1 + 1} a ${anoNasc + fim2}` },
+            3: { idade: `após ${fim2} anos`, anos: `de ${anoNasc + fim2} em diante` }
+        },
+        momentos: {
+            1: { idade: `0 a ${fim1} anos`, anos: `${anoNasc} a ${anoNasc + fim1}` },
+            2: { idade: `${fim1 + 1} a ${fim1 + 9} anos`, anos: `${anoNasc + fim1 + 1} a ${anoNasc + fim1 + 9}` },
+            3: { idade: `${fim1 + 10} a ${fim1 + 18} anos`, anos: `${anoNasc + fim1 + 10} a ${anoNasc + fim1 + 18}` },
+            4: { idade: `após ${fim1 + 18} anos`, anos: `de ${anoNasc + fim1 + 18} em diante` }
+        },
+        desafios: {
+            1: { idade: `0 a ${fim1} anos`, anos: `${anoNasc} a ${anoNasc + fim1}` },
+            2: { idade: `${fim1 + 1} a ${fim2} anos`, anos: `${anoNasc + fim1 + 1} a ${anoNasc + fim2}` },
+            3: { idade: ``, anos: `Acompanha toda a Vida` }
+        }
+    };
+
+    const dadosNegativas = detectarNegativas(piramideVida);
+
+
+res.nome = nomeRaw;
+res.dataNascimento = dataRaw;
 // 1. PRIMEIRO: CALCULA TUDO DA PIRÂMIDE (PARA A LINHA 517 NÃO DAR ERRO)
 const piramideVida = gerarPiramide(nomeRaw);
 const regenteVida = piramideVida.at(-1)[0];
