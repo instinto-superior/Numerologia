@@ -3731,9 +3731,7 @@ if (dadosCientificos && Array.isArray(dadosCientificos.numeros) && dadosCientifi
 res.nome = nomeRaw;
 res.dataNascimento = dataRaw;
 // 1. PRIMEIRO: CALCULA TUDO DA PIRÂMIDE (PARA A LINHA 517 NÃO DAR ERRO)
-const piramideVida = gerarPiramide(nomeRaw);
-const regenteVida = piramideVida.at(-1)[0];
-const dadosNegativas = detectarNegativas(piramideVida);
+
 
 
 
