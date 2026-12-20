@@ -902,64 +902,62 @@ const gruposPlanos = {
 
 const coresPlanos = { fisico: "#ff4d4d", mental: "#4da6ff", emocional: "#33cc66", intuitivo: "#ffd633" };
 
+                const mapaMatriz = { 
+            A:1, J:1, S:1, 
+            B:2, K:2, T:2, 
+            C:3, L:3, U:3, Ç:3, 
+            D:4, M:4, V:4, 
+            E:5, N:5, W:5, 
+            F:6, O:6, X:6, 
+            G:7, P:7, Y:7, 
+            H:8, Q:8, Z:8, 
+            I:9, R:9 
+        };
+let generoAtual = "masculino"; // Valor padrão
+
+// Função global blindada para desembaralhar Base64 sem quebrar com IDs normais do YouTube
+if (typeof window.desembaralharID === 'undefined') {
+    window.desembaralharID = function(idEmbaralhado) {
+        if (!idEmbaralhado || typeof idEmbaralhado !== 'string') return null;
+        
+        let str = idEmbaralhado.trim();
+        if (str === "") return null;
+
+        // Se já for um ID típico do YouTube de 11 caracteres (ex: "z1nW3rmNeEI"), retorna direto
+        if (str.length === 11 && !str.includes('=')) {
+            return str;
+        }
+
+        try {
+            // Tenta decodificar de Base64
+            let decodificado = atob(str);
+            return decodificado;
+        } catch (e) {
+            // Se falhar o atob (string não é Base64 válida), retorna a string original com segurança
+            return str;
+        }
+    };
+}
+        
 function calcularValorLetra(letra) {
+    // Remove acentos/diacríticos e mantém somente a letra-base
     const base = letra.normalize("NFD")[0].toUpperCase();
-    const valorBase = tabela[base] || 0;
-    if (!valorBase) return 0;
 
-    let soma = 0, mult = 1, norm = letra.normalize("NFD");
-
-    for (let i = 1; i < norm.length; i++) {
-        const c = norm[i];
-        
-        if (c === "\u0301") soma += 2;          
-        else if (c === "\u0302") soma += 7;     
-        else if (c === "\u0303") soma += 3;     
-        else if (c === "\u0327") soma += 3;     
-        else if (c === "\u030a") soma += 7;     
-        else if (c === "\u0300" || c === "\u0308") mult *= 2; 
-    }
-
-    if (letra.includes("'")) {
-        soma += 2;
-    }
-
-    // AQUI ESTAVA O PROBLEMA:
-    // Você precisa envolver o cálculo final na função reduzir()
-    let resultadoFinal = (valorBase + soma) * mult;
-    
-    return reduzir(resultadoFinal); 
+    // Busca somente o valor da letra na tabela
+    return tabela[base] || 0;
 }
- 
-function valorLetraMatriz(l){
-    let n = l.normalize("NFD");
-    let v = mapaMatriz[n[0].toUpperCase()] ?? 0;
-    let s = 0;
 
-    // Lógica de acentos (Soma)
-    if (n.includes("\u0301")) s = 2;          // Agudo
-    else if (n.includes("\u0302")) s = 7;     // Circunflexo
-    else if (n.includes("\u0303")) s = 3;     // Til
-    else if (n.includes("\u0327")) s = 3;     // Cedilha
-    else if (n.includes("\u030a")) s = 7;     // Grau (°)
-    else if (l.includes("'")) s = 2;          // Apóstrofo
 
-    // Lógica de multiplicadores (Grave ou Trema)
-    return (v + s) * (n.includes("\u0300") || n.includes("\u0308") ? 2 : 1);
-}
-        
-function mascaraData(campo) {
-    let v = campo.value.replace(/\D/g, ""); // Remove tudo que não é número
-    if (v.length > 8) v = v.substring(0, 8);
-    
-    // Adiciona as barras conforme digita
-    if (v.length > 2 && v.length <= 4) {
-        v = v.replace(/^(\d{2})(\d)/, "$1/$2");
-    } else if (v.length > 4) {
-        v = v.replace(/^(\d{2})(\d{2})(\d)/, "$1/$2/$3");
-    }
-    campo.value = v;
-}
+function valorLetraMatriz(l) {
+    // Remove acentos/diacríticos e mantém somente a letra-base
+    const base = l.normalize("NFD")[0].toUpperCase();
+
+    // Busca somente o valor da letra na matriz
+    const v = mapaMatriz[base] ?? 0;
+
+    // Retorna apenas o valor da letra
+    return reduzirPuro(v);
+}        
 
 function tratarNomeParaCalculo(nome) {
     if (!nome) return "";
@@ -1086,6 +1084,7 @@ function calcularDatasVigenciaNegativa(dataNascStr, idadeInicio, duracaoTotal) {
 }        
 
  // Detecta cada triângulo de 9 individualmente (Financeiro)
+// Detecta cada triângulo de 9 individualmente (Financeiro)
 function detectarFinanceirasIndependentes(linhas) {
     let encontrados = [];
     // Percorre até a penúltima linha (porque o triângulo precisa de uma linha abaixo)
@@ -1096,12 +1095,23 @@ function detectarFinanceirasIndependentes(linhas) {
             if (linhas[i][j] === 9 && linhas[i][j + 1] === 9) {
                 
                 // Agora verifica se EXATAMENTE abaixo do primeiro 9 existe outro 9
-                // Na pirâmide, o número abaixo de linhas[i][j] fica em linhas[i+1][j]
                 if (linhas[i + 1][j] === 9) {
                     let offset = Math.floor(i / 2);
+                    let colunaInicioReal = j + offset;
+                    
+                    // Define a largura dinamicamente: 
+                    // Se for o bloco deslocado que abrange duas colunas do topo, define como 2; senão, 1.
+                    // (Você pode ajustar a condição numérica abaixo conforme a coluna exata onde o 4º bloco aparece no seu mapa)
+                    let larguraDinamica = 1;
+                    
+                    // Exemplo de regra se o bloco estiver na faixa da última ocorrência que cruza duas potências:
+                    if (colunaInicioReal >= 20) { // Ajuste o número da coluna se necessário para o seu caso
+                        larguraDinamica = 2;
+                    }
+
                     encontrados.push({
-                        colunaInicio: j + offset,
-                        repeticoes: 2, 
+                        colunaInicio: colunaInicioReal,
+                        repeticoes: larguraDinamica,  
                         linha: i
                     });
                 }
@@ -1167,14 +1177,14 @@ const nomesExibicao = {
     "comportamento": "Tendências de Comportamento",
     "motivacao": "Sua Motivação ",
     "influencia": "Sua Aparencia e Influência ",
-    "Personalidade": "Sua Personalidade de Impacto Real",
+    "Personalidade": "Personalidade",
     "CaminhodeVida": "Caminho de Vida e Destino",
     "Propósito": "Missão, Objetivo ou Propósito",
     "Maturidade": "Sua Fase de Maturidade",
     "Relacionamento": "Seu Número de Relacionamento",
     "anoPessoal": " Seu Ano Pessoal ",
     "essencia": "A Essência da sua Alma",
-    "talento": "Talento ou habilidade Oculta",
+    "talento": "Talento Oculta",
     "equilibrio": "Pilar de Equilíbrio Emocional",
     "inclinacoes": "Suas Inclinações Ocultas",
     "subconsciente": "Seu Mecanismo do Subconsciente",
@@ -1184,11 +1194,11 @@ const nomesExibicao = {
       "Conclusao": "Conclusão"   
 };
 
-function calcularNumerologia(valor, aceitaMestre = true) {
-    let num = parseInt(valor);
+//function calcularNumerologia(valor, aceitaMestre = true) {
+  /*  let num = parseInt(valor);
     if (isNaN(num)) return 0;
 
-    // Criamos um array com todos os potenciais que você deseja preservar
+     Criamos um array com todos os potenciais que você deseja preservar
     const mestresSoberanos = [11, 22, 33, 44, 55, 66, 77, 88, 99];
 
     while (num > 9) {
@@ -1199,7 +1209,7 @@ function calcularNumerologia(valor, aceitaMestre = true) {
         num = String(num).split('').reduce((acc, curr) => acc + parseInt(curr), 0);
     }
     return num;
-}
+} */
         
  // 1. Função que soma a data dígito por dígito (Linear)
 function calcularCVLinear(dia, mes, ano) {
@@ -1209,10 +1219,10 @@ function calcularCVLinear(dia, mes, ano) {
         let digito = parseInt(dataCompleta[i]);
         if (!isNaN(digito)) somaTotal += digito;
     }
-    return reduzirRespeitandoMestres(somaTotal);
+   return reduzirPuro(somaTotal);
 }
 
-function reduzirRespeitandoMestres(num) {
+/*function reduzirRespeitandoMestres(num) {
     const mestresSoberanos = [11, 22, 33, 44, 55, 66, 77, 88, 99];
     
     // Enquanto for maior que 9 e não for um dos nossos números de intensidade
@@ -1220,17 +1230,16 @@ function reduzirRespeitandoMestres(num) {
         num = num.toString().split('').reduce((acc, curr) => acc + parseInt(curr), 0);
     }
     return num;
-}
+}*/
         
-    function reduzir(n) {
+function reduzirPuro(n) {
     if (!n || n === 0) return 0;
     
     // Converte para string e remove sinais ou pontos
     let num = n.toString().replace(/\D/g, "");
     
-    // Enquanto o número for maior que 9 e NÃO for um Número Mestre (11, 22)
-    // Se você NÃO quiser usar números mestres, remova: && num != "11" && num != "22"
-    while (num.length > 1 && num !== "11" && num !== "22") {
+    // Reduz sempre até sobrar apenas um dígito (sem exceção para 11 ou 22)
+    while (num.length > 1) {
         num = num.split("")
                  .reduce((acc, curr) => acc + parseInt(curr), 0)
                  .toString();
@@ -1296,7 +1305,7 @@ function aplicarFiltroNomeComposto(texto) {
 }
         
 // Função para calcular o Desejo Oculto usando a SUA 'tabela' Cabalística
-function calcularDesejoOculto(nome) {
+/*function calcularDesejoOculto(nome) {
     const contagem = {};
     // Limpa o nome e deixa em maiúsculo para bater com a sua const tabela
     const nomeLimpo = nome.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
@@ -1317,8 +1326,121 @@ function calcularDesejoOculto(nome) {
         }
     }
     return { numero: numeroDesejo, qtd: maxRepeticoes };
+}*/
+
+// Função para Talentos Especiais (Baseado no NOME COMPLETO)
+function calcularTalentoEspecial(nomeCompleto) {
+    if (!nomeCompleto || typeof nomeCompleto !== "string") return null;
+
+    const contagem = {};
+    const nomeLimpo = nomeCompleto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
+
+    for (let letra of nomeLimpo) {
+        if (tabela[letra]) { // Espaços, números ou símbolos não entram e não quebram a contagem
+            const num = tabela[letra];
+            contagem[num] = (contagem[num] || 0) + 1;
+        }
+    }
+
+    const frequencias = Object.values(contagem).sort((a, b) => b - a);
+    const maior = frequencias[0] || 0;
+    const segundaMaior = frequencias[1] || 0;
+
+    // Critério: aparece o dobro ou mais vezes que qualquer outro
+    if (maior >= (segundaMaior * 2) && maior > 0) {
+        return Object.keys(contagem).find(key => contagem[key] == maior);
+    }
+    return null;
 }
 
+        
+function resolverBaseTopoOriginal(arcanosTopoOriginal, piramideVida) {
+    if (Array.isArray(arcanosTopoOriginal) && arcanosTopoOriginal.length > 0) {
+        return arcanosTopoOriginal;
+    }
+    if (piramideVida && Array.isArray(piramideVida[0]) && typeof topo === "function") {
+        return topo(piramideVida[0]);
+    }
+    return null;
+}
+
+function obterNumerosNegativas(dadosNegativas, resultados) {
+    const numeros = [];
+
+    if (dadosNegativas && Array.isArray(dadosNegativas.detalhes)) {
+        dadosNegativas.detalhes.forEach(neg => {
+            if (neg === null || neg === undefined) return;
+            const parsed = Number(neg.numero);
+            if (!isNaN(parsed)) numeros.push(parsed);
+        });
+    }
+
+    if (numeros.length === 0) {
+        const extras = [
+            ...(Array.isArray(resultados?.sequenciaNegativa) ? resultados.sequenciaNegativa : (resultados?.sequenciaNegativa !== undefined && resultados?.sequenciaNegativa !== null ? [resultados.sequenciaNegativa] : [])),
+            ...(Array.isArray(resultados?.sequenciasNegativas) ? resultados.sequenciasNegativas : (resultados?.sequenciasNegativas !== undefined && resultados?.sequenciasNegativas !== null ? [resultados.sequenciasNegativas] : [])),
+            ...(Array.isArray(resultados?.bloqueios) ? resultados.bloqueios : (resultados?.bloqueios !== undefined && resultados?.bloqueios !== null ? [resultados.bloqueios] : []))
+        ];
+        extras.forEach(num => {
+            const parsed = Number(num);
+            if (!isNaN(parsed)) numeros.push(parsed);
+        });
+    }
+
+    return numeros;
+}
+
+function extrairBloqueiosComVigencia(
+    dadosNegativas,
+    piramideVida = null,
+    arcanosTopoOriginal = null
+) {
+    const lista = [];
+    if (!dadosNegativas || !Array.isArray(dadosNegativas.detalhes)) {
+        return lista;
+    }
+
+    const baseTopo = (Array.isArray(arcanosTopoOriginal) && arcanosTopoOriginal.length > 0)
+        ? arcanosTopoOriginal
+        : ((piramideVida && Array.isArray(piramideVida[0]) && typeof topo === "function")
+            ? topo(piramideVida[0])
+            : null);
+
+    dadosNegativas.detalhes.forEach(neg => {
+        if (neg === null || neg === undefined) return;
+        const numero = Number(neg.numero);
+        if (isNaN(numero)) return;
+
+        let idadeInicio = Number(neg.idadeInicio);
+        let duracaoTotal = Number(neg.duracaoTotal);
+
+        if ((isNaN(idadeInicio) || isNaN(duracaoTotal)) && Array.isArray(baseTopo) && baseTopo.length > 0) {
+            idadeInicio = 0;
+            duracaoTotal = 0;
+            const colIni = Number(neg.colunaInicio) || 0;
+            const rep = Number(neg.repeticoes) || 0;
+
+            for (let a = 0; a < colIni; a++) {
+                const arcRef = baseTopo[a] || baseTopo[baseTopo.length - 1];
+                idadeInicio += parseInt(String(arcRef)[0], 10) || 1;
+            }
+
+            for (let b = 0; b < rep; b++) {
+                const colReal = colIni + b;
+                const arcAtual = baseTopo[colReal] || baseTopo[baseTopo.length - 1];
+                duracaoTotal += parseInt(String(arcAtual)[0], 10) || 1;
+            }
+        }
+
+        lista.push({
+            numero,
+            idadeInicio: isNaN(idadeInicio) ? null : idadeInicio,
+            idadeFim: (!isNaN(idadeInicio) && !isNaN(duracaoTotal)) ? (idadeInicio + duracaoTotal) : null
+        });
+    });
+
+    return lista;
+}
 
 
         
