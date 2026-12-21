@@ -843,15 +843,6 @@ const tabela = {
         };
         const vogais = ["A","E","I","O","U"];
         
-    const titulosEstrutura = {
-        "FMMM": "Ponto de Equilíbrio",
-        "FFMM": "Dualidade de Potência",
-        "FFFM": "Tripé de Sustentação Ampla",
-        "FMMf": "Equilíbrio com Ponto de Resgate",
-        "Ffff": "Estrutura de Especialização",
-        "FFff": "Binário de Extremos",
-        "FMff": "Pico de Transição Dinâmica"
-    };
 
 
    
@@ -901,6 +892,16 @@ const gruposPlanos = {
 };
 
 const coresPlanos = { fisico: "#ff4d4d", mental: "#4da6ff", emocional: "#33cc66", intuitivo: "#ffd633" };
+        
+    const titulosEstrutura = {
+        "FMMM": "Ponto de Equilíbrio",
+        "FFMM": "Dualidade de Potência",
+        "FFFM": "Tripé de Sustentação Ampla",
+        "FMMf": "Equilíbrio com Ponto de Resgate",
+        "Ffff": "Estrutura de Especialização",
+        "FFff": "Binário de Extremos",
+        "FMff": "Pico de Transição Dinâmica"
+    };
 
                 const mapaMatriz = { 
             A:1, J:1, S:1, 
@@ -2140,29 +2141,28 @@ function montarBarraGrafico(item) {
 function calcularDadosPlanos(nome) {
     let soma = { fisico: 0, mental: 0, emocional: 0, intuitivo: 0 };
     let contPerfil = { criativo: 0, indeciso: 0, neutro: 0 };
-    
-    for(let l of nome.toUpperCase()) {
+
+    for (let l of nome.toUpperCase()) {
         let letraBase = l.normalize("NFD")[0];
         let valor = calcularValorLetra(l);
-        for(let p in gruposPlanos) {
-            if(gruposPlanos[p].includes(letraBase)) {
+        for (let p in gruposPlanos) {
+            if (gruposPlanos[p].includes(letraBase)) {
                 soma[p] += valor;
                 break;
             }
         }
         if (tabelaExpressao[letraBase]) contPerfil[tabelaExpressao[letraBase]]++;
     }
-    
-    // Cria o ranking de potências (do maior para o menor)
+
     const ranking = Object.entries(soma).sort((a, b) => b[1] - a[1]);
-    
-    return { 
-        soma, 
-        maior: ranking[0][1], 
-        contPerfil, 
+
+    return {
+        soma,
+        maior: ranking[0][1],
+        contPerfil,
         dominantePerfil: Object.keys(contPerfil).reduce((a, b) => contPerfil[a] >= contPerfil[b] ? a : b),
-        forcaPrincipal: ranking[0][0], // O plano com mais pontos
-        desafioAtual: ranking[3][0]    // O plano com menos pontos
+        forcaPrincipal: ranking[0][0],
+        desafioAtual: ranking[3][0]
     };
 }
 
@@ -2170,28 +2170,42 @@ function montarHtmlPlanosNatural(nome) {
     const campoGênero = document.getElementById("generoTexto");
     const formatoGênero = campoGênero ? campoGênero.value : "masculino";
 
-    // 1. PRIMEIRISSIMA COISA: Criamos os textos para o navegador já deixar na memória
     const descricoesPerfilMasculino = {
-        criativo: ` <p>"Sua mente possui mais Criatividade"</p><p>Naturalmente você apresenta ideias originais, enxerga a realidade de forma diferenciada e encara imprevistos com otimismo e espontaneidade. Ao analisar problemas complexos, você divide-os em partes menores, focando em soluções eficazes e na adaptação rápida a novas situações.</p><p>Movido por estímulos internos, você demonstra grande motivação pessoal, ignorando rotinas estabelecidas para explorar diversas alternatives. Pelo lado desafiador, você pode manifestar certa arrogância ou rebeldia contra regras, sofrendo com flutuações de humor e desconfiança. Nessa busca constante pelo novo, você corre o risco de perder a noção de tempo ou se deixar envolver por ilusões temporárias.</p>`,
-        indeciso:  ` <p>"A indecisão toma conta da sua expressão"</p><p>Com grande sensibilidade, você demonstra necessidade de atenção, podendo agir de forma dramática ou precipitada sob pressão emocional. Sendo influenciável pelo ambiente, você muda de opinião com frequência e encontra certa dificuldade em agir de forma solitária.</p><p>Revelando um lado sedutor, você pode ser interpretado com inconveniência devido ao excesso de dramatização em suas falas. Ao fortalecer seu caráter, você descobre sua verdadeira identidade, trocando a busca por aprovação externa por seus desejos internos. Em momentos de desequilíbrio, você torna-se inconstante ou impulsiva, especialmente quando é dominada por receios e emoções intensas.</p>`,
-        neutro: ` <p>"Sua essência possui equilíbrio nas decisões"</p> <p>Sendo alguém observador, você prefere analisar todos os pontos de vista antes de tomar partido em qualquer tipo de conflito. Agindo por interesses próprios, você raramente sai da zona de conforto, mantendo-se excessivamente cauteloso para evitar riscos inúteis.</p><p>Relacionando-se bem com todos, você constrói barreiras emocionais intencionais para evitar sofrimento, raramente expondo o que realmente sente. Com facilidade de adaptação, **você** mantém o autocontrole em situações difíceis, preferindo rotinas pacíficas. No aspect negativo, você pode demonstrar certa omissão ou medo de decidir, mantendo-se neutro e com baixa inclinação criativa.</p>`
+        criativo: {
+            conteudo: `<p>"Sua mente possui mais Criatividade"</p><p>Naturalmente você apresenta ideias originais, enxerga a realidade de forma diferenciada e encara imprevistos com otimismo e espontaneidade. Ao analisar problemas complexos, você divide-os em partes menores, focando em soluções eficazes e na adaptação rápida a novas situações.</p><p>Movido por estímulos internos, você demonstra grande motivação pessoal, ignorando rotinas estabelecidas para explorar diversas alternativas. Pelo lado desafiador, você pode manifestar certa arrogância ou rebeldia contra regras, sofrendo com flutuações de humor e desconfiança. Nessa busca constante pelo novo, você corre o risco de perder a noção de tempo ou se deixar envolver por ilusões temporárias.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        },
+        indeciso: {
+            conteudo: `<p>"A indecisão toma conta da sua expressão"</p><p>Com grande sensibilidade, você demonstra necessidade de atenção, podendo agir de forma dramática ou precipitada sob pressão emocional. Sendo influenciável pelo ambiente, você muda de opinião com frequência e encontra certa dificuldade em agir de forma solitária.</p><p>Revelando um lado sedutor, você pode ser interpretado com inconveniência devido ao excesso de dramatização em suas falas. Ao fortalecer seu caráter, você descobre sua verdadeira identidade, trocando a busca por aprovação externa por seus desejos internos. Em momentos de desequilíbrio, você torna-se inconstante ou impulsivo, especialmente quando é dominado por receios e emoções intensas.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        },
+        neutro: {
+            conteudo: `<p>"Sua essência possui equilíbrio nas decisões"</p><p>Sendo alguém observador, você prefere analisar todos os pontos de vista antes de tomar partido em qualquer tipo de conflito. Agindo por interesses próprios, você raramente sai da zona de conforto, mantendo-se excessivamente cauteloso para evitar riscos inúteis.</p><p>Relacionando-se bem com todos, você constrói barreiras emocionais intencionais para evitar sofrimento, raramente expondo o que realmente sente. Com facilidade de adaptação, você mantém o autocontrole em situações difíceis, preferindo rotinas pacíficas. No aspecto negativo, você pode demonstrar certa omissão ou medo de decidir, mantendo-se neutro e com baixa inclinação criativa.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        }
     };
 
     const descricoesPerfilFeminino = {
-        criativo: `<p>"Sua mente possui mais Criatividade"</p><p>Naturalmente você apresenta ideias originais, enxerga a realidade de forma diferenciada e encara imprevistos com otimismo e espontaneidade. Ao analisar problemas complexos, você divide-os em partes menores, focando em soluções eficazes e na adaptação rápida a novas situações.</p><p>Movida por estímulos internos, você demonstra grande motivação pessoal, ignorando rotinas estabelecidas para explorar diversas alternativas. Pelo lado desafiador, você pode manifestar certa arrogância ou rebeldia contra regras, sofrendo com flutuações de humor e desconfiança. Nessa busca constante pelo novo, você corre o risco de perder a noção de tempo ou se deixar envolver por ilusões temporárias.</p>`,
-        indeciso: `<p>"A indecisão toma conta da sua expressão"</p><p>Com grande sensibilidade, você demonstra necessidade de atenção, podendo agir de forma dramática ou precipitada sob pressão emocional. Sendo influenciável pelo ambiente, você muda de opinião com frequência e encontra certa dificuldade em agir de forma solitária.</p><p>Revelando um lado sedutor, você pode ser interpretada com inconveniência devido ao excesso de dramatização em suas falas. Ao fortalecer seu caráter, você descobre sua verdadeira identidade, trocando a busca por aprovação externa por seus desejos internos. Em momentos de desequilíbrio, você torna-se inconstante ou impulsiva, especialmente quando é dominada por receios e emoções intensas.</p>`,
-        neutro: `<p>"Sua essência possui equilíbrio nas decisões"</p><p>Sendo alguém observadora, você prefere analisar todos os pontos de vista antes de tomar partido em qualquer tipo de conflito. Agindo por interesses próprios, você raramente sai da zona de conforto, mantendo-se excessivamente cautelosa para evitar riscos inúteis.</p><p>Relacionando-se bem com todos, você constrói barreiras emocionais intencionais para evitar sofrimento, raramente expondo o que realmente sente. Com facilidade de adaptação, você mantém o autocontrole em situações difíceis, preferindo rotinas pacíficas. No aspecto negativo, você pode demonstrar certa omissão ou medo de decidir, mantendo-se neutra e com baixa inclinação criativa.</p>`
+        criativo: {
+            conteudo: `<p>"Sua mente possui mais Criatividade"</p><p>Naturalmente você apresenta ideias originais, enxerga a realidade de forma diferenciada e encara imprevistos com otimismo e espontaneidade. Ao analisar problemas complexos, você divide-os em partes menores, focando em soluções eficazes e na adaptação rápida a novas situações.</p><p>Movida por estímulos internos, você demonstra grande motivação pessoal, ignorando rotinas estabelecidas para explorar diversas alternativas. Pelo lado desafiador, você pode manifestar certa arrogância ou rebeldia contra regras, sofrendo com flutuações de humor e desconfiança. Nessa busca constante pelo novo, você corre o risco de perder a noção de tempo ou se deixar envolver por ilusões temporárias.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        },
+        indeciso: {
+            conteudo: `<p>"A indecisão toma conta da sua expressão"</p><p>Com grande sensibilidade, você demonstra necessidade de atenção, podendo agir de forma dramática ou precipitada sob pressão emocional. Sendo influenciável pelo ambiente, você muda de opinião com frequência e encontra certa dificuldade em agir de forma solitária.</p><p>Revelando um lado sedutor, você pode ser interpretada com inconveniência devido ao excesso de dramatização em suas falas. Ao fortalecer seu caráter, você descobre sua verdadeira identidade, trocando a busca por aprovação externa por seus desejos internos. Em momentos de desequilíbrio, você torna-se inconstante ou impulsiva, especialmente quando é dominada por receios e emoções intensas.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        },
+        neutro: {
+            conteudo: `<p>"Sua essência possui equilíbrio nas decisões"</p><p>Sendo alguém observadora, você prefere analisar todos os pontos de vista antes de tomar partido em qualquer tipo de conflito. Agindo por interesses próprios, você raramente sai da zona de conforto, mantendo-se excessivamente cautelosa para evitar riscos inúteis.</p><p>Relacionando-se bem com todos, você constrói barreiras emocionais intencionais para evitar sofrimento, raramente expondo o que realmente sente. Com facilidade de adaptação, você mantém o autocontrole em situações difíceis, preferindo rotinas pacíficas. No aspecto negativo, você pode demonstrar certa omissão ou medo de decidir, mantendo-se neutra e com baixa inclinação criativa.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        }
     };
 
-    // 2. AGORA SIM Escolhemos o perfil (o navegador já conhece as duas tabelas acima)
     const perfilEscolhido = (formatoGênero === "feminino") ? descricoesPerfilFeminino : descricoesPerfilMasculino;
-    
-    const ativosPlanos = textosPlanos; 
+    const ativosPlanos = textosPlanos;
 
-    // 3. DAQUI PARA BAIXO: Toda a sua matemática e montagem de HTML continua IGUALZINHA
     const dados = calcularDadosPlanos(nome);
     const nomesAmigaveis = { fisico: "Físico", mental: "Mental", emocional: "Emocional", intuitivo: "Intuitivo" };
-    
+
     const planosOrdenados = Object.entries(dados.soma)
         .map(([chave, valor]) => ({ chave, valor, vib: reduzirPuro(valor) }))
         .sort((a, b) => b.valor - a.valor);
@@ -2199,35 +2213,52 @@ function montarHtmlPlanosNatural(nome) {
     const _p1 = planosOrdenados[0];
     const _p4 = planosOrdenados[3];
     const ref = _p1.valor || 1;
-    const sigla = "F" + 
-        ((planosOrdenados[1].valor / ref > 0.75) ? "F" : (planosOrdenados[1].valor / ref >= 0.50) ? "M" : "f") +
-        ((planosOrdenados[2].valor / ref > 0.75) ? "F" : (planosOrdenados[2].valor / ref >= 0.50) ? "M" : "f") +
-        ((planosOrdenados[3].valor / ref > 0.75) ? "F" : (planosOrdenados[3].valor / ref >= 0.50) ? "M" : "f");
+
+    const todosEquilibrados = (_p4.valor / ref) >= 0.85;
+
+    const mapSigla = { forte: "F", medio: "M", fraco: "Fr" };
+    const sigla = planosOrdenados.map(p => {
+        let r = p.valor / ref;
+        let intKey = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
+        return `${p.chave.toUpperCase()}(${mapSigla[intKey]})`;
+    }).join("-");
+
+    const dadosSintese = textosSinteseExpressao[sigla] || textosSinteseExpressao["padrao"] || { conteudo: "Conteúdo não disponível para esta combinação.", videoID: "" };
+    const perfilNatInfo = perfilEscolhido[dados.dominantePerfil] || { conteudo: "", videoID: "" };
+
+    const idVideoIntropilares = "Q1ExYmNHSWNYX3c";
 
     let html = `
         <div class="secao-card quebra-pagina">
             <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">Plano de Expressão Natural</h2>
             <div class="intro-texto" style="margin-bottom: 25px; line-height: 1.6; color: #444;">
-                ${aplicarFiltroTexto(textos.introducoes.natural || `<p>O **Plano de Expressão Natural** revela como sua energia se distribui entre as quatro instâncias fundamentais da life — Físico, Mental, Emocional e Intuitivo — definindo seu temperamento e sua forma instintiva de reagir ao mundo.</p>`)}
+                ${aplicarFiltroTexto(textos.introducoes.natural || `<p><strong>Fundamento e Origem:</strong> Obtido através do mapeamento e soma integral das letras do nome completo, categorizadas em quatro dimensões fundamentais: Físico, Mental, Emocional e Intuitivo. O cálculo avalia a densidade de ocorrência em cada campo, classificando a intensidade de cada pilar (fraca, média ou forte) e identificando a polaridade comportamental dominante (criativa, neutra ou indecisa) conforme a maior concentração de atributos específicos daquela categoria.</p>
+
+<p><strong>Perfil e Identidade Estática:</strong> Os 4 Pilares do Instinto Natural revelam como a energia pessoal está distribuída entre as dimensões da ação, do pensamento, do sentimento e da percepção. Essa estrutura fixa indica a forma espontânea e automatizada de interagir com o mundo, mapeando potenciais de excelência, pontos de desequilíbrio e os mecanismos comportamentais que orientam a resposta diante dos desafios da vida.</p>`)}
             </div>
+
             <div style="text-align: center; margin: 30px 0;">
                 <img src="https://hemricciinstintosuperior-rcci.github.io/Trabalho_venda_Numerologia/planoestudo.png" alt="Logo Plano de Expressão" style="max-width: 500px; height: auto; display: inline-block;">
             </div>
-            <div class="evitar-corte" style="margin-bottom: 25px; padding: 20px; border: 2px solid #827108; border-radius: 12px; background: #fff; display: flex; align-items: center; gap: 20px;">
-                <div style="background: #827108; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; text-transform: uppercase; flex-shrink: 0;">
-                    ${dados.dominantePerfil[0]}
-                </div>
 
-                <div>
-                    <h4 style="margin: 0; color: #827108; text-transform: uppercase;">Perfil Nativo: ${dados.dominantePerfil}</h4>
-                    <p style="margin: 5px 0 0 0; font-size: 14px; color: #555;">${aplicarFiltroTexto(perfilEscolhido[dados.dominantePerfil])}</p>
+            <!-- CARD PERFIL NATIVO -->
+            <div class="evitar-corte" style="margin-bottom: 25px; padding: 20px; border: 2px solid #827108; border-radius: 12px; background: #fff;">
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <div style="background: #827108; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; text-transform: uppercase; flex-shrink: 0;">
+                        ${dados.dominantePerfil[0]}
+                    </div>
+                    <div>
+                        <h4 style="margin: 0; color: #827108; text-transform: uppercase;">Perfil Nativo: ${dados.dominantePerfil}</h4>
+                        <div style="margin: 5px 0 0 0; font-size: 14px; color: #555;">${aplicarFiltroTexto(perfilNatInfo.conteudo)}</div>
+                    </div>
                 </div>
             </div>
+
+            <!-- BARRAS DE PROGRESSO -->
             <div style="margin: 25px 0; background: #fff; padding: 20px; border-radius: 8px;">
-    `;
-    
-    html += `<div class="evitar-corte">`; 
-    for(let p in dados.soma) {
+                <div class="evitar-corte">`;
+
+    for (let p in dados.soma) {
         let porcentagem = (dados.soma[p] / ref) * 100;
         let valorReduzido = reduzirPuro(dados.soma[p]);
         const degradês = {
@@ -2239,247 +2270,374 @@ function montarHtmlPlanosNatural(nome) {
         const fundoBarra = degradês[p] || 'linear-gradient(to right, #ffffff, #ffffff)';
 
         html += `
-            <div style="margin: 0 auto 20px auto; width: 85%; height: 42px; position: relative; display: flex; align-items: center; justify-content: center; break-inside: avoid; page-break-inside: avoid; margin-top: 10px;">
-                <div style="width:${porcentagem}%; height:100%; background: ${fundoBarra}; position: absolute; left: 0; top: 0; transition: width 1s ease; z-index: 1; border-radius: 8px"></div>
-                <span style="color: #fff; font-weight: bold; font-size: 16px; text-transform: uppercase; text-shadow: 1px 1px 4px rgba(0,0,0,0.8); letter-spacing: 1.5px; position: relative; z-index: 2; pointer-events: none;">
-                    ${nomesAmigaveis[p]} EXP ${valorReduzido}
-                </span>
-            </div>
+                    <div style="margin: 0 auto 20px auto; width: 85%; height: 42px; position: relative; display: flex; align-items: center; justify-content: center; break-inside: avoid; page-break-inside: avoid; margin-top: 10px;">
+                        <div style="width:${porcentagem}%; height:100%; background: ${fundoBarra}; position: absolute; left: 0; top: 0; transition: width 1s ease; z-index: 1; border-radius: 8px"></div>
+                        <span style="color: #fff; font-weight: bold; font-size: 16px; text-transform: uppercase; text-shadow: 1px 1px 4px rgba(0,0,0,0.8); letter-spacing: 1.5px; position: relative; z-index: 2; pointer-events: none;">
+                            ${nomesAmigaveis[p]} EXP ${valorReduzido}
+                        </span>
+                    </div>
         `;
     }
-    html += `</div></div>`; 
-    
-    for(let p in dados.soma) {
+    html += `   </div>
+            </div>`;
+
+    // 5. BLOCO DA SÍNTESE
+    html += `
+            <div class="evitar-corte" style="margin-top:30px; margin-bottom:30px; border:0px #ffffff; padding:25px; border-radius:12px; background:#fff;">
+                <div style="text-align:center; margin-bottom:20px;">
+                    <span style="background:var(--gold); color:white; padding:4px 12px; border-radius:20px; font-size:11px; font-weight:bold;">
+                        ${titulosEstrutura[sigla] || "SÍNTESE"}
+                    </span>
+                    <h3 style="margin-top:10px; text-transform:uppercase;">Síntese Natural dos Pilares do Instinto<br><br> Assistir Vídeo abaixo</h3>
+                </div>
+
+                <div class="texto-res">${aplicarFiltroTexto(dadosSintese.conteudo)}</div>
+
+                <div style="margin-top:25px; background:var(--dark); color:var(--gold); padding:20px; border-radius:8px; text-align:center;">
+                    <strong style="text-transform: uppercase;"> Diretriz de Equilíbrio: </strong><br>
+                    <span style="font-size: 15px; color: #fff; opacity: 0.9;">
+                        Utilize a energia do pilar <strong>${nomesAmigaveis[_p1.chave]}</strong> para sustentar o pilar <strong>${nomesAmigaveis[_p4.chave]}</strong>.
+                    </span>
+                </div>
+            </div>`;
+
+    // 6. TEXTOS INDIVIDUAIS DOS PLANOS
+    for (let p in dados.soma) {
         let r = dados.soma[p] / ref;
-        let int = (r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco";
+        let int = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
         let vFinalNatural = reduzirPuro(dados.soma[p]);
-        
-        const textoIndiv = (ativosPlanos[p] && ativosPlanos[p][int]) ? ativosPlanos[p][int][vFinalNatural] : "";
-        if(textoIndiv) {
+
+        const textoIndiv = (
+            ativosPlanos[p] &&
+            ativosPlanos[p][int] &&
+            ativosPlanos[p][int][vFinalNatural]
+        ) ? ativosPlanos[p][int][vFinalNatural] : null;
+
+        if (textoIndiv) {
+            const conteudoTexto = textoIndiv.conteudo || "";
+            const videoID = textoIndiv.videoID || "";
+
             html += `
                 <div class="evitar-corte" style="margin-bottom: 20px; border-left: none; padding-left: 15px;">
-                    <h4 style="margin:0; color:${coresPlanos[p]}; text-transform:uppercase; font-size:18px;">${nomesAmigaveis[p]} <small>(${int})</small></h4>
-                    <div class="texto-res">${aplicarFiltroTexto(textoIndiv)}</div>
+                    <h4 style="margin:0; color:${coresPlanos[p]}; text-transform:uppercase; font-size:18px;">
+                        ${nomesAmigaveis[p]} <small>(${int})</small>
+                    </h4>
+
+                    <div class="texto-res">
+                        ${aplicarFiltroTexto(conteudoTexto)}
+                    </div>
                 </div>
             `;
         }
     }
-   
-    html += `
-        <div class="evitar-corte" style="margin-top:40px; border:0px #ffffff; padding:25px; border-radius:12px; background:#fff;">
-            <div style="text-align:center; margin-bottom:20px;">
-                <span style="background:var(--gold); color:white; padding:4px 12px; border-radius:20px; font-size:11px; font-weight:bold;">${titulosEstrutura[sigla] || "SÍNTESE"}</span>
-                <h3 style="margin-top:10px; text-transform:uppercase;">Síntese de Expressão Natural</h3>
-            </div>
-            <div class="texto-res">${aplicarFiltroTexto(textosSinteseExpressao[sigla] || textosSinteseExpressao["padrao"])}</div>
-            <div style="margin-top:25px; background:var(--dark); color:var(--gold); padding:20px; border-radius:8px; text-align:center; border: 0px solid var(--gold);">
-                <strong style="text-transform: uppercase; letter-spacing: 1px;"> Diretriz de Equilíbrio: </strong><br>
-                <span style="font-size: 15px; color: #fff; opacity: 0.9;">
-                    Utilize a energia do plano <strong>${nomesAmigaveis[_p1.chave]}</strong> para sustentar e elevar as fragilidades do plano <strong>${nomesAmigaveis[_p4.chave]}</strong>.
-                </span>
-            </div>
-        </div>
-    </div>`;
 
+    html += `</div>`;
     return html;
 }
 
-
+// ============================================
+// FUNÇÃO: PLANO DE EXPRESSÃO DO MOMENTO (100 ANOS)
+// ============================================
 function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d3, regenteMatriz, negativasMatriz, idadeForcada = null) {
+    const campoGênero = document.getElementById("generoTexto");
+    const formatoGênero = campoGênero ? campoGênero.value : "masculino";
+
     const nomeParaCalculo = tratarNomeParaCalculo(nomeCompleto);
     const agora = new Date();
     const anoBase = agora.getFullYear();
     const partesData = dataNascimento.split("/");
     const dtNasci = new Date(partesData[2], partesData[1] - 1, partesData[0]);
 
-const processarUmCiclo = (anoReferencia, tituloSecao) => {
-    let inicioCiclo = new Date(anoReferencia, dtNasci.getMonth(), dtNasci.getDate());
-    const indiceAno = (idadeForcada !== null) ? idadeForcada : (inicioCiclo.getFullYear() - dtNasci.getFullYear());
-    let fimCiclo = new Date(inicioCiclo.getFullYear() + 1, dtNasci.getMonth(), dtNasci.getDate());
-    const periodoVigente = `${inicioCiclo.toLocaleDateString('pt-BR')} a ${fimCiclo.toLocaleDateString('pt-BR')}`;
-
-    const partes = nomeParaCalculo.toUpperCase().trim().split(/\s+/);
-    let timelines = partes.map(p => {
-        let t = [];
-        for(let l of p) { 
-            let v = calcularValorLetra(l); 
-            for(let i=0; i<v; i++) t.push(l); 
-        }
-        return t;
-    });
-
-    // 1. DEFINIÇÃO DOS TEXTOS DE PERFIL (Para evitar o erro "is not defined")
-    const descricoesPerfilMomento = {
-            criativo: `<p>"Sua energia de ação este ano está em fase de expansão e Criatividade"</p><p>Neste ciclo, sua forma de agir está mais arrojada. Você sentirá uma facilidade maior para encontrar saídas rápidas e originais para problemas que antes pareciam travados.</p>`,
-            indeciso: `<p>"Sua forma de agir este ano está sob o filtro da sensibilidade e da Indecisão"</p><p>Este ciclo pede que você tenha mais cautela antes de tomar grandes decisões. É um ano para agir com diplomacia, evitando confrontos diretos.</p>`,
-            neutro: `<p>"Este ano sua ação prioriza o equilíbrio, a observação e a Neutralidade"</p><p>Sua postura atual é de 'esperar para ver'. Você prefere analisar o terreno antes de dar qualquer passo importante, agindo com máxima prudência.</p>`
-        };
-
-    let somaMomento = { fisico: 0, mental: 0, emocional: 0, intuitivo: 0 };
-    let contPerfilMomento = { criativo: 0, indeciso: 0, neutro: 0 };
-    let vibMomento = {};
-
-    timelines.forEach((t) => {
-        let letraAtiva = t[indiceAno % t.length];
-        if (letraAtiva) {
-            const plano = descobrirPlano(letraAtiva);
-            if (plano) somaMomento[plano] += calcularValorLetra(letraAtiva);
-            let letraBase = letraAtiva.normalize("NFD")[0].toUpperCase();
-            if (typeof tabelaExpressao !== 'undefined' && tabelaExpressao[letraBase]) {
-                contPerfilMomento[tabelaExpressao[letraBase]]++;
-            }
-        }
-    });
-    
-    let dominanteMomento = Object.keys(contPerfilMomento).reduce((a, b) => 
-        contPerfilMomento[a] >= contPerfilMomento[b] ? a : b
-    );
-
-    const nomesAmigaveis = { fisico: "Físico", mental: "Mental", emocional: "Emocional", intuitivo: "Intuitivo" };
-    const planosOrdenados = Object.entries(somaMomento)
-        .map(([chave, valor]) => ({ chave, valor, vib: reduzirPuro(valor) }))
-        .sort((a, b) => b.valor - a.valor);
-
-    const ref = planosOrdenados[0].valor || 1;
-    const statusMomentoAnual = {};
-    
-    planosOrdenados.forEach(pObj => {
-        let r = pObj.valor / ref;
-        let label = nomesAmigaveis[pObj.chave];
-        statusMomentoAnual[label] = (r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco";
-        vibMomento[label] = pObj.vib;
-    });
-
-    // --- CÁLCULO DOS POTENCIAIS ---
-    let rankingPotenciais = [];
-    for (let nomeAtributo in megaBancoAtributos) {
-        let config = megaBancoAtributos[nomeAtributo];
-        let pAlvo = config.plano;
-        let notaFinal = calcularIntensidadeMomento(
-            config, res, faltantes, nomeParaCalculo, d3, 
-            regenteMatriz, negativasMatriz, 
-            vibMomento[pAlvo], statusMomentoAnual[pAlvo], 
-            dominanteMomento, pAlvo
-        );
-        rankingPotenciais.push({
-            nome: nomeAtributo, nota: notaFinal, plano: pAlvo, sub: config.sub,
-            percentual: (notaFinal * 10).toFixed(1)
-        });
-    }
-
-    const degradês = {
-        fisico: 'linear-gradient(to right, #e74c3c, #7b241c)',
-        mental: 'linear-gradient(to right, #3498db, #1a5276)',
-        emocional: 'linear-gradient(to right, #2ecc71, #0a3d1d)',
-        intuitivo: 'linear-gradient(to right, #f1c40f, #b8860b)'
-    };
     const coresPlanos = { fisico: "#e74c3c", mental: "#3498db", emocional: "#2ecc71", intuitivo: "#f1c40f" };
 
-    // MONTAGEM DO HTML
-    let h = `
-    <div class="ciclo-anual" style="page-break-after: always; clear:both; border-top: 4px solid var(--gold); padding: 20px 0;"> 
-        <h2 class="titulo-topico" style="text-align:center; font-size: 24px;">${tituloSecao}</h2>
-        <h3 style="text-align:center; color:var(--gold); font-size:18px; margin-bottom: 20px;">IDADE: ${indiceAno} ANOS | ${periodoVigente}</h3>
-        
-        <div style="margin: 15px 0; padding: 15px; border: 1px solid #827108; border-radius: 8px; background: #fff; break-inside: avoid;">
-            <h4 style="margin: 0; color: #827108; text-transform: uppercase; font-size:16px;">Perfil de Ação: ${dominanteMomento}</h4>
-            <div style="font-size: 15px; color: #444; line-height:1.4;">${aplicarFiltroTexto(descricoesPerfilMomento[dominanteMomento])}</div>
+    const descricoesPerfilMasculino = {
+        criativo: {
+            conteudo: `<p>"Sua energia de ação este ano está em fase de expansão e Criatividade"</p><p>Neste ciclo, sua forma de agir está mais arrojada. Você sentirá uma facilidade maior para encontrar saídas rápidas e originais para problemas que antes pareciam travados.</p>`,
+            videoID: "bmFOdmhBYmhncFk"
+        },
+        indeciso: {
+            conteudo: `<p>"Sua forma de agir este ano está sob o filtro da sensibilidade e da Indecisão"</p><p>Este ciclo pede que você tenha mais cautela antes de tomar grandes decisões. É um ano para agir com diplomacia, evitando confrontos diretos.</p>`,
+            videoID: "bmFOdmhBYmhncFk"
+        },
+        neutro: {
+            conteudo: `<p>"Este ano sua ação prioriza o equilíbrio, a observação e a Neutralidade"</p><p>Sua postura atual é de 'esperar para ver'. Você prefere analisar o terreno antes de dar qualquer passo importante, agindo com máxima prudência.</p>`,
+            videoID: "bmFOdmhBYmhncFk"
+        }
+    };
+
+    const descricoesPerfilFeminino = {
+        criativo: {
+            conteudo: `<p>"Sua energia de ação este ano está em fase de expansão e Criatividade"</p><p>Neste ciclo, sua forma de agir está mais arrojada. Você sentirá uma facilidade maior para encontrar saídas rápidas e originais para problemas que antes pareciam travados.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        },
+        indeciso: {
+            conteudo: `<p>"Sua forma de agir este ano está sob o filtro da sensibilidade e da Indecisão"</p><p>Este ciclo pede que você tenha mais cautela antes de tomar grandes decisões. É um ano para agir com diplomacia, evitando confrontos diretos.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        },
+        neutro: {
+            conteudo: `<p>"Este ano sua ação prioriza o equilíbrio, a observação e a Neutralidade"</p><p>Sua postura atual é de 'esperar para ver'. Você prefere analisar o terreno antes de dar qualquer passo importante, agindo com máxima prudência.</p>`,
+            videoID: "Q1ExYmNHSWNYX3c"
+        }
+    };
+
+    const descricoesPerfilMomento = (formatoGênero === "feminino") ? descricoesPerfilFeminino : descricoesPerfilMasculino;
+
+    const processarUmCiclo = (anoReferencia, tituloSecao, travado = false) => {
+        let inicioCiclo = new Date(anoReferencia, dtNasci.getMonth(), dtNasci.getDate());
+
+        if (idadeForcada === null && agora < inicioCiclo && anoReferencia === anoBase) {
+            inicioCiclo.setFullYear(anoReferencia - 1);
+        }
+
+        let fimCiclo = new Date(inicioCiclo.getFullYear() + 1, dtNasci.getMonth(), dtNasci.getDate());
+        const periodoVigente = `${inicioCiclo.toLocaleDateString('pt-BR')} a ${fimCiclo.toLocaleDateString('pt-BR')}`;
+
+        const partes = nomeParaCalculo.toUpperCase().trim().split(/\s+/);
+        let timelines = partes.map(p => {
+            let t = [];
+            for (let l of p) {
+                let v = calcularValorLetra(l);
+                for (let i = 0; i < v; i++) t.push(l);
+            }
+            return t;
+        });
+
+        const indiceAno = (idadeForcada !== null) ? idadeForcada : (inicioCiclo.getFullYear() - dtNasci.getFullYear());
+        let somaMomento = { fisico: 0, mental: 0, emocional: 0, intuitivo: 0 };
+        let contPerfilMomento = { criativo: 0, indeciso: 0, neutro: 0 };
+
+        timelines.forEach((t) => {
+            let letraAtiva = t[indiceAno % t.length];
+            if (letraAtiva) {
+                const plano = descobrirPlano(letraAtiva);
+                if (plano) somaMomento[plano] += calcularValorLetra(letraAtiva);
+                let letraBase = letraAtiva.normalize("NFD")[0].toUpperCase();
+                if (tabelaExpressao[letraBase]) contPerfilMomento[tabelaExpressao[letraBase]]++;
+            }
+        });
+
+        let dominanteMomento = Object.keys(contPerfilMomento).reduce((a, b) => contPerfilMomento[a] >= contPerfilMomento[b] ? a : b);
+        const nomesAmigaveis = { fisico: "Físico", mental: "Mental", emocional: "Emocional", intuitivo: "Intuitivo" };
+        const planosOrdenados = Object.entries(somaMomento)
+            .map(([chave, valor]) => ({ chave, valor, vib: reduzirPuro(valor) }))
+            .sort((a, b) => b.valor - a.valor);
+
+        const _p1 = planosOrdenados[0];
+        const _p4 = planosOrdenados[3];
+        const ref = _p1.valor || 1;
+
+        const todosEquilibrados = (_p4.valor / ref) >= 0.85;
+
+        const mapSiglaMomento = { forte: "F", medio: "M", fraco: "Fr" };
+        const siglaMomento = planosOrdenados.map(p => {
+            let r = p.valor / ref;
+            let intKey = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
+            return `${p.chave.toUpperCase()}(${mapSiglaMomento[intKey]})`;
+        }).join("-");
+
+        const dadosSinteseMomento = textosSinteseExpressaomomento[siglaMomento] || textosSinteseExpressaomomento["padrao"] || { conteudo: "Conteúdo não disponível.", videoID: "" };
+
+        const perfilAtualObj = descricoesPerfilMomento[dominanteMomento] || {};
+        const textoPerfilAtual = perfilAtualObj.conteudo || "";
+        const videoPerfilAtual = perfilAtualObj.videoID || "";
+
+        const idVideoIntrooilaresmome = "z1nW3rmNeEI";
+        let tituloBonito = tituloSecao;
+
+        let h = `
+        <div class="separador-luxo">
+            <div class="caixa-interna">
+                <h2>${tituloBonito}</h2>
+            </div>
         </div>
 
-        <div style="margin: 20px 0; break-inside: avoid;">`;
+        <div class="secao-card quebra-pagina" style="width: 100%;">
+            <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);">${tituloSecao}</h2>
+            <h3 style="text-align:center; font-weight:bold; color:var(--gold); margin-top:-10px; margin-bottom:5px;">IDADE: ${indiceAno} ANOS</h3>
+            <h3 style="text-align:center; font-weight:bold; color:var(--gold); margin-top:-10px; margin-bottom:25px;"> PERÍODO: ${periodoVigente}</h3>
 
-    for(let p in somaMomento) {
-        let porcentagem = Math.max((somaMomento[p] / ref) * 100, 15);
+            <div class="intro-texto" style="margin-bottom: 25px; line-height: 1.6; color: #444;">
+                <p><strong>Fundamento e Origem:</strong> Calculado a partir da análise dinâmica das variáveis temporais e dos ciclos vigentes que compõem o clima operacional atual. O sistema avalia a distribuição momentânea das frequências sobre os quatro eixos (Físico, Mental, Emocional e Intuitivo), classificando o nível de ativação de cada área e determinando a polaridade comportamental predominante no período (Criativa, Indecisa ou Neutra).</p>
+
+                <p><strong>Clima Operacional e Movimento:</strong> O Status dos 4 Pilares do Instinto revela como a energia pessoal está organizada e ativada no presente momento. Diferente da estrutura estática de nascimento, este indicador mapeia um estado transitório — apontando quais dimensões estão operando com maior intensidade no ciclo atual, onde residem os pontos de atrito momentâneos e como essa configuração temporária interage com os padrões fixos da identidade para guiar decisões e ações imediatas.</p>
+            </div>
+
+            <div style="text-align: center; margin: 30px 0;">
+                <img src="https://hemricciinstintosuperior-rcci.github.io/Trabalho_venda_Numerologia/planoestudo.png" alt="Logo Plano de Expressão" style="max-width: 500px; height: auto; display: inline-block;">
+            </div>
+
+            <!-- 1. PERFIL DE AÇÃO ATUAL -->
+            <div class="evitar-corte" style="margin-bottom: 25px; padding: 20px; border: 2px solid #827108; border-radius: 12px; background: #fff;">
+                <div style="display: flex; align-items: center; gap: 20px; margin-bottom: 15px;">
+                    <div style="background: #827108; color: #fff; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: bold; text-transform: uppercase; flex-shrink: 0;">
+                        ${dominanteMomento[0]}
+                    </div>
+                    <div>
+                        <h4 style="margin: 0; color: #827108; text-transform: uppercase;">Perfil de Ação Atual: ${dominanteMomento}</h4>
+                        <div style="margin: 5px 0 0 0; font-size: 14px; color: #555;">${aplicarFiltroTexto(textoPerfilAtual)}</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. SÍNTESE DOS PILARES -->
+            <div class="evitar-corte" style="margin-bottom:25px; border:2px solid #ffffff; padding:25px; border-radius:12px; background:#fff;">
+                <div style="text-align:center; margin-bottom:20px;">
+                    <h3 style="margin-top:10px; text-transform:uppercase;">Síntese dos Pilares do Instinto no Momento</h3>
+                </div>
+                <div class="texto-res">${aplicarFiltroTexto(dadosSinteseMomento.conteudo)}</div>
+
+                <div style="margin-top:25px; background:var(--dark); color:var(--gold); padding:20px; border-radius:8px; text-align:center;">
+                    <strong style="text-transform: uppercase;"> Diretriz de Equilíbrio: </strong><br>
+                    <span style="font-size: 15px; color: #fff; opacity: 0.9;">
+                        Utilize a Energia do Pilar <strong>${nomesAmigaveis[_p1.chave]}</strong> para sustentar o pilar <strong>${nomesAmigaveis[_p4.chave]}</strong>.
+                    </span>
+                </div>
+            </div>
+
+            <!-- BARRA DOS GRÁFICOS -->
+            <div style="margin: 25px 0; background: #fff; padding: 20px; border-radius: 8px;">
+                <div class="evitar-corte">`;
+
+        for (let p in somaMomento) {
+            let porcentagem = (somaMomento[p] / ref) * 100;
+            let valorReduzido = reduzirPuro(somaMomento[p]);
+
+            const degradês = {
+                fisico: 'linear-gradient(to right, #e74c3c, #7b241c)',
+                mental: 'linear-gradient(to right, #3498db, #1a5276)',
+                emocional: 'linear-gradient(to right, #2ecc71, #0a3d1d)',
+                intuitivo: 'linear-gradient(to right, #f1c40f, #b8860b)'
+            };
+
+            const fundoBarra = degradês[p] || 'linear-gradient(to right, #ffffff, #ffffff)';
+
+            h += `
+                <div style="margin: 0 auto 20px auto; width: 85%; height: 42px; position: relative; display: flex; align-items: center; justify-content: center; break-inside: avoid; page-break-inside: avoid; margin-top: 10px;">
+                    <div style="width:${porcentagem}%; height:100%; background: ${fundoBarra}; position: absolute; left: 0; top: 0; transition: width 1s ease; z-index: 1; border-radius: 8px;"></div>
+                    <span style="color: #fff; font-weight: bold; font-size: 18px; text-transform: uppercase; text-shadow: 1px 1px 4px rgba(0,0,0,0.8); letter-spacing: 1.5px; position: relative; z-index: 2; pointer-events: none;">
+                        ${nomesAmigaveis[p]} EXP ${valorReduzido}
+                    </span>
+                </div>`;
+        }
+        h += `</div></div>`;
+
+        // 3. PLANOS INDIVIDUAIS
+        for (let p in somaMomento) {
+            let r = somaMomento[p] / ref;
+            let int = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
+            let vFinal = reduzirPuro(somaMomento[p]);
+
+            const textoIndiv = (
+                textosPlanosMomento[p] &&
+                textosPlanosMomento[p][int] &&
+                textosPlanosMomento[p][int][vFinal]
+            )
+                ? textosPlanosMomento[p][int][vFinal]
+                : null;
+
+            if (textoIndiv) {
+                const conteudoTexto = textoIndiv.conteudo || "";
+                const videoID = textoIndiv.videoID || "";
+
+                h += `
+                    <div class="evitar-corte" style="margin-bottom: 20px; border-left: none; padding-left: 15px;">
+                        <h4 style="margin:0; color:${coresPlanos[p] || 'var(--dark)'}; text-transform:uppercase; font-size:18px;">
+                            ${nomesAmigaveis[p]} <small>(${int})</small>
+                        </h4>
+
+                        <div class="texto-res">
+                            ${aplicarFiltroTexto(conteudoTexto)}
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        h += `</div>`;
+
+        // 4. SEÇÃO DE TRÂNSITO
+        let letrasAno = timelines.map(t => t[indiceAno % t.length]);
+        let vTransitoCalculado = reduzirPuro(letrasAno.reduce((s, l) => s + calcularValorLetra(l), 0));
+        const dadosTransito = window.TextosTransito ? window.TextosTransito[vTransitoCalculado] : null;
+
+        const idVideoIntrotransito = "CQ1bcGIcX_w";
+
         h += `
-            <div style="margin: 6px auto; width: 90%; height: 32px; position: relative; background: #fff; border-radius: 4px; overflow: hidden; display: block;">
-                <div style="width:${porcentagem}%; height:100%; background: ${degradês[p]}; position: absolute; z-index: 1;"></div>
-                <span style="position: relative; color: #fff; font-weight: bold; padding-center: 12px; line-height: 32px; z-index: 2; font-size: 13px; text-shadow: 1px 1px 2px #000;">
-                    ${nomesAmigaveis[p].toUpperCase()} - EXP ${reduzirPuro(somaMomento[p])}
-                </span>
-            </div>`;
-    }
-    h += `</div>`;
+        <div class="separador-luxo">
+            <div class="caixa-interna"><h2>CICLOS DE TRÂNSITO</h2></div>
+        </div>
 
-// POTENCIAIS
-h += `<div style="margin: 30px 0; padding: 15px; background: #fdfdfd; border: 1px solid #eee; border-radius: 10px; break-inside: avoid;">
-        <h4 style="text-align:center; text-transform:uppercase; font-size:18px; color:#333; margin-bottom:15px; border-bottom: 1px solid #ddd; padding-bottom:5px;">Potenciais do Momento</h4>`;
+        <div class="secao-card" style="width: 100%; border-top: 1px solid #ffffff; margin-top: 30px;">
+            <h2 class="titulo-topico" style="border-bottom: 2px solid #ffffff;">Ciclos de Trânsito</h2>
+            <div class="intro-secao" style="margin-bottom: 20px; font-size: 18px; line-height: 1.6; color: #333;">
+                <p style="margin-bottom: 20px;"><strong>Fundamento e Origem:</strong> Calculado a partir da sequência sequencial das letras do nome completo de nascimento. No sistema, cada letra possui um valor numérico que corresponde a um tempo específico de duração em anos, funcionando como uma linha do tempo linear onde cada caractere atua como um regente temporário conforme o avançar da idade.</p>
 
-["Físico", "Mental", "Emocional", "Intuitivo"].forEach(planoNome => {
-    // Pegamos os 2 melhores de cada plano
-    const itens = rankingPotenciais.filter(it => it.plano === planoNome).sort((a,b) => b.nota - a.nota).slice(0, 2); 
-    
-    if(itens.length > 0) {
-        // Mapeamento direto de cores para evitar erro de variável indefinida
-        const corFixa = {
-            "Físico": "#e74c3c",
-            "Mental": "#3498db",
-            "Emocional": "#2ecc71",
-            "Intuitivo": "#f1c40f"
+                <p><strong>Clima Operacional e Movimento:</strong> Os Ciclos de Trânsito refletem as mudanças internas, o ritmo de amadurecimento e as influências comportamentais ativas em cada fase da vida. Diferente dos indicadores fixos da identidade, este mapeamento identifica qual frequência nominal está em operação no momento presente, alternando períodos de maior intensidade prática com fases de recolhimento ou ajuste estratégico.</p>
+            </div>
+
+            <div class="grupo-respostas-bloco pula-pagina">
+                <div style="text-align:left; margin-bottom:15px;">
+                    <div class="resultado-bloco">
+                        <h3>Seu Ciclo Transitório: <span style="color: var(--gold);">${vTransitoCalculado}</span></h3>
+                        <h3> IDADE: <span style="color: var(--gold);">${indiceAno} ANOS | PERÍODO: ${periodoVigente}</span></h3>
+                    </div>
+
+                    <div class="texto-res">
+                        ${(dadosTransito && dadosTransito.conteudo) ? aplicarFiltroTexto(dadosTransito.conteudo) : "<p>Conteúdo não disponível.</p>"}
+                    </div>
+                </div>
+            </div>
+        </div>`;
+
+        // 5. GRÁFICOS FINAIS
+        const statusParaGrafico = {
+            status: {
+                "Físico": (somaMomento.fisico / ref > 0.75) ? "forte" : (somaMomento.fisico / ref >= 0.50) ? "medio" : "fraco",
+                "Mental": (somaMomento.mental / ref > 0.75) ? "forte" : (somaMomento.mental / ref >= 0.50) ? "medio" : "fraco",
+                "Emocional": (somaMomento.emocional / ref > 0.75) ? "forte" : (somaMomento.emocional / ref >= 0.50) ? "medio" : "fraco",
+                "Intuitivo": (somaMomento.intuitivo / ref > 0.75) ? "forte" : (somaMomento.intuitivo / ref >= 0.50) ? "medio" : "fraco"
+            },
+            vibracoes: {
+                "Físico": reduzirPuro(somaMomento.fisico),
+                "Mental": reduzirPuro(somaMomento.mental),
+                "Emocional": reduzirPuro(somaMomento.emocional),
+                "Intuitivo": reduzirPuro(somaMomento.intuitivo)
+            },
+            perfil: dominanteMomento
         };
 
-        h += `<div style="margin-bottom:15px; text-align: center;"> 
-                <span style="font-size:16px; font-weight:bold; color:${corFixa[planoNome]}; text-transform:uppercase; display: block; margin-bottom: 5px;">
-                    ${planoNome}
-                </span>
-                <div style="text-align: left;"> 
-                    ${itens.map(item => montarBarraGrafico(item)).join('')}
-                </div>
-            </div>`;
-    }
-});
-h += `</div>`;
+        const fim1 = 37 - reduzirPuro(res?.CaminhodeVida ?? 1);
+        const fim2 = fim1 + 27;
 
-    // TEXTOS
-    h += `<div style="margin-top: 20px;">`;
-    for(let p in somaMomento) {
-        let r = somaMomento[p] / ref;
-        let intensidade = (r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco";
-        let vFinal = reduzirPuro(somaMomento[p]);
-        let textoEncontrado = (typeof textosPlanosMomento !== 'undefined' && textosPlanosMomento[p]) ? (textosPlanosMomento[p][intensidade][vFinal] || "") : "";
+        h += gerarTodosOsGraficosMomento(
+            res,
+            faltantes,
+            d3,
+            regenteMatriz,
+            negativasMatriz,
+            statusParaGrafico,
+            indiceAno,
+            periodoVigente,
+            travado,
+            fim1,
+            fim2
+        );
 
-        if (textoEncontrado) {
-            h += `
-                <div style="margin-bottom: 15px; border-left: 4px solid ${coresPlanos[p]}; padding-left: 15px; break-inside: avoid;">
-                    <h4 style="margin:0 0 5px 0; color:${coresPlanos[p]}; text-transform:uppercase; font-size:16px;">${nomesAmigaveis[p]}</h4>
-                    
-                    <div style="font-size:14px; line-height:1.4;">${aplicarFiltroTexto(textoEncontrado)}</div>
-                </div></div>
-                 `;
-        }
-    }
-    h += `</div>`;
-
-    // TRANSITO
-    let letrasAno = timelines.map(t => t[indiceAno % t.length]);
-    let vTransito = reduzirPuro(letrasAno.reduce((s, l) => s + calcularValorLetra(l), 0));
-    let txtTransito = (typeof TextosTransito !== 'undefined') ? (TextosTransito[vTransito] || "") : "";
-
-    h += `
-        <div style="page-break-inside: avoid; break-inside: avoid; margin-top: 30px; padding: 20px; background: #fff; border: 2px double var(--gold);">
-            <h3 style="color:var(--gold); margin:0 0 10px 0; text-transform:uppercase; font-size: 18px; text-align:center; border-bottom: 1px solid var(--gold);">
-                TRÂNSITO VIBRACIONAL: ${vTransito}
-            </h3>
-           
-          
-            <div style="font-size:14px; line-height:1.5; color:#111;">
-                ${aplicarFiltroTexto(txtTransito)}
-            </div></div>
-         
-        </div>
-    </div>`;
-
-    return h;
-};
-
+        return h;
+    };
 
     if (idadeForcada !== null) {
-        return { html: processarUmCiclo(dtNasci.getFullYear() + idadeForcada, `Ano de Vida: ${idadeForcada}`), dados: {} };
+        return {
+            html: processarUmCiclo(dtNasci.getFullYear() + idadeForcada, `Ano de Vida: ${idadeForcada}`),
+            dados: {}
+        };
     } else {
-        let htmlFinal = processarUmCiclo(anoBase, "Plano de Expressão Atual");
-        htmlFinal += processarUmCiclo(anoBase + 1, "Próximo Ciclo de Expressão");
+        let htmlFinal = processarUmCiclo(anoBase, "Os 4 Pilares do Instinto");
         return { html: htmlFinal, dados: {} };
     }
 }
+
+
 
 const bancoProfissoes = {
     1: [
@@ -4311,7 +4469,7 @@ html += `
     
 
 
- tituloBonito = "Seu Plano de Expressão Natural";    
+tituloBonito = "Pilares do Instinto Natural";
 html += `
 <div class="separador-luxo">
     <div class="caixa-interna">
@@ -4319,12 +4477,10 @@ html += `
     </div>
 </div>
 
-
-
 ${montarHtmlPlanosNatural(nomeRaw)}
-
-
 `;
+
+
   
 
 
@@ -4508,24 +4664,25 @@ let htmlLinhaDoTempo = `
 </div>
 `;
 
-// Pegamos o ano de nascimento original
-const anoNascimentoOriginal = dtNasci.getFullYear();
+// --- LINHA DO TEMPO DE 0 A 100 ANOS ---
+const partesDataLinha = dataRaw.split("/");
+const dtNasciLinha = new Date(partesDataLinha[2], partesDataLinha[1] - 1, partesDataLinha[0]);
+const anoNascimentoOriginal = dtNasciLinha.getFullYear();
+
+let htmlLinhaDoTempo = "";
 
 for (let idade = 0; idade <= 100; idade++) {
-    const anoDoCiclo = anoNascimentoOriginal + idade;
-    
-    // Chamamos a função passando a idade fixa para o cálculo
     const resultadoCicloIndividual = montarHtmlPlanosMomento(
-        nomeRaw, 
-        dataRaw, 
-        res, 
-        res.deficiencias, 
-        res.desafios[3], 
-        regenteVida, 
+        nomeRaw,
+        dataRaw,
+        res,
+        res.deficiencias,
+        res.desafios[3],
+        regenteVida,
         dadosNegativas.nums,
-        idade // <--- NOVO PARÂMETRO: Idade fixa
+        idade
     );
-    
+
     htmlLinhaDoTempo += resultadoCicloIndividual.html;
 }
 
