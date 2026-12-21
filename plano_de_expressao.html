@@ -2049,18 +2049,35 @@ function gerarTodosOsGraficosMomento(
                 </div>
             `;
 
-            const atributos = rankingMomento.filter(item => item.plano === p);
-            const subgrupos = [...new Set(atributos.map(item => item.sub))];
+const atributos = rankingMomento.filter(item => item.plano === p);
+const melhoresPorSub = new Map();
 
-            subgrupos.forEach(sub => {
-                html += `<div style="margin-bottom: 30px; padding-top: 10px; break-inside: avoid;">`;
-                html += `<h4 style="color:#000000; font-size:16px; text-align:center; text-transform:uppercase; margin: 0 0 15px 0;">${sub}</h4>`;
+atributos.forEach(item => {
+    const chaveSub = String(item.sub || item.nome)
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toLowerCase()
+        .trim();
+    const atual = melhoresPorSub.get(chaveSub);
+    if (!atual || item.nota > atual.nota) {
+        melhoresPorSub.set(chaveSub, item);
+    }
+});
 
-                atributos.filter(item => item.sub === sub).sort((a, b) => b.nota - a.nota).forEach(item => {
-                    html += montarBarraGrafico(item);
-                });
+const itensFiltrados = Array.from(melhoresPorSub.values())
+    .sort((a, b) => b.nota - a.nota)
+    .slice(0, 5);
 
-                html += `</div>`;
+if (itensFiltrados.length > 0) {
+    html += `<div style="margin-bottom: 30px; padding-top: 10px; break-inside: avoid;">`;
+    html += `<h4 style="color:#000000; font-size:16px; text-align:center; text-transform:uppercase; margin: 0 0 15px 0;">Potenciais do Momento</h4>`;
+
+    itensFiltrados.forEach(item => {
+        html += montarBarraGrafico(item);
+    });
+
+    html += `</div>`;
+
             });
 
             html += `</div>`;
