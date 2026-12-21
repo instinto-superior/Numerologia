@@ -4669,7 +4669,7 @@ const partesDataLinha = dataRaw.split("/");
 const dtNasciLinha = new Date(partesDataLinha[2], partesDataLinha[1] - 1, partesDataLinha[0]);
 const anoNascimentoOriginal = dtNasciLinha.getFullYear();
 
-let htmlLinhaDoTempo = "";
+htmlLinhaDoTempo = "";
 
 for (let idade = 0; idade <= 100; idade++) {
     const resultadoCicloIndividual = montarHtmlPlanosMomento(
