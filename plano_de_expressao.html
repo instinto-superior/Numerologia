@@ -4527,7 +4527,6 @@ ${montarHtmlPlanosNatural(nomeRaw)}
 `;
 
 
-
   
 
 
@@ -4712,6 +4711,7 @@ let htmlLinhaDoTempo = `
 `;
 
 // --- LINHA DO TEMPO DE 0 A 100 ANOS ---
+// --- LINHA DO TEMPO DE 0 A 100 ANOS ---
 const partesDataLinha = dataRaw.split("/");
 const dtNasciLinha = new Date(partesDataLinha[2], partesDataLinha[1] - 1, partesDataLinha[0]);
 const anoNascimentoOriginal = dtNasciLinha.getFullYear();
@@ -4734,7 +4734,6 @@ for (let idade = 0; idade <= 100; idade++) {
 }
 
 html += acumuladorLinhaDoTempo;
-// --- FIM DA LINHA DO TEMPO ---
 
     
 
