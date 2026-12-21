@@ -2138,6 +2138,7 @@ function montarBarraGrafico(item) {
 }
 
         
+
 function calcularDadosPlanos(nome) {
     let soma = { fisico: 0, mental: 0, emocional: 0, intuitivo: 0 };
     let contPerfil = { criativo: 0, indeciso: 0, neutro: 0 };
@@ -2172,31 +2173,25 @@ function montarHtmlPlanosNatural(nome) {
 
     const descricoesPerfilMasculino = {
         criativo: {
-            conteudo: `<p>"Sua mente possui mais Criatividade"</p><p>Naturalmente você apresenta ideias originais, enxerga a realidade de forma diferenciada e encara imprevistos com otimismo e espontaneidade. Ao analisar problemas complexos, você divide-os em partes menores, focando em soluções eficazes e na adaptação rápida a novas situações.</p><p>Movido por estímulos internos, você demonstra grande motivação pessoal, ignorando rotinas estabelecidas para explorar diversas alternativas. Pelo lado desafiador, você pode manifestar certa arrogância ou rebeldia contra regras, sofrendo com flutuações de humor e desconfiança. Nessa busca constante pelo novo, você corre o risco de perder a noção de tempo ou se deixar envolver por ilusões temporárias.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"Sua mente possui mais Criatividade"</p><p>Naturalmente você apresenta ideias originais, enxerga a realidade de forma diferenciada e encara imprevistos com otimismo e espontaneidade. Ao analisar problemas complexos, você divide-os em partes menores, focando em soluções eficazes e na adaptação rápida a novas situações.</p><p>Movido por estímulos internos, você demonstra grande motivação pessoal, ignorando rotinas estabelecidas para explorar diversas alternativas. Pelo lado desafiador, você pode manifestar certa arrogância ou rebeldia contra regras, sofrendo com flutuações de humor e desconfiança. Nessa busca constante pelo novo, você corre o risco de perder a noção de tempo ou se deixar envolver por ilusões temporárias.</p>`
         },
         indeciso: {
-            conteudo: `<p>"A indecisão toma conta da sua expressão"</p><p>Com grande sensibilidade, você demonstra necessidade de atenção, podendo agir de forma dramática ou precipitada sob pressão emocional. Sendo influenciável pelo ambiente, você muda de opinião com frequência e encontra certa dificuldade em agir de forma solitária.</p><p>Revelando um lado sedutor, você pode ser interpretado com inconveniência devido ao excesso de dramatização em suas falas. Ao fortalecer seu caráter, você descobre sua verdadeira identidade, trocando a busca por aprovação externa por seus desejos internos. Em momentos de desequilíbrio, você torna-se inconstante ou impulsivo, especialmente quando é dominado por receios e emoções intensas.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"A indecisão toma conta da sua expressão"</p><p>Com grande sensibilidade, você demonstra necessidade de atenção, podendo agir de forma dramática ou precipitada sob pressão emocional. Sendo influenciável pelo ambiente, você muda de opinião com frequência e encontra certa dificuldade em agir de forma solitária.</p><p>Revelando um lado sedutor, você pode ser interpretado com inconveniência devido ao excesso de dramatização em suas falas. Ao fortalecer seu caráter, você descobre sua verdadeira identidade, trocando a busca por aprovação externa por seus desejos internos. Em momentos de desequilíbrio, você torna-se inconstante ou impulsivo, especialmente quando é dominado por receios e emoções intensas.</p>`
         },
         neutro: {
-            conteudo: `<p>"Sua essência possui equilíbrio nas decisões"</p><p>Sendo alguém observador, você prefere analisar todos os pontos de vista antes de tomar partido em qualquer tipo de conflito. Agindo por interesses próprios, você raramente sai da zona de conforto, mantendo-se excessivamente cauteloso para evitar riscos inúteis.</p><p>Relacionando-se bem com todos, você constrói barreiras emocionais intencionais para evitar sofrimento, raramente expondo o que realmente sente. Com facilidade de adaptação, você mantém o autocontrole em situações difíceis, preferindo rotinas pacíficas. No aspecto negativo, você pode demonstrar certa omissão ou medo de decidir, mantendo-se neutro e com baixa inclinação criativa.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"Sua essência possui equilíbrio nas decisões"</p><p>Sendo alguém observador, você prefere analisar todos os pontos de vista antes de tomar partido em qualquer tipo de conflito. Agindo por interesses próprios, você raramente sai da zona de conforto, mantendo-se excessivamente cauteloso para evitar riscos inúteis.</p><p>Relacionando-se bem com todos, você constrói barreiras emocionais intencionais para evitar sofrimento, raramente expondo o que realmente sente. Com facilidade de adaptação, você mantém o autocontrole em situações difíceis, preferindo rotinas pacíficas. No aspecto negativo, você pode demonstrar certa omissão ou medo de decidir, mantendo-se neutro e com baixa inclinação criativa.</p>`
         }
     };
 
     const descricoesPerfilFeminino = {
         criativo: {
-            conteudo: `<p>"Sua mente possui mais Criatividade"</p><p>Naturalmente você apresenta ideias originais, enxerga a realidade de forma diferenciada e encara imprevistos com otimismo e espontaneidade. Ao analisar problemas complexos, você divide-os em partes menores, focando em soluções eficazes e na adaptação rápida a novas situações.</p><p>Movida por estímulos internos, você demonstra grande motivação pessoal, ignorando rotinas estabelecidas para explorar diversas alternativas. Pelo lado desafiador, você pode manifestar certa arrogância ou rebeldia contra regras, sofrendo com flutuações de humor e desconfiança. Nessa busca constante pelo novo, você corre o risco de perder a noção de tempo ou se deixar envolver por ilusões temporárias.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"Sua mente possui mais Criatividade"</p><p>Naturalmente você apresenta ideias originais, enxerga a realidade de forma diferenciada e encara imprevistos com otimismo e espontaneidade. Ao analisar problemas complexos, você divide-os em partes menores, focando em soluções eficazes e na adaptação rápida a novas situações.</p><p>Movida por estímulos internos, você demonstra grande motivação pessoal, ignorando rotinas estabelecidas para explorar diversas alternativas. Pelo lado desafiador, você pode manifestar certa arrogância ou rebeldia contra regras, sofrendo com flutuações de humor e desconfiança. Nessa busca constante pelo novo, você corre o risco de perder a noção de tempo ou se deixar envolver por ilusões temporárias.</p>`
         },
         indeciso: {
-            conteudo: `<p>"A indecisão toma conta da sua expressão"</p><p>Com grande sensibilidade, você demonstra necessidade de atenção, podendo agir de forma dramática ou precipitada sob pressão emocional. Sendo influenciável pelo ambiente, você muda de opinião com frequência e encontra certa dificuldade em agir de forma solitária.</p><p>Revelando um lado sedutor, você pode ser interpretada com inconveniência devido ao excesso de dramatização em suas falas. Ao fortalecer seu caráter, você descobre sua verdadeira identidade, trocando a busca por aprovação externa por seus desejos internos. Em momentos de desequilíbrio, você torna-se inconstante ou impulsiva, especialmente quando é dominada por receios e emoções intensas.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"A indecisão toma conta da sua expressão"</p><p>Com grande sensibilidade, você demonstra necessidade de atenção, podendo agir de forma dramática ou precipitada sob pressão emocional. Sendo influenciável pelo ambiente, você muda de opinião com frequência e encontra certa dificuldade em agir de forma solitária.</p><p>Revelando um lado sedutor, você pode ser interpretada com inconveniência devido ao excesso de dramatização em suas falas. Ao fortalecer seu caráter, você descobre sua verdadeira identidade, trocando a busca por aprovação externa por seus desejos internos. Em momentos de desequilíbrio, você torna-se inconstante ou impulsiva, especialmente quando é dominada por receios e emoções intensas.</p>`
         },
         neutro: {
-            conteudo: `<p>"Sua essência possui equilíbrio nas decisões"</p><p>Sendo alguém observadora, você prefere analisar todos os pontos de vista antes de tomar partido em qualquer tipo de conflito. Agindo por interesses próprios, você raramente sai da zona de conforto, mantendo-se excessivamente cautelosa para evitar riscos inúteis.</p><p>Relacionando-se bem com todos, você constrói barreiras emocionais intencionais para evitar sofrimento, raramente expondo o que realmente sente. Com facilidade de adaptação, você mantém o autocontrole em situações difíceis, preferindo rotinas pacíficas. No aspecto negativo, você pode demonstrar certa omissão ou medo de decidir, mantendo-se neutra e com baixa inclinação criativa.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"Sua essência possui equilíbrio nas decisões"</p><p>Sendo alguém observadora, você prefere analisar todos os pontos de vista antes de tomar partido em qualquer tipo de conflito. Agindo por interesses próprios, você raramente sai da zona de conforto, mantendo-se excessivamente cautelosa para evitar riscos inúteis.</p><p>Relacionando-se bem com todos, você constrói barreiras emocionais intencionais para evitar sofrimento, raramente expondo o que realmente sente. Com facilidade de adaptação, você mantém o autocontrole em situações difíceis, preferindo rotinas pacíficas. No aspecto negativo, você pode demonstrar certa omissão ou medo de decidir, mantendo-se neutra e com baixa inclinação criativa.</p>`
         }
     };
 
@@ -2223,10 +2218,8 @@ function montarHtmlPlanosNatural(nome) {
         return `${p.chave.toUpperCase()}(${mapSigla[intKey]})`;
     }).join("-");
 
-    const dadosSintese = textosSinteseExpressao[sigla] || textosSinteseExpressao["padrao"] || { conteudo: "Conteúdo não disponível para esta combinação.", videoID: "" };
-    const perfilNatInfo = perfilEscolhido[dados.dominantePerfil] || { conteudo: "", videoID: "" };
-
-    const idVideoIntropilares = "Q1ExYmNHSWNYX3c";
+    const dadosSintese = textosSinteseExpressao[sigla] || textosSinteseExpressao["padrao"] || { conteudo: "Conteúdo não disponível para esta combinação." };
+    const perfilNatInfo = perfilEscolhido[dados.dominantePerfil] || { conteudo: "" };
 
     let html = `
         <div class="secao-card quebra-pagina">
@@ -2288,7 +2281,7 @@ function montarHtmlPlanosNatural(nome) {
                     <span style="background:var(--gold); color:white; padding:4px 12px; border-radius:20px; font-size:11px; font-weight:bold;">
                         ${titulosEstrutura[sigla] || "SÍNTESE"}
                     </span>
-                    <h3 style="margin-top:10px; text-transform:uppercase;">Síntese Natural dos Pilares do Instinto<br><br> Assistir Vídeo abaixo</h3>
+                    <h3 style="margin-top:10px; text-transform:uppercase;">Síntese Natural dos Pilares do Instinto</h3>
                 </div>
 
                 <div class="texto-res">${aplicarFiltroTexto(dadosSintese.conteudo)}</div>
@@ -2314,8 +2307,7 @@ function montarHtmlPlanosNatural(nome) {
         ) ? ativosPlanos[p][int][vFinalNatural] : null;
 
         if (textoIndiv) {
-            const conteudoTexto = textoIndiv.conteudo || "";
-            const videoID = textoIndiv.videoID || "";
+            const conteudoTexto = (typeof textoIndiv === "string") ? textoIndiv : (textoIndiv.conteudo || "");
 
             html += `
                 <div class="evitar-corte" style="margin-bottom: 20px; border-left: none; padding-left: 15px;">
@@ -2352,31 +2344,25 @@ function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d
 
     const descricoesPerfilMasculino = {
         criativo: {
-            conteudo: `<p>"Sua energia de ação este ano está em fase de expansão e Criatividade"</p><p>Neste ciclo, sua forma de agir está mais arrojada. Você sentirá uma facilidade maior para encontrar saídas rápidas e originais para problemas que antes pareciam travados.</p>`,
-            videoID: "bmFOdmhBYmhncFk"
+            conteudo: `<p>"Sua energia de ação este ano está em fase de expansão e Criatividade"</p><p>Neste ciclo, sua forma de agir está mais arrojada. Você sentirá uma facilidade maior para encontrar saídas rápidas e originais para problemas que antes pareciam travados.</p>`
         },
         indeciso: {
-            conteudo: `<p>"Sua forma de agir este ano está sob o filtro da sensibilidade e da Indecisão"</p><p>Este ciclo pede que você tenha mais cautela antes de tomar grandes decisões. É um ano para agir com diplomacia, evitando confrontos diretos.</p>`,
-            videoID: "bmFOdmhBYmhncFk"
+            conteudo: `<p>"Sua forma de agir este ano está sob o filtro da sensibilidade e da Indecisão"</p><p>Este ciclo pede que você tenha mais cautela antes de tomar grandes decisões. É um ano para agir com diplomacia, evitando confrontos diretos.</p>`
         },
         neutro: {
-            conteudo: `<p>"Este ano sua ação prioriza o equilíbrio, a observação e a Neutralidade"</p><p>Sua postura atual é de 'esperar para ver'. Você prefere analisar o terreno antes de dar qualquer passo importante, agindo com máxima prudência.</p>`,
-            videoID: "bmFOdmhBYmhncFk"
+            conteudo: `<p>"Este ano sua ação prioriza o equilíbrio, a observação e a Neutralidade"</p><p>Sua postura atual é de 'esperar para ver'. Você prefere analisar o terreno antes de dar qualquer passo importante, agindo com máxima prudência.</p>`
         }
     };
 
     const descricoesPerfilFeminino = {
         criativo: {
-            conteudo: `<p>"Sua energia de ação este ano está em fase de expansão e Criatividade"</p><p>Neste ciclo, sua forma de agir está mais arrojada. Você sentirá uma facilidade maior para encontrar saídas rápidas e originais para problemas que antes pareciam travados.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"Sua energia de ação este ano está em fase de expansão e Criatividade"</p><p>Neste ciclo, sua forma de agir está mais arrojada. Você sentirá uma facilidade maior para encontrar saídas rápidas e originais para problemas que antes pareciam travados.</p>`
         },
         indeciso: {
-            conteudo: `<p>"Sua forma de agir este ano está sob o filtro da sensibilidade e da Indecisão"</p><p>Este ciclo pede que você tenha mais cautela antes de tomar grandes decisões. É um ano para agir com diplomacia, evitando confrontos diretos.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"Sua forma de agir este ano está sob o filtro da sensibilidade e da Indecisão"</p><p>Este ciclo pede que você tenha mais cautela antes de tomar grandes decisões. É um ano para agir com diplomacia, evitando confrontos diretos.</p>`
         },
         neutro: {
-            conteudo: `<p>"Este ano sua ação prioriza o equilíbrio, a observação e a Neutralidade"</p><p>Sua postura atual é de 'esperar para ver'. Você prefere analisar o terreno antes de dar qualquer passo importante, agindo com máxima prudência.</p>`,
-            videoID: "Q1ExYmNHSWNYX3c"
+            conteudo: `<p>"Este ano sua ação prioriza o equilíbrio, a observação e a Neutralidade"</p><p>Sua postura atual é de 'esperar para ver'. Você prefere analisar o terreno antes de dar qualquer passo importante, agindo com máxima prudência.</p>`
         }
     };
 
@@ -2435,13 +2421,11 @@ function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d
             return `${p.chave.toUpperCase()}(${mapSiglaMomento[intKey]})`;
         }).join("-");
 
-        const dadosSinteseMomento = textosSinteseExpressaomomento[siglaMomento] || textosSinteseExpressaomomento["padrao"] || { conteudo: "Conteúdo não disponível.", videoID: "" };
+        const dadosSinteseMomento = textosSinteseExpressaomomento[siglaMomento] || textosSinteseExpressaomomento["padrao"] || { conteudo: "Conteúdo não disponível." };
 
         const perfilAtualObj = descricoesPerfilMomento[dominanteMomento] || {};
         const textoPerfilAtual = perfilAtualObj.conteudo || "";
-        const videoPerfilAtual = perfilAtualObj.videoID || "";
 
-        const idVideoIntrooilaresmome = "z1nW3rmNeEI";
         let tituloBonito = tituloSecao;
 
         let h = `
@@ -2536,8 +2520,7 @@ function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d
                 : null;
 
             if (textoIndiv) {
-                const conteudoTexto = textoIndiv.conteudo || "";
-                const videoID = textoIndiv.videoID || "";
+                const conteudoTexto = (typeof textoIndiv === "string") ? textoIndiv : (textoIndiv.conteudo || "");
 
                 h += `
                     <div class="evitar-corte" style="margin-bottom: 20px; border-left: none; padding-left: 15px;">
@@ -2559,8 +2542,6 @@ function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d
         let letrasAno = timelines.map(t => t[indiceAno % t.length]);
         let vTransitoCalculado = reduzirPuro(letrasAno.reduce((s, l) => s + calcularValorLetra(l), 0));
         const dadosTransito = window.TextosTransito ? window.TextosTransito[vTransitoCalculado] : null;
-
-        const idVideoIntrotransito = "CQ1bcGIcX_w";
 
         h += `
         <div class="separador-luxo">
@@ -2636,6 +2617,8 @@ function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d
         return { html: htmlFinal, dados: {} };
     }
 }
+
+
 
 
 
@@ -4481,6 +4464,7 @@ ${montarHtmlPlanosNatural(nomeRaw)}
 `;
 
 
+
   
 
 
@@ -4669,7 +4653,7 @@ const partesDataLinha = dataRaw.split("/");
 const dtNasciLinha = new Date(partesDataLinha[2], partesDataLinha[1] - 1, partesDataLinha[0]);
 const anoNascimentoOriginal = dtNasciLinha.getFullYear();
 
-htmlLinhaDoTempo = "";
+let acumuladorLinhaDoTempo = "";
 
 for (let idade = 0; idade <= 100; idade++) {
     const resultadoCicloIndividual = montarHtmlPlanosMomento(
@@ -4683,10 +4667,10 @@ for (let idade = 0; idade <= 100; idade++) {
         idade
     );
 
-    htmlLinhaDoTempo += resultadoCicloIndividual.html;
+    acumuladorLinhaDoTempo += resultadoCicloIndividual.html;
 }
 
-html += htmlLinhaDoTempo;
+html += acumuladorLinhaDoTempo;
 // --- FIM DA LINHA DO TEMPO ---
 
     
