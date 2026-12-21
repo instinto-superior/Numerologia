@@ -2400,6 +2400,15 @@ function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d
 
         const todosEquilibrados = (_p4.valor / ref) >= 0.85;
 
+        const statusMomentoAnual = {};
+        const vibMomento = {};
+        planosOrdenados.forEach(pObj => {
+            let r = pObj.valor / ref;
+            let label = nomesAmigaveis[pObj.chave];
+            statusMomentoAnual[label] = todosEquilibrados ? "medio" : ((r > 0.75) ? "forte" : (r >= 0.50) ? "medio" : "fraco");
+            vibMomento[label] = pObj.vib;
+        });
+
         const mapSiglaMomento = { forte: "F", medio: "M", fraco: "Fr" };
         const siglaMomento = planosOrdenados.map(p => {
             let r = p.valor / ref;
@@ -2492,6 +2501,68 @@ function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d
                 </div>`;
         }
         h += `</div></div>`;
+
+ // POTENCIAIS DO MOMENTO (1 MAIS FORTE POR SUBGRUPO, ATÉ 5 POR PLANO)
+        if (typeof megaBancoAtributos !== "undefined" && typeof calcularIntensidadeMomento === "function" && typeof montarBarraGrafico === "function") {
+            let rankingPotenciais = [];
+            for (let nomeAtributo in megaBancoAtributos) {
+                let config = megaBancoAtributos[nomeAtributo];
+                let pAlvo = config.plano;
+                let notaFinal = calcularIntensidadeMomento(
+                    config, res, faltantes, nomeParaCalculo, d3,
+                    regenteMatriz, negativasMatriz,
+                    vibMomento[pAlvo], statusMomentoAnual[pAlvo],
+                    dominanteMomento, pAlvo
+                );
+                rankingPotenciais.push({
+                    nome: nomeAtributo,
+                    nota: notaFinal,
+                    plano: pAlvo,
+                    sub: config.sub || "Geral",
+                    percentual: (notaFinal * 10).toFixed(1)
+                });
+            }
+
+            const corFixa = {
+                "Físico": "#e74c3c",
+                "Mental": "#3498db",
+                "Emocional": "#2ecc71",
+                "Intuitivo": "#f1c40f"
+            };
+
+            h += `<div style="margin: 30px 0; padding: 15px; background: #fdfdfd; border: 1px solid #eee; border-radius: 10px; break-inside: avoid;">
+                    <h4 style="text-align:center; text-transform:uppercase; font-size:18px; color:#333; margin-bottom:15px; border-bottom: 1px solid #ddd; padding-bottom:5px;">Potenciais do Momento</h4>`;
+
+            ["Físico", "Mental", "Emocional", "Intuitivo"].forEach(planoNome => {
+                const porSubgrupo = new Map();
+
+                rankingPotenciais
+                    .filter(it => it.plano === planoNome)
+                    .forEach(item => {
+                        const chaveSub = String(item.sub || item.nome).trim();
+                        const atual = porSubgrupo.get(chaveSub);
+                        if (!atual || item.nota > atual.nota) {
+                            porSubgrupo.set(chaveSub, item);
+                        }
+                    });
+
+                const itens = Array.from(porSubgrupo.values())
+                    .sort((a, b) => b.nota - a.nota)
+                    .slice(0, 5);
+
+                if (itens.length > 0) {
+                    h += `<div style="margin-bottom:15px; text-align: center;">
+                            <span style="font-size:16px; font-weight:bold; color:${corFixa[planoNome]}; text-transform:uppercase; display: block; margin-bottom: 5px;">
+                                ${planoNome}
+                            </span>
+                            <div style="text-align: left;">
+                                ${itens.map(item => montarBarraGrafico(item)).join('')}
+                            </div>
+                        </div>`;
+                }
+            });
+            h += `</div>`;
+        }
 
         // 3. PLANOS INDIVIDUAIS
         for (let p in somaMomento) {
@@ -2606,6 +2677,8 @@ function montarHtmlPlanosMomento(nomeCompleto, dataNascimento, res, faltantes, d
         return { html: htmlFinal, dados: {} };
     }
 }
+
+
 
 
 
