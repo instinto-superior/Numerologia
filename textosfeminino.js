@@ -164,28 +164,28 @@ introducoes: {
           videoID: "UFNzaWNTUnVRbW8"
     },
      
-        Relacionamento: {
-     conteudo:`<p>Cada indivíduo emite uma frequência energética única. Ao compreender a natureza da sua própria vibração, torna-se possível identificar quais perfis possuem maior afinidade com você, distinguindo entre atrações magnéticas, convivências passivas ou dinâmicas opostas. Esse mapeamento é a chave para antecipar a fluidez de vínculos conjugais, afetivos ou profissionais.</p>
+Relacionamento: {
+     conteudo:`<p>Cada pessoa emite uma frequência energética única. Ao compreender a natureza da sua própria vibração, torna-se possível identificar quais perfis possuem maior afinidade com você, distinguindo entre atrações magnéticas, convivências passivas ou dinâmicas opostas. Esse mapeamento é a chave para antecipar a fluidez de vínculos conjugais, afetivos ou profissionais.</p>
 
-<p>É importante ressaltar que este estudo funciona como um indicador de harmonia potencial. Embora a numerologia aponte tendências de compatibilidade, o sucesso de uma união — seja ela uma amizade, sociedade ou relacionamento amoroso — depende do livre-arbítrio e da dedicação mútua. Contudo, as probabilidades de êxito e de uma convivência serena são significativamente maiores entre números que compartilham vibrações harmônicas.</p>
+<p>É importante ressaltar que este estudo funciona como um indicador de harmonia potencial. Embora a análise de padrões numéricos aponte tendências de compatibilidade, o sucesso de uma união — seja ela uma amizade, sociedade ou relacionamento amoroso — depende do livre-arbítrio e da dedicação mútua. Contudo, as probabilidades de êxito e de uma convivência serena são significativamente maiores entre números que compartilham vibrações harmônicas.</p>
 
-<p>Não há impedimentos para que personalidades teoricamente incompatíveis vivam em pleno equilíbrio; o segredo reside no conhecimento. Ter clareza sobre essas vibrações permite desvendar as causas de desarmonias recorrentes, servindo como o ponto de partida essencial para um processo de cura, entendimento e ajuste entre as partes.</p>
+<p>Não há impedimentos para que personalidades teoricamente incompatíveis vivam em pleno equilíbrio; o segredo reside no conhecimento. Ter clareza sobre essas vibrações permite desvendar as causas de desarmonias recorrentes, servindo como o ponto de partida essencial para um processo de ajuste, entendimento e harmonia entre as partes.</p>
 
-<p>Diferente de abordagens tradicionais, a Numerologia Moderna acolhe a diversidade de todos os arranjos afetivos. Para conexões entre pessoas do mesmo sexo, recomenda-se uma análise ainda mais detalhada para garantir que as nuances da dinâmica sejam captadas com precisão e coerência, respeitando a identidade de cada um.</p>
+<p>Esta análise acolhe a diversidade de todos os arranjos afetivos. Para conexões entre mulheres ou relações homoafetivas, recomenda-se observar ainda mais de perto cada vibração para garantir que as nuances da dinâmica sejam captadas com precisão e coerência, respeitando a identidade de cada uma.</p>
 
-<p>Esta análise transcende o estado civil ou rótulos sociais. O foco reside exclusivamente na qualidade da harmonia amorosa e na sinergia do casal, oferecendo um panorama profundo sobre como a energia de duas pessoas se entrelaça na construção de uma realidade compartilhada.</p>
+<p>Esta leitura transcende o estado civil ou rótulos sociais. O foco reside exclusivamente na qualidade da harmonia afetiva e na sinergia do casal, oferecendo um panorama claro sobre como a energia de duas pessoas se entrelaça na construção de uma realidade compartilhada.</p>
 
 <h4>Vibração - A Sintonia Natural</h4>
 <p>O número de Vibração representa a essência e a frequência "espelho" do relacionamento.</p>
-<p>Indica uma ressonância imediata de objetivos e entendimento mútuo, onde o casal sente que fala a mesma língua emocional.</p>
+<p>Indica uma ressonância imediata de objetivos e entendimento mútuo, onde vocês sentem que falam a mesma língua emocional.</p>
 
 <h4>Atração - O Magnetismo Amoroso</h4>
-<p>O número de Atração indica uma força magnética e um interesse inicial muito forte entre o casal.</p>
-<p>Representa qualidades que um admira no outro, funcionando como o combustível que mantém o entusiasmo e a química viva.</p>
+<p>O número de Atração indica uma força magnética e um interesse inicial muito forte entre vocês.</p>
+<p>Representa qualidades que uma admira na outra, funcionando como o combustível que mantém o entusiasmo e a química viva.</p>
 
 <h4>Oposto - O Desafio do Crescimento</h4>
 <p>O número Oposto representa o aprendizado através do contraste e das polaridades diferentes.</p>
-<p>Embora possa gerar atritos, oferece a oportunidade de equilíbrio, onde um parceiro traz exatamente o que falta no outro.</p>
+<p>Embora possa gerar atritos, oferece a oportunidade de equilíbrio, onde a parceira traz exatamente o que falta em você.</p>
 
 <h4>Passivo - A Harmonia Estável</h4>
 <p>O número Passivo indica uma relação de neutralidade, aceitação e baixa reatividade.</p>
@@ -194,15 +194,10 @@ introducoes: {
 <h4>Como descobrir a compatibilidade de outras pessoas</h4>
 <p>Para saber se você harmoniza com alguém, você precisa descobrir o <strong>Número de Harmonia (Propósito)</strong> dessa pessoa. O cálculo é simples e utiliza o nome completo e a data de nascimento.</p>
 
-<h4>Como descobrir a compatibilidade de outras pessoas</h4>
-<p>Para saber se você harmoniza com alguém, você precisa descobrir o <strong>Número de Harmonia (Propósito)</strong> dessa pessoa. O cálculo é simples e utiliza o nome completo e a data de nascimento.</p>
-
 <p><strong>Passo 1: Converta o Nome Completo</strong><br>
-Utilize a tabela abaixo para transformar cada letra do nome da pessoa em números. Some todos e reduza a um único algarismo (de 1 a 9).</p>
+Utilize a tabela ocidental abaixo para transformar cada letra do nome da pessoa em números de 1 a 9. Some todos os valores e reduza a um único algarismo (de 1 a 9).</p>
 
-<p>Para obter o resultado correto, é fundamental usar o <strong>nome completo com todos os acentos</strong>, pois cada sinal gráfico altera o valor vibracional da letra.</p>
-
-<p><strong>1. Tabela de Letras Base</strong></p>
+<p><strong>Tabela Ocidental de Letras (1 a 9)</strong></p>
 <table style="width:100%; border-collapse: collapse; text-align: center; margin: 10px 0;">
   <tr style="background-color: #f2f2f2;">
     <th style="border: 1px solid #ddd; padding: 5px;">1</th>
@@ -213,34 +208,26 @@ Utilize a tabela abaixo para transformar cada letra do nome da pessoa em número
     <th style="border: 1px solid #ddd; padding: 5px;">6</th>
     <th style="border: 1px solid #ddd; padding: 5px;">7</th>
     <th style="border: 1px solid #ddd; padding: 5px;">8</th>
+    <th style="border: 1px solid #ddd; padding: 5px;">9</th>
   </tr>
   <tr>
-    <td style="border: 1px solid #ddd; padding: 5px;">A, I, Q, J, Y</td>
-    <td style="border: 1px solid #ddd; padding: 5px;">B, K, R</td>
-    <td style="border: 1px solid #ddd; padding: 5px;">C, G, L, S</td>
-    <td style="border: 1px solid #ddd; padding: 5px;">D, M, T</td>
-    <td style="border: 1px solid #ddd; padding: 5px;">E, H, N, X</td>
-    <td style="border: 1px solid #ddd; padding: 5px;">U, V, W</td>
-    <td style="border: 1px solid #ddd; padding: 5px;">O, Z</td>
-    <td style="border: 1px solid #ddd; padding: 5px;">F, P</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">A, J, S</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">B, K, T</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">C, L, U</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">D, M, V</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">E, N, W</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">F, O, X</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">G, P, Y</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">H, Q, Z</td>
+    <td style="border: 1px solid #ddd; padding: 5px;">I, R</td>
   </tr>
 </table>
-
-<p><strong>2. Tabela de Acentos (Soma e Multiplicação)</strong></p>
-<p>Se a letra tiver acento, você deve somar o valor abaixo ao valor da letra base ANTES de reduzir:</p>
-<ul style="list-style: none; padding-left: 0;">
-  <li><strong>´ (Agudo):</strong> Some <strong>+2</strong> (Ex: Á = 1+2 = 3)</li>
-  <li><strong>~ (Til):</strong> Some <strong>+3</strong> (Ex: Ã = 1+3 = 4)</li>
-  <li><strong>¸ (Cedilha):</strong> Some <strong>+6</strong> (Ex: Ç = 3+6 = 9)</li>
-  <li><strong>^ (Circunflexo):</strong> Some <strong>+7</strong> (Ex: Â = 1+7 = 8)</li>
-  <li><strong>&#96;(Grave) ou ¨ (Trema):</strong> <strong>Dobre (x2)</strong> o valor final da letra.</li>
-</ul>
 
 <p><strong>Passo 2: Converta a Data de Nascimento</strong><br>
 Some todos os números da data de nascimento (dia + mês + ano) e reduza também a um único algarismo de 1 a 9.</p>
 
 <p><strong>Passo 3: O Resultado Final</strong><br>
-Agora, some o <strong>resultado do Nome</strong> com o <strong>resultado da Data</strong>. Reduza novamente para chegar a um número de 1 a 9. Este é o número que você deve buscar na nossa tabela de harmonia para saber como será sua conexão com essa pessoa!</p>
+Agora, some o <strong>resultado do Nome</strong> com o <strong>resultado da Data</strong>. Reduza novamente para chegar a um número de 1 a 9. Este é o número que você deve buscar na nossa tabela de harmonia para saber como será a sua conexão com essa pessoa!</p>
 <p><em>Exemplo: Se a soma final deu 7, essa pessoa possui a energia do Número 7 em relacionamentos.</em></p>
 `,         videoID: "z1nW3rmNeEI"
     },
