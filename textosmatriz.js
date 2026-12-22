@@ -438,8 +438,7 @@ let textosVida={
 
 
 
-11:{
-     conteudo:`<h4> O Comando Estratégico e a Intuição Prática</h4>
+11:`<h4> O Comando Estratégico e a Intuição Prática</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 11 atua combinando a força de dupla iniciativa (1+1) com a diplomacia e a visão analítica do 2. Trata-se de uma fase ou momento em que o cenário exige de você coragem para abrir caminhos e tomar decisões firmes, unindo o tato e a leitura precisa do ambiente físico e material.</p>
 
 <hr />
@@ -457,11 +456,9 @@ let textosVida={
 <p><strong>• Diretriz de Ação:</strong> Conduza os seus passos com inteligência emocional. O verdadeiro poder desta fase se manifesta quando você unifica uma visão firme à execução estratégica impecável.</p>
 `,
 
- videoID: "z1nW3rmNeEI"
-    },
+
  
- 12:{
-     conteudo:`<h4> A Iniciativa Criativa e a Resolução de Impasses</h4>
+ 12:`<h4> A Iniciativa Criativa e a Resolução de Impasses</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 12 inicia sua jornada com a impulsão, a independência e a atitude direta do <strong>1</strong>, transita em seguida pelo tato, pela diplomacia e pela cooperação do <strong>2</strong>, e encontra sua síntese operando sob a regência da expansão, da comunicação e da criatividade do <strong>3</strong>. Trata-se de uma fase ou momento em que o cenário exige de você coragem para dar o primeiro passo em direção aos projetos, sabendo logo após ajustar o passo com diplomacia para transformar dilemas complexos em soluções práticas por meio do diálogo e da versatilidade.</p>
 
 <hr />
@@ -479,11 +476,8 @@ let textosVida={
 <p><strong>• Diretriz de Ação:</strong> Utilize sua atitude pioneira e o seu dom de comunicação com disciplina e foco. O verdadeiro poder desta fase floresce quando a sua inspiração é colocada em prática com constância, objetividade e responsabilidade.</p>
 `,
 
- videoID: "Q1ExYmNHSWNYX3c"
-    },
- 
- 13:{
-     conteudo:`<h4> A Estruturação Prática e a Disciplina Construtiva</h4>
+
+ 13:`<h4> A Estruturação Prática e a Disciplina Construtiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 13 inicia sua jornada com a impulsão, a independência e a atitude direta do <strong>1</strong>, transita em seguida pela expressão criativa, pela comunicação e pela versatilidade do <strong>3</strong>, e encontra sua síntese operando sob a regência da ordem, do método, da estabilidade e do trabalho duro do <strong>4</strong>. Trata-se de uma fase ou momento em que o cenário exige de você coragem para iniciar novos projetos ou assumir a frente de uma situação, sabendo usar a comunicação e a inteligência prática para ajustar as ideias, culminando na construção de bases sólidas e duradouras.</p>
 
 <hr />
@@ -501,11 +495,9 @@ let textosVida={
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem de começar e a sua criatividade para argumentar com a disciplina inegociável da execução. O verdadeiro poder desta fase se manifesta quando você canaliza sua energia para edificar estruturas sólidas, produtivas e definitivas na matéria.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
+
  
- 14:{
-     conteudo:`<h4> A Iniciativa Estruturada e a Adaptação Dinâmica</h4>
+ 14:`<h4> A Iniciativa Estruturada e a Adaptação Dinâmica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 14 inicia sua jornada com a impulsão, a independência e a atitude direta do <strong>1</strong>, transita em seguida pela rigidez, pelo método, pela ordem e pela base sólida do <strong>4</strong>, e encontra sua síntese operando sob a regência da expansão, da versatilidade e da liberdade do <strong>5</strong>. Trata-se de uma fase ou momento em que o cenário exige de você coragem para tomar a iniciativa e abrir novos caminhos, exigindo logo após a aplicação de disciplina, organização e método para consolidar o terreno, culminando na capacidade de se adaptar com inteligência às mudanças do percurso.</p>
 
 <hr />
@@ -523,11 +515,8 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem de dar o primeiro passo à disciplina necessária para construir bases sólidas. O verdadeiro poder desta fase se manifesta quando você executa com método e mantém a mente aberta para navegar pelas mudanças com inteligência.</p>
 `,
 
- videoID: "z1nW3rmNeEI"
-    },
  
- 15:{
-     conteudo:`<h4>A Ousadia Direta e a Responsabilidade Afetiva</h4>
+ 15:`<h4>A Ousadia Direta e a Responsabilidade Afetiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 15 inicia sua jornada com a impulsão, a independência e a atitude direta do <strong>1</strong>, transita em seguida pela busca de experiências, pela sensualidade, pela curiosidade e pela quebra de padrões do <strong>5</strong>, e encontra sua síntese operando sob a regência da harmonia, da família, da responsabilidade e do compromisso do <strong>6</strong>. Trata-se de uma fase ou momento em que o cenário exige de você coragem para tomar a dianteira e experimentar novas frentes, exigindo logo após maturidade para lidar com as consequências das próprias escolhas e harmonizar as demandas da vida pessoal com os deveres assumidos.</p>
 
 <hr />
@@ -545,11 +534,8 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem de ousar com a maturidade de assumir o comando da sua vida com responsabilidade. O verdadeiro poder desta fase se manifesta quando você usa sua energia criativa para construir e proteger o que é sólido, harmonizando a sua liberdade pessoal com o compromisso.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
  
- 16:{
-     conteudo:`<h4> A Iniciativa Transformadora e a Busca de Profundidade</h4>
+ 16:`<h4> A Iniciativa Transformadora e a Busca de Profundidade</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 16 inicia sua jornada com a impulsão, a independência e a atitude direta do <strong>1</strong>, transita em seguida pela reestruturação profunda, pela quebra de falsas bases e pela lapidação do <strong>6</strong>, e encontra sua síntese operando sob a regência da análise racional, da introspecção, da sabedoria e da busca pela verdade do <strong>7</strong>. Trata-se de uma fase ou momento em que o cenário exige de você coragem para iniciar ações que podem desestruturar o que estava obsoleto, exigindo em seguida maturidade para lidar com perdas ou ajustes drásticos, culminando na necessidade de recolhimento, estudo e compreensão íntima dos reais motivos por trás dos acontecimentos.</p>
 
 <hr />
@@ -567,11 +553,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem de encarar os fatos de frente com a disposição de buscar a verdade por trás de cada obstáculo. O verdadeiro poder desta fase se manifesta quando você usa os tombos do caminho como degraus para adquirir sabedoria, maturidade e discernimento superior.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
  
- 17:{
-     conteudo:`<h4> A Iniciativa Estratégica e a Realização de Alto Impacto</h4>
+ 
+ 17:`<h4> A Iniciativa Estratégica e a Realização de Alto Impacto</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 17 inicia sua jornada com a impulsão, a independência e a atitude direta do <strong>1</strong>, transita em seguida pela busca da verdade, pela intuição apurada, pela análise minuciosa e pelo aprimoramento técnico do <strong>7</strong>, e encontra sua síntese operando sob a regência do poder material, da gestão de recursos, da justiça e da realização de grande escala do <strong>8</strong>. Trata-se de uma fase ou momento em que o cenário exige de você coragem para tomar a frente com autonomia, unida à exigência de aplicar inteligência estratégica, planejamento refinado e visão de longo prazo para materializar resultados sólidos e de grande impacto na matéria.</p>
 
 <hr />
@@ -589,11 +573,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem de iniciar com a inteligência analítica e a disciplina implacável na execução. O verdadeiro poder desta fase se manifesta quando você lidera com autoridade moral, competência técnica e foco inegociável na construção de um legado sólido e próspero.</p>
 `,
 
- videoID: "z1nW3rmNeEI"
-    },
  
- 18:{
-     conteudo:`<h4> A Iniciativa Visionária e a Conclusão de Ciclos</h4>
+ 
+ 18:`<h4> A Iniciativa Visionária e a Conclusão de Ciclos</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 18 inicia sua jornada com a impulsão, a independência e a atitude direta do <strong>1</strong>, transita em seguida pela intuição profunda, pela sensibilidade aguçada, pela superação de ilusões e pela gestão de recursos do <strong>8</strong> (redução de 1+8 ou a força acumulada da matéria), e encontra sua síntese operando sob a regência da conclusão, da sabedoria universal, da entrega e do fechamento de ciclos do <strong>9</strong>. Trata-se de uma fase ou momento em que o cenário exige de você coragem para tomar decisões definitivas e liderar mudanças, exigindo logo após discernimento para enxergar além das aparências, lidar com questões emocionais complexas ou financeiras, culminando na necessidade de desapegar do que cumpriu seu papel para abrir espaço para um novo patamar de evolução.</p>
 
 <hr />
@@ -611,11 +593,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem de decidir com a sabedoria do desapego. O verdadeiro poder desta fase se manifesta quando você tem a grandeza de concluir o que precisa ser encerrado, limpando o terreno com honra e preparando-se de cabeça erguida para o novo ciclo que está por vir.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
  
- 19:{
-     conteudo:`<h4>A Iniciativa Pioneira e a Auto-Suficiência Conquistada</h4>
+ 
+ 19:`<h4>A Iniciativa Pioneira e a Auto-Suficiência Conquistada</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 19 inicia sua jornada com a impulsão, a independência e a atitude direta do <strong>1</strong>, transita em seguida pela culminância criativa, pelo magnetismo pessoal, pelo poder de liderança e pela responsabilidade do <strong>9</strong> (soma reduzida de 1+9=10=1), culminando na regência suprema do próprio <strong>1</strong> renovado e elevado a um novo patamar de maestria. Trata-se de uma fase ou momento em que o cenário exige de você absoluta coragem para assumir o protagonismo da própria história, unindo o ímpeto de começar ao aprendizado de liderar com sabedoria, superando dependências externas e bancando as próprias escolhas com autonomia e firmeza.</p>
 
 <hr />
@@ -633,13 +613,11 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem inegociável de dar o primeiro passo à maturidade de assumir total responsabilidade pelos seus atos. O verdadeiro poder desta fase se manifesta quando você lidera a sua vida com firmeza, autonomia e visão de futuro, construindo o seu próprio caminho com honra e determinação.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
+
  
 
  
- 21:{
-     conteudo:`<h4>A Diplomacia Ativa e a Condução Estratégica</h4>
+ 21:`<h4>A Diplomacia Ativa e a Condução Estratégica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 21 inicia sua jornada com a paciência, a receptividade, a diplomacia e a leitura fina do ambiente do <strong>2</strong>, canaliza essa base para a ação direta, a coragem e a iniciativa pessoal do <strong>1</strong>, e encontra sua síntese operando sob a regência da expansão, da comunicação e da criatividade do <strong>3</strong>. Trata-se de uma fase ou momento em que o cenário exige de você, antes de tudo, saber ouvir, observar o terreno e usar o tato para construir acordos, para só então desferir o passo firme da execução e liderar os acontecimentos com clareza e expressão.</p>
 
 <hr />
@@ -657,11 +635,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Harmonize a sua capacidade de escuta e diplomacia com a atitude firme de quem sabe o que quer. O verdadeiro poder desta fase se manifesta quando você usa o tato para preparar o terreno e a coragem para executar com precisão.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
+
  
- 22:{
-     conteudo:`<h4> A Mestria Prática e a Construção de Grandes Realizações</h4>
+ 22:`<h4> A Mestria Prática e a Construção de Grandes Realizações</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 22 atua com a amplificação da diplomacia, da intuição e da visão estratégica do 2 combinadas à maestria e à capacidade de materializar grandes projetos no plano físico (soma reduzida a 4). Trata-se de uma fase ou momento em que o cenário exige de você uma postura de construtor de impérios, unindo a habilidade de negociar e articular alianças à disciplina implacável, ao método rigoroso e à visão de longo prazo para erguer estruturas sólidas, duradouras e de alto impacto para o coletivo.</p>
 
 <hr />
@@ -679,11 +655,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua visão estratégica e sua capacidade de articulação à disciplina inegociável na execução. O verdadeiro poder desta fase se manifesta quando você assume o papel de grande construtor da própria realidade, erguendo bases sólidas, prósperas e definitivas com honra, método e visão de futuro.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
+
  
- 23:{
-     conteudo:`<h4> A Diplomacia Expressiva e a Expansão Adaptável</h4>
+ 23:`<h4> A Diplomacia Expressiva e a Expansão Adaptável</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 23 inicia sua jornada com a receptividade, o tato, a diplomacia e a sensibilidade do <strong>2</strong>, transita em seguida pela expansão, pela criatividade, pelo carisma e pela comunicação do <strong>3</strong>, e encontra sua síntese operando sob a regência do dinamismo, da liberdade, da versatilidade e das transformações do <strong>5</strong>. Trata-se de uma fase ou momento em que o cenário exige de você habilidade para ler as pessoas e o ambiente, utilizando logo após a sua voz e criatividade para articular ideias, culminando na coragem de se adaptar a novas experiências e expandir seus horizontes sem medo de mudanças.</p>
 
 <hr />
@@ -701,11 +675,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Combine a sua sensibilidade para lidar com pessoas à sua força de comunicação. O verdadeiro poder desta fase se manifesta quando você usa seu magnetismo interpessoal para abrir portas e mover-se com inteligência e flexibilidade pelas oportunidades que a vida apresenta.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
+
  
- 24:{
-     conteudo:`<h4> A Diplomacia Estruturada e a Consolidação dos Vínculos</h4>
+ 24:`<h4> A Diplomacia Estruturada e a Consolidação dos Vínculos</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 24 inicia sua jornada com a receptividade, o tato, a diplomacia e a cooperação do <strong>2</strong>, transita em seguida pela rigidez, pelo método, pela ordem e pela base sólida do <strong>4</strong>, e encontra sua síntese operando sob a regência da harmonia, da família, da responsabilidade e do compromisso do <strong>6</strong>. Trata-se de uma fase ou momento em que o cenário exige de você habilidade para mediar conflitos e construir parcerias com inteligência relacional, exigindo logo após a aplicação de disciplina, organização e método para dar forma aos projetos, culminando na consolidação de laços seguros, na proteção do lar e no cumprimento firme de seus deveres.</p>
 
 <hr />
@@ -723,11 +695,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una o seu tato para lidar com as pessoas à disciplina necessária para construir bases seguras. O verdadeiro poder desta fase se manifesta quando você usa sua capacidade de união e organização para trazer estabilidade, proteção e prosperidade sólida para o seu lar e para a sua trajetória.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
+
  
- 25:{
-     conteudo:`<h4> A Diplomacia Estratégica e a Busca de Profundidade</h4>
+ 25:`<h4> A Diplomacia Estratégica e a Busca de Profundidade</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 25 inicia sua jornada com a receptividade, o tato, a diplomacia e a leitura fina do ambiente do <strong>2</strong>, transita em seguida pela versatilidade, pela quebra de rotinas, pela busca de experiências e pela liberdade do <strong>5</strong>, e encontra sua síntese operando sob a regência da análise racional, da introspecção, da sabedoria e da investigação profunda do <strong>7</strong>. Trata-se de uma fase ou momento em que o cenário exige de você habilidade para negociar e transitar com tato entre diferentes pessoas e ambientes, exigindo logo após flexibilidade para lidar com reviravoltas ou novidades, culminando na necessidade de recolhimento, estudo e compreensão analítica dos reais fundamentos por trás dos fatos.</p>
 
 <hr />
@@ -745,11 +715,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua habilidade de negociar e transitar com tato à flexibilidade para se adaptar às mudanças, sem abrir mão do discernimento analítico. O verdadeiro poder desta fase se manifesta quando você usa as experiências do caminho para adquirir sabedoria, clareza mental e domínio estratégico sobre os próprios passos.</p>
 `,
 
-videoID: "z1nW3rmNeEI"
-    }, 
+
  
- 26:{
-     conteudo:`<h4> A Diplomacia Construtiva e a Realização com Responsabilidade</h4>
+ 26:`<h4> A Diplomacia Construtiva e a Realização com Responsabilidade</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 26 inicia sua jornada com a receptividade, o tato, a cooperação e a sensibilidade do <strong>2</strong>, transita em seguida pela harmonia, pela família, pelo compromisso e pelo zelo do <strong>6</strong>, e encontra sua síntese operando sob a regência do poder material, da gestão de recursos, da justiça e da realização de grande impacto do <strong>8</strong>. Trata-se de uma fase ou momento em que o cenário exige de você habilidade para articular alianças, apaziguar conflitos e cuidar das bases relacionais, exigindo logo após maturidade e responsabilidade para administrar interesses, cumprir deveres e materializar resultados práticos de grande expressão.</p>
 
 <hr />
@@ -766,11 +734,9 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una o seu tato para unir pessoas à disciplina implacável na administração dos seus objetivos. O verdadeiro poder desta fase se manifesta quando você lidera com justiça, honra e visão estratégica, construindo um legado próspero e seguro amparado por bases sólidas e relações de confiança.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
+
  
- 27:{
-     conteudo:`<h4> A Diplomacia Analítica e a Conclusão com Sabedoria</h4>
+ 27:`<h4> A Diplomacia Analítica e a Conclusão com Sabedoria</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 27 inicia sua jornada com a receptividade, o tato, a diplomacia e a cooperação do <strong>2</strong>, transita em seguida pela análise racional, pela introspecção, pelo estudo minucioso e pelo discernimento do <strong>7</strong>, e encontra sua síntese operando sob a regência da sabedoria universal, da entrega, da conclusão de ciclos e da visão humanitária do <strong>9</strong>. Trata-se de uma fase ou momento em que o cenário exige de você habilidade para mediar situações e observar o ambiente com inteligência relacional, exigindo logo após um mergulho profundo de reflexão e análise técnica, culminando na necessidade de desapegar do que se obsoleceu e encerrar ciclos com maturidade e elevação espiritual.</p>
 
 <hr />
@@ -787,11 +753,9 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua habilidade de transitar com tato e inteligência social à profundidade da análise racional. O verdadeiro poder desta fase se manifesta quando você compreende os aprendizados do caminho, encerra com honra o que já cumpriu seu papel e avança com sabedoria, clareza e desapego rumo a um novo patamar de evolução.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
+
  
- 28:{
-     conteudo:`<h4>A Diplomacia Executiva e a Autonomia Conquistada</h4>
+ 28:`<h4>A Diplomacia Executiva e a Autonomia Conquistada</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 28 inicia sua jornada com a receptividade, o tato, a diplomacia e a cooperação do <strong>2</strong>, transita em seguida pelo poder material, pela gestão de recursos, pela autoridade e pela disciplina executiva do <strong>8</strong> (soma reduzida de 2+8=10=1), e encontra sua síntese operando sob a regência do pioneirismo, da individualidade, da independência e da liderança renovada do <strong>1</strong>. Trata-se de uma fase ou momento em que o cenário exige de você habilidade para negociar acordos e articular parcerias estratégicas, exigindo logo após firmeza, visão comercial e capacidade de gerir grandes recursos com pulso firme, culminando na conquista de total autonomia e no comando assertivo dos seus próprios caminhos.</p>
 
 <hr />
@@ -808,11 +772,9 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua habilidade de negociar com tato à força de execução implacável e à coragem de decidir sozinho. O verdadeiro poder desta fase se manifesta quando você lidera com autoridade justa, autonomia inegociável e foco total na materialização de uma trajetória próspera, independente e bem-sucedida.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
+
  
- 29:{
-     conteudo:`<h4> A Diplomacia Inspirada e a Sensibilidade Cooperativa</h4>
+ 29:`<h4> A Diplomacia Inspirada e a Sensibilidade Cooperativa</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 29 inicia sua jornada com a receptividade, o tato, a diplomacia e a cooperação do <strong>2</strong>, transita em seguida pela visão humanitária, pela generosidade, pela conclusão de ciclos e pela sensibilidade universal do <strong>9</strong>, e encontra sua síntese operando sob a regência profunda da intuição, da parceria, da paciência e do equilíbrio emocional do <strong>2</strong> (soma reduzida de 2+9=11=2). Trata-se de uma fase ou momento em que o cenário exige de você habilidade para mediar conflitos e unir pessoas através do diálogo, exigindo logo após a compreensão empática das dores e necessidades alheias, culminando no refinamento da intuição e na construção de alianças baseadas na cooperação mútua e na lealdade.</p>
 
 <hr />
@@ -829,13 +791,11 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua habilidade diplomática à profundidade da sua intuição e empatia. O verdadeiro poder desta fase se manifesta quando você cultiva a paz com firmeza interior, usando sua sensibilidade e capacidade de cooperação para construir vínculos duradouros, harmoniosos e inspiradores.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
+
  
 
  
- 31:{
-     conteudo:`<h4> A Expressão Estruturada e a Organização Criativa</h4>
+ 31:`<h4> A Expressão Estruturada e a Organização Criativa</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 31 inicia sua jornada com a expansão, a criatividade, a comunicação e o dinamismo do <strong>3</strong>, transita em seguida pela impulsão, pela independência, pelo pioneirismo e pela atitude direta do <strong>1</strong>, e encontra sua síntese operando sob a regência da rigidez, do método, da ordem e da base sólida do <strong>4</strong> (soma reduzida de 3+1=4). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de comunicar ideias inovadoras com entusiasmo e autoconfiança, exigindo logo após a tomada de atitude firme para sair da teoria, culminando na aplicação de disciplina, foco pragmático e planejamento rigoroso para consolidar a criação na matéria.</p>
 
 <hr />
@@ -853,11 +813,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una o seu carisma e sua capacidade criativa à determinação de agir e à disciplina de construir. O verdadeiro poder desta fase se manifesta quando você pega o entusiasmo das suas melhores ideias e trabalha com método inabalável até vê-las transformadas em uma realidade sólida e próspera.</p>
 `,
  
- videoID: "Q1ExYmNHSWNYX3c"
-    },
+
  
- 32:{
-     conteudo:`<h4> A Expressão Diplomática e a Expansão Dinâmica</h4>
+ 32:`<h4> A Expressão Diplomática e a Expansão Dinâmica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 32 inicia sua jornada com a expansão, a criatividade, o carisma e a comunicação do <strong>3</strong>, transita em seguida pela receptividade, pelo tato, pela diplomacia e pela cooperação do <strong>2</strong>, e encontra sua síntese operando sob a regência do dinamismo, da versatilidade, da liberdade e das transformações do <strong>5</strong> (soma reduzida de 3+2=5). Trata-se de uma fase ou momento em que o cenário exige de você expressividade, criatividade e habilidade para se comunicar, exigindo logo após tato, escuta atenta e inteligência relacional para mediar acordos e unir pessoas, culminando na coragem de se adaptar a novas circunstâncias e expandir seus horizontes através de experiências dinâmicas.</p>
 
 <hr />
@@ -875,11 +833,9 @@ videoID: "z1nW3rmNeEI"
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade criativa de comunicação à habilidade de negociar com tato e à coragem de se adaptar às mudanças. O verdadeiro poder desta fase se manifesta quando você usa o seu magnetismo pessoal e a sua flexibilidade para abrir portas, transitar com inteligência pelo mundo e transformar cada experiência em crescimento real.</p>
 `,
   
-videoID: "z1nW3rmNeEI"
-    },
+
  
- 33:{
-     conteudo:`<h4>A Expressão Inspirada e o Cuidado com o Coletivo</h4>
+ 33:`<h4>A Expressão Inspirada e o Cuidado com o Coletivo</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 33 inicia sua jornada com a expansão, a criatividade, a comunicação e o carisma do <strong>3</strong>, transita em seguida pela intensificação da própria expressão criativa ou pela culminância de talentos artísticos/comunicativos (segundo 3), e encontra sua síntese operando sob a regência da harmonia, da família, da responsabilidade, da cura e do amor incondicional do <strong>6</strong> (soma reduzida de 3+3=6, representando também o número mestre da maestria amorosa e do apostolado). Trata-se de uma fase ou momento em que o cenário exige de você o uso da palavra, da arte ou da inteligência criativa para inspirar e orientar os outros, exigindo logo após um compromisso profundo com o bem-estar coletivo, culminando na assunção de grandes responsabilidades familiares, comunitárias ou de liderança pelo exemplo amoroso e ético.</p>
 
 <hr />
@@ -896,11 +852,9 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una o seu poder de comunicação inspiradora à responsabilidade firme de cuidar e construir. O verdadeiro poder desta fase se manifesta quando você usa seu talento para erguer e orientar os outros, mantendo os pés no chão, estabelecendo limites saudáveis e liderando com amor, ética e sabedoria.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
+
  
-  34:{
-     conteudo:`<h4>A Expressão Estruturada e a Investigação Profunda</h4>
+  34:`<h4>A Expressão Estruturada e a Investigação Profunda</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 34 inicia sua jornada com a expansão, a criatividade, a comunicação e o dinamismo do <strong>3</strong>, transita em seguida pela rigidez, pelo método, pela ordem e pela base sólida do <strong>4</strong>, e encontra sua síntese operando sob a regência da análise racional, da introspecção, da sabedoria e da busca pela verdade do <strong>7</strong> (soma reduzida de 3+4=7). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de expressar ideias com criatividade e entusiasmo, exigindo logo após a aplicação de disciplina, método e trabalho duro para dar forma aos projetos, culminando na necessidade de recolhimento, estudo aprofundado e desenvolvimento de um discernimento analítico superior.</p>
 
 <hr />
@@ -917,11 +871,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua criatividade comunicativa à disciplina de construir com método e à profundidade da análise racional. O verdadeiro poder desta fase se manifesta quando você utiliza o conhecimento e a dedicação técnica para lapidar sua maestria, conduzindo sua trajetória com sabedoria, discernimento e excelência inegociável.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
-  
-  35:{
-     conteudo:`<h4> A Expressão Dinâmica e a Realização de Alto Impacto</h4>
+
+  35:`<h4> A Expressão Dinâmica e a Realização de Alto Impacto</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 35 inicia sua jornada com a expansão, a criatividade, a comunicação e o carisma do <strong>3</strong>, transita em seguida pela versatilidade, pela quebra de rotinas, pela liberdade e pela ação transformadora do <strong>5</strong>, e encontra sua síntese operando sob a regência do poder material, da gestão de recursos, da autoridade e da realização de grande escala do <strong>8</strong> (soma reduzida de 3+5=8). Trata-se de uma fase ou momento em que o cenário exige de você habilidade para se comunicar, encantar e vender ideias com entusiasmo, exigindo logo após coragem para se adaptar a mudanças rápidas e aproveitar oportunidades dinâmicas, culminando na necessidade de direcionar toda essa energia criativa e versátil para a construção de resultados materiais sólidos, liderança executiva e consolidação de impérios financeiros.</p>
 
 <hr />
@@ -938,11 +889,9 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade magnética de comunicação à coragem de se adaptar às mudanças e à disciplina implacável na execução. O verdadeiro poder desta fase se manifesta quando você usa sua versatilidade e inteligência estratégica para comandar com pulso firme, transformando ideias dinâmicas em realizações financeiras sólidas, prósperas e definitivas.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
+
  
- 36:{
-     conteudo:`<h4>A Expressão Harmônica e a Visão Humanitária</h4>
+ 36:`<h4>A Expressão Harmônica e a Visão Humanitária</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 36 inicia sua jornada com a expansão, a criatividade, a comunicação e o carisma do <strong>3</strong>, transita em seguida pela harmonia, pela família, pelo compromisso e pelo cuidado com o próximo do <strong>6</strong>, e encontra sua síntese operando sob a regência da sabedoria universal, da generosidade, da conclusão de ciclos e da entrega a causas maiores do <strong>9</strong> (soma reduzida de 3+6=9, representando também o número mestre da cura, do apostolado e da expressão compassiva). Trata-se de uma fase ou momento em que o cenário exige de você o uso da palavra, da arte ou da inteligência criativa para unir e inspirar pessoas, exigindo logo após responsabilidade afetiva, zelo pelas relações e dedicação ao bem-estar do coletivo, culminando na maturação de uma visão humanitária e na capacidade de encerrar etapas com desapego e sabedoria.</p>
 
 <hr />
@@ -959,11 +908,9 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de expressão inspiradora à responsabilidade firme de cuidar e unir. O verdadeiro poder desta fase se manifesta quando você utiliza seus talentos para servir ao bem maior, mantendo os pés no chão, estabelecendo limites saudáveis e avançando com sabedoria, desapego e grandeza de espírito.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
+
  
- 37:{
-     conteudo:`<h4>A Expressão Analítica e o Pioneirismo Autônomo</h4>
+ 37:`<h4>A Expressão Analítica e o Pioneirismo Autônomo</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 37 inicia sua jornada com a expansão, a criatividade, a comunicação e o carisma do <strong>3</strong>, transita em seguida pela análise racional, pela introspecção, pelo estudo minucioso e pelo discernimento do <strong>7</strong>, e encontra sua síntese operando sob a regência do pioneirismo, da independência, da atitude direta e da liderança individual do <strong>1</strong> (soma reduzida de 3+7=10=1). Trata-se de uma fase ou momento em que o cenário exige de você habilidade para se expressar, expor ideias e se comunicar com clareza, exigindo logo após um mergulho profundo de estudo, pesquisa e lapidação técnica do conhecimento, culminando na assunção de uma postura de vanguarda, tomada de decisões corajosas e conquista de total autonomia no comando dos próprios caminhos.</p>
 
 <hr />
@@ -980,11 +927,9 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua clareza de expressão à profundidade do estudo analítico e à coragem de decidir sozinho. O verdadeiro poder desta fase se manifesta quando você confia no seu repertório técnico e intelectual para assumir a vanguarda, liderando seus projetos com autonomia, originalidade e visão de futuro.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
+
  
- 38:{
-     conteudo:`<h4> A Expressão Executiva e a Parceria Estratégica</h4>
+38: `<h4> A Expressão Executiva e a Parceria Estratégica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 38 inicia sua jornada com a expansão, a criatividade, a comunicação e o dinamismo do <strong>3</strong>, transita em seguida pelo poder material, pela gestão de recursos, pela autoridade e pela disciplina executiva do <strong>8</strong> (soma de 3+8=11=2, ou 3+8=11, reduzindo a 2), e encontra sua síntese operando sob a regência da cooperação, do tato, da diplomacia e da sensibilidade relacional do <strong>2</strong>. Trata-se de uma fase ou momento em que o cenário exige de você capacidade de expressar ideias com entusiasmo e visão comercial, exigindo logo após pulso firme, estratégia financeira e capacidade de gerir grandes recursos com autoridade, culminando na necessidade de pacificar interesses, firmar alianças sólidas e atuar com inteligência diplomática para consolidar o sucesso em parceria.</p>
 
 <hr />
@@ -1001,11 +946,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de persuasão e comando à habilidade de negociar com tato e inteligência relacional. O verdadeiro poder desta fase se manifesta quando você lidera com firmeza estratégica, mas sabe ouvir, construir pontes e dividir o sucesso com parceiros de confiança, garantindo solidez, prosperidade e paz de espírito.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 39:{
-     conteudo:`<h4> A Expressão Inspirada e a Criação Transbordante</h4>
+
+39: `<h4> A Expressão Inspirada e a Criação Transbordante</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 39 inicia sua jornada com a expansão, a criatividade, a comunicação e o dinamismo do <strong>3</strong>, transita em seguida pela visão humanitária, pela generosidade, pela sensibilidade universal e pela conclusão de ciclos do <strong>9</strong>, e encontra sua síntese operando sob a regência máxima da criatividade expressiva, do carisma, da alegria e da expansão comunicativa do <strong>3</strong> (soma reduzida de 3+9=12=3). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de verbalizar ideias com entusiasmo e magnetismo, exigindo logo após o desapego, a empatia profunda pelas dores do mundo e a compreensão altruísta das situações, culminando no transbordamento de talentos artísticos, oratória inspirada e capacidade de alegrar, guiar e motivar coletivos inteiros.</p>
 
 <hr />
@@ -1022,13 +964,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una o seu brilho expressivo à generosidade de uma visão humanitária e compassiva. O verdadeiro poder desta fase se manifesta quando você coloca seu carisma, sua inteligência criativa e sua capacidade de comunicação a serviço de causas inspiradoras, iluminando caminhos e liderando pelo exemplo da alegria, da verdade e da expansão.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
 
- 
- 41:{
-     conteudo:`<h4> A Estruturação Pioneira e a Expansão Dinâmica</h4>
+41: `<h4> A Estruturação Pioneira e a Expansão Dinâmica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 41 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pelo pioneirismo, pela independência, pela coragem e pela atitude direta do <strong>1</strong>, e encontra sua síntese operando sob a regência do dinamismo, da versatilidade, da quebra de rotinas e das transformações do <strong>5</strong> (soma reduzida de 4+1=5). Trata-se de uma fase ou momento em que o cenário exige de você aplicação de esforço metódico, organização rigorosa e trabalho consistente para estruturar o terreno, exigindo logo após a tomada de atitude corajosa para assumir o comando de novas iniciativas, culminando na necessidade de flexibilidade para se adaptar a reviravoltas, expandir horizontes e surfar ondas de oportunidades dinâmicas.</p>
 
 <hr />
@@ -1045,11 +982,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de construir com método e disciplina à coragem de inovar e à flexibilidade para se adaptar. O verdadeiro poder desta fase se manifesta quando você usa sua base sólida para arriscar com inteligência, transformando cada mudança de cenário em uma oportunidade concreta de expansão, liberdade e sucesso.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 42:{
-     conteudo:`<h4> A Estruturação Diplomática e a Responsabilidade Afetiva</h4>
+
+42: `<h4> A Estruturação Diplomática e a Responsabilidade Afetiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 42 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pela receptividade, pelo tato, pela diplomacia e pela cooperação do <strong>2</strong>, e encontra sua síntese operando sob a regência da harmonia, da família, do compromisso, da ética e do amor construtivo do <strong>6</strong> (soma reduzida de 4+2=6). Trata-se de uma fase ou momento em que o cenário exige de você aplicação de esforço metódico, organização prática e rigor na execução das tarefas, exigindo logo após tato, inteligência relacional e capacidade de negociar com as pessoas envolvidas, culminando na assunção de grandes responsabilidades afetivas, familiares ou comunitárias e na consolidação de um ambiente seguro, ético e harmonioso.</p>
 
 <hr />
@@ -1066,11 +1000,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de estruturar processos à habilidade de negociar com tato e à responsabilidade de cuidar. O verdadeiro poder desta fase se manifesta quando você utiliza sua disciplina para erguer bases sólidas, conduzindo suas relações e seus projetos com justiça, ética, dedicação e harmonia inegociável.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 43:{
-     conteudo:`<h4> A Estruturação Metódica e a Busca pela Sabedoria</h4>
+
+43: `<h4> A Estruturação Metódica e a Busca pela Sabedoria</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 43 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pela expansão, pela criatividade, pela comunicação e pelo dinamismo do <strong>3</strong>, e encontra sua síntese operando sob a regência da análise racional, da introspecção, do estudo aprofundado e da sabedoria do <strong>7</strong> (soma reduzida de 4+3=7). Trata-se de uma fase ou momento em que o cenário exige de você aplicação de esforço disciplinado, organização rigorosa e trabalho consistente para estruturar o terreno, exigindo logo após a capacidade de se expressar, comunicar ideias inovadoras e interagir com dinamismo, culminando na necessidade de recolhimento, investigação técnica e desenvolvimento de um discernimento analítico superior.</p>
 
 <hr />
@@ -1087,11 +1018,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de construir com método à clareza da comunicação e à profundidade da análise racional. O verdadeiro poder desta fase se manifesta quando você utiliza o conhecimento e a dedicação técnica para lapidar sua maestria, conduzindo sua trajetória com sabedoria, discernimento e excelência inegociável.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 44:{
-     conteudo:`<h4> A Estruturação Inabalável e a Maestria Material</h4>
+
+44: `<h4> A Estruturação Inabalável e a Maestria Material</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 44 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pela intensificação da própria estrutura material, da ordem e do trabalho rigoroso (segundo 4), e encontra sua síntese operando sob a regência do poder executivo, da gestão de grandes recursos, da autoridade e da realização de alto impacto do <strong>8</strong> (soma reduzida de 4+4=8, representando também o número mestre da construção prática e da solidez material). Trata-se de uma fase ou momento em que o cenário exige de você disciplina férrea, dedicação incansável ao trabalho e atenção meticulosa aos detalhes, exigindo logo após a duplicação desse esforço estruturado para consolidar o terreno, culminando na assunção de uma liderança executiva poderosa, na gestão de grandes ativos e na construção de um legado financeiro e profissional inabalável.</p>
 
 <hr />
@@ -1108,11 +1036,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade incomparável de construir com método e disciplina férrea à autoridade de gerir com sabedoria. O verdadeiro poder desta fase se manifesta quando você canaliza sua energia para erguer estruturas definitivas, liderando com justiça, visão estratégica de longo prazo e uma determinação absoluta para alcançar o topo com honra e solidez.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 45:{
-     conteudo:`<h4> A Estruturação Dinâmica e a Conclusão Humanitária</h4>
+
+45: `<h4> A Estruturação Dinâmica e a Conclusão Humanitária</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 45 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pelo dinamismo, pela versatilidade, pela quebra de rotinas e pelas transformações do <strong>5</strong>, e encontra sua síntese operando sob a regência da sabedoria universal, da generosidade, da conclusão de ciclos e da visão humanitária do <strong>9</strong> (soma reduzida de 4+5=9). Trata-se de uma fase ou momento em que o cenário exige de você esforço metódico, planejamento rigoroso e trabalho consistente para estruturar o terreno, exigindo logo após a coragem para se adaptar a mudanças rápidas, flexibilizar rotinas e surfar oportunidades dinâmicas, culminando na necessidade de integrar essas vivências, desapegar do que se encerrou e atuar com amplitude a serviço do coletivo.</p>
 
 <hr />
@@ -1129,11 +1054,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de estruturar com método à flexibilidade para se adaptar e à sabedoria para desapegar. O verdadeiro poder desta fase se manifesta quando você utiliza sua trajetória de aprendizado para concluir ciclos com honra, abraçar as transformações necessárias e conduzir sua vida com amplitude, ética e visão humanitária.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 46:{
-     conteudo:`<h4> A Estruturação Harmônica e o Pioneirismo Construtivo</h4>
+
+46: `<h4> A Estruturação Harmônica e o Pioneirismo Construtivo</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 46 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pela harmonia, pela responsabilidade familiar, pelo compromisso e pelo zelo com o próximo do <strong>6</strong>, e encontra sua síntese operando sob a regência do pioneirismo, da independência, da atitude direta e da liderança individual do <strong>1</strong> (soma reduzida de 4+6=10=1). Trata-se de uma fase ou momento em que o cenário exige de você aplicação de esforço metódico, organização rigorosa e trabalho consistente para estruturar o terreno, exigindo logo após dedicação aos compromissos afetivos, éticos e comunitários, culminando na assunção de uma postura de vanguarda, tomada de decisões corajosas e conquista de total autonomia no comando dos próprios caminhos.</p>
 
 <hr />
@@ -1150,11 +1072,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de construir com método à dedicação ética e à coragem de decidir com autonomia. O verdadeiro poder desta fase se manifesta quando você honra suas bases e responsabilidades, mas assume o comando da sua jornada com firmeza, originalidade e visão de futuro.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 47:{
-     conteudo:`<h4> A Estruturação Analítica e a Parceria Sábia</h4>
+
+47: `<h4> A Estruturação Analítica e a Parceria Sábia</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 47 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pela análise racional, pela introspecção, pelo estudo minucioso e pelo discernimento do <strong>7</strong>, e encontra sua síntese operando sob a regência da cooperação, do tato, da diplomacia e da sensibilidade relacional do <strong>2</strong> (soma reduzida de 4+7=11=2, ou 4+7=11, reduzindo a 2). Trata-se de uma fase ou momento em que o cenário exige de você esforço metódico, organização prática e rigor na execução das tarefas, exigindo logo após um mergulho profundo de estudo, pesquisa e desenvolvimento de discernimento técnico, culminando na necessidade de pacificar interesses, firmar alianças estratégicas e atuar com inteligência diplomática para consolidar acordos de alto nível.</p>
 
 <hr />
@@ -1171,11 +1090,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de estruturar com método à profundidade da análise crítica e à habilidade de negociar com tato. O verdadeiro poder desta fase se manifesta quando você utiliza seu conhecimento técnico refinado para fundamentar alianças inteligentes, conduzindo seus projetos com sabedoria, cooperação e equilíbrio irrepreensível.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 48:{
-     conteudo:`<h4>A Estruturação Executiva e a Expressão Criativa</h4>
+
+48: `<h4>A Estruturação Executiva e a Expressão Criativa</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 48 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pelo poder material, pela gestão de recursos, pela autoridade e pela disciplina executiva do <strong>8</strong>, e encontra sua síntese operando sob a regência da expansão, da criatividade, da comunicação, do carisma e da expressão contagiante do <strong>3</strong> (soma reduzida de 4+8=12=3). Trata-se de uma fase ou momento em que o cenário exige de você esforço metódico, planejamento rigoroso e trabalho consistente para erguer a fundação do projeto, exigindo logo após pulso firme, estratégia financeira e capacidade de gerir grandes recursos com autoridade, culminando na necessidade de expressar ideias com entusiasmo, encantar o público e utilizar o carisma para impulsionar os resultados comerciais e criativos.</p>
 
 <hr />
@@ -1192,11 +1108,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de estruturar processos à autoridade de gerir com firmeza e ao magnetismo da comunicação criativa. O verdadeiro poder desta fase se manifesta quando você utiliza sua base sólida e seu poder executivo para dar sustentação a ideias inovadoras, liderando com entusiasmo, alegria e visão vitoriosa.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 49:{
-     conteudo:`<h4> A Estruturação Humanitária e a Conclusão Sólida</h4>
+
+49: `<h4> A Estruturação Humanitária e a Conclusão Sólida</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 49 inicia sua jornada com a rigidez, o método, a disciplina e a construção de bases sólidas do <strong>4</strong>, transita em seguida pela sabedoria universal, pela generosidade, pela visão humanitária e pela conclusão de ciclos do <strong>9</strong>, e encontra sua síntese operando sob a regência da solidez, da ordem, do trabalho incansável e da consolidação estrutural do <strong>4</strong> (soma reduzida de 4+9=13=4). Trata-se de uma fase ou momento em que o cenário exige de você aplicação de esforço metódico e organização rigorosa para estruturar o terreno, exigindo logo após o desapego, a compreensão ampla das situações e a capacidade de encerrar o que é obsoleto com maturidade, culminando na necessidade de erguer uma fundação definitiva, duradoura e inabalável que coroe toda essa jornada de aprendizado prático e humanitário.</p>
 
 <hr />
@@ -1213,13 +1126,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua capacidade de construir com método à sabedoria de encerrar o que já passou e à força de trabalho incansável. O verdadeiro poder desta fase se manifesta quando você utiliza sua experiência para consolidar bases definitivas, conduzindo sua vida com honra, disciplina férrea e solidez inquestionável.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
 
- 
- 51:{
-     conteudo:`<h4> A Transição Dinâmica e a Responsabilidade Afetiva</h4>
+51: `<h4> A Transição Dinâmica e a Responsabilidade Afetiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 51 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pelo pioneirismo, pela independência, pela coragem e pela atitude direta do <strong>1</strong>, e encontra sua síntese operando sob a regência da harmonia, da família, do compromisso, da ética e do amor construtivo do <strong>6</strong> (soma reduzida de 5+1=6). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de adaptação a mudanças rápidas, flexibilidade e abertura para novas experiências, exigindo logo após a tomada de atitude corajosa para assumir o controle e liderar decisões cruciais, culminando na necessidade de canalizar toda essa energia de vivências e autonomia para a consolidação de laços familiares profundos, zelo pelo lar e assunção de grandes responsabilidades éticas e comunitárias.</p>
 
 <hr />
@@ -1236,11 +1144,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua flexibilidade diante das mudanças à coragem de tomar decisões independentes e à dedicação profunda ao cuidar. O verdadeiro poder desta fase se manifesta quando você utiliza sua trajetória de versatilidade para erguer um porto seguro, liderando sua família e seus projetos com justiça, lealdade e amor construtivo.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 52:{
-     conteudo:`<h4> A Transição Diplomática e a Busca pela Sabedoria</h4>
+
+52: `<h4> A Transição Diplomática e a Busca pela Sabedoria</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 52 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pela cooperação, pelo tato, pela diplomacia e pela sensibilidade relacional do <strong>2</strong>, e encontra sua síntese operando sob a regência da análise racional, da introspecção, do estudo aprofundado e da sabedoria do <strong>7</strong> (soma reduzida de 5+2=7). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de adaptação a mudanças rápidas, flexibilidade e abertura para navegar por cenários dinâmicos, exigindo logo após tato, inteligência diplomática e habilidade para negociar e pacificar interesses com as pessoas envolvidas, culminando na necessidade de recolhimento, investigação técnica, especialização e desenvolvimento de um discernimento analítico superior.</p>
 
 <hr />
@@ -1257,11 +1162,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua flexibilidade diante das mudanças à habilidade de negociar com tato e à profundidade da análise crítica. O verdadeiro poder desta fase se manifesta quando você utiliza as reviravoltas da vida e suas parcerias estratégicas para aprofundar seu conhecimento, conduzindo sua trajetória com sabedoria, discernimento e clareza mental.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 53:{
-     conteudo:`<h4> A Transição Criativa e a Maestria Executiva</h4>
+
+53: `<h4> A Transição Criativa e a Maestria Executiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 53 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pela expansão, pela criatividade, pela comunicação e pelo carisma do <strong>3</strong>, e encontra sua síntese operando sob a regência do poder material, da gestão de grandes recursos, da autoridade executiva e do sucesso financeiro do <strong>8</strong> (soma reduzida de 5+3=8). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de adaptação a mudanças rápidas, ousadia para inovar e desapego de velhos padrões, exigindo logo após o uso do carisma, do entusiasmo e da clareza comunicativa para vender ideias e encantar o público, culminando na necessidade de assumir a liderança firme, organizar os processos e converter esse movimento expansivo em um império financeiro sólido e lucrativo.</p>
 
 <hr />
@@ -1278,11 +1180,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua flexibilidade de adaptação ao poder da comunicação criativa e à disciplina da liderança executiva. O verdadeiro poder desta fase se manifesta quando você transforma sua ousadia e carisma em estratégias comerciais concretas, liderando seus projetos com pulso firme, sabedoria e foco absoluto na vitória.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 54:{
-     conteudo:`<h4> A Transição Dinâmica e a Conclusão Humanitária</h4>
+
+54: `<h4> A Transição Dinâmica e a Conclusão Humanitária</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 54 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pela rigidez, pelo método, pela disciplina e pela construção de bases sólidas do <strong>4</strong>, e encontra sua síntese operando sob a regência da sabedoria universal, da generosidade, da conclusão de ciclos e da visão humanitária do <strong>9</strong> (soma reduzida de 5+4=9). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de adaptação a mudanças rápidas, flexibilidade e abertura para navegar por imprevistos, exigindo logo após a aplicação de esforço metódico, disciplina e organização para estruturar o terreno, culminando na necessidade de integrar essas vivências, desapegar do que se encerrou e atuar com maturidade e amplitude a serviço do coletivo.</p>
 
 <hr />
@@ -1299,11 +1198,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua flexibilidade de adaptação à disciplina metódica e à visão humanitária de encerramento e renovação. O verdadeiro poder desta fase se manifesta quando você utiliza sua trajetória de superação e aprendizado para fechar ciclos com honra, estruturar bases duradouras e conduzir seus passos com sabedoria, ética e liberdade interior.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 55:{
-     conteudo:`<h4> A Dupla Transição e o Pioneirismo Absoluto</h4>
+
+55: `<h4> A Dupla Transição e o Pioneirismo Absoluto</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 55 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pela intensificação desse mesmo movimento de liberdade, ousadia e transformação (segundo 5), e encontra sua síntese operando sob a regência máxima do pioneirismo, da independência radical, da coragem, da individualidade e da atitude direta do <strong>1</strong> (soma reduzida de 5+5=10=1, o número mestre da liderança e da autogestão soberana). Trata-se de uma fase ou momento em que o cenário exige de você imensa capacidade de adaptação a mudanças drásticas, quebra radical de velhos padrões e navegação por cenários altamente voláteis, exigindo logo após a duplicação dessa ousadia para romper amarras, culminando na assunção de uma liderança de vanguarda, tomada de decisões soberanas e conquista de total autonomia no comando da própria vida.</p>
 
 <hr />
@@ -1318,11 +1214,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem inesgotável diante das mudanças à audácia de romper com o obsoleto e à determinação de liderar o próprio destino. O verdadeiro poder desta fase se manifesta quando você canaliza sua imensa força de transformação para erguer novos caminhos com maestria, assumindo o comando soberano da sua jornada com foco, inovação e brilhantismo.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 56:{
-     conteudo:`<h4> A Transição Harmônica e a Parceria Construtiva</h4>
+
+56: `<h4> A Transição Harmônica e a Parceria Construtiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 56 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pela harmonia, pela responsabilidade familiar, pelo compromisso e pelo zelo afetivo do <strong>6</strong>, e encontra sua síntese operando sob a regência da cooperação, do tato, da diplomacia e da sensibilidade relacional do <strong>2</strong> (soma reduzida de 5+6=11=2). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de adaptação a mudanças rápidas, flexibilidade e abertura para navegar por cenários dinâmicos, exigindo logo após dedicação aos laços éticos, familiares e de cuidado com o próximo, culminando na necessidade de pacificar interesses, firmar alianças estratégicas e atuar com inteligência diplomática para consolidar relações de profunda cooperação.</p>
 
 <hr />
@@ -1339,11 +1232,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua flexibilidade diante das mudanças ao compromisso com a harmonia e à inteligência da diplomacia. O verdadeiro poder desta fase se manifesta quando você utiliza sua experiência para apaziguar conflitos, construir parcerias leais e conduzir sua vida com empatia, tato e equilíbrio irrepreensível.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 57:{
-     conteudo:`<h4>A Transição Analítica e a Expressão Inspiradora</h4>
+
+57: `<h4>A Transição Analítica e a Expressão Inspiradora</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 57 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pela análise racional, pela introspecção, pelo estudo aprofundado e pelo discernimento do <strong>7</strong>, e encontra sua síntese operando sob a regência da expansão, da criatividade, da comunicação, do carisma e da expressão contagiante do <strong>3</strong> (soma reduzida de 5+7=12=3). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de adaptação a mudanças rápidas, abertura para novas experiências e desapego de velhos moldes, exigindo logo após um mergulho profundo de estudo, pesquisa e refinamento intelectual, culminando na necessidade de traduzir esse conhecimento analítico em mensagens inspiradoras, projetos criativos e comunicação magnética de alto alcance.</p>
 
 <hr />
@@ -1360,11 +1250,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua flexibilidade diante das mudanças à profundidade da análise crítica e ao brilho da comunicação criativa. O verdadeiro poder desta fase se manifesta quando você utiliza o conhecimento técnico adquirido para formular mensagens originais e inspiradoras, conduzindo seus projetos com carisma, sabedoria e alegria contagiante.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 58:{
-     conteudo:`<h4> A Transição Dinâmica e a Estruturação Material</h4>
+
+58: `<h4> A Transição Dinâmica e a Estruturação Material</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 58 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pelo poder material, pela gestão de recursos, pela autoridade e pela disciplina executiva do <strong>8</strong>, e encontra sua síntese operando sob a regência da solidez, da ordem, do trabalho incansável e da consolidação estrutural do <strong>4</strong> (soma reduzida de 5+8=13=4). Trata-se de uma fase ou momento em que o cenário exige de você capacidade de adaptação a mudanças rápidas, desapego de velhos padrões e audácia para navegar por imprevistos, exigindo logo após pulso firme, estratégia financeira e capacidade de gerir grandes recursos com autoridade, culminando na necessidade de estabilizar esse movimento em uma fundação metódica, duradoura e inabalável.</p>
 
 <hr />
@@ -1381,11 +1268,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua flexibilidade de adaptação à autoridade de gerir com firmeza e à disciplina metódica de construir para durar. O verdadeiro poder desta fase se manifesta quando você utiliza sua inteligência para converter momentos de transição e poder em estruturas perenes, conduzindo sua vida com solidez, honra e segurança inquestionável.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 59:{
-     conteudo:`<h4>A Transição Dinâmica e a Versatilidade Universal</h4>
+
+59: `<h4>A Transição Dinâmica e a Versatilidade Universal</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 59 inicia sua jornada com o dinamismo, a versatilidade, a liberdade e a quebra de rotinas do <strong>5</strong>, transita em seguida pela sabedoria universal, pela generosidade, pela visão humanitária e pela conclusão de ciclos do <strong>9</strong>, e encontra sua síntese operando sob a regência da expansão, da adaptabilidade, da liberdade de movimento e da busca por novas experiências do <strong>5</strong> (soma reduzida de 5+9=14=5, o número mestre da transformação dinâmica e da versatilidade). Trata-se de uma fase ou momento em que o cenário exige de você imensa capacidade de adaptação a mudanças rápidas, desapego de velhos moldes e navegação por cenários altamente dinâmicos, exigindo logo após o encerramento maduro de ciclos obsoletos e a compreensão ampla das situações, culminando na necessidade de abraçar uma nova liberdade de ação, viajar, expandir horizontes e surfar as ondas da transformação com audácia, inteligência e total desprendimento.</p>
 
 <hr />
@@ -1402,13 +1286,10 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua coragem de mudar à sabedoria de desapegar do passado e à versatilidade para abraçar o novo. O verdadeiro poder desta fase se manifesta quando você utiliza sua imensa capacidade de adaptação e visão ampla para navegar pelas transformações da vida com inteligência, leveza e audácia vitoriosa.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
  
 
  
- 61:{
-     conteudo:`<h4> A Responsabilidade Ética e o Pioneirismo Analítico</h4>
+61: `<h4> A Responsabilidade Ética e o Pioneirismo Analítico</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 61 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pelo pioneirismo, pela independência, pela coragem e pela atitude direta do <strong>1</strong>, e encontra sua síntese operando sob a regência da análise racional, da introspecção, do estudo aprofundado e do discernimento técnico do <strong>7</strong> (soma reduzida de 6+1=7). Trata-se de uma fase ou momento em que o cenário exige de você compromisso com a verdade, cuidado com os seus e manutenção do equilíbrio ético, exigindo logo após a coragem de assumir o comando individual e tomar decisões pioneiras com autonomia, culminando na necessidade de fundamentar essas ações através de pesquisa minuciosa, estudo técnico e sabedoria analítica para obter maestria absoluta.</p>
 
 <hr />
@@ -1425,11 +1306,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una o seu compromisso ético à coragem de decidir com independência e à profundidade da análise técnica. O verdadeiro poder desta fase se manifesta quando você lidera pelo exemplo, utilizando sua inteligência analítica e sua integridade para construir soluções brilhantes e inquestionáveis.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 62:{
-     conteudo:`<h4> A Responsabilidade Harmônica e a Maestria Executiva</h4>
+
+62: `<h4> A Responsabilidade Harmônica e a Maestria Executiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 62 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pela cooperação, pelo tato, pela diplomacia e pela sensibilidade relacional do <strong>2</strong>, e encontra sua síntese operando sob a regência do poder material, da gestão de grandes recursos, da autoridade executiva e do sucesso financeiro do <strong>8</strong> (soma reduzida de 6+2=8). Trata-se de uma fase ou momento em que o cenário exige de você dedicação aos laços éticos, cuidado com o ambiente doméstico e preservação da harmonia, exigindo logo após tato diplomático, capacidade de ouvir e habilidade para negociar e pacificar interesses com as partes envolvidas, culminando na necessidade de assumir o comando executivo, organizar os ativos com pulso firme e converter toda essa rede de alianças em um império de prosperidade e solidez material.</p>
 
 <hr />
@@ -1446,11 +1324,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua dedicação ética à habilidade de negociar com tato e à autoridade de gerir com firmeza. O verdadeiro poder desta fase se manifesta quando você utiliza suas parcerias leais e sua inteligência relacional para construir bases financeiras inabaláveis, conduzindo sua vida com justiça, poder executivo e visão de prosperidade duradoura.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 63:{
-     conteudo:`<h4> A Responsabilidade Harmônica e a Expressão Humanitária</h4>
+
+63: `<h4> A Responsabilidade Harmônica e a Expressão Humanitária</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 63 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pela expansão, pela criatividade, pela comunicação e pelo carisma do <strong>3</strong>, e encontra sua síntese operando sob a regência da sabedoria universal, da generosidade, da conclusão de ciclos e da visão humanitária do <strong>9</strong> (soma reduzida de 6+3=9). Trata-se de uma fase ou momento em que o cenário exige de você dedicação aos laços éticos, cuidado com o ambiente doméstico e preservação da paz, exigindo logo após o uso do entusiasmo, da clareza expressiva e da alegria comunicativa para inspirar e unir o grupo, culminando na necessidade de desapegar do controle excessivo, ampliar a perspectiva para o coletivo e atuar com maturidade, compaixão e generosidade em prol de causas maiores.</p>
 
 <hr />
@@ -1467,11 +1342,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua dedicação ética ao poder da comunicação criativa e à visão humanitária de servir. O verdadeiro poder desta fase se manifesta quando você utiliza sua capacidade de inspirar e cuidar para fechar ciclos com honra, elevar o padrão das suas relações e conduzir seus passos com sabedoria, amor universal e generosidade.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 64:{
-     conteudo:`<h4>A Responsabilidade Harmônica e a Estruturação Pioneira</h4>
+
+64: `<h4>A Responsabilidade Harmônica e a Estruturação Pioneira</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 64 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pela rigidez, pelo método, pela disciplina e pela construção de bases sólidas do <strong>4</strong>, e encontra sua síntese operando sob a regência do pioneirismo, da independência, da coragem, da individualidade e da atitude direta do <strong>1</strong> (soma reduzida de 6+4=10=1, o número mestre da liderança e da autogestão soberana). Trata-se de uma fase ou momento em que o cenário exige de você dedicação aos laços éticos, cuidado com o ambiente doméstico e preservação da paz, exigindo logo após a aplicação de esforço metódico, disciplina rigorosa e organização estrutural para blindar o terreno, culminando na necessidade de assumir a liderança com autonomia, tomar decisões diretas e desbravar novos caminhos com autoridade soberana.</p>
 
 <hr />
@@ -1488,11 +1360,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua dedicação ética ao método rigoroso e à coragem de decidir com independência. O verdadeiro poder desta fase se manifesta quando você utiliza sua estrutura e sua responsabilidade para fundamentar novos projetos de vanguarda, liderando sua vida com pulso firme, honra e visão de vitória.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 65:{
-     conteudo:`<h4> A Responsabilidade Harmônica e a Transição Diplomática</h4>
+
+65: `<h4> A Responsabilidade Harmônica e a Transição Diplomática</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 65 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pelo dinamismo, pela versatilidade, pela liberdade e pela quebra de rotinas do <strong>5</strong>, e encontra sua síntese operando sob a regência da cooperação, do tato, da diplomacia e da sensibilidade relacional do <strong>2</strong> (soma reduzida de 6+5=11=2). Trata-se de uma fase ou momento em que o cenário exige de você dedicação aos laços éticos, cuidado com o ambiente doméstico e preservação da paz, exigindo logo após flexibilidade para navegar por mudanças rápidas, abertura para o novo e desapego de velhos moldes, culminando na necessidade de pacificar interesses, usar tato refinado e firmar parcerias estratégicas para restaurar o equilíbrio e a cooperação mútua.</p>
 
 <hr />
@@ -1509,11 +1378,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua dedicação ética à flexibilidade diante das mudanças e à inteligência da diplomacia. O verdadeiro poder desta fase se manifesta quando você utiliza sua empatia e seu tato para apaziguar transições difíceis, construir pontes de entendimento e conduzir sua vida com equilíbrio, harmonia e cooperação irrepreensível.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 66:{
-     conteudo:`<h4> A Dupla Responsabilidade e a Expressão Artística Inspiradora</h4>
+
+66: `<h4> A Dupla Responsabilidade e a Expressão Artística Inspiradora</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 66 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pela intensificação desse mesmo compromisso profundo de cuidado, dever moral e dedicação ao lar (segundo 6), e encontra sua síntese operando sob a regência máxima da expansão, da criatividade, da comunicação, do carisma e da expressão contagiante do <strong>3</strong> (soma reduzida de 6+6=12=3). Trata-se de uma fase ou momento em que o cenário exige de você imensa dedicação aos laços éticos, assunção de pesadas responsabilidades familiares ou comunitárias e guarda rigorosa da paz, exigindo logo após a multiplicação desse zelo protetor, culminando na necessidade de canalizar toda essa carga de compromisso para uma manifestação artística brilhante, comunicação magnética e contágio alegre que inspire e eleve o espírito coletivo.</p>
 
 <hr />
@@ -1528,11 +1394,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua dedicação ética inabalável ao poder da comunicação criativa e à alegria contagiante de se expressar. O verdadeiro poder desta fase se manifesta quando você transforma sua imensa capacidade de amar, cuidar e servir em uma obra de arte viva, liderando sua vida com generosidade, brilho, carisma e harmonia soberana.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 67:{
-     conteudo:`<h4> A Responsabilidade Harmônica e a Análise Estruturada</h4>
+
+67: `<h4> A Responsabilidade Harmônica e a Análise Estruturada</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 67 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pela análise racional, pela introspecção, pelo estudo aprofundado e pelo discernimento técnico do <strong>7</strong>, e encontra sua síntese operando sob a regência da solidez, da ordem, do trabalho incansável e da consolidação estrutural do <strong>4</strong> (soma reduzida de 6+7=13=4). Trata-se de uma fase ou momento em que o cenário exige de você dedicação aos laços éticos, cuidado com o ambiente doméstico e preservação da paz, exigindo logo após um mergulho profundo de estudo, pesquisa e refinamento intelectual para compreender as minúcias da situação, culminando na necessidade de traduzir esse conhecimento analítico em bases metódicas, seguras e inabaláveis que garantam a durabilidade e a ordem prática dos seus empreendimentos.</p>
 
 <hr />
@@ -1549,11 +1412,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una o seu compromisso ético à profundidade da análise crítica e à disciplina metódica de construir para durar. O verdadeiro poder desta fase se manifesta quando você utiliza o conhecimento técnico investigado para estruturar bases inabaláveis, conduzindo sua vida com solidez, honra e sabedoria prática.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 68:{
-     conteudo:`<h4> A Responsabilidade Harmônica e a Transição Dinâmica</h4>
+
+68: `<h4> A Responsabilidade Harmônica e a Transição Dinâmica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 68 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pelo poder material, pela gestão de recursos, pela autoridade e pela disciplina executiva do <strong>8</strong>, e encontra sua síntese operando sob a regência da expansão, da adaptabilidade, da liberdade de movimento e da busca por novas experiências do <strong>5</strong> (soma reduzida de 6+8=14=5). Trata-se de uma fase ou momento em que o cenário exige de você dedicação aos laços éticos, cuidado com o ambiente doméstico e preservação da estabilidade, exigindo logo após a assunção de controle executivo firme, gestão de ativos de grande porte e disciplina financeira implacável, culminando na necessidade de romper amarras limitantes, abraçar a versatilidade, surfar as ondas de mudanças rápidas e expandir horizontes com audácia e desprendimento estratégico.</p>
 
 <hr />
@@ -1570,11 +1430,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua dedicação ética à autoridade de gerir com firmeza e à versatilidade para abraçar transformações. O verdadeiro poder desta fase se manifesta quando você utiliza sua base sólida e seu poder executivo para impulsionar expansões audaciosas, conduzindo sua vida com inteligência, coragem, adaptabilidade e visão de futuro.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 69:{
-     conteudo:`<h4> A Responsabilidade Harmônica e a Conclusão Amorosa</h4>
+
+69: `<h4> A Responsabilidade Harmônica e a Conclusão Amorosa</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 69 inicia sua jornada com a harmonia, a responsabilidade familiar, o compromisso, a ética e o zelo do <strong>6</strong>, transita em seguida pela sabedoria universal, pela generosidade, pela visão humanitária e pela conclusão de ciclos do <strong>9</strong>, e encontra sua síntese operando sob a regência da harmonia, do amor incondicional, da dedicação ao lar, da responsabilidade e do zelo protetor do <strong>6</strong> (soma reduzida de 6+9=15=6). Trata-se de uma fase ou momento em que o cenário exige de você dedicação aos laços éticos, cuidado com o ambiente doméstico e preservação da paz, exigindo logo após o encerramento maduro de ciclos obsoletos, o desapego de velhas mágoas e a compreensão ampla das relações humanas, culminando na necessidade de retornar ao centro do amor construtivo, assumindo o papel de pilar de apoio, conselheiro e protetor da família e da comunidade com entrega total e magnanimidade.</p>
 
 <hr />
@@ -1591,13 +1448,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua dedicação ética à sabedoria do desapego e ao poder do amor incondicional. O verdadeiro poder desta fase se manifesta quando você utiliza sua maturidade para perdoar, harmonizar ambientes, proteger os que ama e conduzir sua vida com justiça, compaixão e absoluta entrega ao bem comum.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
 
- 
- 71:{
-     conteudo:`<h4> A Análise Intelectual e o Pioneirismo Executivo</h4>
+71: `<h4> A Análise Intelectual e o Pioneirismo Executivo</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 71 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pelo pioneirismo, pela independência, pela coragem, pela individualidade e pela atitude direta do <strong>1</strong>, e encontra sua síntese operando sob a regência do poder material, da gestão de grandes recursos, da autoridade executiva e da conquista pragmática do <strong>8</strong> (soma reduzida de 7+1=8). Trata-se de uma fase ou momento em que o cenário exige de você fundamentação intelectual minuciosa, pesquisa e isolamento estratégico para compreender as estruturas invisíveis do ambiente, exigindo logo após a coragem de assumir o comando individual de forma autônoma e original, culminando na necessidade de traduzir toda essa sabedoria analítica e audácia pioneira em um império de resultados concretos, prosperidade sólida e domínio absoluto do mercado.</p>
 
 <hr />
@@ -1614,10 +1466,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua investigação crítica ao pioneirismo de decidir com autonomia e à autoridade de gerir para vencer. O verdadeiro poder desta fase se manifesta quando você converte seu conhecimento técnico e sua coragem em estruturas de valor duradouro, liderando seus negócios e sua vida com sabedoria, poder executivo e integridade inquestionável.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 72:{
-     conteudo:`<h4>A Análise Intelectual e a Cooperação Humanitária</h4>
+
+72: `<h4>A Análise Intelectual e a Cooperação Humanitária</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 72 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pela cooperação, pelo tato, pela diplomacia e pela sensibilidade relacional do <strong>2</strong>, e encontra sua síntese operando sob a regência da sabedoria universal, da generosidade, da conclusão de ciclos e da visão humanitária do <strong>9</strong> (soma reduzida de 7+2=9). Trata-se de uma fase ou momento em que o cenário exige de você fundamentação intelectual minuciosa, pesquisa e isolamento estratégico para compreender os fatos com precisão, exigindo logo após tato diplomático, sensibilidade para ouvir os outros e capacidade de firmar alianças pacíficas, culminando na necessidade de transcender o conhecimento técnico para servir ao coletivo com compaixão, maturidade e desapego altruísta.</p>
 
 <hr />
@@ -1634,11 +1484,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua análise crítica ao tato diplomático e à visão humanitária de servir. O verdadeiro poder desta fase se manifesta quando você utiliza seu conhecimento e sua empatia para curar, unir e elevar o padrão das relações, conduzindo sua vida com sabedoria, generosidade e compaixão universal.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 73:{
-     conteudo:`<h4>P A Análise Intelectual e a Expressão Pioneira</h4>
+
+73: `<h4>P A Análise Intelectual e a Expressão Pioneira</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 73 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pela expansão, pela criatividade, pela comunicação, pelo carisma e pela expressão contagiante do <strong>3</strong>, e encontra sua síntese operando sob a regência do pioneirismo, da independência, da coragem, da individualidade e da atitude direta do <strong>1</strong> (soma reduzida de 7+3=10=1, o número mestre da liderança e da autogestão soberana). Trata-se de uma fase ou momento em que o cenário exige de você fundamentação intelectual minuciosa, pesquisa e isolamento estratégico para compreender os fatos com precisão, exigindo logo após o uso do carisma, da criatividade magnética e da comunicação eloquente para engajar o público, culminando na necessidade de assumir o comando de forma autônoma, tomar decisões diretas com coragem e desbravar novos caminhos com autoridade soberana.</p>
 
 <hr />
@@ -1655,11 +1502,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua análise técnica ao brilho da comunicação criativa e à coragem de decidir com independência. O verdadeiro poder desta fase se manifesta quando você transforma o conhecimento investigado em projetos de vanguarda, liderando sua vida com originalidade, inteligência, autoridade e visão de vitória.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 74:{
-     conteudo:`<h4> A Análise Intelectual e a Estruturação Diplomática</h4>
+
+74: `<h4> A Análise Intelectual e a Estruturação Diplomática</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 74 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pela rigidez, pelo método, pela disciplina e pela construção de bases sólidas do <strong>4</strong>, e encontra sua síntese operando sob a regência da cooperação, do tato, da diplomacia e da sensibilidade relacional do <strong>2</strong> (soma reduzida de 7+4=11=2). Trata-se de uma fase ou momento em que o cenário exige de você fundamentação intelectual minuciosa, pesquisa e isolamento estratégico para compreender os fatos com precisão, exigindo logo após a aplicação de esforço metódico, disciplina rigorosa e organização estrutural para blindar os processos, culminando na necessidade de usar tato refinado, sensibilidade e habilidade para negociar acordos, pacificar interesses e firmar parcerias estratégicas baseadas na cooperação mútua.</p>
 
 <hr />
@@ -1676,11 +1520,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua análise crítica à disciplina metódica e ao tato diplomático. O verdadeiro poder desta fase se manifesta quando você utiliza seu conhecimento e sua estrutura para firmar parcerias sólidas, conduzindo sua vida com equilíbrio, lealdade, sabedoria e cooperação irrepreensível.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 75:{
-     conteudo:`<h4> A Análise Intelectual e a Transição Expressiva</h4>
+
+75: `<h4> A Análise Intelectual e a Transição Expressiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 75 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pelo dinamismo, pela versatilidade, pela liberdade e pela quebra de rotinas do <strong>5</strong>, e encontra sua síntese operando sob a regência da expansão, da criatividade, da comunicação, do carisma e da expressão contagiante do <strong>3</strong> (soma reduzida de 7+5=12=3). Trata-se de uma fase ou momento em que o cenário exige de você fundamentação intelectual minuciosa, pesquisa e isolamento estratégico para compreender os fatos com precisão, exigindo logo após flexibilidade para navegar por mudanças rápidas, abertura para o novo e desapego de velhos moldes, culminando na necessidade de traduzir esse conhecimento investigado em comunicação magnética, oratória brilhante, projetos criativos e expansão social contagiante.</p>
 
 <hr />
@@ -1697,11 +1538,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua análise técnica à flexibilidade diante das mudanças e ao poder da comunicação criativa. O verdadeiro poder desta fase se manifesta quando você utiliza seu conhecimento investigado para inovar, encantar e liderar projetos de expressão brilhante, conduzindo sua vida com inteligência, versatilidade e alegria contagiante.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 76:{
-     conteudo:`<h4> A Análise Intelectual e a Responsabilidade Estruturada</h4>
+
+76: `<h4> A Análise Intelectual e a Responsabilidade Estruturada</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 76 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pela harmonia, pela responsabilidade familiar, pelo compromisso ético e pelo zelo protetor do <strong>6</strong>, e encontra sua síntese operando sob a regência da solidez, da ordem, do trabalho incansável e da consolidação estrutural do <strong>4</strong> (soma reduzida de 7+6=13=4). Trata-se de uma fase ou momento em que o cenário exige de você fundamentação intelectual minuciosa, pesquisa e isolamento estratégico para compreender os fatos com precisão, exigindo logo após dedicação aos laços éticos, cuidado com o ambiente doméstico e preservação da paz, culminando na necessidade de traduzir esse conhecimento e esse senso de dever em bases metódicas, seguras, disciplinadas e inabaláveis para garantir a durabilidade e a ordem prática dos seus empreendimentos.</p>
 
 <hr />
@@ -1718,11 +1556,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua análise crítica à dedicação ética e à disciplina metódica de construir para durar. O verdadeiro poder desta fase se manifesta quando você utiliza o conhecimento técnico investigado para estruturar bases inabaláveis, conduzindo sua vida com solidez, honra, responsabilidade e sabedoria prática.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 77:{
-     conteudo:`<h4> A Dupla Análise Intelectual e a Expansão Visionária</h4>
+
+77: `<h4> A Dupla Análise Intelectual e a Expansão Visionária</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 77 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pela intensificação desse mesmo escrutínio mental, foco técnico, especialização e isolamento estratégico (segundo 7), e encontra sua síntese operando sob a regência máxima da expansão, da adaptabilidade, da liberdade de movimento e da busca por novas fronteiras do <strong>5</strong> (soma reduzida de 7+7=14=5). Trata-se de uma fase ou momento em que o cenário exige de você imersão intelectual profunda, pesquisa exaustiva e lapidação do conhecimento técnico, exigindo logo após a duplicação desse rigor analítico para decodificar sistemas complexos, culminando na necessidade de romper com o isolamento excessivo, abraçar a versatilidade, surfar as ondas de mudanças rápidas e expandir horizontes com audácia e visão de vanguarda.</p>
 
 <hr />
@@ -1739,11 +1574,10 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua dupla análise técnica à audácia de abraçar as transformações e expandir novos horizontes. O verdadeiro poder desta fase se manifesta quando você utiliza o conhecimento refinado para inovar com liberdade, conduzindo sua vida com inteligência aguçada, versatilidade, autonomia e visão de futuro.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
  
- 78:{
-     conteudo:`<h4>A Análise Intelectual e a Responsabilidade Harmônica</h4>
+
+ 
+78: `<h4>A Análise Intelectual e a Responsabilidade Harmônica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 78 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pelo poder material, pela gestão de recursos, pela autoridade executiva e pela disciplina implacável do <strong>8</strong>, e encontra sua síntese operando sob a regência da harmonia, do amor incondicional, da dedicação ao lar, da responsabilidade e do zelo protetor do <strong>6</strong> (soma reduzida de 7+8=15=6). Trata-se de uma fase ou momento em que o cenário exige de você fundamentação intelectual minuciosa, pesquisa e isolamento estratégico para compreender os fatos com precisão, exigindo logo após a assunção de controle executivo firme, gestão de ativos de grande porte e disciplina financeira rigorosa, culminando na necessidade de retornar ao centro do cuidado humanitário, assumindo o papel de pilar de apoio, conselheiro ético e protetor da família e da comunidade com entrega e magnanimidade.</p>
 
 <hr />
@@ -1760,11 +1594,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua análise técnica à autoridade de gerir com firmeza e à dedicação amorosa de proteger o seu ecossistema. O verdadeiro poder desta fase se manifesta quando você utiliza sua competência intelectual e seus recursos materiais para edificar um refúgio de paz, segurança e prosperidade duradoura para todos ao seu redor.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 79:{
-     conteudo:`<h4>A Análise Intelectual e a Sabedoria Espiritual</h4>
+
+79: `<h4>A Análise Intelectual e a Sabedoria Espiritual</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 79 inicia sua jornada com a análise racional, a introspecção, o estudo aprofundado, a busca pela verdade e o discernimento do <strong>7</strong>, transita em seguida pela sabedoria universal, pela generosidade, pela visão humanitária e pela conclusão de ciclos do <strong>9</strong>, e encontra sua síntese operando sob a regência máxima do autoconhecimento, da introspecção elevada, da investigação esotérica, da conexão com o universo e da maestria espiritual do <strong>7</strong> (soma reduzida de 7+9=16=7). Trata-se de uma fase ou momento em que o cenário exige de você fundamentação intelectual minuciosa, pesquisa e isolamento estratégico para compreender os fatos com precisão, exigindo logo após o desapego maduro, a compaixão universal e a conclusão de velhos paradigmas, culminando na necessidade de retornar ao centro do templo interior, alcançando o ápice da iluminação mental, da lucidez filosófica e da maestria silenciosa.</p>
 
 <hr />
@@ -1781,12 +1612,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua análise crítica à sabedoria do desapego e ao silêncio da maestria interior. O verdadeiro poder desta fase se manifesta quando você utiliza o conhecimento investigado para iluminar sua própria jornada e inspirar o mundo com lucidez, integridade, autoridade e profundidade espiritual inabalável.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
 
-81:{
-     conteudo:`<h4> A Autoridade Executiva e a Conclusão Humanitária</h4>
+81: `<h4> A Autoridade Executiva e a Conclusão Humanitária</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 81 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pelo pioneirismo, pela independência, pela coragem, pela individualidade e pela atitude direta do <strong>1</strong>, e encontra sua síntese operando sob a regência da sabedoria universal, da generosidade, da conclusão de ciclos e da visão humanitária do <strong>9</strong> (soma reduzida de 8+1=9). Trata-se de uma fase ou momento em que o cenário exige de você domínio material firme, gestão estratégica de ativos e postura de comando, exigindo logo após a coragem de iniciar novos projetos de forma autônoma e tomar decisões soberanas, culminando na necessidade de direcionar toda essa força executiva e ímpeto pioneiro para o encerramento maduro de etapas, o desapego altruísta e o serviço ao bem-estar coletivo.</p>
 
 <hr />
@@ -1803,11 +1630,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua autoridade de gestão ao pioneirismo de decidir com autonomia e à sabedoria de servir ao bem comum. O verdadeiro poder desta fase se manifesta quando você utiliza seus recursos e sua força de vontade para concluir etapas com honra, abrir caminhos elevados e deixar um legado de prosperidade e humanidade.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 82:{
-     conteudo:`<h4> A Autoridade Executiva e a Cooperação Pioneira</h4>
+
+82: `<h4> A Autoridade Executiva e a Cooperação Pioneira</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 82 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pela cooperação, pelo tato, pela diplomacia e pela sensibilidade relacional do <strong>2</strong>, e encontra sua síntese operando sob a regência suprema do pioneirismo, da independência, da coragem, da individualidade e da soberania do <strong>1</strong> através do processo de redução do número mestre 10 (8+2=10=1). Trata-se de uma fase ou momento em que o cenário exige de você domínio material firme, gestão de ativos de grande porte e pulso firme na condução dos negócios, exigindo logo após tato diplomático, sensibilidade para ouvir sócios e aliados e capacidade de firmar acordos estratégicos, culminando na necessidade de assumir o comando absoluto com autonomia, coragem inabalável e visão de vanguarda para liderar um novo ciclo de conquistas.</p>
 
 <hr />
@@ -1824,11 +1648,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua autoridade executiva ao tato diplomático e à coragem de decidir com independência. O verdadeiro poder desta fase se manifesta quando você utiliza alianças estratégicas e sua força de gestão para alavancar um projeto soberano, conduzindo sua vida com inteligência, liderança, autonomia e visão de vitória.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 83:{
-     conteudo:`<h4>A Autoridade Executiva e a Expressão Diplomática</h4>
+
+83: `<h4>A Autoridade Executiva e a Expressão Diplomática</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 83 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pela expansão, pela criatividade, pela comunicação, pelo carisma e pela expressão contagiante do <strong>3</strong>, e encontra sua síntese operando sob a regência da cooperação, do tato, da diplomacia e da sensibilidade relacional do <strong>2</strong> (soma reduzida de 8+3=11=2). Trata-se de uma fase ou momento em que o cenário exige de você domínio material firme, gestão de ativos de grande porte e pulso forte na administração, exigindo logo após o uso do carisma, da oratória, da criatividade magnética e da comunicação eloquente para engajar o público, culminando na necessidade de traduzir todo esse potencial executivo e comercial em parcerias harmônicas, tato diplomático, sensibilidade nas negociações e cooperação mútua.</p>
 
 <hr />
@@ -1845,11 +1666,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua autoridade executiva ao brilho da comunicação criativa e ao tato diplomático. O verdadeiro poder desta fase se manifesta quando você utiliza sua força de gestão e sua capacidade de persuasão para selar parcerias de sucesso, conduzindo sua vida com inteligência, cooperação, sensibilidade e eficácia irrepreensível.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 84:{
-     conteudo:`<h4> A Autoridade Executiva e a Estruturação Expressiva</h4>
+
+84: `<h4> A Autoridade Executiva e a Estruturação Expressiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 84 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pela rigidez, pelo método, pela disciplina, pelo trabalho árduo e pela construção de bases sólidas do <strong>4</strong>, e encontra sua síntese operando sob a regência da expansão, da criatividade, da comunicação, do carisma e da expressão contagiante do <strong>3</strong> (soma reduzida de 8+4=12=3). Trata-se de uma fase ou momento em que o cenário exige de você domínio material firme, gestão de ativos de grande porte e pulso forte na administração, exigindo logo após a aplicação de esforço metódico, disciplina estrutural e organização inegociável nos processos, culminando na necessidade de traduzir toda essa solidez operacional em comunicação magnética, projetos criativos de grande visibilidade, expansão comercial e expressão entusiasmada.</p>
 
 <hr />
@@ -1866,11 +1684,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua autoridade executiva à disciplina de estruturar bases sólidas e ao poder da comunicação criativa. O verdadeiro poder desta fase se manifesta quando você utiliza o rigor operacional como alicerce para expressar suas ideias com carisma e dinamismo, conduzindo sua vida com eficiência, visão prática, comunicação brilhante e prosperidade visível.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 85:{
-     conteudo:`<h4> A Autoridade Executiva e a Expansão Dinâmica</h4>
+
+85: `<h4> A Autoridade Executiva e a Expansão Dinâmica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 85 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pela versatilidade, pela liberdade, pela quebra de rotinas e pela audácia na tomada de riscos do <strong>5</strong>, e encontra sua síntese operando sob a regência da expansão, da adaptabilidade, da abertura de novas fronteiras e da busca por experiências transformadoras do <strong>5</strong> (soma reduzida de 8+5=13=4? Não, 8+5=13=4. Aguarde: 8+5 = 13, 1+3 = 4... correção: a soma de 8+5 é 13, que reduz para 4. Vamos recalcular a regência final de 8+5: 8+5=13=4. Corrigindo o fluxo: o 8 traz a autoridade e o poder material, o 5 traz a versatilidade e a mudança, e a síntese final 4 consolida a estrutura, o método e a estabilidade duradoura).</p>
 
 <hr />
@@ -1887,11 +1702,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua autoridade de gestão à flexibilidade para abraçar transformações e à disciplina de estruturar bases sólidas. O verdadeiro poder desta fase se manifesta quando você utiliza seu poder executivo e sua visão de mercado para navegar por mudanças rápidas e convertê-las em patrimônio seguro, conduzindo sua vida com inteligência, coragem, adaptabilidade e solidez inegociável.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 86:{
-     conteudo:`<h4> A Autoridade Executiva e a Harmonia Estruturada</h4>
+
+86: `<h4> A Autoridade Executiva e a Harmonia Estruturada</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 86 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pela harmonia, pela responsabilidade familiar, pelo compromisso ético e pelo zelo protetor do <strong>6</strong>, e encontra sua síntese operando sob a regência da solidez, da ordem, do trabalho incansável e da consolidação estrutural do <strong>4</strong> (soma reduzida de 8+6=14=5? Aguarde: 8+6 = 14, 1+4 = 5... Correção estrita da redução matemática: 8+6=14=5. Vamos ajustar a regência final de acordo com o padrão numérico: a soma de 8+6 é 14, cujo resultado reduzido é 5. Portanto, a transição do poder executivo e do zelo familiar converge para a versatilidade, a liberdade, a expansão e a quebra de amarras do <strong>5</strong>). Trata-se de uma fase ou momento em que o cenário exige de você domínio material firme, gestão de ativos de grande porte e pulso forte na administração, exigindo logo após dedicação aos laços éticos, cuidado com o ambiente doméstico, responsabilidade moral e preservação da paz, culminando na necessidade de traduzir todo esse acúmulo de poder executivo e zelo relacional em expansão dinâmica, flexibilidade estratégica, audácia para pivotar negócios e abertura para novas e amplas fronteiras de mercado.</p>
 
 <hr />
@@ -1908,11 +1720,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua autoridade de gestão à dedicação ética e à flexibilidade necessária para expandir novos horizontes. O verdadeiro poder desta fase se manifesta quando você utiliza seu poder executivo e seu zelo estrutural para navegar por mudanças rápidas com segurança, conduzindo sua vida com inteligência, coragem, adaptabilidade, integridade e visão de vitória.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 87:{
-     conteudo:`<h4> A Autoridade Executiva e a Profundidade Harmônica</h4>
+
+87: `<h4> A Autoridade Executiva e a Profundidade Harmônica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 87 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pela análise racional, pela introspecção, pelo estudo aprofundado e pelo discernimento técnico do <strong>7</strong>, e encontra sua síntese operando sob a regência da harmonia, do amor incondicional, da dedicação ao lar, da responsabilidade ética e do zelo protetor do <strong>6</strong> (soma reduzida de 8+7=15=6). Trata-se de uma fase ou momento em que o cenário exige de você domínio material firme, gestão de ativos de grande porte e pulso forte na administração, exigindo logo após fundamentação intelectual minuciosa, pesquisa de mercado, auditoria profunda e isolamento estratégico para decodificar os segredos do ambiente, culminando na necessidade de traduzir todo esse poder executivo e conhecimento especializado em bases de proteção sólida, conselho sábio, governança ética e bem-estar duradouro para a família e para a comunidade.</p>
 
 <hr />
@@ -1929,11 +1738,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua autoridade de gestão ao rigor da análise técnica e à dedicação ética de proteger o seu ecossistema. O verdadeiro poder desta fase se manifesta quando você utiliza sua competência executiva e seu conhecimento profundo para edificar um refúgio de paz, segurança, honra e prosperidade duradoura para todos ao seu redor.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 88:{
-     conteudo:`<h4> A Dupla Autoridade Executiva e a Maestria Analítica</h4>
+
+88: `<h4> A Dupla Autoridade Executiva e a Maestria Analítica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 88 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pela intensificação e duplicação dessa mesma exigência de comando, rigor financeiro, ambição estratégica e domínio absoluto da matéria (segundo <strong>8</strong>), e encontra sua síntese operando sob a regência da análise racional, da introspecção, do estudo aprofundado, da busca pela verdade e do discernimento técnico do <strong>7</strong> (soma reduzida de 8+8=16=7). Trata-se de uma fase ou momento em que o cenário exige de você potência executiva dobrada, gestão de ativos de altíssimo valor e pulso inabalável na condução dos negócios, exigindo logo após a canalização dessa força material para a pesquisa minuciosa, a inteligência estratégica e o isolamento necessário para compreender as engrenagens ocultas da realidade antes de qualquer tomada de decisão.</p>
 
 <hr />
@@ -1950,11 +1756,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua dupla autoridade de gestão ao rigor da análise crítica e ao discernimento do autoconhecimento. O verdadeiro poder desta fase se manifesta quando você utiliza a força do seu poder executivo para construir bases prontas, refinando-as com conhecimento especializado e conduzindo sua vida com inteligência, sobriedade, postura soberana e maestria absoluta.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 89:{
-     conteudo:`<h4> A Autoridade Executiva e a Conclusão de Alto Impacto</h4>
+
+89: `<h4> A Autoridade Executiva e a Conclusão de Alto Impacto</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 89 inicia sua jornada com o poder material, a gestão de grandes recursos, a autoridade executiva e a disciplina implacável do <strong>8</strong>, transita em seguida pela sabedoria universal, pela generosidade, pela visão humanitária e pelo encerramento maduro de grandes ciclos do <strong>9</strong>, e encontra sua síntese operando sob a regência da solidez, da maestria financeira, da justiça implacável e do poder executivo do <strong>8</strong> através do processo de redução do número mestre 17 (8+9=17=8). Trata-se de uma fase ou momento em que o cenário exige de você domínio material firme, gestão de ativos de grande porte e pulso forte na administração, exigindo logo após o desapego estratégico, a visão humanitária e a capacidade de concluir etapas obsoletas com sabedoria, culminando na necessidade de retornar ao ápice do poder executivo, reassumindo o comando com autoridade renovada, justiça rigorosa e capacidade incomparável de gerar riqueza e governança.</p>
 
 <hr />
@@ -1971,13 +1774,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sua autoridade de gestão à sabedoria de encerrar ciclos com desapego e à força de retomar o comando com justiça. O verdadeiro poder desta fase se manifesta quando você utiliza seu poder executivo para reestruturar sua vida com maturidade e eficácia, conduzindo seus negócios e sua história com soberania, integridade e prosperidade absoluta.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
 
- 
- 91:{
-     conteudo:`<h4>A Visão Humanitária e o Recomeço Soberano</h4>
+91: `<h4>A Visão Humanitária e o Recomeço Soberano</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 91 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pelo pioneirismo, pela independência, pela coragem, pela individualidade e pela atitude direta do <strong>1</strong>, e encontra sua síntese operando sob a regência suprema da autonomia, do liderar a si mesmo, da visão de vanguarda e do poder de inicio absoluto do <strong>1</strong> através do processo de redução do número mestre 10 (9+1=10=1). Trata-se de uma fase ou momento em que o cenário exige de você desapego estratégico, encerramento maduro de etapas obsoletas e ampliação do olhar para o coletivo, exigindo logo após a coragem individual para desbravar caminhos sem dependências, culminando na necessidade de assumir a liderança total da sua história, inaugurando um novo ciclo de conquistas com souverania, firmeza e determinação inabalável.</p>
 
 <hr />
@@ -1994,11 +1792,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sabedoria das suas experiências passadas à coragem de decidir com total autonomia. O verdadeiro poder desta fase se manifesta quando você conclui o que precisa ser encerrado e assume a liderança do seu novo caminho com visão, bravura, independência e comando soberano.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 92:{
-     conteudo:`<h4>A Visão Humanitária e a Parceria Inspiradora</h4>
+
+92: `<h4>A Visão Humanitária e a Parceria Inspiradora</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 92 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pela cooperação, pelo tato, pela diplomacia e pela sensibilidade relacional do <strong>2</strong>, e encontra sua síntese operando sob a regência suprema da iluminação espiritual, da intuição aguçada, do magnetismo inspirador e da maestria relacional do número mestre <strong>11</strong> através do processo de redução (9+2=11). Trata-se de uma fase ou momento em que o cenário exige de você desapego estratégico, encerramento maduro de etapas obsoletas e despojamento de velhos eus, exigindo logo após tato diplomático, sensibilidade para ouvir aliados e construção de alianças pacíficas, culminando na necessidade de canalizar toda essa percepção e empatia para se tornar um canal de inspiração, liderança intuitiva e união profunda com o outro.</p>
 
 <hr />
@@ -2015,11 +1810,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sabedoria do encerramento de ciclos ao tato diplomático e à escuta da sua intuição mais elevada. O verdadeiro poder desta fase se manifesta quando você utiliza sua sensibilidade refinada para unir pessoas, inspirar projetos de grande valor e conduzir sua vida com empatia, maestria espiritual e clareza magnética.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 93:{
-     conteudo:`<h4> A Visão Humanitária e a Estruturação Criativa</h4>
+
+93: `<h4> A Visão Humanitária e a Estruturação Criativa</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 93 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pela expansão, pela criatividade, pela comunicação, pelo carisma e pela expressão contagiante do <strong>3</strong>, e encontra sua síntese operando sob a regência suprema do otimismo, da comunicação magnética, da projeção pública e do brilho expansivo do <strong>3</strong> através da redução da frequência mestre 12 (9+3=12=3). Trata-se de uma fase ou momento em que o cenário exige de você desapego estratégico, encerramento maduro de etapas obsoletas e compreensão profunda da experiência humana, exigindo logo após a ativação da sua voz, da sua verve artística e da sua capacidade de encantar e comunicar, culminando na necessidade de projetar essa bagagem com carisma, dinamismo e visibilidade pública para inspirar e engajar multidões.</p>
 
 <hr />
@@ -2036,11 +1828,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a profundidade da sua bagagem de vida ao brilho da sua comunicação e à alegria de criar. O verdadeiro poder desta fase se manifesta quando você utiliza sua voz para inspirar o mundo, transformando experiências passadas em arte, entusiasmo, ensino e expansão criativa contagiante.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 94:{
-     conteudo:`<h4> A Visão Humanitária e a Reestruturação Prática</h4>
+
+94: `<h4> A Visão Humanitária e a Reestruturação Prática</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 94 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pela rigidez, pelo método, pela disciplina, pelo trabalho árduo e pela construção de bases sólidas do <strong>4</strong>, e encontra sua síntese operando sob a regência da solidez, da ordem, da estabilidade duradoura, do pragmatismo e da reestruturação necessária do <strong>4</strong> através da redução do portal 13 (9+4=13=4). Trata-se de uma fase ou momento em que o cenário exige de você desapego estratégico, encerramento maduro de etapas obsoletas e despojamento de ilusões do passado, exigindo logo após a aplicação de esforço metódico, disciplina estrutural e organização inegociável nos processos, culminando na necessidade de edificar uma nova ordem prática, sólida e altamente eficiente para sustentação do seu futuro.</p>
 
 <hr />
@@ -2057,11 +1846,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sabedoria das suas experiências concluídas à disciplina de construir com método e precisão. O verdadeiro poder desta fase se manifesta quando você encerra com honra o que precisa ser finalizado e canaliza toda a sua energia para erigir alicerces inabaláveis, conduzindo sua vida com ordem, segurança e solidez duradoura.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 95:{
-     conteudo:`<h4> A Visão Humanitária e a Expansão Transformadora</h4>
+
+95: `<h4> A Visão Humanitária e a Expansão Transformadora</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 95 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pela versatilidade, pela liberdade, pela quebra de amarras, pela audácia na tomada de riscos e pelo dinamismo do <strong>5</strong>, e encontra sua síntese operando sob a regência suprema da adaptabilidade, da expansão de fronteiras, da busca por novas experiências e da liberdade em constante evolução do <strong>5</strong> através da redução do portal 14 (9+5=14=5). Trata-se de uma fase ou momento em que o cenário exige de você desapego estratégico, encerramento maduro de etapas obsoletas e despojamento de velhos pesos emocionais, exigindo logo após ousadia para explorar novos horizontes, quebrar rotinas limitantes e pivotar estratégias com rapidez, culminando na necessidade de abraçar a transformação radical e navegar com maestria pelas mudanças e oportunidades de expansão.</p>
 
 <hr />
@@ -2078,11 +1864,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sabedoria dos ciclos encerrados à coragem de abraçar a mudança e à versatilidade para explorar novas fronteiras. O verdadeiro poder desta fase se manifesta quando você se liberta do passado com desapego e utiliza a audácia para conduzir sua vida rumo a uma expansão dinâmica, livre, próspera e transformadora.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 96:{
-     conteudo:`<h4>A Visão Humanitária e a Harmonia Restauradora</h4>
+
+96: `<h4>A Visão Humanitária e a Harmonia Restauradora</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 96 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pela harmonia, pela responsabilidade familiar, pelo compromisso ético e pelo zelo protetor do <strong>6</strong>, e encontra sua síntese operando sob a regência suprema do amor incondicional, do lar estruturado, da responsabilidade moral e do cuidado com o bem-estar coletivo do <strong>6</strong> através da redução do portal místico 15 (9+6=15=6). Trata-se de uma fase ou momento em que o cenário exige de você desapego estratégico, encerramento maduro de etapas obsoletas e superação de mágoas do passado, exigindo logo após dedicação aos laços éticos, aconchego no ambiente doméstico, cura de relações e preservação da paz, culminando na necessidade de traduzir toda essa bagagem de experiência e altruísmo em um farol de proteção, conselho sábio e serviço devotado à família e à comunidade.</p>
 
 <hr />
@@ -2099,11 +1882,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sabedoria do desapego ao compromisso inabalável com o amor e a responsabilidade ética. O verdadeiro poder desta fase se manifesta quando você utiliza sua bagagem de vida para curar feridas, harmonizar o seu ambiente e edificar um refúgio de paz, honra e prosperidade acolhedora para todos ao seu redor.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 
- 97:{
-     conteudo:`<h4> A Visão Humanitária e a Maestria Analítica</h4>
+
+97: `<h4> A Visão Humanitária e a Maestria Analítica</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 97 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pela análise racional, pela introspecção, pelo estudo aprofundado, pela busca da verdade e pelo discernimento técnico do <strong>7</strong>, e encontra sua síntese operando sob a regência suprema do conhecimento especializado, do recolhimento estratégico, da busca espiritual e do aperfeiçoamento mental do <strong>7</strong> através da redução do portal iniciático 16 (9+7=16=7). Trata-se de uma fase ou momento em que o cenário exige de você desapego estratégico, encerramento maduro de etapas obsoletas e superação de velhas ilusões, exigindo logo após fundamentação intelectual minuciosa, pesquisa de alta precisão e isolamento produtivo para decodificar os segredos mais profundos da realidade, culminando na necessidade de transformar toda essa bagagem de vida em sabedoria soberana, clareza mental e maestria técnica.</p>
 
 <hr />
@@ -2120,10 +1900,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sabedoria do desapego ao rigor da investigação técnica e à profundidade do autoconhecimento. O verdadeiro poder desta fase se manifesta quando você utiliza o recolhimento e a inteligência analítica para decodificar os mistérios da sua jornada, conduzindo sua vida com sobriedade, clareza mental, autoridade intelectual e soberania espiritual.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 98:{
-     conteudo:`<h4> A Visão Humanitária e a Maestria Executiva</h4>
+
+98: `<h4> A Visão Humanitária e a Maestria Executiva</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 98 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pelo poder material, pela gestão de grandes recursos, pela autoridade executiva e pela disciplina implacável do <strong>8</strong>, e encontra sua síntese operando na regência da solidez, da justiça rigorosa, da maestria financeira e do poder executivo do <strong>8</strong> através da redução do portal iniciatório 17 (9+8=17=8). Trata-se de uma fase ou momento em que o cenário exige de você desapego estratégico, encerramento maduro de etapas obsoletas e superação de velhos pesos emocionais, exigindo logo após domínio material firme, gestão de ativos de grande porte e pulso forte na administração, culminando na necessidade de retornar ao ápice da maestria executiva, reassumindo o comando com soberania, integridade inegociável e imensa capacidade de gerar prosperidade e governança de alto nível.</p>
 
 <hr />
@@ -2140,10 +1918,8 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sabedoria do desapego à força da gestão executiva e à justiça implacável. O verdadeiro poder desta fase se manifesta quando você utiliza sua bagagem de vida para assumir o comando definitivo dos seus recursos e do seu destino, conduzindo sua jornada com soberania, integridade, eficiência inquestionável e prosperidade absoluta.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
- 99:{
-     conteudo:`<h4> A Visão Humanitária Dupla e a Sabedoria Universal</h4>
+
+99: `<h4> A Visão Humanitária Dupla e a Sabedoria Universal</h4>
 <p><strong>MASCULINO-FEMININO-NEUTRO</strong>, na manifestação desta energia como número de movimento na sua Matriz da Vida, a Potência 99 inicia sua jornada com a sabedoria universal, a generosidade, a visão altruísta, a compaixão e o encerramento de ciclos do <strong>9</strong>, transita em seguida pela duplicação e intensificação dessa mesma frequência de transmutação, desapego, filantropia e conclusão de grandes eras (segundo <strong>9</strong>), e encontra sua síntese operando sob a regência suprema da iluminação espiritual, da generosidade cósmica, da maestria humanitária e do altruísmo incondicional do <strong>9</strong> através da redução do portal mestre 18 (9+9=18=9). Trata-se de uma fase ou momento em que o cenário exige de você desapego absoluto, encerramento definitivo de velhas estruturas e entrega madura ao fluxo da evolução, exigindo logo após a expansão máxima da compaixão e da visão global, culminando na necessidade de coroar sua jornada como um mestre de si mesmo, dedicado a servir a coletividade, legar ensinamentos perenes e encerrar com honra e sabedoria o ciclo supremo de sua matriz.</p>
 
 <hr />
@@ -2160,8 +1936,6 @@ videoID: "z1nW3rmNeEI"
 
 <p><strong>• Diretriz de Ação:</strong> Una a sabedoria do desapego absoluto à visão compassiva e à generosidade cósmica. O verdadeiro poder desta fase se manifesta quando você abraça sua vocação de mestre e humanitário, encerrando ciclos com maestria e conduzindo sua vida com amor universal, iluminação, honra e soberania espiritual plena.</p>
 `,
-videoID: "z1nW3rmNeEI"
-    },
 
 };
   
