@@ -5093,8 +5093,7 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
     // 2. TUDO O QUE É TEMPO / MOMENTO (Ciclos, Desafios 1 e 2, Ano, Trânsito)
     // =========================================================================
 
-        ...clipeSeDisponivel("Maturidade", "Maturidade"),
-        { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
+
 const resolverSeguro = (raw) => {
         if (!raw || typeof raw !== "string") return "";
         const limpo = raw.trim();
@@ -5124,6 +5123,8 @@ const resolverSeguro = (raw) => {
 
     
 videosMomento.push(
+                ...clipeSeDisponivel("Maturidade", "Maturidade"),
+        { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
         ...clipeSeDisponivel("ciclos", "Ciclos de Vida"),
         ...itemCiclo(1, res.ciclos?.[1], "1° Ciclo de Vida"),
         ...itemCiclo(2, res.ciclos?.[2], "2° Ciclo de Vida"),
@@ -5169,6 +5170,8 @@ videosMomento.push(
 
         ...clipeSeDisponivel("transitos", "Trânsito Atual"),
         { titulo: "Trânsito Atual", valor: res.transitoFinal, objeto: textos.transitos || {} }
+
+
     );
 
     // Adiciona vídeos dos Planos de Momento (apenas ciclo atual) dentro do bloco Momento
