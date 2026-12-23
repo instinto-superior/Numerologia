@@ -4942,10 +4942,10 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
                 ? [{ titulo: "Clipe - Direcionamento Profissional", videoIDDireto: idDirProf }]
                 : [];
         })(),
-        ...clipeSeDisponivel("Maturidade", "Maturidade"),
-        { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
 
 
+        ...clipeSeDisponivel("Relacionamento", "Relacionamento"),
+        { titulo: "Relacionamento", valor: res.Relacionamento, objeto: textos.Relacionamento },
 
 
 
@@ -5009,8 +5009,7 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
     );
 
 
-        ...clipeSeDisponivel("Relacionamento", "Relacionamento"),
-        { titulo: "Relacionamento", valor: res.Relacionamento, objeto: textos.Relacionamento },
+
 
     // Adiciona vídeos do Plano de Expressão Natural dentro do bloco Natural
     try {
@@ -5094,7 +5093,8 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
     // 2. TUDO O QUE É TEMPO / MOMENTO (Ciclos, Desafios 1 e 2, Ano, Trânsito)
     // =========================================================================
 
-
+        ...clipeSeDisponivel("Maturidade", "Maturidade"),
+        { titulo: "Maturidade", valor: res.Maturidade, objeto: textos.Maturidade || {} },
 const resolverSeguro = (raw) => {
         if (!raw || typeof raw !== "string") return "";
         const limpo = raw.trim();
