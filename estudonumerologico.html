@@ -4924,8 +4924,7 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
         ...clipeSeDisponivel("Propósito", "Propósito"),
         { titulo: "Propósito", valor: res.Propósito, objeto: textos.Propósito || {} },
       
-        ...clipeSeDisponivel("Relacionamento", "Relacionamento"),
-        { titulo: "Relacionamento", valor: res.Relacionamento, objeto: textos.Relacionamento },
+   
 
   
 // Direcionamento Profissional (estrutura natural)
@@ -4969,11 +4968,7 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
                 : [];
         })(),
 
-        ...clipeSeDisponivel("planos", "Pilar de Dominância Natural"),
-        { titulo: "Pilar de dominância Natural", valor: res.planoDominanteNome, objeto: textos.planos || {} },
-
-        ...clipeSeDisponivel("perfilNativo", "Expressão Nativa Natural"),
-        { titulo: "Expressão Nativa Natural", valor: res.perfilNativoTexto, objeto: textos.perfilNativo || {} },
+ 
 
         ...clipeSeDisponivel("deficiencias", "Fraqueza"),
         ...(Array.isArray(res.deficiencias)
@@ -5012,6 +5007,10 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
             }).filter(Boolean)
             : []),
     );
+
+
+        ...clipeSeDisponivel("Relacionamento", "Relacionamento"),
+        { titulo: "Relacionamento", valor: res.Relacionamento, objeto: textos.Relacionamento },
 
     // Adiciona vídeos do Plano de Expressão Natural dentro do bloco Natural
     try {
@@ -5364,7 +5363,7 @@ videosMomento.push(
             if (negInfo && Array.isArray(negInfo.detalhes) && negInfo.detalhes.length > 0) {
                 videosMatriz.push({
                     titulo: "Clipe - Vulnerabilidades e Bloqueios",
-                    videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
+                    videoIDDireto: resolverIDVideoMomento("S3dDSUkyUUtUTlU")
                 });
 
                 const bloqueiosVistos = new Set();
