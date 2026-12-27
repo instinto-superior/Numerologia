@@ -2854,7 +2854,7 @@ momentos: {
      conteudo:`<h3>1º Momento 3 - Expressão Criativa e Brilho Social</h3><br>
         <p style="margin-bottom: 20px;">O seu primeiro momento decisivo é caracterizado por um forte impulso criativo, um brilho pessoal magnético e uma intensa vida social marcada pela comunicação e pela autoexpressão, <strong>luz radiante desta jornada</strong>. Você sentirá uma necessidade constante de manifestar seus sentimentos, ideias e talentos únicos através de diferentes formas de linguagem, seja pela arte, escrita, oratória ou qualquer atividade que permita revelar seu imenso potencial criativo interior. Trata-se de um período de alegria, descobertas vibrantes e conexões sociais profundas, onde seu carisma natural e seu entusiasmo contagiante funcionam como poderosos fatores de atração para novas e brilhantes oportunidades.</p>
          <p style="margin-bottom: 20px;">Você deve aproveitar esta fase solar para desenvolver suas habilidades de comunicação e compreender como sua energia positiva pode inspirar e motivar as pessoas ao seu redor. O grande desafio para você será evitar a dispersão de energia em muitas direções simultâneas, aprendendo a dar foco e contorno ao seu talento. O sucesso dependerá inteiramente da sua capacidade de direcionar essa torrente criativa para projetos que possuam significado real e continuidade prática. Ao final deste momento, você terá desenvolvido uma extraordinária capacidade de expressão e uma influência social encantadora, estabelecendo-se como uma presença marcante em qualquer círculo que frequente.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "VkNCcUJPNHRTN2s "
     },
     4: {
      conteudo:`<h3>1º Momento 4 - Disciplina e Construção de Bases</h3><br>
