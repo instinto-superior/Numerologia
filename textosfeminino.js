@@ -2860,7 +2860,7 @@ momentos: {
      conteudo:`<h3>1º Momento 4 - Disciplina e Construção de Bases</h3><br>
          <p style="margin-bottom: 20px;">Este primeiro momento decisivo exige de você, <strong>mulher de alicerces fortes e mente realista</strong>, uma dedicação exemplar ao trabalho, uma disciplina constante e um senso prático voltado inteiramente à construção de bases sólidas para o seu futuro. Em vez de uma juventude focada apenas em prazeres momentâneos, você tende a sentir cedo o peso da responsabilidade e a necessidade vital de erguer sua própria segurança material e estabilidade. É uma fase de intenso aprendizado técnico e aplicação persistente de esforço, direcionada à organização de estruturas duradouras que sustentarão sua vida profissional e pessoal por muitos anos.</p>
          <p style="margin-bottom: 20px;">Você será frequentemente desafiada a demonstrar resiliência e uma atenção meticulosa aos detalhes, mantendo o foco inabalável em objetivos de longo prazo. Embora as facilidades imediatas possam ser raras neste período, cada gota de suor e cada hora de estudo ou trabalho contribuirá para a formação de um alicerce inquebrável. Honestidade, método e o respeito absoluto aos processos serão seus aliados mais poderosos. Ao final desta etapa, você terá consolidado uma reputação de seriedade, integridade e competência, possuindo a estrutura necessária para crescer com total segurança e colher os frutos de um plantio feito com honra e dedicação.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "eHNyQm1fN1Nua1k "
     },
     5:{
      conteudo: `<h3>1º Momento 5 - Liberdade, Movimento e Adaptabilidade</h3><br>
