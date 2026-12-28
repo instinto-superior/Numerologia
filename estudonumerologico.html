@@ -5705,18 +5705,18 @@ function matrizGerar(alvoId = "resultado-matriz-estudo") {
         : (nomeEl ? nomeEl.value.trim() : "");
     const dataAtual = (typeof dataRaw !== "undefined" && dataRaw)
         ? dataRaw
-        : (dataEl ? dataEl.value.trim() : "");[cite: 2]
+        : (dataEl ? dataEl.value.trim() : "");
 
     const base = matrizNomeNumeros(nomeAtual);
-    if (!base.length) return;[cite: 2]
+    if (!base.length) return;
 
     const partes = dataAtual.includes("-")
         ? dataAtual.split("-").reverse()
-        : dataAtual.split("/");[cite: 2]
+        : dataAtual.split("/");
     const dia = parseInt(partes[0], 10) || 1;
     const mes = parseInt(partes[1], 10) || 1;
     const ano = parseInt(partes[2], 10) || 1990;
-    const dataISO = `${ano}-${String(mes).padStart(2, "0")}-${String(dia).padStart(2, "0")}`;[cite: 2]
+    const dataISO = `${ano}-${String(mes).padStart(2, "0")}-${String(dia).padStart(2, "0")}`;
 
     const mVida = matrizPiramide(base);
     const mPes  = matrizPiramidePessoal(base, dia);
@@ -5725,7 +5725,7 @@ function matrizGerar(alvoId = "resultado-matriz-estudo") {
     const topoV = matrizTopo(mVida[0]);
     const crono = (typeof gerarCronogramaMestre === "function")
         ? gerarCronogramaMestre(topoV, dataISO)
-        : [];[cite: 2]
+        : [];
 
     const origemTextos = window.textosMatrizAtivos || window;
     const bancoSintese = origemTextos.textosSintese || window.textosSintese || {};
