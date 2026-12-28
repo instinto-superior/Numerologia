@@ -7,9 +7,6 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap" rel="stylesheet">  
 
-
-    
-
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -28,7 +25,6 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 
-    
 <style>
 * {
     box-sizing: border-box !important;
@@ -36,10 +32,7 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
     padding: 0;
 }
 
-
 @media print {
-    /* Força o "fundo da mesa" a ser branco. 
-       Se houver fresta entre as páginas, ela fica invisível. */
     html, body {
         background: #ffffff !important;
         background-color: #ffffff !important;
@@ -47,34 +40,54 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
         print-color-adjust: exact !important;
     }
 
-    /* Remove qualquer sombra ou borda externa que possa estar 
-       sendo interpretada como um risco escuro no PDF */
     .page, .relatorio-premium, .container-master {
         box-shadow: none !important;
         border: none !important;
         margin-bottom: 0 !important;
     }
-}
 
-    
-    
-        :root { --gold: #d97a1e; --dark: #000000; --card-bg: #ffffff; --text: #1a1a1a; }
-@media print {
     .apenas-no-pdf {
         display: block !important;
     }
+
     .conteudo-travado {
-        filter: none !important; /* Remove o desfoque no PDF */
+        filter: none !important;
+        opacity: 1 !important;
     }
-}
-@media print {
+
+    .aviso-trava { 
+        display: none !important; 
+        visibility: hidden !important;
+        height: 0 !important;
+        margin: 0 !important;
+    }
 
     @page {
         size: A4;
-        margin: 0 ; /* equilíbrio perfeito PDF + impressão */
+        margin: 1.5cm;
+        @top-right {
+            content: "Página " counter(page);
+            font-family: 'Cinzel', serif;
+            font-size: 10pt;
+            color: #827108;
+            font-weight: bold;
+        }
     }
 
-       /* Esta classe impede que qualquer bloco dentro dela seja cortado ao meio */
+    @page :first {
+        @top-right {
+            content: "";
+        }
+    }
+
+    body {
+        background: white !important;
+        color: #1a1a1a !important;
+        margin: 0;
+        padding: 0;
+        counter-reset: page;
+    }
+
     .evitar-corte {
         page-break-inside: avoid !important;
         break-inside: avoid !important;
@@ -82,84 +95,74 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
         width: 100%;
     }
 
-
-
-    body {
-        background: white !important;
-        color: #1a1a1a !important;
-        margin: 0;
-        padding: 0;
+    .capa {
+        height: 297mm;
+        width: 210mm;
+        background-color: #ffffff !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        z-index: 1;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
     }
 
+    .capa h1 { font-size: 45px; margin: 10px 0; }
 
+    .logo-capa, .capa-cliente {
+        position: relative;
+        z-index: 10;
+        visibility: visible !important;
+        display: block !important;
+    }
 
-.capa {
-    height: 297mm;
-    width: 210mm;
-    background-color: #ffffff !important;
-   
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-    z-index: 1; /* Garante que a camada base existe */
-    -webkit-print-color-adjust: exact !important;
-    print-color-adjust: exact !important;
-}
-
-  .capa h1 { font-size: 45px; margin: 10px 0; }
-
-.logo-capa, .capa-cliente {
-    position: relative;
-    z-index: 10; /* Força o logo e o texto para a frente de tudo */
-    visibility: visible !important;
-    display: block !important;
-}
-
-
-    
-
-
-    .no-print, .container, .btn-pdf, .btn-gerar, input {
+    .no-print, .container, .btn-pdf, .btn-gerar, input, .video-wrapper, #videoExplicativo, .btn-video-toggle {
         display: none !important;
     }
 
-.relatorio-premium {
-    width: 210mm !important;
-    max-width: 210mm !important;
-    margin: 0 auto !important;
-    overflow: visible !important; /* Fundamental para não criar barras de rolagem internas */
-    background: #fff;
-}
+    .relatorio-premium {
+        width: 210mm !important;
+        max-width: 210mm !important;
+        margin: 0 auto !important;
+        overflow: visible !important;
+        background: #fff;
+        display: block !important;
+        position: static !important;
+    }
 
-    /* 🔥 CORREÇÃO PRINCIPAL */
     .page {
-    width: calc(100% - 2mm);
-    margin: 0 auto;
-    /* TOPO (40px) | LATERAIS (2mm) | BASE (40px) */
-    padding: 40px 2mm 20px 2mm; 
-          }
+        width: calc(100% - 2mm);
+        margin: 0 auto;
+        padding: 20px 2mm 10px 2mm;
+    }
 
-/* Localize este bloco dentro do seu @media print e substitua */
-.capa, .capa-transicao {
-    height: 297mm !important; /* Força a altura total do papel A4 */
-    min-height: 297mm !important; 
-   
-    margin: 0 !important;
-    padding: 0 !important;
-    page-break-before: always;
-    page-break-after: always;
-}
+    .capa, .capa-transicao {
+        height: 297mm !important;
+        min-height: 297mm !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        page-break-before: always !important;
+        page-break-after: always !important;
+        position: relative;
+        z-index: 9999;
+        background-color: #0f2a36 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
 
-    /* 🔥 EVITA QUEBRAS FEIAS */
+    .capa-transicao {
+        counter-increment: none !important;
+    }
+
     .secao-card,
     .resultado-bloco,
     .container-barra,
     .bloco-potencia {
         page-break-inside: avoid;
         break-inside: avoid;
-         max-width: 100%;
+        max-width: 100%;
     }
 
     h1, h2, h3 {
@@ -170,28 +173,112 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
         page-break-inside: avoid;
     }
 
-    /* 🔥 GARANTE CORES */
     * {
         -webkit-print-color-adjust: exact !important;
         print-color-adjust: exact !important;
     }
 
- }
+    ::-webkit-scrollbar {
+        display: none !important;
+    }
+
+    html, body, .relatorio-premium, .page {
+        overflow: visible !important;
+        height: auto !important;
+    }
+
+    .page-footer {
+        display: block;
+        position: fixed;
+        bottom: 10mm;
+        right: 10mm;
+    }
+
+    .page-number::after {
+        counter-increment: page;
+        content: "Página " counter(page);
+    }
+
+    .texto-personalizado, .texto-res {
+        padding: 10px 5px !important;
+    }
+
+    .vibracao-row {
+        margin-bottom: 15px !important;
+        line-height: 1.5;
+    }
+
+    .grupo-respostas-bloco {
+        display: block;
+        width: 100%;
+        page-break-before: always !important;
+    }
+
+    .grupo-respostas-bloco .texto-res {
+        page-break-before: auto !important;
+        margin-bottom: 20px;
+    }
+
+    #status-acesso, 
+    #label-tempo, 
+    #timer, 
+    #msg-trava {
+        display: none !important;
+        visibility: hidden !important;
+        height: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    /* Pirâmide da Matriz no PDF */
+    .container-piramide-isolada, .piramide {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+        display: block !important;
+        position: relative !important;
+        margin-top: 250px !important;
+        margin-bottom: 20px !important;
+    }
+
+    .container-master, #conteudo-relatorio {
+        height: auto !important;
+        display: block !important;
+        overflow: visible !important;
+    }
+
+    .container-piramide-isolada {
+        page-break-before: auto !important;
+    }
+
+    #resultado-final {
+        width: 100% !important;
+        max-width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+    }
+
+    .num-letra {
+        -webkit-print-color-adjust: exact;
+    }
+
+    .menu-abas { display: none !important; }
+    .conteudo-aba { display: block !important; width: 210mm !important; }
+    #capa-numerologica, #conteudo-relatorio { width: 210mm !important; }
+}
+
+:root { --gold: #d97a1e; --dark: #000000; --card-bg: #ffffff; --text: #1a1a1a; }
 
 .nome-usuario {
-    width: 100%;             /* Garante que ele ocupe a largura total disponível */
-    max-width: 800px;        /* Ou a largura máxima da sua folha PDF */
-    margin: 0 auto;          /* Centraliza o bloco na folha */
-    text-align: center;      /* Centraliza o texto dentro do bloco */
-    word-wrap: break-word;   /* Força a quebra de palavras muito longas */
-    overflow-wrap: break-word; 
-    white-space: normal;     /* Permite que o texto pule para a linha de baixo */
-    display: block;          /* Garante que ele se comporte como um bloco inteiro */
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    white-space: normal;
+    display: block;
 }
-    
 
-/* 1. O CONTEÚDO (O que fica por baixo) */
-/* O texto que fica atrás continua borrado como você gosta */
 .conteudo-travado {
     filter: blur(10px);
     -webkit-filter: blur(10px);
@@ -200,16 +287,15 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
     pointer-events: none;
 }
 
-/* A nova caixa de aviso (totalmente independente e nítida) */
 .aviso-trava {
-    background: #0a0e1a; /* Cor do seu fundo */
-    color: #d4af37;    /* Dourado Instinto Superior */
+    background: #0a0e1a;
+    color: #d4af37;
     border: 2px solid #d4af37;
     padding: 15px;
     border-radius: 8px;
     font-weight: bold;
     text-align: center;
-    margin-top: -50px; /* Faz ela subir para cima do borrão */
+    margin-top: -50px;
     position: relative;
     z-index: 9999;
     box-shadow: 0 5px 15px rgba(0,0,0,0.5);
@@ -219,37 +305,19 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
     margin-right: auto;
 }
 
-@media print {
-    .conteudo-travado { filter: none !important; opacity: 1 !important; }
-    .aviso-trava { display: none !important; }
-}
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #fff; color: #1a1a1a; margin: 0; padding: 0; display: block; }
 
-@media print {
-    .conteudo-travado { 
-        filter: none !important; 
-        opacity: 1 !important; 
-    }
-    .aviso-trava { 
-        display: none !important; 
-        visibility: hidden !important; /* Reforço extra */
-        height: 0 !important;       /* Garante que não ocupe espaço */
-        margin: 0 !important;
-    }
-}
-    
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #fff; color: #1a1a1a; margin: 0; padding: 0; display: block;}
-        /* Estilo para os Logos */
 .logo-capa {
-    width: 700px !important; /* Tamanho ideal para uma folha A4 */
-    max-width: 90%;          /* Garante que não ultrapasse a margem da folha */
-    height: auto !important;  /* Mantém a proporção sem esticar */
-    margin: 0 auto 40px auto; /* Centraliza horizontalmente e dá espaço para o nome */
+    width: 700px !important;
+    max-width: 90%;
+    height: auto !important;
+    margin: 0 auto 40px auto;
     display: block !important;
 }
 
 .capa-cliente {
     width: 100%;
-    text-align: center; /* Centraliza o nome e a data */
+    text-align: center;
     margin-top: 20px;
 }
 
@@ -260,178 +328,285 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
     opacity: 0.9;
 }
 
- html, body {
+html, body {
     width: 100%;
     max-width: 100%;
-}   
-* {
-    box-sizing: border-box;
-}    
-        /* Container de Entrada */
-        .container { width: 210%; max-width: 800px; background: #111; padding: 25px; border-radius: 20px; border: 1px solid #A65F00; margin-top: 30px; box-shadow: 0 0 40px rgba(212, 175, 55, 0.3); margin: 0 auto 30px auto; } 
-        h1 { color: var(--gold); text-align: center; text-transform: uppercase; letter-spacing: 3px; }
-        input { width: 100%; padding: 15px; margin: 10px 0; border-radius: 10px; border: #333; background: #fff; color: #000; font-size: 18px; box-sizing: border-box; }
-        .btn-gerar { width: 100%; padding: 20px; background: #A65F00; color: #000; border: none; border-radius: 10px; font-weight: bold; font-size: 20px; cursor: pointer; margin-top: 15px; text-transform: uppercase; }
+}
 
-        /* Estrutura do Relatório */
-       .relatorio-premium { 
+/* Container de Entrada */
+.container { width: 100%; max-width: 800px; background: #111; padding: 25px; border-radius: 20px; border: 1px solid #A65F00; box-shadow: 0 0 40px rgba(212, 175, 55, 0.3); margin: 0 auto 30px auto; }
+h1 { color: var(--gold); text-align: center; text-transform: uppercase; letter-spacing: 3px; }
+input { width: 100%; padding: 15px; margin: 10px 0; border-radius: 10px; border: 1px solid #A65F00; background: #fff; color: #000; font-size: 18px; box-sizing: border-box; outline: none !important; box-shadow: none !important; -webkit-appearance: none; }
+input:focus { border: none !important; background-color: #fff; }
+.btn-gerar { width: 100%; padding: 20px; background: #A65F00; color: #000; border: none; border-radius: 10px; font-weight: bold; font-size: 20px; cursor: pointer; margin-top: 15px; text-transform: uppercase; }
+
+/* Estrutura do Relatório */
+.relatorio-premium {
     width: 100%;
-    max-width: none;        /* 🔥 remove limite */
-    margin: 25px 0;         /* 🔥 tira centralização */
+    max-width: none;
+    margin: 25px 0;
     background: #ffffff;
 }
-        
-/* Isso limpa bordas fantasmas de elementos comuns que geram riscos */
+
 .secao-card, .resultado-bloco, .page, img {
     border: none !important;
     outline: none !important;
     box-shadow: none !important;
 }
-/* Estilo para o número da página no PDF */
+
 .page-footer {
     position: fixed;
     bottom: 0;
     right: 0;
     font-size: 10pt;
     color: #827108;
-    display: none; /* Esconde na tela do sistema */
+    display: none;
 }
 
-@media print {
-    .page-footer {
-        display: block; /* Mostra apenas no PDF/Impressão */
-        position: fixed;
-        bottom: 10mm;
-        right: 10mm;
-    }
-
-    /* Truque para o contador de páginas funcionar no corpo */
-    body {
-        counter-reset: page;
-    }
-    
-    .page-number::after {
-        counter-increment: page;
-        content: "Página " counter(page);
-    }
+.btn-pdf {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background-color: #d62600;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+.btn-pdf:disabled {
+    background-color: #333;
+    filter: grayscale(100%);
+    cursor: not-allowed;
+    opacity: 0.5;
 }
 
+.secao-card, .card { border-left: none !important; }
+.secao-card, .container-barra, .resultado-bloco { width: 100%; }
 
+.titulo-topico { display: none !important; }
+.page.mostrar-titulo .titulo-topico { display: block !important; }
+.page { margin-top: 0 !important; padding-top: 0px !important; }
 
-        .btn-pdf { position: fixed; top: 20px; right: 20px; background: #cc0000; color: white; padding: 12px 25px; border-radius: 50px; font-weight: bold; border: none; cursor: pointer; z-index: 1000; box-shadow: 0 4px 15px rgba(0,0,0,0.5); }
-.secao-card, .card { 
-    border-left: none !important; 
-}
-
-.secao-card,
-.container-barra,
-.resultado-bloco {
-    width: 100%;
-}
-  
-
-    /* ESCONDE O TÍTULO AMARELO ANTIGO EM TODO O RELATÓRIO */
-.titulo-topico {
-    display: none !important;
-}
-
-    /* 2. EXCEÇÃO: Se a página tiver a classe 'mostrar-titulo', o título APARECE */
-    .page.mostrar-titulo .titulo-topico {
-        display: block !important;
-    }    
-
-/* AJUSTE OPCIONAL: DIMINUI O ESPAÇO NO TOPO DA PÁGINA PARA O TEXTO SUBIR */
-.page {
-    margin-top: 0 !important;
-    padding-top: 5px !important;
-}
-    
 .secao-card {
-    width: 100% !important; /* Força a ocupar toda a largura da folha */
+    width: 100% !important;
     margin-left: 0 !important;
     margin-right: 0 !important;
-    /* Use padding para o texto não colar na borda, em vez de margin lateral */
-    padding: 20px 15px !important; 
+    padding: 20px 15px !important;
     position: relative;
 }
-        .titulo-topico {   text-align: center; font-size: 24px; color: #000; text-transform: uppercase; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-bottom: 10px; }
-        .intro-texto { font-style: arial; color: #333; font-size: 24px; margin-bottom: 5px; white-space: pre-line; border-bottom: 1px solid #BDBDBD; padding-bottom: 15px; }
-        .texto-res { line-height: 1.6; font-size: 20px; white-space: pre-line; }
-        
-        /* Gráficos dentro do card */
-        .barra-vermelha { height: 14px; background: #ddd; border-radius: 7px; overflow: hidden; margin-top: 5px; }
-        .progresso-vermelho { height: 100%; background: linear-gradient(90deg, #ff9999, #cc0000); }
-        .card-necessidades { background: #fdf5e6; padding: 20px; border-radius: 4px; border-left: 12px solid #ffffff; margin-top: 10px; }
-       /* ESSENCIAL: Faz as cores das barras aparecerem no PDF/PWA */
-        * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
-    .piramide { display: flex; flex-direction: column; align-items: center; margin: 20px auto; }
+
+.titulo-topico { text-align: center; font-size: 24px; color: #000; text-transform: uppercase; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-bottom: 10px; }
+.intro-texto { font-style: normal; color: #333; font-size: 24px; margin-bottom: 5px; white-space: pre-line; border-bottom: 1px solid #BDBDBD; padding-bottom: 15px; }
+.texto-res { line-height: 1.6; font-size: 20px; white-space: pre-line; }
+
+.barra-vermelha { height: 14px; background: #ddd; border-radius: 7px; overflow: hidden; margin-top: 5px; }
+.progresso-vermelho { height: 100%; background: linear-gradient(90deg, #ff9999, #cc0000); }
+.card-necessidades { background: #fdf5e6; padding: 20px; border-radius: 4px; border-left: 12px solid #ffffff; margin-top: 10px; }
+
+/* ===================================================
+   CSS DA MATRIZ QUÂNTICA (SUBSTITUI AS ANTIGAS)
+   =================================================== */
+.piramide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 250px auto 40px auto !important;
+    width: 100%;
+    clear: both;
+}
+
 .linha { display: flex; justify-content: center; gap: 2px; margin: 1px 0; }
 .num { width: 16px; height: 16px; display: flex; align-items: center; justify-content: center; background: #fff; color: #000; font-size: 18px; font-weight: bold; border-radius: 2px; }
 .num.negativo { background-color: #fff !important; color: #FF0000 !important; }
-    /* Sequências Especiais (Dourado/Laranja Luxo) */
-.num.especial { 
-    color: #d97a1e !important; 
+
+.num.especial {
+    color: #d97a1e !important;
     font-weight: 900 !important;
-    background-color: #ffffff !important; /* Garante fundo branco */
+    background-color: #ffffff !important;
 }
 
-/* Sequências Financeiras / Triângulo de 9 (Verde) */
-.num.financeiro { 
-    color: #28a745 !important; 
+.num.financeiro {
+    color: #28a745 !important;
     font-weight: 900 !important;
-    background-color: #ffffff !important; /* Garante fundo branco */
+    background-color: #ffffff !important;
 }
 
 .bloco-piramide { background: #f9f9f9; padding: 20px; border-radius: 8px; margin: 20px 0; border: 1px solid #ffffff; }
-/* Fundo sempre branco para todos os números da pirâmide */
 
+.container-piramide, .piramide {
+    max-width: 100vw !important;
+    overflow-x: hidden !important;
+}
 
+.container-piramide {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    display: block;
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+}
 
-
-
-/* O Regente mantém o seu estilo especial de triângulo que já definimos */
-    .container-piramide {
-        page-break-inside: avoid !important; /* Impede que quebre no meio */
-        break-inside: avoid !important;      /* Reforço para navegadores modernos */
-        display: block;
-        width: 100%;
-        margin: 20px auto;
-        text-align: center;
-    }
-
-       .piramide {
-        /* Margem superior de 60px para descolar do texto de introdução */
-        margin-top: 60px !important; 
-        
-        /* Margem inferior de 40px para não colar no que vem depois */
-        margin-bottom: 40px !important; 
-        
-        /* Garante que ela fique centralizada e isolada */
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        width: 100%;
-        clear: both;
-    } 
+.num-letra {
+    width: 16px;
+    height: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000E52;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    font-family: sans-serif;
+    flex-shrink: 0;
+}
 
 .linha-letras {
     display: flex;
     justify-content: center;
     gap: 2px;
+    margin-bottom: 8px;
 }
 
-.num-letra {
-    /* Mesma largura e gap da classe .num para alinhar verticalmente */
-    width: 22px; 
+.titulo-piramide-nome {
+    font-size: 16px;
+    color: #827108;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-weight: bold;
     text-align: center;
-    font-family: 'Segoe UI', sans-serif;
-    opacity: 0.8;
 }
-    
-  /* Estilo Premium para a Seção de Potências */
+
+.texto-intro-pessoal {
+    white-space: pre-line !important;
+    line-height: 1.8 !important;
+    margin-top: 20px !important;
+    margin-bottom: 30px !important;
+    text-align: justify;
+    font-size: 18px;
+    color: #333;
+    padding: 0 5px;
+}
+
+.centralizar-titulos {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    width: 100% !important;
+    justify-content: center !important;
+}
+
+.centralizar-titulos b {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.titulo-ciclo-dourado {
+    text-align: center !important;
+    color: #827108 !important;
+    font-size: 22px !important;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    font-family: 'Cinzel', serif;
+    border-bottom: 1px solid rgba(130, 113, 8, 0.2);
+    padding-bottom: 10px;
+    width: 100%;
+    display: block;
+}
+
+.conteudo-vibracoes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.titulo-matriz-central {
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 18px;
+    color: #1a1a1a;
+}
+
+.texto-com-potencia {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.tag-potencia {
+    background: #827108;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 13px;
+    margin-right: 8px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.triangulo-container {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    vertical-align: middle;
+    line-height: 0.8;
+    margin: 0 4px;
+    font-weight: bold;
+    color: #2d5a27;
+    font-size: 13px;
+}
+
+.topo-tri { letter-spacing: 1px; }
+.base-tri { margin-top: -1px; }
+
+.destaque-regente {
+    background-color: #757500 !important;
+    color: #fff !important;
+    font-weight: 900 !important;
+    clip-path: polygon(0% 0%, 100% 0%, 50% 100%);
+    width: 28px !important;
+    height: 28px !important;
+    display: flex !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    padding-top: -4px;
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+    animation: pulsarRegente 2s infinite;
+}
+
+@keyframes pulsarRegente {
+    0% { filter: drop-shadow(0 0 2px #000); }
+    50% { filter: drop-shadow(0 0 8px #4D4D10); }
+    100% { filter: drop-shadow(0 0 2px #4D4D10); }
+}
+
+.texto-personalizado p, .texto-res p {
+    margin-bottom: 1.2em !important;
+    line-height: 1.6 !important;
+    text-align: justify;
+    display: block;
+}
+
+/* Seção de Potências */
 .secao-potencias {
     background: #ffffff;
-    color: #1a1a1a; /* Texto quase preto para leitura fácil */
+    color: #1a1a1a;
     padding: 20px;
     border-radius: 8px;
     margin-top: 20px;
@@ -441,76 +616,29 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
     border-bottom: 1px solid #f0f0f0;
     padding-bottom: 15px;
     margin-bottom: 15px;
-    border: 1px solid #ffffff!important;
+    border: 1px solid #ffffff !important;
 }
 
 .bloco-potencia b {
     display: block;
     font-size: 18px;
     margin-bottom: 5px;
-    border: 1px solid #ffffff!important;
+    border: 1px solid #ffffff !important;
 }
 
 .item-potencia-tag {
     background: #827108;
-    color: #ffffff !important; /* Força o número a ser branco dentro da tag dourada */
+    color: #ffffff !important;
     padding: 5px 15px;
     border-radius: 20px;
     font-weight: bold;
     display: inline-block;
-}  
-
-/* Cor Especial para o Regente da Vida - FORMATO TRIÂNGULO */
-.num.regente-destaque {
-    background: none !important;
-    color: #827108 !important;
-    font-weight: 900 !important;
-    border: none !important;
-    box-shadow: none !important;
-    position: relative;
-    z-index: 1;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;  /* Ajuste a largura se precisar */
-    height: 40px; /* Ajuste a altura se precisar */
 }
 
-.num.regente-destaque::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 0;
-    height: 0;
-    /* Aqui acontece a mágica do triângulo invertido */
-    border-left: 22px solid transparent;  /* Lado esquerdo */
-    border-right: 22px solid transparent; /* Lado direito */
-    border-top: 38px solid #ffffff;       /* Fundo Branco do triângulo */
-    filter: drop-shadow(0 0 5px rgba(184, 134, 11, 0.6)); /* Brilho dourado */
-    z-index: -1;
-}
-
-/* Opcional: Se quiser uma bordinha fina no triângulo */
-.num.regente-destaque::after {
-    content: "";
-    position: absolute;
-    top: -2px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 0;
-    height: 0;
-    border-left: 24px solid transparent;
-    border-right: 24px solid transparent;
-    border-top: 41px solid #827108; /* Cor da "borda" dourada */
-    z-index: -2;
-}
-
-/* Estilo das Abas de Planos */
+/* Abas de Planos */
 .tabs-planos { display: flex; justify-content: center; gap: 5px; margin-bottom: 20px; flex-wrap: wrap; }
-.tab-btn { 
-    padding: 10px 15px; border: 1px solid #827108; background: #fff; color: #827108; 
+.tab-btn {
+    padding: 10px 15px; border: 1px solid #827108; background: #fff; color: #827108;
     cursor: pointer; font-weight: bold; text-transform: uppercase; font-size: 12px; border-radius: 4px; transition: 0.3s;
 }
 .tab-btn.active { background: #827108; color: #fff; }
@@ -518,13 +646,8 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
 .tab-content.active { display: block; }
 @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
 
-
-
-
-
-
+/* Separador de Luxo */
 .separador-luxo {
-    /* Espaçamento e Quebra de Página */
     margin: 80px auto 40px auto;
     page-break-before: always;
     width: 100%;
@@ -536,35 +659,21 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
     position: relative;
     width: 110%;
     height: 110px;
-
-    /* FUNDO COM PROFUNDIDADE (PRETO + AZUL PETRÓLEO) */
     background: linear-gradient(180deg, #d97a1e 0%, #d97a1e 100%);
-
-    /* ESPIRAIS SUAVES (EFEITO LUXO) */
     background-image:
         radial-gradient(circle at 50% 100%, rgba(212,175,55,0.06) 10%, #d97a1e),
         radial-gradient(circle at 50% 0%, rgba(212,175,55,0.04) 10%, #d97a1e);
     background-size: 120px 60px;
-
-    /* BORDA MAIS NOBRE */
     border-top: 3px solid #c57a1a;
     border-bottom: 3px solid #c57a1a;
-
     border-radius: 6px;
-
-    /* SOMBRA MAIS PROFUNDA */
-    box-shadow:
-        0 15px 30px rgba(0,0,0,0.5),
-        inset 0 0 80px rgba(0,0,0,0.7);
-
-    /* CENTRALIZAÇÃO */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5), inset 0 0 80px rgba(0,0,0,0.7);
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
 }
 
-/* VINHETA INTERNA (EFEITO PREMIUM) */
 .separador-luxo .caixa-interna::after {
     content: "";
     position: absolute;
@@ -582,259 +691,69 @@ src="https://www.facebook.com/tr?id=1211246993846056&ev=PageView&noscript=1"
     padding: 0 !important;
     font-family: 'Times New Roman', serif !important;
     font-weight: bold !important;
-
-    /* GLOW CONTROLADO */
-    text-shadow:
-        0 0 5px rgba(217,122,30,0.6),
-        0 0 15px rgba(217,122,30,0.3);
-
+    text-shadow: 0 0 5px rgba(217,122,30,0.6), 0 0 15px rgba(217,122,30,0.3);
     line-height: 1;
 }
 
-        /* PADRÃO PARA TODAS AS INTRODUÇÕES */
-    .intro-texto, .intro-secao {
-       
-        font-size: 18px !important; /* Tamanho fixo para todas */
-        line-height: 1 !important;
-        color: #111 !important;
-        text-align: justify !important;
-        margin-bottom: 10px !important;
-        border-bottom: none !important;
-        font-family: 'Arial', sans-serif; /* Ou a fonte de sua preferência */
-        font-style: arial;
-    }
-
-    /* PADRÃO PARA TODOS OS RESULTADOS (CONTEÚDO BRUTO) */
-    .texto-res {
-       
-        font-size: 18px !important; /* Um pouquinho maior que a intro para dar peso */
-        line-height: 1 !important;
-        color: #000 !important;
-        text-align: justify !important;
-        margin-bottom: 0px !important;
-       border-bottom: none !important;
-     border: none !important;
- 
-        }
-
-    /* FORÇAR PARÁGRAFOS DENTRO DOS RESULTADOS */
-    .texto-res p, .intro-texto p {
-        font-size: inherit !important; /* Herda o tamanho da classe pai */
-        margin-bottom: 5px !important;
-    }
-
-    @media print {
-    /* Exibe os textos de introdução e resultado no PDF */
-    .intro-texto, 
-    .intro-secao, 
-    .texto-res {
-        display: block !important;
-    }
-}
-
-.pula-pagina { 
-    page-break-before: always !important; 
-    break-before: page !important; 
+.pula-pagina {
+    page-break-before: always !important;
+    break-before: page !important;
 }
 
 h3 {
-     
-    font-size: 22px !important; 
+    font-size: 22px !important;
     color: #d97a1e !important;
-
     -webkit-text-stroke: 0.5px #d97a1e;
-
     text-decoration: none !important;
-
     font-family: 'Cormorant Garamond', serif !important;
     font-weight: 600;
-
     text-transform: uppercase;
-
-    letter-spacing: 0.5px; /* mais compacto */
-    margin-bottom: 8px; /* aproxima do texto */
-line-height: 1.1;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    line-height: 1.1;
     display: block;
 }
-    
 
-input {
-    outline: none !important; /* Tira o traço de seleção ao clicar */
-    box-shadow: none !important; /* Tira sombras que o celular cria */
-    border: 1px solid #A65F00; /* Mantém apenas a sua borda dourada */
-    -webkit-appearance: none; /* Remove estética padrão do iPhone/Android */
+#status-acesso {
+    background: #161b22;
+    border: 2px solid #d4af37;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px auto;
+    max-width: 500px;
 }
+#timer { font-size: 2rem; font-weight: bold; color: #d4af37; margin: 10px 0; }
 
-/* Isso remove aquele destaque azul/cinza que o celular coloca ao focar */
-input:focus {
-    border: none !important;
-    background-color: #fff;
-}    
-
-@media print {
-    /* Define as regras para a folha física */
-    @page {
-        margin: 1.5cm; /* Margem de segurança para não cortar o texto */
-        
-        /* Cria o contador de páginas no topo à direita */
-        @top-right {
-            content: "Página " counter(page);
-            font-family: 'Cinzel', serif;
-            font-size: 10pt;
-            color: #827108;
-            font-weight: bold;
-        }
-    }
-
-    /* Garante que o contador seja reiniciado na capa, se necessário */
-    body {
-        counter-reset: page;
-    }
-}
-
-@media print {
-    .grupo-respostas-bloco {
-        display: block;
-        width: 100%;
-        page-break-before: always !important; /* Força o pulo antes de começar o grupo */
-    }
-    
-    /* Remove o pulo individual das respostas para elas não separarem */
-    .grupo-respostas-bloco .texto-res {
-        page-break-before: auto !important; 
-        margin-bottom: 20px;
-    }
-}
-    
-
- @media print {
-    /* Regra específica só para a PRIMEIRA página */
-    @page :first {
-        @top-right {
-            content: ""; /* Deixa vazio o topo da primeira página */
-        }
-    }
-}  
-    
-@media print {
-    /* 1. Criamos um "reset" para as capas de transição */
-    .capa, .capa-transicao {
-        page-break-before: always !important;
-        page-break-after: always !important;
-        /* Força a capa a ignorar as margens padrão do PDF para ocupar a folha toda */
-        margin: 0 !important; 
-        padding: 0 !important;
-        height: 297mm !important;
-    }
-
-    /* 2. Removemos o cabeçalho/rodapé (incluindo numeração) nestas páginas específicas */
-    /* Nota: Como o CSS padrão não permite selecionar @page por classe de elemento, 
-       usamos o truque de esconder qualquer elemento que renderize a numeração 
-       ou forçamos uma margem que "jogue" o número para fora se ele estiver no corpo. */
-
-    .capa-transicao {
-        /* Se você estiver usando um elemento HTML para simular a numeração, 
-           garanta que ele tenha uma classe como '.numero-pagina' e use: */
-        counter-increment: none !important; 
-    }
-
-    /* 3. A regra de ouro para PDFs modernos (Chrome/Edge):
-       Isso remove os cabeçalhos e rodapés automáticos do navegador (Data, Título e URL) */
-    @page {
-        margin: 1.5cm; /* Margem padrão para páginas de conteúdo */
-    }
-
-    /* Definimos que a PRIMEIRA página e qualquer página com a classe capa/transição 
-       não deve exibir os seletores de margem que contêm o contador */
-    
-    .capa, .capa-transicao {
-        /* Isso garante que o conteúdo da capa cubra qualquer elemento de numeração 
-           que o navegador tente inserir por baixo */
-        position: relative;
-        z-index: 9999;
-        background-color: #0f2a36 !important;
-    }
-}
-    
-  @media print {
-    /* Esconde o container do cronômetro e mensagens de trava pelo ID */
-    #status-acesso, 
-    #label-tempo, 
-    #timer, 
-    #msg-trava {
-        display: none !important;
-        visibility: hidden !important;
-        height: 0 !important;
-        margin: 0 !important;
-        padding: 0 !important;
-    }
-}  
-
-
-
-
-/* Na tela (Relatório), mostramos o Player e escondemos o Botão de Link */
 .botao-pdf-link { display: none !important; }
 .player-relatorio { display: flex !important; }
 
-/* No PDF (Impressão), invertemos tudo */
 @media print {
     .botao-pdf-link { display: flex !important; }
     .player-relatorio { display: none !important; }
-    
-    /* Garante que o fundo da capa não suma no PDF */
-    .capa-transicao { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
-    
-/* Mata qualquer borda azul de links ou elementos focados */
+
 :focus { outline: none !important; }
 a, img, audio { border: none !important; outline: none !important; text-decoration: none !important; }
 
 .video-introducao {
     width: 100%;
-    max-width: 800px; /* Mesma largura do seu container para alinhar */
-    margin: 0 auto 20px auto; /* Centraliza e dá espaço para o formulário */
+    max-width: 800px;
+    margin: 0 auto 20px auto;
     border-radius: 20px;
-    overflow: hidden; /* Garante que o vídeo siga o arredondamento */
+    overflow: hidden;
     box-shadow: 0 10px 30px rgba(0,0,0,0.5);
 }
+.video-introducao video { display: block; border: 2px solid #A65F00; }
 
-.video-introducao video {
-    display: block;
-    border: 2px solid #A65F00; /* Um detalhe em dourado/bronze como no seu botão */
-}
-    
 .video-wrapper {
     width: 100%;
-    margin-bottom: 20px; /* Espaço entre o vídeo e o título/campos */
+    margin-bottom: 20px;
     border-radius: 12px;
     overflow: hidden;
-    border: 1px solid var(--gold); /* Borda fina acompanhando sua cor principal */
+    border: 1px solid var(--gold);
     background-color: #000;
 }
-
-.video-wrapper video {
-    display: block;
-    outline: none;
-}
-
-
-@media print {
-    /* Esconde o vídeo e o container de entrada para não atrapalhar o PDF */
-    .video-wrapper, 
-    .container, 
-    #videoExplicativo {
-        display: none !important;
-    }
-
-    /* Garante que o relatório possa fluir por várias páginas */
-    .relatorio-premium {
-        display: block !important;
-        position: static !important;
-        overflow: visible !important;
-    }
-}
-
+.video-wrapper video { display: block; outline: none; }
 
 .btn-video-toggle {
     width: 100%;
@@ -853,147 +772,79 @@ a, img, audio { border: none !important; outline: none !important; text-decorati
     box-shadow: 0 4px 15px rgba(166, 95, 0, 0.3);
     margin-bottom: 10px;
 }
+.btn-video-toggle:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(166, 95, 0, 0.4); }
+.btn-video-toggle .seta { transition: transform 0.3s ease; }
+.btn-video-toggle.ativo .seta { transform: rotate(180deg); }
 
-.btn-video-toggle:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(166, 95, 0, 0.4);
-}
-
-.btn-video-toggle .seta {
-    transition: transform 0.3s ease;
-}
-
-.btn-video-toggle.ativo .seta {
-    transform: rotate(180deg);
-}
-
-@media print {
-    .btn-video-toggle {
-        display: none !important;
-    }
-}
-
-    
-  /* Exemplo de como costuma estar no seu código */
 input[type="text"], select {
     width: 100%;
-    padding: 12px; /* ou a altura que você usa */
+    padding: 12px;
     margin-bottom: 15px;
-    border: 2px solid #d97a1e; /* sua cor de borda */
+    border: 2px solid #d97a1e;
     border-radius: 5px;
     background-color: #EBEBEB;
     color: #000000;
     font-size: 16px;
-    /* Adicione isso abaixo para o select ocupar o mesmo comportamento */
-    box-sizing: border-box; 
-}  
-
-
-
-
-    /* Esconde o link na tela normal */
-    .link-pdf-apenas { display: none !important; }
-
-    /* Quando mandar imprimir ou gerar PDF, faz a mágica */
-    @media print {
-        .video-container { display: none !important; } /* Esconde o vídeo que não funciona no papel */
-        .link-pdf-apenas { display: block !important; } /* Mostra o link no papel */
-    }
-
-
-@media print {
-    /* Esconde o botão que você clica na tela */
-    .btn-sintese {
-        display: none !important;
-    }
-
-    /* Garante que o link do PDF apareça */
-    .link-pdf-apenas {
-        display: block !important;
-    }
+    box-sizing: border-box;
 }
 
+.link-pdf-apenas { display: none !important; }
+@media print {
+    .video-container { display: none !important; }
+    .link-pdf-apenas { display: block !important; }
+    .btn-sintese { display: none !important; }
+}
 
 .menu-abas-vertical {
     display: flex;
-    flex-direction: column; /* Força o empilhamento vertical */
-    width: 210% !important;     /* Força a largura máxima */
-    max-width: 100% !important; /* Garante que não ultrapasse a tela */
-    background: #d97a1e;    /* Cor de fundo para destacar */
-    
+    flex-direction: column;
+    width: 210% !important;
+    max-width: 100% !important;
+    background: #d97a1e;
     padding: 10px;
-    margin-top: 20px;       /* Distância do relatório acima */
+    margin-top: 20px;
     border-top: 2px solid #000;
-    font-size: 24px; 
+    font-size: 24px;
 }
 
 .menu-abas-vertical button {
-    /* Faz o botão ocupar toda a largura disponível do container pai */
-    width: 100%; 
-    
-    /* Define o tamanho da fonte (ex: 16px, 1.2rem, etc) */
-    font-size: 22px; 
+    width: 100%;
+    font-size: 22px;
     color: #000000;
     padding: 15px;
     margin: 5px 0;
-    text-align: center; /* Se quiser alinhar à esquerda, troque para 'left' */
+    text-align: center;
     background: #d97a1e;
     border: 1px solid #000;
     cursor: pointer;
-    
-    /* Importante para que o padding não faça o botão ultrapassar o limite do container */
-    box-sizing: border-box; 
+    box-sizing: border-box;
 }
-    
 
-/* 1. Garante que qualquer div que contenha aba OCUPE O ESPAÇO TOTAL */
 .conteudo-aba {
-    width: 210mm !important;     /* Força a largura máxima */
-    max-width: 210mm !important; /* Garante que não ultrapasse a tela */
-    display: none;              /* O padrão é escondido */
-    box-sizing: border-box;     /* Importante: para o padding não estourar a tela */
+    width: 210mm !important;
+    max-width: 210mm !important;
+    display: none;
+    box-sizing: border-box;
     padding: 0;
     margin: 0;
 }
+.conteudo-aba.ativa { display: block !important; }
 
-/* 2. Quando a aba estiver ativa, ela TEM que ser um bloco que ocupa a tela */
-.conteudo-aba.ativa {
-    display: block !important;
-}
-
-
-/* Media query para dispositivos móveis */
 @media (max-width: 768px) {
     .menu-abas button {
-        width: 210% !important;  
-        font-size: 18px; 
-        display: block !important;     /* Garante que ocupe a linha inteira */
-        box-sizing: border-box;        /* Garante que padding não quebre o layout */
-        padding: 15px !important;      /* Ajuste confortável para o toque do dedo */
-        margin: 5px 0 !important;      /* Espaçamento entre eles */
-        text-align: center;            /* Centraliza o texto */
+        width: 210% !important;
+        font-size: 18px;
+        display: block !important;
+        box-sizing: border-box;
+        padding: 15px !important;
+        margin: 5px 0 !important;
+        text-align: center;
     }
 }
-    
-/* 3. MANTÉM A ESTRUTURA PARA IMPRESSÃO (NÃO MEXA) */
-@media print {
-    .menu-abas { display: none !important; }
-    .conteudo-aba { display: block !important; width: 210mm !important; }
-}
-/* PDF */
-@media print {
-    .menu-abas { display: none !important; }
-    .conteudo-aba { display: block !important; } /* Mostra tudo no PDF */
-    #capa-numerologica, #conteudo-relatorio { width: 210mm !important; }
-}
 
-    /* Esconde o container travado por padrão, evita que ele apareça antes do tempo */
-    #container-travado { display: none; }
+#container-travado { display: none; }
 
-
-
- /* --- ESTILOS DA CENTRAL DE VÍDEOS PERSONALIZADA --- */
-
+/* --- ESTILOS DA CENTRAL DE VÍDEOS PERSONALIZADA --- */
 #grid-videos-centralizado {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -1009,26 +860,21 @@ input[type="text"], select {
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
-
 .video-card-central:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
 }
-
 .video-card-central img {
     width: 100%;
     height: 160px;
     object-fit: cover;
     display: block;
-}   
-
-
+}
 
 .secao-videos {
     margin-top: 25px;
     margin-bottom: 35px;
 }
-
 .secao-videos h3 {
     color: #d4af37;
     text-transform: uppercase;
@@ -1036,7 +882,6 @@ input[type="text"], select {
     border-bottom: 1px solid rgba(212, 175, 55, 0.35);
     padding-bottom: 6px;
 }
-
 .grid-videos-secao {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -1044,294 +889,18 @@ input[type="text"], select {
     margin-top: 15px;
 }
 
-
-
-.area-pdf-videos {
-    display: none;
-}
+/* SEPARAÇÃO DEFINITIVA: MAPA/TEXTO vs. PDF DE VÍDEOS */
+.area-pdf-videos { display: none; }
 
 @media print {
-    .no-print {
-        display: none !important;
-    }
-
-    /* PDF do Mapa: esconde a área de vídeos */
-    body.imprimindo-mapa .area-pdf-videos {
-        display: none !important;
-    }
-
-    /* PDF de Vídeos: esconde o conteúdo do mapa e mostra só a área de vídeos */
-    body.imprimindo-videos #resultado,
-    body.imprimindo-videos .conteudo-aba {
-        display: none !important;
-    }
-
-
-/* Esconde a área do PDF de vídeos na visualização normal da tela */
-.area-pdf-videos {
-    display: none;
-}
-
-@media print {
-    body.imprimindo-videos .area-pdf-videos {
-        display: block;
-        width: 100%;
-        padding: 10px 14px;
-        box-sizing: border-box;
-        background: #ffffff;
-        color: #111111;
-        font-family: Arial, Helvetica, sans-serif;
-    }
-
-    body.imprimindo-videos .cabecalho-pdf-videos {
-        margin-bottom: 18px;
-        padding-bottom: 10px;
-        border-bottom: 2px solid #827108;
-        text-align: center;
-        break-after: avoid;
-        page-break-after: avoid;
-    }
-
-    body.imprimindo-videos .cabecalho-pdf-videos h2 {
-        margin: 0 0 6px 0;
-        font-size: 20px;
-        color: #111111;
-    }
-
-    body.imprimindo-videos .cabecalho-pdf-videos p {
-        margin: 0;
-        font-size: 12px;
-        color: #444444;
-    }
-
-    /* 2 colunas dão espaço confortável para títulos com datas sem espremer */
-    body.imprimindo-videos .grid-pdf-videos {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
-        align-items: stretch;
-    }
-
-    body.imprimindo-videos .card-video-pdf {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        border: 1.5px solid #c9a838;
-        border-radius: 8px;
-        padding: 10px;
-        background: #fafafa;
-        box-sizing: border-box;
-        break-inside: avoid;
-        page-break-inside: avoid;
-        min-width: 0;
-    }
-
-    body.imprimindo-videos .secao-video-pdf {
-        font-size: 10px;
-        font-weight: bold;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-        color: #827108;
-        margin-bottom: 4px;
-    }
-
-    body.imprimindo-videos .titulo-video-pdf {
-        font-size: 12px;
-        font-weight: bold;
-        line-height: 1.35;
-        color: #111111;
-        margin-bottom: 8px;
-        overflow-wrap: anywhere;
-        word-break: break-word;
-    }
-
-    body.imprimindo-videos .thumb-video-pdf {
-        width: 100%;
-        height: 115px;
-        object-fit: cover;
-        border-radius: 5px;
-        display: block;
-        margin-bottom: 8px;
-    }
-
-    body.imprimindo-videos .url-video-pdf {
-        font-size: 10px;
-        line-height: 1.25;
-        color: #2b4c7e;
-        overflow-wrap: anywhere;
-        word-break: break-all;
-    }
-
-    body.imprimindo-videos .url-video-pdf a {
-        color: #2b4c7e;
-        text-decoration: none;
-    }
-}
-
-
-
-    
-
-/* Garante que o botão também suma na impressão */
-.area-pdf-videos {
-    display: none;
-}
-
-@media print {
-    .no-print {
-        display: none !important;
-    }
-
-    /* ==========================================================
-       1. PDF NORMAL DO MAPA (body.imprimindo-mapa):
-       Remove vídeos das introduções e resultados, mantendo o texto
-       ========================================================== */
     body.imprimindo-mapa .area-pdf-videos,
-    body.imprimindo-mapa .video-container,
-    body.imprimindo-mapa .player-youtube,
-    body.imprimindo-mapa .youtube-player,
-    body.imprimindo-mapa .btn-video-toggle,
-    body.imprimindo-mapa iframe[src*="youtube.com"],
-    body.imprimindo-mapa iframe[src*="youtu.be"],
-    body.imprimindo-mapa iframe[src*="youtube-nocookie.com"] {
-        display: none !important;
-    }
-
-    /* Caso o seu gerarPlayerYouTube coloque o iframe dentro de uma div sem classe */
-    body.imprimindo-mapa .intro-texto iframe,
-    body.imprimindo-mapa .intro-secao iframe,
-    body.imprimindo-mapa .texto-res iframe,
-    body.imprimindo-mapa .bloco-potencia iframe,
-    body.imprimindo-mapa .bloco-regente iframe,
-    body.imprimindo-mapa .evitar-corte iframe {
-        display: none !important;
-    }
-
-    /* ==========================================================
-       2. PDF SÓ DOS VÍDEOS (body.imprimindo-videos):
-       Esconde o mapa/introduções/resultados e mostra só os vídeos
-       ========================================================== */
-    body.imprimindo-videos #resultado,
-    body.imprimindo-videos #conteudo-relatorio,
-    body.imprimindo-videos #capa-numerologica,
-    body.imprimindo-videos .conteudo-aba,
-    body.imprimindo-videos .conteudo-aba.ativa,
-    body.imprimindo-videos .menu-abas,
-    body.imprimindo-videos .menu-abas-vertical {
-        display: none !important;
-    }
-
-    body.imprimindo-videos .area-pdf-videos {
-        display: block !important;
-        width: 100%;
-        padding: 10px 14px;
-        box-sizing: border-box;
-        background: #ffffff;
-        color: #111111;
-        font-family: Arial, Helvetica, sans-serif;
-    }
-
-    body.imprimindo-videos .cabecalho-pdf-videos {
-        margin-bottom: 18px;
-        padding-bottom: 10px;
-        border-bottom: 2px solid #827108;
-        text-align: center;
-        break-after: avoid;
-        page-break-after: avoid;
-    }
-
-    body.imprimindo-videos .cabecalho-pdf-videos h2 {
-        margin: 0 0 6px 0;
-        font-size: 20px;
-        color: #111111;
-    }
-
-    body.imprimindo-videos .cabecalho-pdf-videos p {
-        margin: 0;
-        font-size: 12px;
-        color: #444444;
-    }
-
-    body.imprimindo-videos .grid-pdf-videos {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 14px;
-        align-items: stretch;
-    }
-
-    body.imprimindo-videos .card-video-pdf {
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        border: 1.5px solid #c9a838;
-        border-radius: 8px;
-        padding: 10px;
-        background: #fafafa;
-        box-sizing: border-box;
-        break-inside: avoid;
-        page-break-inside: avoid;
-        min-width: 0;
-    }
-
-    body.imprimindo-videos .secao-video-pdf {
-        font-size: 10px;
-        font-weight: bold;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-        color: #827108;
-        margin-bottom: 4px;
-    }
-
-    body.imprimindo-videos .titulo-video-pdf {
-        font-size: 12px;
-        font-weight: bold;
-        line-height: 1.35;
-        color: #111111;
-        margin-bottom: 8px;
-        overflow-wrap: anywhere;
-        word-break: break-word;
-    }
-
-    body.imprimindo-videos .thumb-video-pdf {
-        width: 100%;
-        height: 115px;
-        object-fit: cover;
-        border-radius: 5px;
-        display: block;
-        margin-bottom: 8px;
-    }
-
-    body.imprimindo-videos .url-video-pdf {
-        font-size: 10px;
-        line-height: 1.25;
-        color: #2b4c7e;
-        overflow-wrap: anywhere;
-        word-break: break-all;
-    }
-
-    body.imprimindo-videos .url-video-pdf a {
-        color: #2b4c7e;
-        text-decoration: none;
-    }
-}
-
-/* ==========================================================
-   SEPARAÇÃO DEFINITIVA: MAPA/TEXTO vs. PDF DE VÍDEOS
-   ========================================================== */
-
-/* Esconde a área do catálogo de vídeos na tela normal */
-.area-pdf-videos {
-    display: none;
-}
-
-@media print {
-    .no-print {
-        display: none !important;
-    }
-
-    /* 1. PDF NORMAL DO MAPA (body.imprimindo-mapa):
-          Esconde vídeos, players e botões de vídeo nas introduções/resultados */
-    body.imprimindo-mapa .area-pdf-videos,
+    body.imprimindo-mapa .bloco-unico-videos,
+    body.imprimindo-mapa .bloco-central-videos,
+    body.imprimindo-mapa #central-videos-organizada,
+    body.imprimindo-mapa .secao-videos,
+    body.imprimindo-mapa .grid-videos-secao,
+    body.imprimindo-mapa #grid-videos-centralizado,
+    body.imprimindo-mapa .video-card-central,
     body.imprimindo-mapa .video-container,
     body.imprimindo-mapa .video-introducao,
     body.imprimindo-mapa .video-wrapper,
@@ -1352,8 +921,6 @@ input[type="text"], select {
         display: none !important;
     }
 
-    /* 2. PDF SÓ DOS VÍDEOS (body.imprimindo-videos):
-          Esconde o mapa/introduções/resultados e exibe só os vídeos */
     body.imprimindo-videos #resultado,
     body.imprimindo-videos #conteudo-relatorio,
     body.imprimindo-videos #capa-numerologica,
@@ -1383,18 +950,8 @@ input[type="text"], select {
         break-after: avoid;
         page-break-after: avoid;
     }
-
-    body.imprimindo-videos .cabecalho-pdf-videos h2 {
-        margin: 0 0 6px 0;
-        font-size: 20px;
-        color: #111111;
-    }
-
-    body.imprimindo-videos .cabecalho-pdf-videos p {
-        margin: 0;
-        font-size: 12px;
-        color: #444444;
-    }
+    body.imprimindo-videos .cabecalho-pdf-videos h2 { margin: 0 0 6px 0; font-size: 20px; color: #111111; }
+    body.imprimindo-videos .cabecalho-pdf-videos p { margin: 0; font-size: 12px; color: #444444; }
 
     body.imprimindo-videos .grid-pdf-videos {
         display: grid;
@@ -1416,137 +973,19 @@ input[type="text"], select {
         page-break-inside: avoid;
         min-width: 0;
     }
-
-    body.imprimindo-videos .secao-video-pdf {
-        font-size: 10px;
-        font-weight: bold;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-        color: #827108;
-        margin-bottom: 4px;
-    }
-
-    body.imprimindo-videos .titulo-video-pdf {
-        font-size: 12px;
-        font-weight: bold;
-        line-height: 1.35;
-        color: #111111;
-        margin-bottom: 8px;
-        overflow-wrap: anywhere;
-        word-break: break-word;
-    }
-
-    body.imprimindo-videos .thumb-video-pdf {
-        width: 100%;
-        height: 115px;
-        object-fit: cover;
-        border-radius: 5px;
-        display: block;
-        margin-bottom: 8px;
-    }
-
-    body.imprimindo-videos .url-video-pdf {
-        font-size: 10px;
-        line-height: 1.25;
-        color: #2b4c7e;
-        overflow-wrap: anywhere;
-        word-break: break-all;
-    }
-
-    body.imprimindo-videos .url-video-pdf a {
-        color: #2b4c7e;
-        text-decoration: none;
-    }
-}    
-/* ===================================================
-   OCULTAR TEXTOS NA TELA E EXIBIR APENAS NO PDF
-   =================================================== */
-
-/* 1. Esconde os parágrafos de texto e quebras de linha na TELA 
-.intro-texto p,
-.intro-secao p,
-.texto-res p,
-.intro-texto br,
-.intro-secao br,
-.texto-res br {
-    display: none !important;
+    body.imprimindo-videos .secao-video-pdf { font-size: 10px; font-weight: bold; text-transform: uppercase; letter-spacing: 0.5px; color: #827108; margin-bottom: 4px; }
+    body.imprimindo-videos .titulo-video-pdf { font-size: 12px; font-weight: bold; line-height: 1.35; color: #111111; margin-bottom: 8px; overflow-wrap: anywhere; word-break: break-word; }
+    body.imprimindo-videos .thumb-video-pdf { width: 100%; height: 115px; object-fit: cover; border-radius: 5px; display: block; margin-bottom: 8px; }
+    body.imprimindo-videos .url-video-pdf { font-size: 10px; line-height: 1.25; color: #2b4c7e; overflow-wrap: anywhere; word-break: break-all; }
+    body.imprimindo-videos .url-video-pdf a { color: #2b4c7e; text-decoration: none; }
 }
-
-
-.intro-texto h1, .intro-texto h2, .intro-texto h3, .intro-texto h4,
-.intro-secao h1, .intro-secao h2, .intro-secao h3, .intro-secao h4,
-.texto-res h1, .texto-res h2, .texto-res h3, .texto-res h4 {
-    display: block !important;
-}
-
-
-@media print {
-    .intro-texto p,
-    .intro-secao p,
-    .texto-res p,
-    .intro-texto br,
-    .intro-secao br,
-    .texto-res br {
-        display: block !important;
-    }
-}*/
-
-
-
-@media print {
-    /* Esconde tudo que é do bloco único de vídeos e da área de PDF de vídeos no PDF do mapa */
-    body.imprimindo-mapa .area-pdf-videos,
-    body.imprimindo-mapa .bloco-unico-videos,
-    body.imprimindo-mapa .secao-videos,
-    body.imprimindo-mapa .grid-videos-secao,
-    body.imprimindo-mapa #grid-videos-centralizado,
-    body.imprimindo-mapa .video-card-central,
-    body.imprimindo-mapa .video-container,
-    body.imprimindo-mapa .player-youtube,
-    body.imprimindo-mapa .youtube-player,
-    body.imprimindo-mapa .btn-video-toggle,
-    body.imprimindo-mapa iframe[src*="youtube.com"],
-    body.imprimindo-mapa iframe[src*="youtu.be"],
-    body.imprimindo-mapa iframe[src*="youtube-nocookie.com"] {
-        display: none !important;
-    }
-
-    /* No PDF de vídeos, esconde o mapa e mostra só a área de vídeos */
-    body.imprimindo-videos #resultado,
-    body.imprimindo-videos #conteudo-relatorio,
-    body.imprimindo-videos #capa-numerologica,
-    body.imprimindo-videos .relatorio-premium,
-    body.imprimindo-videos .conteudo-aba,
-    body.imprimindo-videos .conteudo-aba.ativa,
-    body.imprimindo-videos .menu-abas,
-    body.imprimindo-videos .menu-abas-vertical {
-        display: none !important;
-    }
-
-    body.imprimindo-videos .area-pdf-videos {
-        display: block !important;
-    }
-}
-
-  @media print {
-    body.imprimindo-mapa .bloco-central-videos,
-    body.imprimindo-mapa #central-videos-organizada,
-    body.imprimindo-mapa .secao-videos,
-    body.imprimindo-mapa .area-pdf-videos {
-        display: none !important;
-    }
-}  
-    
-    </style>
-
+</style>
 
 
    
 </head>
 <body>
 
-
-    
 <div class="container">
     <button type="button" id="btnVideo" class="btn-video-toggle">
         <span>🎥 Assistir Vídeo Introdutório</span>
@@ -1560,33 +999,25 @@ input[type="text"], select {
         </video>
     </div>
 
-
-
-         <h1>Estudo Numerológico</h1>
+    <h1>Estudo Numerológico</h1>
     <select id="generoTexto">
-    <option value="feminino">FEMININO (TEXTOS PARA O FEMININO)</option>    
-    <option value="masculino">MASCULINO (TEXTOS EM FORMATO PADRÃO)</option>
-    
-</select>
+        <option value="feminino">FEMININO (TEXTOS PARA O FEMININO)</option>
+        <option value="masculino" selected>MASCULINO (TEXTOS EM FORMATO PADRÃO)</option>
+    </select>
 
-         <input type="text" id="nome" placeholder="NOME COMPLETO IGUAL CERTIDÃO" >
-         <input type="text" id="data" placeholder="DD/MM/AAAA" maxlength="10" onInput="this.value = this.value.replace(/\D/g, '').replace(/^(\d{2})(\d)/, '$1/$2').replace(/^(\d{2})\/(\d{2})(\d)/, '$1/$2/$3');">  
-         <input type="text" id="nomeSocial" placeholder="COMO PREFERE SER CHAMADO? (OPCIONAL)"> 
-         <input type="text" id="nomeCasado" placeholder="NOME COMPLETO DE CASADO(A) (SE HOUVER ADIÇÃO DE SOBRENOME)">
-         <input type="text" id="input_nova_assinatura" placeholder="DIGITE SUA ASSINATURA OU FAÇA UMA NOVA">
-    
-    
-    <!-- NOVO CAMPO DE SELEÇÃO DE TEXTO ADICIONADO AQUI -->
+    <input type="text" id="nome" placeholder="NOME COMPLETO IGUAL CERTIDÃO">
+    <input type="text" id="data" placeholder="DD/MM/AAAA" maxlength="10" onInput="this.value = this.value.replace(/\D/g, '').replace(/^(\d{2})(\d)/, '$1/$2').replace(/^(\d{2})\/(\d{2})(\d)/, '$1/$2/$3');">
+    <input type="text" id="nomeSocial" placeholder="COMO PREFERE SER CHAMADO? (OPCIONAL)">
+    <input type="text" id="nomeCasado" placeholder="NOME COMPLETO DE CASADO(A) (SE HOUVER ADIÇÃO DE SOBRENOME)">
+    <input type="text" id="input_nova_assinatura" placeholder="DIGITE SUA ASSINATURA OU FAÇA UMA NOVA">
 
-    
-       <button class="btn-gerar" onclick="verificarGeneroEGerar()">GERAR O MAPA</button>
-    </div>
+    <button type="button" class="btn-gerar" onclick="verificarGeneroEGerar()">GERAR O MAPA</button>
+</div>
 
+<!-- Script inicial marcado para evitar duplicação na primeira carga -->
+<script id="script-textos-dinamico" data-genero-matriz="masculino" src="textosmatriz.js"></script>
 
-    
-
-    <div id="resultado" style="width: 100%; max-width: 810px; margin: 0 auto;">
-
+<div id="resultado" style="width: 100%; max-width: 810px; margin: 0 auto;"></div>
 
 
     <script>
@@ -1674,6 +1105,204 @@ const coresPlanos = { fisico: "#ff4d4d", mental: "#4da6ff", emocional: "#33cc66"
             I:9, R:9 
         };
 let generoAtual = "masculino"; // Valor padrão
+
+
+
+// =========================================================
+// MÓDULO MATRIZ QUÂNTICA (ADAPTADO PARA CONVIVER COM O ESTUDO)
+// =========================================================
+
+const matrizMapa = {
+    A: 1, J: 1, S: 1,
+    B: 2, K: 2, T: 2,
+    C: 3, L: 3, U: 3,
+    D: 4, M: 4, V: 4,
+    E: 5, N: 5, W: 5,
+    F: 6, O: 6, X: 6,
+    G: 7, P: 7, Y: 7,
+    H: 8, Q: 8, Z: 8,
+    I: 9, R: 9
+};
+
+function matrizValorLetra(letra) {
+    if (!letra || letra === " ") return 0;
+    const base = letra.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
+    const valorBase = matrizMapa[base] ?? 0;
+    if (valorBase === 0) return 0;
+    return matrizReduzir(valorBase);
+}
+
+function matrizReduzir(n) {
+    if (!n || n === 0) return 0;
+    while (n > 9) {
+        n = n.toString().split("").reduce((acc, curr) => acc + parseInt(curr, 10), 0);
+    }
+    return n;
+}
+
+function aplicarFiltroTextoMatriz(texto, nomeFallback = "") {
+    if (!texto || typeof texto !== "string") return "";
+
+    const elSocial = document.getElementById("nomeSocial");
+    const elNome = document.getElementById("nome");
+    const nomeSocial = elSocial ? elSocial.value.trim() : "";
+    const nomeCompleto = (elNome ? elNome.value.trim() : "") || nomeFallback.trim();
+
+    let pNome = "MASCULINO-FEMININO-NEUTRO";
+    if (nomeSocial !== "") {
+        pNome = nomeSocial.split(/\s+/)[0];
+    } else if (nomeCompleto !== "") {
+        pNome = nomeCompleto.split(/\s+/)[0];
+    }
+
+    return texto.replace(/MASCULINO-FEMININO-NEUTRO/gi, `<strong>${pNome}</strong>`);
+}
+
+function aplicarFiltroNomeCompostoMatriz(texto, nomeFallback = "") {
+    if (!texto || typeof texto !== "string") return "";
+
+    const elNome = document.getElementById("nome");
+    const raw = (elNome ? elNome.value.trim() : "") || nomeFallback.trim();
+    const partesNome = raw ? raw.split(/\s+/) : [];
+    const pNome = partesNome.slice(0, 2).join(" ") || "MASCULINO-FEMININO-NEUTRO";
+
+    return texto.replace(/MASCULINO-FEMININO-NEUTRO/gi, `<strong>${pNome}</strong>`);
+}
+
+function matrizNomeNumeros(nome) {
+    const arr = [];
+    for (const l of nome.toUpperCase()) {
+        if (l !== " ") {
+            const v = matrizValorLetra(l);
+            if (v) arr.push(v);
+        }
+    }
+    return arr;
+}
+
+function matrizPiramide(base) {
+    let b = [...base];
+    const linhas = [b];
+    while (b.length > 1) {
+        const nova = [];
+        for (let i = 0; i < b.length - 1; i++) {
+            nova.push(matrizReduzir(b[i] + b[i + 1]));
+        }
+        linhas.push(nova);
+        b = nova;
+    }
+    return linhas;
+}
+
+function matrizTopo(base) {
+    const arcanos = [];
+    for (let i = 0; i < base.length - 1; i++) {
+        arcanos.push(parseInt("" + base[i] + base[i + 1], 10));
+    }
+    return arcanos;
+}
+
+function matrizPiramidePessoal(baseNome, dia) {
+    return matrizPiramide(baseNome.map(n => matrizReduzir(n + matrizReduzir(dia))));
+}
+
+function matrizPiramideSocial(baseNome, mes) {
+    return matrizPiramide(baseNome.map(n => matrizReduzir(n + matrizReduzir(mes))));
+}
+
+function matrizPiramideDestino(baseNome, dia, mes) {
+    return matrizPiramide(
+        baseNome.map(n => matrizReduzir(n + matrizReduzir(matrizReduzir(dia) + matrizReduzir(mes))))
+    );
+}
+
+function matrizGerarPlayerYouTube(videoID) {
+    if (!videoID) return "";
+    const srcURL = `https://www.youtube.com/embed/${videoID}?rel=0&modestbranding=1`;
+    const linkURL = `https://www.youtube.com/watch?v=${videoID}`;
+    const imagemPadrao = `https://img.youtube.com/vi/${videoID}/maxresdefault.jpg`;
+
+    const playerHTML = `
+    <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 12px; border: 2px solid #d4af37; margin: 20px 0;">
+        <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="${srcURL}" frameborder="0" allowfullscreen></iframe>
+    </div>`;
+
+    const linkPDF = `
+    <div class="link-pdf-apenas" style="display: block; margin: 30px auto; text-align: center; break-inside: avoid; page-break-inside: avoid;">
+         <a href="${linkURL}" target="_blank" style="text-decoration: none;">
+            <div style="position: relative; max-width: 600px; margin: 0 auto; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.3); border: 3px solid #d4af37;">
+                <img src="${imagemPadrao}" style="width: 100%; display: block;">
+                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center;">
+                    <div style="font-size: 60px; color: white; background: rgba(0,0,0,0.6); padding: 10px 25px; border-radius: 50px;">▶</div>
+                </div>
+            </div>
+            <p style="color: #d4af37; font-weight: bold; margin-top: 15px; font-size: 16px;">Clique na imagem para assistir ao vídeo</p>
+         </a>
+    </div>`;
+
+    return playerHTML + linkPDF;
+}
+
+function matrizVerificarGeneroEGerar(alvoId = "resultado-matriz-estudo") {
+    const campoGenero = document.getElementById("generoTexto");
+    const formatoGenero = campoGenero ? campoGenero.value : "masculino";
+    const arquivoAlvo = (formatoGenero === "feminino") ? "textosfemininoMatriz.js" : "textosmatriz.js";
+
+    const scriptAntigo = document.getElementById("script-textos-dinamico");
+    if (scriptAntigo) scriptAntigo.remove();
+
+    const scriptNovo = document.createElement("script");
+    scriptNovo.id = "script-textos-dinamico";
+    scriptNovo.src = `${arquivoAlvo}?v=${Date.now()}`;
+    scriptNovo.onload = () => matrizGerar(alvoId);
+    scriptNovo.onerror = () => alert("Erro ao carregar os textos da Matriz.");
+    document.head.appendChild(scriptNovo);
+}
+
+function matrizGerar(alvoId = "resultado-matriz-estudo") {
+    const nomeEl = document.getElementById("nome");
+    const dataEl = document.getElementById("data");
+    const nome = nomeEl ? nomeEl.value.trim() : "";
+    const dataInput = dataEl ? dataEl.value.trim() : "";
+
+    if (!nome || !dataInput || dataInput.length < 10) {
+        alert("Preencha nome e data corretamente (DD/MM/AAAA)!");
+        return;
+    }
+
+    const partes = dataInput.split("/");
+    const diaNum = parseInt(partes[0], 10);
+    const mesNum = parseInt(partes[1], 10);
+    const anoNum = parseInt(partes[2], 10);
+    const dataISO = `${anoNum}-${partes[1]}-${partes[0]}`;
+
+    const baseN = matrizNomeNumeros(nome);
+    const mVida = matrizPiramide(baseN);
+    const mPes = matrizPiramidePessoal(baseN, diaNum);
+    const mSoc = matrizPiramideSocial(baseN, mesNum);
+    const mDes = matrizPiramideDestino(baseN, diaNum, mesNum);
+
+    const topoV = matrizTopo(mVida[0]);
+    const crono = gerarCronogramaMestre(topoV, dataISO);
+
+    const vTopo = mVida[mVida.length - 1][0];
+    const pTopo = mPes[mPes.length - 1][0];
+    const sTopo = mSoc[mSoc.length - 1][0];
+    const dTopo = mDes[mDes.length - 1][0];
+
+    const bancoSintese = window.textosSintese || {};
+    const htmlSintese = gerarSinteseFinal(vTopo, pTopo, sTopo, dTopo, bancoSintese);
+    const htmlLoop = gerarLoopIntegrado(mVida, mPes, mSoc, mDes, crono);
+    const htmlNeg = extrairNegativasSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV);
+    const htmlFin = extrairFinanceiroSincronizado(mVida, mPes, mSoc, mDes, crono, topoV);
+    const htmlEsp = extrairEspeciaisSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV);
+
+    const destino = document.getElementById(alvoId);
+    if (destino) {
+        destino.innerHTML = htmlSintese + htmlLoop + htmlFin + htmlEsp + htmlNeg;
+    }
+}
+        
 
 // Função global blindada para desembaralhar Base64 sem quebrar com IDs normais do YouTube
 if (typeof window.desembaralharID === 'undefined') {
@@ -5793,8 +5422,331 @@ function imprimirPDFMapa() {
     }, 1500);
 }
 
-        
-        
+ function abrirMatrizNoEstudo(forcarRegerar = false) {
+    const alvoId = "resultado-matriz-estudo";
+
+    if (typeof abrirAba === "function") {
+        abrirAba("aba-matriz");
+    } else if (typeof conectarAbaMatrizEstudo === "function") {
+        conectarAbaMatrizEstudo(forcarRegerar);
+        return;
+    }
+
+    const container = document.getElementById(alvoId);
+    if (!container) return;
+
+    const precisaGerar = forcarRegerar || container.innerHTML.trim().length === 0;
+    if (!precisaGerar) return;
+
+    if (typeof matrizGerar === "function") {
+        matrizGerar(alvoId);
+    } else if (typeof matrizVerificarGeneroEGerar === "function") {
+        matrizVerificarGeneroEGerar();
+    }
+}       
+// =========================================================
+// 1. SELETOR / CARREGADOR DE TEXTOS (MASCULINO / FEMININO)
+// =========================================================
+function matrizObterGeneroAtual() {
+    const elGenero =
+        document.querySelector('input[name="genero"]:checked') ||
+        document.getElementById("genero") ||
+        document.getElementById("sexo");
+
+    const valor = (elGenero ? elGenero.value : window.generoMatrizAtual || "masculino")
+        .toString()
+        .toLowerCase()
+        .trim();
+
+    return valor.startsWith("f") ? "feminino" : "masculino";
+}
+
+function matrizCarregarScriptGenero(src) {
+    return new Promise((resolve, reject) => {
+        if (!src) return resolve(false);
+        const existente = document.querySelector(`script[data-matriz-genero="${src}"]`);
+        if (existente) return resolve(true);
+
+        const script = document.createElement("script");
+        script.src = src;
+        script.async = false;
+        script.dataset.matrizGenero = src;
+        script.onload = () => resolve(true);
+        script.onerror = () => reject(new Error(`Falha ao carregar: ${src}`));
+        document.head.appendChild(script);
+    });
+}
+
+async function matrizGarantirTextosGenero(generoForcado = null) {
+    const genero = (generoForcado || matrizObterGeneroAtual()).toLowerCase();
+    window.generoMatrizAtual = genero;
+
+    // Se já existirem objetos separados por gênero na janela, aplica direto
+    if (genero === "feminino" && window.textosFemininoMatriz) {
+        window.textosMatrizAtivos = window.textosFemininoMatriz;
+    } else if (genero === "masculino" && window.textosMasculinoMatriz) {
+        window.textosMatrizAtivos = window.textosMasculinoMatriz;
+    }
+
+    // Se os arquivos .js ainda não foram carregados, tenta carregar o correspondente
+    const arquivoDesejado = genero === "feminino"
+        ? "textosfemininoMatriz.js"
+        : "textosmatriz.js";
+
+    const jaTemBases =
+        typeof window.textosSintese !== "undefined" &&
+        typeof window.introsPiramides !== "undefined";
+
+    if (!jaTemBases || window.arquivoMatrizCarregado !== arquivoDesejado) {
+        try {
+            await matrizCarregarScriptGenero(arquivoDesejado);
+            window.arquivoMatrizCarregado = arquivoDesejado;
+        } catch (e) {
+            console.warn("Aviso ao carregar textos de gênero da Matriz:", e.message);
+        }
+    }
+
+    return genero;
+}
+
+// =========================================================
+// 2. MOTOR MATEMÁTICO E HELPERS DA MATRIZ
+// =========================================================
+const matrizMapa = {
+    A: 1, J: 1, S: 1,
+    B: 2, K: 2, T: 2,
+    C: 3, L: 3, U: 3,
+    D: 4, M: 4, V: 4,
+    E: 5, N: 5, W: 5,
+    F: 6, O: 6, X: 6,
+    G: 7, P: 7, Y: 7,
+    H: 8, Q: 8, Z: 8,
+    I: 9, R: 9
+};
+
+function matrizValorLetra(ch) {
+    const limpo = (ch || "")
+        .toUpperCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "");
+    return matrizMapa[limpo] || 0;
+}
+
+function matrizReduzir(n) {
+    let x = Number(n) || 0;
+    while (x > 9) {
+        x = String(x).split("").reduce((acc, d) => acc + Number(d), 0);
+    }
+    return x;
+}
+
+function matrizNomeNumeros(nome) {
+    return (nome || "")
+        .toUpperCase()
+        .replace(/\s+/g, "")
+        .split("")
+        .map(matrizValorLetra)
+        .filter((v) => v > 0);
+}
+
+function matrizPiramide(base) {
+    const pir = [];
+    if (!Array.isArray(base) || base.length === 0) return pir;
+    pir.push([...base]);
+
+    while (pir[pir.length - 1].length > 1) {
+        const atual = pir[pir.length - 1];
+        const prox = [];
+        for (let i = 0; i < atual.length - 1; i++) {
+            prox.push(matrizReduzir(atual[i] + atual[i + 1]));
+        }
+        pir.push(prox);
+    }
+    return pir;
+}
+
+function matrizPiramidePessoal(base, dia = 1) {
+    const deslocado = base.map((n) => matrizReduzir(n + (Number(dia) || 0)));
+    return matrizPiramide(deslocado);
+}
+
+function matrizPiramideSocial(base, mes = 1) {
+    const deslocado = base.map((n) => matrizReduzir(n + (Number(mes) || 0)));
+    return matrizPiramide(deslocado);
+}
+
+function matrizPiramideDestino(base, dia = 1, mes = 1) {
+    const soma = (Number(dia) || 0) + (Number(mes) || 0);
+    const deslocado = base.map((n) => matrizReduzir(n + soma));
+    return matrizPiramide(deslocado);
+}
+
+function matrizTopo(linhaBase = []) {
+    return linhaBase.map((n) => matrizReduzir(n));
+}
+
+function matrizGerarPlayerYouTube(videoId) {
+    if (!videoId) return "";
+    return `
+    <div class="video-matriz" style="margin: 16px 0; text-align: center;">
+        <iframe width="560" height="315"
+                src="https://www.youtube.com/embed/${videoId}"
+                title="Player da Matriz"
+                frameborder="0"
+                allowfullscreen
+                style="max-width: 100%; border-radius: 10px;"></iframe>
+    </div>`;
+}
+
+// =========================================================
+// 3. MONTAGEM COMPLETA (SÍNTESE + 4 MATRIZES + SEQUÊNCIAS + POTÊNCIAS)
+// =========================================================
+function montarBlocoMatrizCompletoNoEstudo(params = {}) {
+    const {
+        nomeRaw = "",
+        dataISO = "",
+        mVida,
+        mPes,
+        mSoc,
+        mDes,
+        crono,
+        topoV
+    } = params;
+
+    if (!mVida || !mPes || !mSoc || !mDes || !crono || !topoV) {
+        return `
+        <div class="page evitar-corte" style="padding: 25px; text-align: center;">
+            <p style="color:#b91c1c; font-weight:bold;">
+                Aguardando dados da Matriz (${matrizObterGeneroAtual()}). Use matrizGerar("resultado-matriz-estudo").
+            </p>
+        </div>`;
+    }
+
+    const origemTextos = window.textosMatrizAtivos || window;
+    const bancoSintese = origemTextos.textosSintese || window.textosSintese || {};
+    const intros = origemTextos.introsPiramides || window.introsPiramides || {
+        vida: { intro: "", regente: "" },
+        pessoal: { intro: "", regente: "" },
+        social: { intro: "", regente: "" },
+        destino: { intro: "", regente: "" }
+    };
+    const tVida = origemTextos.textosVida || window.textosVida;
+    const tPes  = origemTextos.textosPessoal || window.textosPessoal;
+    const tSoc  = origemTextos.textosSocial || window.textosSocial;
+    const tDes  = origemTextos.textosDestino || window.textosDestino;
+    const exp   = (typeof explicacoes !== "undefined") ? explicacoes : {};
+    const pot   = (typeof resultadoPotencia !== "undefined") ? resultadoPotencia : {};
+
+    const htmlSintese = (typeof gerarSinteseFinal === "function")
+        ? gerarSinteseFinal(
+            mVida[mVida.length - 1][0],
+            mPes[mPes.length - 1][0],
+            mSoc[mSoc.length - 1][0],
+            mDes[mDes.length - 1][0],
+            bancoSintese
+          )
+        : "";
+
+    const htmlMatrizesRegentes = (typeof montarSecaoMatriz === "function")
+        ? [
+            montarSecaoMatriz("VIDA", mVida, tVida, exp.principal, pot.principal, intros.vida.intro, intros.vida.regente, nomeRaw),
+            montarSecaoMatriz("PESSOAL", mPes, tPes, exp.pessoal, pot.pessoal, intros.pessoal.intro, intros.pessoal.regente, nomeRaw),
+            montarSecaoMatriz("SOCIAL", mSoc, tSoc, exp.social, pot.social, intros.social.intro, intros.social.regente, nomeRaw),
+            montarSecaoMatriz("DESTINO", mDes, tDes, exp.destino, pot.destino, intros.destino.intro, intros.destino.regente, nomeRaw)
+          ].join("")
+        : "";
+
+    const htmlEspeciais = (typeof extrairEspeciaisSincronizadas === "function")
+        ? extrairEspeciaisSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV)
+        : "";
+
+    const htmlNegativas = (typeof extrairNegativasSincronizadas === "function")
+        ? extrairNegativasSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV)
+        : "";
+
+    const htmlFinanceiro = (typeof extrairFinanceiroSincronizado === "function")
+        ? extrairFinanceiroSincronizado(mVida, mPes, mSoc, mDes, crono, topoV)
+        : "";
+
+    const htmlPotencias = (typeof gerarLoopIntegrado === "function")
+        ? gerarLoopIntegrado(mVida, mPes, mSoc, mDes, crono)
+        : "";
+
+    return `
+    <div id="matriz-completa-integrada" data-genero="${matrizObterGeneroAtual()}" data-isolado="matriz" style="width:100%;">
+        <section class="bloco-matriz-sintese">${htmlSintese}</section>
+        <section class="bloco-matriz-regentes">${htmlMatrizesRegentes}</section>
+        <section class="bloco-matriz-especiais">
+            <div class="separador-luxo"><div class="caixa-interna"><h2>Sequências Especiais ⭐</h2></div></div>
+            ${htmlEspeciais}
+        </section>
+        <section class="bloco-matriz-bloqueios">
+            <div class="separador-luxo"><div class="caixa-interna"><h2>Vulnerabilidades e Bloqueios ⚠️</h2></div></div>
+            ${htmlNegativas}
+        </section>
+        ${htmlFinanceiro ? `
+        <section class="bloco-matriz-financeiro">
+            <div class="separador-luxo"><div class="caixa-interna"><h2>Fluxos Financeiros 💰</h2></div></div>
+            ${htmlFinanceiro}
+        </section>` : ""}
+        <section class="bloco-matriz-potencias">
+            <div class="separador-luxo"><div class="caixa-interna"><h2>Ciclos de Potências Numéricas ✡︎</h2></div></div>
+            ${htmlPotencias}
+        </section>
+    </div>`;
+}
+
+async function matrizVerificarGeneroEGerar(alvoId = "resultado-matriz-estudo") {
+    await matrizGarantirTextosGenero();
+    if (typeof matrizGerar === "function") {
+        matrizGerar(alvoId);
+    }
+}
+
+function matrizGerar(alvoId = "resultado-matriz-estudo") {
+    const destino = document.getElementById(alvoId);
+    if (!destino) return;
+
+    const nomeEl = document.getElementById("nome");
+    const dataEl = document.getElementById("data");
+    const nomeAtual = (typeof nomeRaw !== "undefined" && nomeRaw)
+        ? nomeRaw
+        : (nomeEl ? nomeEl.value : "");
+    const dataAtual = (typeof dataRaw !== "undefined" && dataRaw)
+        ? dataRaw
+        : (dataEl ? dataEl.value : "");
+
+    const base = matrizNomeNumeros(nomeAtual);
+    if (!base.length) return;
+
+    const partes = dataAtual.includes("-")
+        ? dataAtual.split("-").reverse()
+        : dataAtual.split("/");
+    const dia = parseInt(partes[0], 10) || 1;
+    const mes = parseInt(partes[1], 10) || 1;
+    const ano = parseInt(partes[2], 10) || 1990;
+    const dataISO = `${ano}-${String(mes).padStart(2, "0")}-${String(dia).padStart(2, "0")}`;
+
+    const mVida = matrizPiramide(base);
+    const mPes  = matrizPiramidePessoal(base, dia);
+    const mSoc  = matrizPiramideSocial(base, mes);
+    const mDes  = matrizPiramideDestino(base, dia, mes);
+    const topoV = matrizTopo(mVida[0]);
+    const crono = (typeof gerarCronogramaMestre === "function")
+        ? gerarCronogramaMestre(topoV, dataISO)
+        : [];
+
+    destino.innerHTML = montarBlocoMatrizCompletoNoEstudo({
+        nomeRaw: nomeAtual,
+        dataISO,
+        mVida,
+        mPes,
+        mSoc,
+        mDes,
+        crono,
+        topoV
+    });
+}        
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
     
@@ -8610,427 +8562,48 @@ html += `
 html += `</div>`;
 
 
-// CAPA DE TRANSIÇÃO (PARTE 8)
+
+
+// CAPA DE TRANSIÇÃO (PARTE 8 -> CONEXÃO COM A MATRIZ QUÂNTICA)
+// --- CAPA E CHAMADA DA MATRIZ COMPLETA (PARTE 8) ---
 html += '<div id="tela-parte9" class="conteudo-aba">';
 
 html += `
     <div class="capa-transicao" style="height: 297mm; width: 100%; max-width: 210mm; display: flex; flex-direction: column; align-items: center; text-align: center; background-color: #0f2a36; position: relative; overflow: hidden; page-break-after: always; box-sizing: border-box; margin: 0 auto;">
-        
         <div style="margin-top: 60px; z-index: 10; width: 100%;">
             <h2 style="font-family: 'Cinzel', serif; font-size: 28px; color: #fff; text-transform: uppercase; margin: 15px 20px;">
-              Parte 8 <br><br>Matriz, Regente, Sequências Numéricas & Potências 
+              Parte 8 <br><br>Matriz Quântica Completa, Regentes, Sequências &amp; Potências
             </h2>
         </div>
 
         <div style="margin: 100px 0 30px 0; width: 100%; display: flex; justify-content: center;">
-            <img src="estudotransicao.png" 
+            <img src="estudotransicao.png"
                  style="width: 100%; max-width: 300px; height: auto; display: block; border: none; outline: none;">
         </div>
 
-        <p style="position: absolute; bottom: 50px; width: 100%; color: #fff; font-size: 14px; letter-spacing: 1px; opacity: 1.2; padding: 0 20px; box-sizing: border-box; margin: 0;">
-            Assim como as notas musicais determinam o ritmo da música as letras de seu nome de nascimento determinam o ritmo de sua vida.
+        <p style="position: absolute; bottom: 50px; width: 100%; color: #fff; font-size: 14px; letter-spacing: 1px; padding: 0 20px; box-sizing: border-box; margin: 0;">
+            Assim como as notas musicais determinam o ritmo da música, as letras de seu nome de nascimento determinam o ritmo de sua vida.
         </p>
     </div>
 `;
-    
-// --- FUNÇÃO AUXILIAR DE EMBARALHAMENTO (Algoritmo Fisher-Yates) ---
-function embaralharArray(array) {
-    let copia = [...array];
-    for (let i = copia.length - 1; i > 0; i--) {
-        const j = Math.floor(Math.random() * (i + 1));
-        [copia[i], copia[j]] = [copia[j], copia[i]];
-    }
-    return copia;
-}
 
-// --- 1. PRIMEIRO: DETECTA TUDO (COM EMBARALHAMENTO DOS ARCANOS) ---
-const arcanosTopoOriginal = topo(piramideVida[0]);
-const arcanosTopo = embaralharArray(arcanosTopoOriginal);
-
-const listaEspeciais = detectarEspeciaisIndependentes(piramideVida);
-const listaFin = detectarFinanceirasIndependentes(piramideVida);    
-
-// --- BUSCA FLEXÍVEL DA INTRODUÇÃO (TEXTO E VÍDEO) ---
-const dadosIntroPiramide = (typeof textos !== 'undefined' && textos.introducoes && (textos.introducoes.piramide || textos.introducoes.Piramide)) 
-    ? (textos.introducoes.piramide || textos.introducoes.Piramide) 
-    : "";
-
-const conteudoIntroPiramide = (typeof dadosIntroPiramide === 'object' && dadosIntroPiramide !== null) 
-    ? dadosIntroPiramide.conteudo 
-    : dadosIntroPiramide;
-
-const videoIntroPiramideBruto = (typeof dadosIntroPiramide === 'object' && dadosIntroPiramide !== null) 
-    ? dadosIntroPiramide.videoID 
-    : null;
-const videoIntroPiramide = window.desembaralharID(videoIntroPiramideBruto);
-
-// --- SEPARADOR LUXO ---
-tituloBonito = "A Matriz da Vida"; 
 html += `
-<div style="width: 100%; max-width: 100%; overflow: hidden; clear: both; page-break-inside: avoid;">
-    <div class="separador-luxo">
-        <div class="caixa-interna">
-            <h2>${tituloBonito}</h2>
-        </div>
+<div class="page" style="width: 100%; box-sizing: border-box;">
+    <div class="no-print" style="text-align: center; margin: 16px 0;">
+        <button type="button"
+                onclick="matrizVerificarGeneroEGerar('resultado-matriz-estudo')"
+                style="padding: 12px 22px; font-weight: bold; cursor: pointer; border-radius: 8px; border: 2px solid #827108; background: #0f2a36; color: #fff;">
+            Atualizar Matriz por Gênero
+        </button>
     </div>
+    <div id="resultado-matriz-estudo" class="resultado-matriz-isolado" data-isolado="matriz"></div>
 </div>
 `;
 
-// --- MONTAGEM DO HTML DA PIRÂMIDE COM INTRODUÇÃO ---
-let htmlPiramide = `
-<div class="page evitar-corte" style="width: 100%; page-break-after: always;"> 
-    <h2 class="titulo-topico" style="border-bottom: 2px solid var(--gold);"> Pirâmide da Vida</h2>
-    
-    <div class="intro-texto">
-        ${aplicarFiltroTexto(conteudoIntroPiramide || "")}
-       
-    </div>
+html += '</div>'; // fecha #tela-parte9
 
-    <div class="container-piramide">
-        <div class="piramide">`;
 
-    // ${videoIntroPiramide ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoIntroPiramide)}</div>` : ""}
 
-    // --- LINHA DO NOME NO TOPO ---
-const letrasNomeTopo = nomeRaw.toUpperCase().replace(/\s+/g, '').split('');
-htmlPiramide += `<div class="linha linha-letras" style="margin-bottom: 5px;">`;
-letrasNomeTopo.forEach(letra => {
-    htmlPiramide += `<div class="num-letra" style=" width: 16px; height: 16px; display: flex; align-items: center; justify-content: center; color: #000E52; font-size: 18px; font-weight: 900; border-radius: 2px;">${letra}</div>`;
-});
-htmlPiramide += `</div>`;
-
-piramideVida.forEach((linha, i) => {
-    htmlPiramide += `<div class="linha">`;
-    linha.forEach((n, j) => {
-        let classes = ["num"];
-
-        // 1. Verifica se é NEGATIVA
-        if (dadosNegativas.pos.some(p => p.l === i && p.c === j)) {
-            classes.push("negativo");
-        } 
-        
-        // 2. Verifica se é ESPECIAL
-        listaEspeciais.forEach(esp => {
-            let colReal = j + Math.floor(i / 2);
-            if (i === esp.linha && colReal >= esp.colunaInicio && colReal < esp.colunaInicio + 3) {
-                classes.push("especial");
-            }
-        });
-
-        // 3. REGRA FINANCEIRA
-        if (n === 9) {
-            let tem9LadoDir = (linha[j+1] === 9);
-            let tem9LadoEsq = (linha[j-1] === 9);
-            let tem9Baixo = (piramideVida[i+1] && piramideVida[i+1][j] === 9);
-            let tem9BaixoEsq = (piramideVida[i+1] && piramideVida[i+1][j-1] === 9);
-            let tem9Cima = (piramideVida[i-1] && piramideVida[i-1][j] === 9);
-            let tem9CimaDir = (piramideVida[i-1] && piramideVida[i-1][j+1] === 9);
-
-            if ((tem9LadoDir && tem9Baixo) || (tem9LadoEsq && tem9BaixoEsq) || (tem9Cima) || (tem9CimaDir)) {
-                classes.push("financeiro");
-            }
-        }
-
-        // 4. REGENTE
-        if (i === piramideVida.length - 1) {
-            classes.push("regente-destaque");
-        }
-
-        htmlPiramide += `<div class="${classes.join(' ')}">${n}</div>`;
-    });
-    htmlPiramide += `</div>`;
-});
-
-htmlPiramide += `</div>`;
-
-// --- 2. SEPARADOR E CONTEÚDO DO REGENTE ---
-tituloBonito = "O Regente da sua Matriz 🔱"; 
-
-const idVideoRegenteBruto = (textos.RegenteVida && textos.RegenteVida[regenteVida]) ? textos.RegenteVida[regenteVida].videoID : null;
-const idVideoRegente = window.desembaralharID(idVideoRegenteBruto);
-const idVideoIntroRegente = "z1nW3rmNeEI";
-
-htmlPiramide += `
-<div class="separador-luxo">
-    <div class="caixa-interna">
-        <h2>${tituloBonito}</h2>
-    </div>
-</div>
-
-<div style="margin: 25px 0; width: 100%; font-size: 19px; line-height: 1.8; color: #333; text-align: justify;">
-    ${(textos.introducoes && textos.introducoes.regente) ? textos.introducoes.regente : `<p>O Regente da Vida representa o núcleo vibracional da sua existência. Ele é a força central que sustenta toda a estrutura da sua Pirâmide da Vida, funcionando como o eixo principal em torno do qual todas as demais energias se organizam. Assim como o Sol mantém o equilíbrio do sistema solar, o Regente mantém o alinhamento das experiências que compõem a sua trajetória.</p>
-
-<p>Essa vibração revela a essência mais autêntica da sua natureza, indicando como você reage aos acontecimentos, quais padrões emocionais predominam e de que maneira sua energia se projeta no mundo. Diferente de eventos momentâneos, o Regente atua como uma base constante que acompanha você durante toda a vida.</p>
-
-<p>Quando suas escolhas estão alinhadas com essa frequência central, as situações tendem a fluir com mais naturalidade. Os desafios continuam existindo, mas passam a ser enfrentados com maior clareza e equilíbrio. No entanto, quando você se distancia dessa vibração essencial, pode surgir uma sensação de desgaste, como se estivesse nadando contra a própria corrente da sua natureza.</p>
-
-<p>Compreender o seu Regente é compreender o fundamento da sua identidade energética. Ele revela talentos naturais, tendências comportamentais e a forma como a sua presença influencia o ambiente ao redor, sendo a base sobre a qual todo o restante da análise da Pirâmide da Vida se apoia.</p>`}
-
-    
-</div>
-
-<div class="bloco-regente evitar-corte" style="margin-top: 50px; padding-top: 20px; border-top: 1px inset #fff;">
-    <div class="texto-res" style="font-size: 20px; color: #222;">
-        ${aplicarFiltroTexto(textos.RegenteVida[regenteVida].conteudo)}
-       
-    </div>
-</div>`;   
-    
-    //${idVideoIntroRegente ? gerarPlayerYouTube(idVideoIntroRegente) : ""}
-    //${idVideoRegente ? gerarPlayerYouTube(idVideoRegente) : ""}
-
-// --- BLOQUEIOS / VULNERABILIDADES ---
-if (dadosNegativas.detalhes.length > 0) {
-    const idVideoIntroBloqueios = "S3dDSUkyUUtUTlU";
-    
-    tituloBonito = "Vulnerabilidades e Bloqueios  ⚠️ ";
-    htmlPiramide += `
-    <div class="separador-luxo">
-        <div class="caixa-interna">
-            <h2>${tituloBonito}</h2>
-        </div>
-    </div>
-    
-    <div class="intro-secao" style="margin: 30px 0; width: 100%; font-size: 21px; line-height: 1.6; color: #333; text-align: justify;">
-        ${(textos.introducoes && textos.introducoes.vulnerabilidades) ? textos.introducoes.vulnerabilidades : `As <b>Sequências de Bloqueios</b> identificam pontos de tensão latentes em sua estrutura vibracional, manifestando-se como tendências e desafios que o acompanham desde o nascimento até a plena maturidade. Elas representam os números iguais que aparecem de forma repetitiva em sua Matriz, como as sequências 111, 222, 333 e assim por diante, sinalizando áreas onde a sua energia pessoal encontra maior resistência ou padrões de repetição exaustivos. Estas sequências não devem ser interpretadas como punições ou destinos imutáveis, mas sim como indicadores precisos de comportamentos automáticos e limitações internas que precisam ser trabalhados e integrados com consciência ao longo da sua jornada evolutiva.</p>
-
-    <p style="margin-bottom: 20px;">Muitas dessas sequências estão profundamente vinculadas a experiências fundamentais que demandam um aprendizado contínuo e um amadurecimento constante por parte do indivíduo. Elas sinalizam aspectos da sua natureza que ainda buscam plena expressão, funcionando como um mapa exato das lições que a vida solicita com maior insistência e rigor. Quando uma pessoa nasce com essas vibrações em sua matriz, ela carrega consigo ferramentas que, embora potentes, estão inicialmente "travadas" ou desequilibradas, gerando bloqueios que podem afetar desde a vida profissional até os relacionamentos mais íntimos e a saúde emocional, exigindo um esforço de autolapidação constante.</p>
-
-    <p style="margin-bottom: 20px;">Ao reconhecer a existência dessas frequências em seu mapa, você desenvolve a lucidez necessária para transcender as reações instintivas e os ciclos de autossabotagem que esses números iguais tendem a provocar. Esse processo de autodomínio transforma obstáculos aparentemente intransponíveis em degraus estratégicos para uma evolução autêntica e deliberada, permitindo que você tome as rédeas da sua própria energia. Trabalhar essas sequências negativas é, na verdade, um ato de libertação, onde você identifica a raiz do problema e aplica a cura através do autoconhecimento, garantindo que o seu potencial original não seja sufocado por medos ou padrões herdados que não servem mais ao seu crescimento.</p>
-
-    <p style="margin-bottom: 20px;">Portanto, encare este estudo das sequências de bloqueios como um manual de instruções para lidar com suas partes mais complexas e desafiadoras. À medida que você domina essas vibrações, a resistência diminui e a sua vida passa a fluir com uma leveza que antes parecia inalcançável. A transmutação dessas energias é o que diferencia o ser que é refém do acaso daquele que se torna o mestre de sua própria vibração. Com paciência e disciplina, cada sequência negativa é gradualmente convertida em uma fonte de sabedoria prática, tornando sua jornada muito mais assertiva, próspera e livre das amarras que impedem a sua máxima performance humana e espiritual.</p>
-    `}   
-       
-    </div>
-    <h2 style="color:red; margin-top:30px; border-bottom: 2px #ffffff; padding-bottom:10px; text-align: left;"> </h2>
-    `;  //${idVideoIntroBloqueios ? gerarPlayerYouTube(idVideoIntroBloqueios) : ""}
-
-    dadosNegativas.detalhes.forEach(neg => {
-        let idadeInicio = 0;
-        let duracaoTotal = 0;
-
-        for (let a = 0; a < neg.colunaInicio; a++) {
-            let arcRef = arcanosTopo[a] || arcanosTopo[arcanosTopo.length - 1];
-            idadeInicio += parseInt(arcRef.toString()[0]) || 1;
-        }
-
-        for (let b = 0; b < neg.repeticoes; b++) {
-            let colReal = neg.colunaInicio + b;
-            let arcAtual = arcanosTopo[colReal] || arcanosTopo[arcanosTopo.length - 1];
-            duracaoTotal += parseInt(arcAtual.toString()[0]) || 1;
-        }
-
-        const datas = calcularDatasVigenciaNegativa(dataRaw, idadeInicio, duracaoTotal);
-        const videoNegativoBruto = textos.SeqNegVida[neg.numero] ? textos.SeqNegVida[neg.numero].videoID : null;
-        const videoNegativo = window.desembaralharID(videoNegativoBruto);
-
-        htmlPiramide += `
-        <div class="evitar-corte" style="margin-bottom: 35px; border-left:none; padding: 15px; text-align: center;">
-            <h2 style="color:red; font-size: 24px; margin-bottom: 10px;">Bloqueio n° ${neg.numero} ⚠️</h2>
-            <span style="color:red; font-weight: bold; font-size: 21px; display: block; margin-bottom: 5px;">
-                📅 Período de maior influência: de ${datas.ini} até ${datas.fim}
-            </span>
-            <span style="color:red; font-weight: bold; font-size: 21px; display: block; margin-bottom: 20px;">
-                Tempo: ${duracaoTotal} anos (dos ${idadeInicio} aos ${idadeInicio + duracaoTotal} anos de idade)
-            </span>
-
-            <div class="texto-res" style="text-align: left; font-size: 18px; line-height: 1.7; color: #222;">
-                <p style="margin-top: 8px;">
-                    ${aplicarFiltroTexto(textos.SeqNegVida[neg.numero].conteudo)}
-                </p>
-                
-            </div>
-        </div>`; //${videoNegativo ? gerarPlayerYouTube(videoNegativo) : ""}
-    });
-}
-
-// --- SEQUÊNCIAS ESPECIAIS ⭐ ---
-const idVideoIntroEspeciais = "z1nW3rmNeEI";
-if (listaEspeciais.length > 0) {
-    htmlPiramide += `<div class="separador-luxo"><div class="caixa-interna"><h2>Sequências Especiais ⭐</h2></div></div>`;
-    
-    htmlPiramide += `<div class="intro-texto" style="margin-bottom: 20px;">
-         <p>As sequências especiais apresentadas a seguir são baseadas em análises e estudos desenvolvidos por outros numerólogos. É importante esclarecer que estes dados não fazem parte da minha metodologia de trabalho e não refletem minhas convicções como numerólogo; optei por incluí-las neste mapa apenas como um conteúdo complementar para sua curiosidade, respeitando diferentes perspectivas da área.</p>
-    <p>Segundo a visão desses outros estudiosos, essas sequências representariam períodos dentro da Pirâmide da Vida em que determinadas energias numéricas se intensificariam, influenciando tendências e comportamentos. Para quem segue essa linha de estudo, esses momentos apontariam para campos de maior probabilidade onde certas experiências poderiam se manifestar.</p>
-    <p>Cada número, nessa perspectiva, carregaria uma vibração própria, ativando cenários que dialogariam com aquela energia. A inclusão deste tópico visa oferecer a você uma visão mais ampla das teorias existentes na numerologia, embora elas não sejam utilizadas por mim em minhas análises.</p>
-    <p>Dessa forma, estas sequências funcionam como marcadores de tempo conforme a interpretação de outros profissionais, permitindo que você tenha acesso a essa teoria, mesmo que ela não seja o foco do meu atendimento ou do meu sistema de análise.</p>
-        
-    </div>`; //${idVideoIntroEspeciais ? gerarPlayerYouTube(idVideoIntroEspeciais) : ""}
-    
-    listaEspeciais.forEach(esp => {
-        let idadeInicio = 0; let duracaoTotal = 0;
-        for (let a = 0; a < esp.colunaInicio; a++) {
-            idadeInicio += parseInt((arcanosTopo[a] || arcanosTopo[0]).toString()[0]) || 1;
-        }
-        for (let b = 0; b < esp.repeticoes; b++) {
-            duracaoTotal += parseInt((arcanosTopo[esp.colunaInicio + b] || arcanosTopo[0]).toString()[0]) || 1;
-        }
-        const datas = calcularDatasVigenciaNegativa(dataRaw, idadeInicio, duracaoTotal);
-
-        htmlPiramide += `
-            <div class="evitar-corte" style="margin-bottom: 35px; text-align: center;">
-                <h2 style="color:#d97a1e; font-size: 22px;">Alinhamento Especial ${esp.numero}</h2>
-                <span style="color:#d97a1e; font-weight: bold; font-size: 20px;">📅 Período de maior influência ${datas.ini} até ${datas.fim} <br> ${duracaoTotal} anos (dos ${idadeInicio} aos ${idadeInicio + duracaoTotal} anos de idade)</span><br><br>
-              
-                <div class="texto-res" style="text-align: justify; margin-top:15px;">
-                    ${aplicarFiltroTexto(textos.SeqEspeciais[esp.numero])}
-                </div>
-            </div>`;
-    });
-}
-
-// --- FLUXOS FINANCEIROS 💰 ---
-const idVideoIntroFinanceiros = "z1nW3rmNeEI";
-if (listaFin.length > 0) {
-    htmlPiramide += `<div class="separador-luxo"><div class="caixa-interna"><h2>Fluxos Financeiros 💰</h2></div></div>`;
-    
-htmlPiramide += `<div class="intro-texto" style="margin-bottom: 20px;">
-        <p><strong>Potência de Convergência (Padrão 9):</strong> Este indicador aponta para uma janela de alta probabilidade direcional, marcada pelo encerramento de ciclos e pela intensificação de fluxos — sejam eles financeiros, patrimoniais ou de alcance pessoal. Não se trata de uma garantia determinística, mas de uma tendência estatística dentro da sua matriz onde circunstâncias acumuladas ao longo do tempo convergem para um desfecho prático.</p>
-        
-        <p>No campo material e financeiro, esse período costuma se manifestar como uma fase de liquidez, retornos ou desbloqueios de recursos que não dependem apenas do esforço braçal imediato, funcionando como a consolidação de processos anteriores.</p>
-        
-        <p>Na prática, essa probabilidade pode se concretizar de diversas formas:</p>
-        <ul>
-            <li><strong>Encerramentos e acertos formais:</strong> Desligamentos profissionais com o recebimento integral de direitos (rescisões, multas, férias proporcionais) ou o fechamento de contratos e sociedades.</li>
-            <li><strong>Recuperação de ativos:</strong> Quitação de dívidas antigas a seu favor, restituições, reembolsos, causas ganhas ou liberação de valores que estavam retidos.</li>
-            <li><strong>Movimentação patrimonial:</strong> Venda de bens (imóveis, veículos), partilhas, heranças, dividendos de investimentos antigos ou oportunidades de negócios com giro rápido.</li>
-            <li><strong>Eventos de alta variância:</strong> Ganhos vindos de fontes não convencionais ou fora do planejamento linear, como premiações, sorteios ou bonificações inesperadas.</li>
-            <li><strong>Economia indireta:</strong> A resolução de uma pendência que geraria prejuízo ou o corte de um gasto significativo, gerando alívio imediato de caixa.</li>
-        </ul>
-
-        <p><strong>Além do aspecto financeiro:</strong> Como a frequência do 9 rege a amplitude e o coletivo, essa mesma janela pode se manifestar como um pico de visibilidade, reconhecimento público ou abertura de conexões estratégicas que ampliam o alcance dos seus projetos.</p>
-
-        <p><strong>Ponto de atenção (Gestão de Fluxo):</strong> Por ser uma potência de alta vazão e conclusão, os benefícios desse período tendem a ter caráter <em>passageiro</em> se não forem bem administrados. A mesma dinâmica que facilita a entrada ou o desbloqueio de recursos pode fazer com que eles se dispersem rapidamente. O aproveitamento real desse padrão depende exclusivamente da sua capacidade de decisão, contenção e direcionamento estratégico no momento em que a oportunidade surgir.</p>
-   
-       
-    </div>`; // ${idVideoIntroFinanceiros ? gerarPlayerYouTube(idVideoIntroFinanceiros) : ""}
-    
-    listaFin.forEach(fin => {
-        let idadeInicio = 0; let duracaoTotal = 0;
-        for (let a = 0; a < fin.colunaInicio; a++) {
-            idadeInicio += parseInt((arcanosTopo[a] || arcanosTopo[0]).toString()[0]) || 1;
-        }
-        for (let b = 0; b < fin.repeticoes; b++) {
-            duracaoTotal += parseInt((arcanosTopo[fin.colunaInicio + b] || arcanosTopo[0]).toString()[0]) || 1;
-        }
-        const datas = calcularDatasVigenciaNegativa(dataRaw, idadeInicio, duracaoTotal);
-
-        htmlPiramide += `
-            <div class="evitar-corte" style="margin-bottom: 35px; text-align: center; margin-top: 100px;">
-                <h2 style="color:#28a745; font-size: 22px;">Potencial de Prosperidade 99/9</h2>
-                <span style="color:#28a745; font-weight: bold; font-size: 20px;">📅 Período de influência ${datas.ini} até ${datas.fim} <br> ${duracaoTotal} anos (dos ${idadeInicio} aos ${idadeInicio + duracaoTotal} anos de idade)</span><br><br>
-                
-                <div class="texto-res" style="text-align: justify; margin-top:15px;">
-                    ${aplicarFiltroTexto(textos.SeqFinanceira[999])}
-                </div>
-            </div>`;
-    });
-}
-    
-htmlPiramide += `</div>`;
-
-// --- INSERÇÃO DAS POTÊNCIAS COM LOOP DE 100 ANOS ---
-const potenciasTopo = topo(piramideVida[0]); 
-
-const dataEntrada = document.getElementById("data").value;
-const anoNascPot = new Date(dataEntrada).getUTCFullYear();
-
-let htmlPotenciasCalculadas = "";
-let idadeAcumulada = 0;
-let indiceLoop = 0;
-
-// --- LOOP DAS POTÊNCIAS ATÉ 100 ANOS ---
-while (idadeAcumulada < 100) {
-    const p = potenciasTopo[indiceLoop % potenciasTopo.length];
-    const duracaoAnos = parseInt(p.toString()[0]) || 1;
-
-    const idadeInicio = idadeAcumulada;
-    const idadeFim = idadeAcumulada + duracaoAnos;
-
-    const potenciaAtivaAgora = (idadeCronologica >= idadeInicio && idadeCronologica < idadeFim);
-    
-    const dataIniPot = new Date(dtNasci.getFullYear() + idadeInicio, dtNasci.getMonth(), dtNasci.getDate());
-    const dataFimPot = new Date(dtNasci.getFullYear() + idadeFim, dtNasci.getMonth(), dtNasci.getDate());
-
-    const dadoPotencia = (typeof textos !== 'undefined' && textos.Potencias) ? textos.Potencias[p] : null;
-    const textoParaExibir = (typeof dadoPotencia === 'object' && dadoPotencia !== null) 
-        ? dadoPotencia.conteudo 
-        : (dadoPotencia || "Vibração em análise.");
-        
-    const videoParaExibirBruto = (typeof dadoPotencia === 'object' && dadoPotencia !== null) 
-        ? dadoPotencia.videoID 
-        : null;
-    const videoParaExibir = window.desembaralharID(videoParaExibirBruto);
-
-    htmlPotenciasCalculadas += `
-        <div class="bloco-potencia" style="${potenciaAtivaAgora ? 'border: 2px solid var(--gold); background: #fffcf0; padding: 15px; border-radius: 8px;' : 'border-bottom: 1px solid #eee; padding: 10px;'}">
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-                <h2 style="color: #827108; font-size: 24px; margin: 0;">Potência ${p} ✡︎</h2>
-                ${potenciaAtivaAgora ? '<span style="background:var(--gold); color:black; font-size:10px; padding:2px 14px; border-radius:10px; font-weight:bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">ATIVO NESTE CICLO</span>' : ''}
-            </div>
-
-            <div style="font-size: 20px; color: #827108; margin-top: 10px; font-weight: bold;">
-                ⏳ Ciclo: dos ${idadeInicio} aos ${idadeFim} anos
-            </div>
-
-            <div style="font-size: 20px; color: #827108; margin: 8px 0; font-weight: bold; letter-spacing: 0.5px;">
-                📅 VIGÊNCIA: ${dataIniPot.toLocaleDateString('pt-BR')} até ${dataFimPot.toLocaleDateString('pt-BR')}
-            </div>
-
-            <div class="texto-res" style="${potenciaAtivaAgora ? 'color:#000; font-weight:500;' : 'color:#222;'}">
-                ${aplicarFiltroTexto(textoParaExibir)}
-               
-            </div>     
-        </div>`;  // ${videoParaExibir ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoParaExibir)}</div>` : ""}
-    
-    idadeAcumulada = idadeFim;
-    indiceLoop++;
-}
-
-// --- CAIXINHAS DOURADAS (VITRINE) ---
-let htmlCaixinhas = `<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 25px; border: 1px solid #ffffff;">`;
-potenciasTopo.forEach(p => {
-    htmlCaixinhas += `<span style="background: #827108; color: #fff; padding: 6px 14px; border-radius: 1px; font-weight: bold; font-size: 18px; box-shadow: 0 2px 5px rgba(0,0,0,0.2);">${p}</span>`;
-});
-htmlCaixinhas += `</div>`;
-
-// --- SEPARADOR LUXO DAS POTÊNCIAS ---
-const idVideoIntroPotencias = "z1nW3rmNeEI";  
-tituloBonito = "Ciclos de Potências Numéricas ✡︎ ";
-
-htmlPiramide += `
-<div class="separador-luxo">
-    <div class="caixa-interna">
-        <h2>${tituloBonito}</h2>
-    </div>
-</div>
-<div class="secao-potencias" style=" width: 100%; background: #fff; color: #000; padding: 25px; border-radius: 8px; border: 1px solid #ffffff; margin-top: 25px;">  
-    <h2 style="color: #827108; text-align: center; font-size: 24px; text-transform: uppercase; margin-bottom: 20px; border-bottom: 2px solid #827108; padding-bottom: 10px;"> </h2>
-
-    <div class="intro-secao" style="margin: 35px 0; width: 100%; font-size: 19px; line-height: 1.8; color: #1a1a1a; text-align: justify; background: #fdfbf7; padding: 30px; border-radius: 15px; border-left: 1px solid #d4af37; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
-        <h2 style="color: #827108; text-align: center; margin-bottom: 25px; font-variant: small-caps; letter-spacing: 2px;">🎼 A Sinfonia do Destino: O Poder das Potências Numéricas</h2>
-            <p style="margin-bottom: 20px;">Imagine que o seu nome de batismo não é apenas um conjunto de letras, mas uma <b>partitura musical sagrada</b> escrita no momento em que você chegou ao mundo. Na Numerologia Quântica, entendemos que cada letra do seu nome carrega uma frequência específica — uma <b>Potência</b> — que funciona como uma nota musical batida no silêncio do tempo. A sua vida não acontece ao acaso; ela segue um ritmo orquestrado por essas vibrações que emanam do topo da sua <b>Pirâmide da Vida</b>.</p>
-
-    <p style="margin-bottom: 20px;">Essas Potências representam os ciclos de maturação do seu ser. Assim como uma música tem momentos de notas agudas e intensas, seguidos por pausas e melodias mais suaves, a sua jornada é dividida em períodos onde certas energias dominam o seu campo vibracional. Quando uma Potência está ativa, ela dita o "tom" das suas experiências: pode ser um tempo de expansão solar, de introspecção profunda ou de colheita material. Não são Arcanos estáticos, são forças dinâmicas que moldam a sua percepção e as suas escolhas.</p>
-
-    <p style="margin-bottom: 20px;">Compreender a sequência desses ciclos é como ter o roteiro do maestro em mãos. Ao observar a vigência de cada Potência, você descobre quando a "música" da sua vida exige mais coragem, mais paciência ou mais criatividade. Como bem ensinou o Professor e Físico Reinaldo Martins Garcia, somos um eco dessas letras que ressoam através das décadas.</p>
-
-    <p style="font-style: italic; color: #777; font-size: 15px; text-align: center; border-top: 1px solid #eee; pt-20px; margin-top: 25px;">
-        "Assim como as notas determinam o ritmo da música, as letras de seu nome determinam o ritmo de sua vida." <br>
-        — <b>Professor e Físico Reinaldo Martins Garcia</b>
-    </p>
-       
-    </div>
-      
-    ${htmlCaixinhas} 
-    ${htmlPotenciasCalculadas}
-</div>
-`;
-
-    // ${idVideoIntroPotencias ? gerarPlayerYouTube(idVideoIntroPotencias) : ""}
-
-// --- FINALMENTE: JUNTA A PIRÂMIDE NO CORPO DO RELATÓRIO ---
-html += htmlPiramide;
 
 
  html += `
@@ -9345,12 +8918,15 @@ html += `
 
  html += `</div>`;  
 
-    
-     document.getElementById("resultado").innerHTML = `<div class="relatorio-premium">${html}</div>`;
+document.getElementById("resultado").innerHTML = `<div class="relatorio-premium">${html}</div>`;
 
-// --- O SEGREDO FINAL: FORÇAR A PRIMEIRA ABA A ABRIR ---
+    // Dispara após o HTML do Estudo entrar no DOM, já resolvendo masculino/feminino
+    queueMicrotask(() => {
+        matrizVerificarGeneroEGerar("resultado-matriz-estudo");
+    });
 
-            } // FIM DA FUNÇÃO    
+    // --- O SEGREDO FINAL: FORÇAR A PRIMEIRA ABA A ABRIR ---
+} // FIM DA FUNÇÃO 
 
 
 
