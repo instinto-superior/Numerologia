@@ -1557,8 +1557,8 @@ input[type="text"], select {
 .btn-modulo-topo {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 9px 14px;
+  justify-content: center;
+  padding: 10px 16px;
   background: #1e293b;
   color: #f8fafc;
   border: 1px solid #475569;
@@ -1567,19 +1567,12 @@ input[type="text"], select {
   font-size: 13px;
   font-weight: 600;
   line-height: 1;
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+  white-space: nowrap;
 }
 
 .btn-modulo-topo:hover {
   background: #334155;
   border-color: #94a3b8;
-  transform: translateY(-1px);
-}
-
-.btn-modulo-topo svg {
-  width: 18px !important;
-  height: 18px !important;
-  flex-shrink: 0;
 }
 
 @media print {
@@ -1598,24 +1591,9 @@ input[type="text"], select {
 <body>
 
 <nav class="menu-modulos-topo" aria-label="Outros módulos do estudo">
-  <a href="./plano_de_expressao.html" class="btn-modulo-topo">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-      <path d="M4 19h16M7 16V8m5 8V5m5 11v-6"/>
-    </svg>
-    <span>Plano de Expressão</span>
-  </a>
-  <a href="./harmoniaconjugal.html" class="btn-modulo-topo">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-      <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>
-    </svg>
-    <span>Harmonia Conjugal</span>
-  </a>
-  <a href="./matrizpiramide.html" class="btn-modulo-topo">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-      <path d="M12 4L3 19h18L12 4zm0 6v9"/>
-    </svg>
-    <span>Matriz Pirâmide</span>
-  </a>
+  <a href="./plano_de_expressao.html" class="btn-modulo-topo">Plano de Expressão</a>
+  <a href="./harmoniaconjugal.html" class="btn-modulo-topo">Harmonia Conjugal</a>
+  <a href="./matrizpiramide.html" class="btn-modulo-topo">Matriz Pirâmide</a>
 </nav>
     
 <div class="container">
