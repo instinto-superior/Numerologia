@@ -4152,10 +4152,26 @@ function resolverIDVideoMomento(raw) {
 function montarBlocoUnicoDeVideos(res, nomeExterno = "", dataExterno = "") {
     if (!res) return;
 
-const clipeSeDisponivel = (chave, tituloCustomizado) => {
-        const itemIntro = (typeof textos !== "undefined" && textos.introducoes)
-            ? textos.introducoes[chave]
-            : null;
+    const textos =
+        (typeof globalThis.textos !== "undefined" && globalThis.textos) ||
+        window.textosEstudo ||
+        window.textosNumerologicos ||
+        {};
+
+    const decodificarIDSeguro = (raw) => {
+        if (!raw || typeof raw !== "string") return "";
+        const limpo = raw.trim();
+        if (!limpo) return "";
+        try {
+            const dec = atob(limpo);
+            return dec || limpo;
+        } catch (e) {
+            return limpo;
+        }
+    };
+
+    const clipeSeDisponivel = (chave, tituloCustomizado) => {
+        const itemIntro = textos.introducoes ? textos.introducoes[chave] : null;
 
         const rawID = (typeof itemIntro === "object" && itemIntro !== null)
             ? (itemIntro.videoID || itemIntro.idVideo || itemIntro.video)
@@ -4179,17 +4195,6 @@ const clipeSeDisponivel = (chave, tituloCustomizado) => {
             titulo: `Clipe - ${nomeSecao}`,
             videoIDDireto: idDecodificado
         }];
-    };
-    const decodificarIDSeguro = (raw) => {
-        if (!raw || typeof raw !== "string") return "";
-        const limpo = raw.trim();
-        if (!limpo) return "";
-        try {
-            const dec = atob(limpo);
-            return dec || limpo;
-        } catch (e) {
-            return limpo;
-        }
     };
 
     const videosNatural = [];
