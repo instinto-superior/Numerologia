@@ -1611,7 +1611,30 @@ input[type="text"], select {
   }
 }
     
-    
+   @media print {
+  .card-upsell-modulo.upsell-no-pdf {
+    display: none !important;
+  }
+
+  .card-upsell-modulo.upsell-no-pdf-ativo,
+  .card-upsell-modulo {
+    display: flex !important;
+    visibility: visible !important;
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .card-upsell-modulo .card-upsell-cta {
+    display: inline-flex !important;
+    visibility: visible !important;
+    background: #d4af37 !important;
+    color: #0f172a !important;
+    border: 1px solid #827108 !important;
+    text-decoration: underline !important;
+  }
+} 
     </style>
 
 
@@ -5907,12 +5930,22 @@ function imprimirPDFMapa() {
     }, 1500);
 }
 
- function renderCardUpsellModulo({ badge, titulo, descricao, textoBotao, urlCompra, modulo }) {
+function renderCardUpsellModulo({
+  badge,
+  titulo,
+  descricao,
+  textoBotao,
+  urlCompra,
+  modulo,
+  incluirNoPdf = true
+}) {
   const url = new URL(urlCompra, window.location.href);
   if (modulo) url.searchParams.set("modulo", modulo);
 
+  const classePdf = incluirNoPdf ? "upsell-no-pdf-ativo" : "no-print upsell-no-pdf";
+
   return `
-    <aside class="card-upsell-modulo no-print" aria-label="${titulo}">
+    <aside class="card-upsell-modulo ${classePdf}" aria-label="${titulo}">
       <div class="card-upsell-texto">
         <span class="card-upsell-badge">${badge}</span>
         <h4 class="card-upsell-titulo">${titulo}</h4>
@@ -5923,7 +5956,7 @@ function imprimirPDFMapa() {
       </a>
     </aside>
   `;
-}       
+}    
         
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
