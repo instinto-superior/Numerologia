@@ -8988,33 +8988,73 @@ let idadeAcumulada = 0;
 let indiceLoop = 0;
 
 // --- LOOP DAS POTÊNCIAS ATÉ 100 ANOS ---
+// --- LOOP DAS POTÊNCIAS: APENAS ATUAL + PRÓXIMAS 2 (TOTAL: 3) ---
+const ciclosGerados = [];
+let indiceAtual = -1;
+
 while (idadeAcumulada < 100) {
     const p = potenciasTopo[indiceLoop % potenciasTopo.length];
-    const duracaoAnos = parseInt(p.toString()[0]) || 1;
+    const duracaoAnos = parseInt(p.toString()[0], 10) || 1;
 
     const idadeInicio = idadeAcumulada;
     const idadeFim = idadeAcumulada + duracaoAnos;
-
     const potenciaAtivaAgora = (idadeCronologica >= idadeInicio && idadeCronologica < idadeFim);
-    
+
     const dataIniPot = new Date(dtNasci.getFullYear() + idadeInicio, dtNasci.getMonth(), dtNasci.getDate());
     const dataFimPot = new Date(dtNasci.getFullYear() + idadeFim, dtNasci.getMonth(), dtNasci.getDate());
 
+    ciclosGerados.push({
+        p,
+        idadeInicio,
+        idadeFim,
+        potenciaAtivaAgora,
+        dataIniPot,
+        dataFimPot
+    });
+
+    if (potenciaAtivaAgora && indiceAtual === -1) {
+        indiceAtual = ciclosGerados.length - 1;
+    }
+
+    idadeAcumulada = idadeFim;
+    indiceLoop++;
+}
+
+// Fallback de segurança caso idadeCronologica esteja fora da faixa (ex.: > 100)
+if (indiceAtual === -1) {
+    indiceAtual = Math.max(0, ciclosGerados.length - 1);
+}
+
+const tresPotencias = ciclosGerados.slice(indiceAtual, indiceAtual + 3);
+
+const rotulosPotencia = [
+    "POTÊNCIA ATUAL",
+    "PRÓXIMA POTÊNCIA",
+    "TERCEIRA POTÊNCIA"
+];
+
+tresPotencias.forEach((ciclo, idx) => {
+    const { p, idadeInicio, idadeFim, potenciaAtivaAgora, dataIniPot, dataFimPot } = ciclo;
+
     const dadoPotencia = (typeof textos !== 'undefined' && textos.Potencias) ? textos.Potencias[p] : null;
-    const textoParaExibir = (typeof dadoPotencia === 'object' && dadoPotencia !== null) 
-        ? dadoPotencia.conteudo 
+    const textoParaExibir = (typeof dadoPotencia === 'object' && dadoPotencia !== null)
+        ? dadoPotencia.conteudo
         : (dadoPotencia || "Vibração em análise.");
-        
-    const videoParaExibirBruto = (typeof dadoPotencia === 'object' && dadoPotencia !== null) 
-        ? dadoPotencia.videoID 
+
+    const videoParaExibirBruto = (typeof dadoPotencia === 'object' && dadoPotencia !== null)
+        ? dadoPotencia.videoID
         : null;
-    const videoParaExibir = window.desembaralharID(videoParaExibirBruto);
+    const videoParaExibir = (typeof window.desembaralharID === 'function')
+        ? window.desembaralharID(videoParaExibirBruto)
+        : videoParaExibirBruto;
+
+    const badgeTexto = potenciaAtivaAgora ? "ATIVO NESTE CICLO" : rotulosPotencia[idx];
 
     htmlPotenciasCalculadas += `
         <div class="bloco-potencia" style="${potenciaAtivaAgora ? 'border: 2px solid var(--gold); background: #fffcf0; padding: 15px; border-radius: 8px;' : 'border-bottom: 1px solid #eee; padding: 10px;'}">
-            <div style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
                 <h2 style="color: #827108; font-size: 24px; margin: 0;">Potência ${p} ✡︎</h2>
-                ${potenciaAtivaAgora ? '<span style="background:var(--gold); color:black; font-size:10px; padding:2px 14px; border-radius:10px; font-weight:bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">ATIVO NESTE CICLO</span>' : ''}
+                <span style="background:var(--gold); color:black; font-size:11px; padding:3px 14px; border-radius:10px; font-weight:bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">${badgeTexto}</span>
             </div>
 
             <div style="font-size: 20px; color: #827108; margin-top: 10px; font-weight: bold;">
@@ -9027,13 +9067,9 @@ while (idadeAcumulada < 100) {
 
             <div class="texto-res" style="${potenciaAtivaAgora ? 'color:#000; font-weight:500;' : 'color:#222;'}">
                 ${aplicarFiltroTexto(textoParaExibir)}
-               
-            </div>     
-        </div>`;  // ${videoParaExibir ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoParaExibir)}</div>` : ""}
-    
-    idadeAcumulada = idadeFim;
-    indiceLoop++;
-}
+            </div>
+        </div>`;
+});
 
 // --- CAIXINHAS DOURADAS (VITRINE) ---
 let htmlCaixinhas = `<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 25px; border: 1px solid #ffffff;">`;
