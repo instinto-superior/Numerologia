@@ -5723,26 +5723,22 @@ function matrizGerar(alvoId = "resultado-matriz-estudo") {
         ? gerarCronogramaMestre(topoV, dataISO)
         : [];
 
-// COLE O DIAGNÓSTICO AQUI:
-    console.log("[MATRIZ DEBUG]", {
-        alvoId,
-        nomeAtual,
-        dataISO,
-        mVidaLen: mVida?.length,
-        cronoLen: crono?.length,
-        textosSintese: typeof window.textosSintese,
-        introsPiramides: typeof window.introsPiramides,
-        textosVida: typeof window.textosVida,
-        textosPessoal: typeof window.textosPessoal,
-        textosSocial: typeof window.textosSocial,
-        textosDestino: typeof window.textosDestino,
-        gerarSinteseFinal: typeof gerarSinteseFinal,
-        montarSecaoMatriz: typeof montarSecaoMatriz,
-        extrairEspeciaisSincronizadas: typeof extrairEspeciaisSincronizadas,
-        extrairNegativasSincronizadas: typeof extrairNegativasSincronizadas,
-        extrairFinanceiroSincronizado: typeof extrairFinanceiroSincronizado,
-        gerarLoopIntegrado: typeof gerarLoopIntegrado
-    });
+console.table({
+    textosSintese: typeof window.textosSintese,
+    introsPiramides: typeof window.introsPiramides,
+    textosVida: typeof window.textosVida,
+    textosPessoal: typeof window.textosPessoal,
+    textosSocial: typeof window.textosSocial,
+    textosDestino: typeof window.textosDestino,
+    gerarSinteseFinal: typeof gerarSinteseFinal,
+    montarSecaoMatriz: typeof montarSecaoMatriz,
+    extrairEspeciais: typeof extrairEspeciaisSincronizadas,
+    extrairNegativas: typeof extrairNegativasSincronizadas,
+    extrairFinanceiro: typeof extrairFinanceiroSincronizado,
+    gerarLoopIntegrado: typeof gerarLoopIntegrado,
+    cronoLen: crono?.length ?? 0,
+    mVidaLen: mVida?.length ?? 0
+});
     
     destino.innerHTML = montarBlocoMatrizCompletoNoEstudo({
         nomeRaw: nomeAtual,
