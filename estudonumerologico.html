@@ -1536,6 +1536,64 @@ input[type="text"], select {
         display: none !important;
     }
 }  
+
+
+
+/* Menu superior de módulos (oculto na impressão A4) */
+.menu-modulos-topo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  margin: 0 0 18px 0;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+}
+
+.btn-modulo-topo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 14px;
+  background: #1e293b;
+  color: #f8fafc;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-modulo-topo:hover {
+  background: #334155;
+  border-color: #94a3b8;
+  transform: translateY(-1px);
+}
+
+.btn-modulo-topo img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+@media print {
+  .menu-modulos-topo,
+  .menu-modulos-topo * {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}
+
+    
     
     </style>
 
@@ -1545,13 +1603,23 @@ input[type="text"], select {
 </head>
 <body>
 
-
+<nav class="menu-modulos-topo" aria-label="Outros módulos do estudo">
+  <a href="./plano_de_expressao.html" class="btn-modulo-topo">
+    <img src="./plano.png" alt="Plano de Expressão">
+    <span>Plano de Expressão</span>
+  </a>
+  <a href="./harmoniaconjugal.html" class="btn-modulo-topo">
+    <img src="./harmonia.png" alt="Harmonia Conjugal">
+    <span>Harmonia Conjugal</span>
+  </a>
+  <a href="./matrizpiramide.html" class="btn-modulo-topo">
+    <img src="./matriz.png" alt="Matriz Pirâmide">
+    <span>Matriz Pirâmide</span>
+  </a>
+</nav>
     
 <div class="container">
-    <button type="button" id="btnVideo" class="btn-video-toggle">
-        <span>🎥 Assistir Vídeo Introdutório</span>
-        <i class="seta">▼</i>
-    </button>
+
 
     <div id="wrapperVideo" class="video-wrapper" style="display: none; margin-top: 10px;">
         <video id="videoExplicativo" width="100%" controls poster="https://hemricciinstintosuperior-rcci.github.io/Trabalho_venda_Numerologia/INSTINTOFOTOO.png">
@@ -9755,6 +9823,25 @@ function salvarTravaPerfil() {
     travarCamposPerfil();
     return true;
 }*/
+</script>
+
+
+        <script>
+  document.querySelectorAll('.menu-modulos-topo a').forEach((link) => {
+    link.addEventListener('click', (e) => {
+      const nome = document.getElementById('nome')?.value.trim() || '';
+      const data = document.getElementById('data')?.value.trim() || '';
+      const genero = document.getElementById('generoTexto')?.value || '';
+      const url = new URL(link.getAttribute('href'), window.location.href);
+
+      if (nome) url.searchParams.set('nome', nome);
+      if (data) url.searchParams.set('data', data);
+      if (genero) url.searchParams.set('genero', genero);
+
+      e.preventDefault();
+      window.location.href = url.toString();
+    });
+  });
 </script>
         
 </body>
