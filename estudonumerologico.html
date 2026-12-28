@@ -5487,6 +5487,7 @@ videosMomento.push(
             }
 
             // 5. Potências Numéricas (linear, repetindo com idade, tempo e datas)
+ // 5. Potências Numéricas (apenas atual + próximas 2 = 3 ciclos)
             videosMatriz.push({
                 titulo: "Clipe - Potências Numéricas",
                 videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
@@ -5506,7 +5507,17 @@ videosMomento.push(
                 const anoPot = parseInt(partesPot[2], 10);
                 const dtNasciPot = new Date(anoPot, mesPot - 1, diaPot);
 
+                const hojePot = new Date();
+                let idadeCronPot = hojePot.getFullYear() - dtNasciPot.getFullYear();
+                const aindaNaoFezAniversario = (
+                    hojePot.getMonth() < dtNasciPot.getMonth() ||
+                    (hojePot.getMonth() === dtNasciPot.getMonth() && hojePot.getDate() < dtNasciPot.getDate())
+                );
+                if (aindaNaoFezAniversario) idadeCronPot--;
+
                 const potenciasTopoLista = topo(piramide[0]) || [];
+                const ciclosPotVideos = [];
+                let indiceAtualPot = -1;
                 let idadeAcum = 0;
                 let idxLoop = 0;
 
@@ -5516,29 +5527,51 @@ videosMomento.push(
 
                     const idadeIni = idadeAcum;
                     const idadeFim = idadeAcum + duracaoAnos;
+                    const ativaAgora = (idadeCronPot >= idadeIni && idadeCronPot < idadeFim);
 
                     const dtIniPot = new Date(dtNasciPot.getFullYear() + idadeIni, dtNasciPot.getMonth(), dtNasciPot.getDate());
                     const dtFimPot = new Date(dtNasciPot.getFullYear() + idadeFim, dtNasciPot.getMonth(), dtNasciPot.getDate());
 
-                    const dadoPot = (typeof textos !== "undefined" && textos.Potencias) ? textos.Potencias[p] : null;
-                    const rawPot = (typeof dadoPot === "object" && dadoPot !== null) ? dadoPot.videoID : null;
-                    const idPot = resolverIDVideoMomento(rawPot);
+                    ciclosPotVideos.push({
+                        p,
+                        duracaoAnos,
+                        idadeIni,
+                        idadeFim,
+                        dtIniPot,
+                        dtFimPot,
+                        ativaAgora
+                    });
 
-                    if (idPot) {
-                        videosMatriz.push({
-                            titulo: `Potência ${p} — ${duracaoAnos} anos (dos ${idadeIni} aos ${idadeFim} anos: ${dtIniPot.toLocaleDateString("pt-BR")} até ${dtFimPot.toLocaleDateString("pt-BR")})`,
-                            videoIDDireto: idPot
-                        });
+                    if (ativaAgora && indiceAtualPot === -1) {
+                        indiceAtualPot = ciclosPotVideos.length - 1;
                     }
 
                     idadeAcum = idadeFim;
                     idxLoop++;
                 }
+
+                if (indiceAtualPot === -1 && ciclosPotVideos.length > 0) {
+                    indiceAtualPot = ciclosPotVideos.length - 1;
+                }
+
+                const rotulosVideosPot = ["Atual", "Próxima", "3ª"];
+                const tresPotVideos = ciclosPotVideos.slice(indiceAtualPot, indiceAtualPot + 3);
+
+                tresPotVideos.forEach((ciclo, idx) => {
+                    const { p, duracaoAnos, idadeIni, idadeFim, dtIniPot, dtFimPot, ativaAgora } = ciclo;
+                    const dadoPot = (typeof textos !== "undefined" && textos.Potencias) ? textos.Potencias[p] : null;
+                    const rawPot = (typeof dadoPot === "object" && dadoPot !== null) ? dadoPot.videoID : null;
+                    const idPot = resolverIDVideoMomento(rawPot);
+
+                    if (idPot) {
+                        const marcacao = ativaAgora ? "Atual" : rotulosVideosPot[idx];
+                        videosMatriz.push({
+                            titulo: `Potência ${p} (${marcacao}) — ${duracaoAnos} anos (dos ${idadeIni} aos ${idadeFim} anos: ${dtIniPot.toLocaleDateString("pt-BR")} até ${dtFimPot.toLocaleDateString("pt-BR")})`,
+                            videoIDDireto: idPot
+                        });
+                    }
+                });
             }
-        }
-    } catch (errMatriz) {
-        console.warn("Aviso ao montar vídeos da Matriz:", errMatriz);
-    }
 
     const videosIntro = [
         { titulo: "Clipe - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" },
@@ -8474,14 +8507,15 @@ const resultadoMomentoCompleto = montarHtmlPlanosMomento(
     dadosNegativas.nums
 );
   
-   renderCardUpsellModulo({
+// Plano de Expressão (logo após montarHtmlPlanosMomento)
+html += renderCardUpsellModulo({
   badge: "100 Anos • Completo",
   titulo: "Quer o Plano de Expressão completo (100 anos)?",
   descricao: "Acesse a linha do tempo completa de 100 anos com os ciclos naturais e de momento sem cortes.",
   textoBotao: "Liberar Plano de Expressão",
   urlCompra: "./index.html",
   modulo: "plano_expressao"
-}) 
+});
 // 2. Como o gráfico já está embutido no HTML da função, basta somar o resultado
 html += resultadoMomentoCompleto.html;
 
@@ -8545,14 +8579,15 @@ const videoRelBruto = (typeof dadosRelacionamento === 'object' && dadosRelaciona
     : null;
 const videoRel = window.desembaralharID(videoRelBruto);
     
-renderCardUpsellModulo({
+// Harmonia Conjugal (antes do bloco Relacionamento)
+html += renderCardUpsellModulo({
   badge: "Módulo Completo",
   titulo: "Quer a Harmonia Conjugal completa?",
   descricao: "Desbloqueie a leitura completa de compatibilidade, sinergias e pontos de atrito entre os mapas.",
   textoBotao: "Liberar Harmonia Conjugal",
   urlCompra: "./index.html",
   modulo: "harmonia_conjugal"
-})
+});
     
 tituloBonito = "Relacionamento"; 
 html += `
@@ -8739,14 +8774,15 @@ html += `
         </p>
     </div>
 `;
-    renderCardUpsellModulo({
+// Matriz completa (após a capa da Parte 8/9)
+html += renderCardUpsellModulo({
   badge: "Módulo Completo",
   titulo: "Quer a Matriz completa (100 anos)?",
   descricao: "Aqui você vê o recorte inicial; o acesso completo libera todas as transições e ciclos.",
   textoBotao: "Liberar Matriz Completa",
   urlCompra: "./index.html",
   modulo: "matriz"
-})
+});
 // --- FUNÇÃO AUXILIAR DE EMBARALHAMENTO (Algoritmo Fisher-Yates) ---
 function embaralharArray(array) {
     let copia = [...array];
@@ -9053,34 +9089,73 @@ let htmlPotenciasCalculadas = "";
 let idadeAcumulada = 0;
 let indiceLoop = 0;
 
-// --- LOOP DAS POTÊNCIAS ATÉ 100 ANOS ---
+// --- LOOP DAS POTÊNCIAS: APENAS ATUAL + PRÓXIMAS 2 (TOTAL: 3) ---
+const ciclosGerados = [];
+let indiceAtual = -1;
+
 while (idadeAcumulada < 100) {
     const p = potenciasTopo[indiceLoop % potenciasTopo.length];
-    const duracaoAnos = parseInt(p.toString()[0]) || 1;
+    const duracaoAnos = parseInt(p.toString()[0], 10) || 1;
 
     const idadeInicio = idadeAcumulada;
     const idadeFim = idadeAcumulada + duracaoAnos;
-
     const potenciaAtivaAgora = (idadeCronologica >= idadeInicio && idadeCronologica < idadeFim);
-    
+
     const dataIniPot = new Date(dtNasci.getFullYear() + idadeInicio, dtNasci.getMonth(), dtNasci.getDate());
     const dataFimPot = new Date(dtNasci.getFullYear() + idadeFim, dtNasci.getMonth(), dtNasci.getDate());
 
+    ciclosGerados.push({
+        p,
+        idadeInicio,
+        idadeFim,
+        potenciaAtivaAgora,
+        dataIniPot,
+        dataFimPot
+    });
+
+    if (potenciaAtivaAgora && indiceAtual === -1) {
+        indiceAtual = ciclosGerados.length - 1;
+    }
+
+    idadeAcumulada = idadeFim;
+    indiceLoop++;
+}
+
+// Fallback de segurança caso idadeCronologica esteja fora da faixa (ex.: > 100)
+if (indiceAtual === -1) {
+    indiceAtual = Math.max(0, ciclosGerados.length - 1);
+}
+
+const tresPotencias = ciclosGerados.slice(indiceAtual, indiceAtual + 3);
+
+const rotulosPotencia = [
+    "POTÊNCIA ATUAL",
+    "PRÓXIMA POTÊNCIA",
+    "TERCEIRA POTÊNCIA"
+];
+
+tresPotencias.forEach((ciclo, idx) => {
+    const { p, idadeInicio, idadeFim, potenciaAtivaAgora, dataIniPot, dataFimPot } = ciclo;
+
     const dadoPotencia = (typeof textos !== 'undefined' && textos.Potencias) ? textos.Potencias[p] : null;
-    const textoParaExibir = (typeof dadoPotencia === 'object' && dadoPotencia !== null) 
-        ? dadoPotencia.conteudo 
+    const textoParaExibir = (typeof dadoPotencia === 'object' && dadoPotencia !== null)
+        ? dadoPotencia.conteudo
         : (dadoPotencia || "Vibração em análise.");
-        
-    const videoParaExibirBruto = (typeof dadoPotencia === 'object' && dadoPotencia !== null) 
-        ? dadoPotencia.videoID 
+
+    const videoParaExibirBruto = (typeof dadoPotencia === 'object' && dadoPotencia !== null)
+        ? dadoPotencia.videoID
         : null;
-    const videoParaExibir = window.desembaralharID(videoParaExibirBruto);
+    const videoParaExibir = (typeof window.desembaralharID === 'function')
+        ? window.desembaralharID(videoParaExibirBruto)
+        : videoParaExibirBruto;
+
+    const badgeTexto = potenciaAtivaAgora ? "ATIVO NESTE CICLO" : rotulosPotencia[idx];
 
     htmlPotenciasCalculadas += `
         <div class="bloco-potencia" style="${potenciaAtivaAgora ? 'border: 2px solid var(--gold); background: #fffcf0; padding: 15px; border-radius: 8px;' : 'border-bottom: 1px solid #eee; padding: 10px;'}">
-            <div style="display: flex; justify-content: space-between; align-items: center;">
+            <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
                 <h2 style="color: #827108; font-size: 24px; margin: 0;">Potência ${p} ✡︎</h2>
-                ${potenciaAtivaAgora ? '<span style="background:var(--gold); color:black; font-size:10px; padding:2px 14px; border-radius:10px; font-weight:bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">ATIVO NESTE CICLO</span>' : ''}
+                <span style="background:var(--gold); color:black; font-size:11px; padding:3px 14px; border-radius:10px; font-weight:bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">${badgeTexto}</span>
             </div>
 
             <div style="font-size: 20px; color: #827108; margin-top: 10px; font-weight: bold;">
@@ -9093,13 +9168,9 @@ while (idadeAcumulada < 100) {
 
             <div class="texto-res" style="${potenciaAtivaAgora ? 'color:#000; font-weight:500;' : 'color:#222;'}">
                 ${aplicarFiltroTexto(textoParaExibir)}
-               
-            </div>     
-        </div>`;  // ${videoParaExibir ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoParaExibir)}</div>` : ""}
-    
-    idadeAcumulada = idadeFim;
-    indiceLoop++;
-}
+            </div>
+        </div>`;
+});
 
 // --- CAIXINHAS DOURADAS (VITRINE) ---
 let htmlCaixinhas = `<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 25px; border: 1px solid #ffffff;">`;
