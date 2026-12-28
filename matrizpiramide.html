@@ -3585,6 +3585,23 @@ document.onselectstart=()=>false;
 
 
 
+<script>
+function abrirAba(idAba) {
+    const abas = document.querySelectorAll('#resultado-final .conteudo-aba');
+    abas.forEach((aba) => {
+        aba.classList.remove('ativa');
+        aba.style.display = 'none';
+    });
+
+    const alvo = document.getElementById(idAba);
+    if (alvo) {
+        alvo.classList.add('ativa');
+        alvo.style.display = 'block';
+        alvo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+}
+</script>
+
 
 
 
