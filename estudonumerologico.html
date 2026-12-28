@@ -1021,6 +1021,12 @@ input[type="text"], select {
 <div id="resultado" style="width: 100%; max-width: 810px; margin: 0 auto;"></div>
 <!-- Script inicial marcado para evitar duplicação na primeira carga -->
 <script id="script-textos-dinamico" data-genero-matriz="masculino" src="textosmatriz.js"></script>
+
+
+<script src="matriz-motor.js"></script>
+
+
+    
 <script>
     // ... aqui dentro entra o restante do estudo e a função gerar() ...
 
@@ -1113,322 +1119,7 @@ let generoAtual = "masculino"; // Valor padrão
 
 
 
-// =========================================================
-// MÓDULO MATRIZ QUÂNTICA (ADAPTADO PARA CONVIVER COM O ESTUDO)
-// =========================================================
-
-const matrizMapa = {
-    A: 1, J: 1, S: 1,
-    B: 2, K: 2, T: 2,
-    C: 3, L: 3, U: 3,
-    D: 4, M: 4, V: 4,
-    E: 5, N: 5, W: 5,
-    F: 6, O: 6, X: 6,
-    G: 7, P: 7, Y: 7,
-    H: 8, Q: 8, Z: 8,
-    I: 9, R: 9
-};
-
-function matrizValorLetra(letra) {
-    if (!letra || letra === " ") return 0;
-    const base = letra.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
-    const valorBase = matrizMapa[base] ?? 0;
-    if (valorBase === 0) return 0;
-    return matrizReduzir(valorBase);
-}
-
-function matrizReduzir(n) {
-    if (!n || n === 0) return 0;
-    while (n > 9) {
-        n = n.toString().split("").reduce((acc, curr) => acc + parseInt(curr, 10), 0);
-    }
-    return n;
-}
-
-function aplicarFiltroTextoMatriz(texto, nomeFallback = "") {
-    if (!texto || typeof texto !== "string") return "";
-
-    const elSocial = document.getElementById("nomeSocial");
-    const elNome = document.getElementById("nome");
-    const nomeSocial = elSocial ? elSocial.value.trim() : "";
-    const nomeCompleto = (elNome ? elNome.value.trim() : "") || nomeFallback.trim();
-
-    let pNome = "MASCULINO-FEMININO-NEUTRO";
-    if (nomeSocial !== "") {
-        pNome = nomeSocial.split(/\s+/)[0];
-    } else if (nomeCompleto !== "") {
-        pNome = nomeCompleto.split(/\s+/)[0];
-    }
-
-    return texto.replace(/MASCULINO-FEMININO-NEUTRO/gi, `<strong>${pNome}</strong>`);
-}
-
-function aplicarFiltroNomeCompostoMatriz(texto, nomeFallback = "") {
-    if (!texto || typeof texto !== "string") return "";
-
-    const elNome = document.getElementById("nome");
-    const raw = (elNome ? elNome.value.trim() : "") || nomeFallback.trim();
-    const partesNome = raw ? raw.split(/\s+/) : [];
-    const pNome = partesNome.slice(0, 2).join(" ") || "MASCULINO-FEMININO-NEUTRO";
-
-    return texto.replace(/MASCULINO-FEMININO-NEUTRO/gi, `<strong>${pNome}</strong>`);
-}
-
-function matrizNomeNumeros(nome) {
-    const arr = [];
-    for (const l of nome.toUpperCase()) {
-        if (l !== " ") {
-            const v = matrizValorLetra(l);
-            if (v) arr.push(v);
-        }
-    }
-    return arr;
-}
-
-function matrizPiramide(base) {
-    let b = [...base];
-    const linhas = [b];
-    while (b.length > 1) {
-        const nova = [];
-        for (let i = 0; i < b.length - 1; i++) {
-            nova.push(matrizReduzir(b[i] + b[i + 1]));
-        }
-        linhas.push(nova);
-        b = nova;
-    }
-    return linhas;
-}
-
-function matrizTopo(base) {
-    const arcanos = [];
-    for (let i = 0; i < base.length - 1; i++) {
-        arcanos.push(parseInt("" + base[i] + base[i + 1], 10));
-    }
-    return arcanos;
-}
-
-function matrizPiramidePessoal(baseNome, dia) {
-    return matrizPiramide(baseNome.map(n => matrizReduzir(n + matrizReduzir(dia))));
-}
-
-function matrizPiramideSocial(baseNome, mes) {
-    return matrizPiramide(baseNome.map(n => matrizReduzir(n + matrizReduzir(mes))));
-}
-
-function matrizPiramideDestino(baseNome, dia, mes) {
-    return matrizPiramide(
-        baseNome.map(n => matrizReduzir(n + matrizReduzir(matrizReduzir(dia) + matrizReduzir(mes))))
-    );
-}
-
-function matrizGerarPlayerYouTube(videoID) {
-    if (!videoID) return "";
-    const srcURL = `https://www.youtube.com/embed/${videoID}?rel=0&modestbranding=1`;
-    const linkURL = `https://www.youtube.com/watch?v=${videoID}`;
-    const imagemPadrao = `https://img.youtube.com/vi/${videoID}/maxresdefault.jpg`;
-
-    const playerHTML = `
-    <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 12px; border: 2px solid #d4af37; margin: 20px 0;">
-        <iframe style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" src="${srcURL}" frameborder="0" allowfullscreen></iframe>
-    </div>`;
-
-    const linkPDF = `
-    <div class="link-pdf-apenas" style="display: block; margin: 30px auto; text-align: center; break-inside: avoid; page-break-inside: avoid;">
-         <a href="${linkURL}" target="_blank" style="text-decoration: none;">
-            <div style="position: relative; max-width: 600px; margin: 0 auto; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.3); border: 3px solid #d4af37;">
-                <img src="${imagemPadrao}" style="width: 100%; display: block;">
-                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.2); display: flex; align-items: center; justify-content: center;">
-                    <div style="font-size: 60px; color: white; background: rgba(0,0,0,0.6); padding: 10px 25px; border-radius: 50px;">▶</div>
-                </div>
-            </div>
-            <p style="color: #d4af37; font-weight: bold; margin-top: 15px; font-size: 16px;">Clique na imagem para assistir ao vídeo</p>
-         </a>
-    </div>`;
-
-    return playerHTML + linkPDF;
-}
-
-function matrizVerificarGeneroEGerar(alvoId = "resultado-matriz-estudo") {
-    const campoGenero = document.getElementById("generoTexto");
-    const formatoGenero = (campoGenero ? campoGenero.value : "masculino").toLowerCase().trim();
-
-    const candidatos = (formatoGenero === "feminino")
-        ? ["textos-feminino-matriz.js", "textosfemininoMatriz.js"]
-        : ["textosmatriz.js"];
-
-    const scriptAtual = document.getElementById("script-textos-dinamico");
-    const jaTemBases =
-        typeof window.textosSintese !== "undefined" &&
-        typeof window.introsPiramides !== "undefined";
-
-    if (scriptAtual && scriptAtual.dataset.generoMatriz === formatoGenero && jaTemBases) {
-        if (typeof matrizGerar === "function") matrizGerar(alvoId);
-        return;
-    }
-
-    let frame = document.getElementById("frame-textos-matriz");
-    if (!frame) {
-        frame = document.createElement("iframe");
-        frame.id = "frame-textos-matriz";
-        frame.style.display = "none";
-        document.body.appendChild(frame);
-    }
-
-    let indice = 0;
-
-    const tentarCarregar = () => {
-        const arquivoAlvo = candidatos[indice];
-        if (!arquivoAlvo) {
-            console.error("Nenhum arquivo de textos da Matriz encontrado para:", formatoGenero);
-            return;
-        }
-
-        frame.onload = () => {
-            try {
-                const win = frame.contentWindow;
-                const chaves = [
-                    "textosSintese",
-                    "introsPiramides",
-                    "textosVida",
-                    "textosPessoal",
-                    "textosSocial",
-                    "textosDestino",
-                    "explicacoes",
-                    "resultadoPotencia"
-                ];
-
-                let carregouAlgo = false;
-                if (win) {
-                    chaves.forEach((chave) => {
-                        if (typeof win[chave] !== "undefined") {
-                            window[chave] = win[chave];
-                            carregouAlgo = true;
-                        }
-                    });
-                    window.textosMatrizAtivos = win;
-                }
-
-                if (!carregouAlgo && indice + 1 < candidatos.length) {
-                    indice++;
-                    tentarCarregar();
-                    return;
-                }
-
-                if (scriptAtual) {
-                    scriptAtual.dataset.generoMatriz = formatoGenero;
-                    scriptAtual.setAttribute("src", arquivoAlvo);
-                }
-
-                if (typeof matrizGerar === "function") matrizGerar(alvoId);
-            } catch (err) {
-                if (indice + 1 < candidatos.length) {
-                    indice++;
-                    tentarCarregar();
-                } else {
-                    console.error("Falha ao carregar textos da Matriz:", err);
-                }
-            }
-        };
-
-        frame.onerror = () => {
-            indice++;
-            tentarCarregar();
-        };
-
-        frame.src = `${arquivoAlvo}?v=${Date.now()}`;
-    };
-
-    tentarCarregar();
-}
-
-function matrizGerar(alvoId = "resultado-matriz-estudo") {
-    const nomeEl = document.getElementById("nome");
-    const dataEl = document.getElementById("data");
-    const nome = nomeEl ? nomeEl.value.trim() : "";
-    const dataInput = dataEl ? dataEl.value.trim() : "";
-
-    if (!nome || !dataInput || dataInput.length < 10) {
-        alert("Preencha nome e data corretamente (DD/MM/AAAA)!");
-        return;
-    }
-
-    const partes = dataInput.split("/");
-    const diaNum = parseInt(partes[0], 10);
-    const mesNum = parseInt(partes[1], 10);
-    const anoNum = parseInt(partes[2], 10);
-    const dataISO = `${anoNum}-${partes[1]}-${partes[0]}`;
-
-    const baseN = matrizNomeNumeros(nome);
-    const mVida = matrizPiramide(baseN);
-    const mPes = matrizPiramidePessoal(baseN, diaNum);
-    const mSoc = matrizPiramideSocial(baseN, mesNum);
-    const mDes = matrizPiramideDestino(baseN, diaNum, mesNum);
-
-    const topoV = matrizTopo(mVida[0]);
-    const crono = gerarCronogramaMestre(topoV, dataISO);
-
-    const vTopo = mVida[mVida.length - 1][0];
-    const pTopo = mPes[mPes.length - 1][0];
-    const sTopo = mSoc[mSoc.length - 1][0];
-    const dTopo = mDes[mDes.length - 1][0];
-
-    const bancoSintese = window.textosSintese || {};
-    const htmlSintese = gerarSinteseFinal(vTopo, pTopo, sTopo, dTopo, bancoSintese);
-    const htmlLoop = gerarLoopIntegrado(mVida, mPes, mSoc, mDes, crono);
-    const htmlNeg = extrairNegativasSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV);
-    const htmlFin = extrairFinanceiroSincronizado(mVida, mPes, mSoc, mDes, crono, topoV);
-    const htmlEsp = extrairEspeciaisSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV);
-
-    const destino = document.getElementById(alvoId);
-    if (destino) {
-        destino.innerHTML = htmlSintese + htmlLoop + htmlFin + htmlEsp + htmlNeg;
-    }
-}
-        
-
-// Função global blindada para desembaralhar Base64 sem quebrar com IDs normais do YouTube
-if (typeof window.desembaralharID === 'undefined') {
-    window.desembaralharID = function(idEmbaralhado) {
-        if (!idEmbaralhado || typeof idEmbaralhado !== 'string') return null;
-        
-        let str = idEmbaralhado.trim();
-        if (str === "") return null;
-
-        // Se já for um ID típico do YouTube de 11 caracteres (ex: "z1nW3rmNeEI"), retorna direto
-        if (str.length === 11 && !str.includes('=')) {
-            return str;
-        }
-
-        try {
-            // Tenta decodificar de Base64
-            let decodificado = atob(str);
-            return decodificado;
-        } catch (e) {
-            // Se falhar o atob (string não é Base64 válida), retorna a string original com segurança
-            return str;
-        }
-    };
-}
-        
-function calcularValorLetra(letra) {
-    // Remove acentos/diacríticos e mantém somente a letra-base
-    const base = letra.normalize("NFD")[0].toUpperCase();
-
-    // Busca somente o valor da letra na tabela
-    return tabela[base] || 0;
-}
-
-
-function valorLetraMatriz(l) {
-    // Remove acentos/diacríticos e mantém somente a letra-base
-    const base = l.normalize("NFD")[0].toUpperCase();
-
-    // Busca somente o valor da letra na matriz
-    const v = mapaMatriz[base] ?? 0;
-
-    // Retorna apenas o valor da letra
-    return reduzirPuro(v);
-}        
+  
 
 function tratarNomeParaCalculo(nome) {
     if (!nome) return "";
@@ -5506,82 +5197,44 @@ function imprimirPDFMapa() {
 
 
 
-function matrizObterGeneroAtual() {
-    const elSelect = document.getElementById("generoTexto");
-    const elGenero =
-        elSelect ||
-        document.querySelector('input[name="genero"]:checked') ||
-        document.getElementById("genero") ||
-        document.getElementById("sexo");
 
-    const valor = (elGenero ? elGenero.value : window.generoMatrizAtual || "masculino")
-        .toString()
-        .toLowerCase()
-        .trim();
+// =========================================================
+// MÓDULO MATRIZ QUÂNTICA (LIMPO PARA O ESTUDO)
+// =========================================================
 
-    return valor.startsWith("f") ? "feminino" : "masculino";
-}
-
-function matrizCarregarScriptGenero(src) {
-    return new Promise((resolve, reject) => {
-        if (!src) return resolve(false);
-        const existente = document.querySelector(`script[data-matriz-genero="${src}"]`);
-        if (existente) return resolve(true);
-
-        const script = document.createElement("script");
-        script.src = src;
-        script.async = false;
-        script.dataset.matrizGenero = src;
-        script.onload = () => resolve(true);
-        script.onerror = () => reject(new Error(`Falha ao carregar: ${src}`));
-        document.head.appendChild(script);
-    });
-}
-
-async function matrizGarantirTextosGenero(generoForcado = null) {
-    const genero = (generoForcado || matrizObterGeneroAtual()).toLowerCase();
-    window.generoMatrizAtual = genero;
-
-    if (genero === "feminino" && window.textosFemininoMatriz) {
-        window.textosMatrizAtivos = window.textosFemininoMatriz;
-    } else if (genero === "masculino" && window.textosMasculinoMatriz) {
-        window.textosMatrizAtivos = window.textosMasculinoMatriz;
-    }
-
-    const arquivoDesejado = genero === "feminino"
-        ? "textosfemininoMatriz.js"
-        : "textosmatriz.js";
-
-    const jaTemBases =
-        typeof window.textosSintese !== "undefined" &&
-        typeof window.introsPiramides !== "undefined";
-
-    if (!jaTemBases || window.arquivoMatrizCarregado !== arquivoDesejado) {
-        try {
-            await matrizCarregarScriptGenero(arquivoDesejado);
-            window.arquivoMatrizCarregado = arquivoDesejado;
-        } catch (e) {
-            console.warn("Aviso ao carregar textos de gênero da Matriz:", e.message);
-        }
-    }
-
-    return genero;
-}
-
-function matrizValorLetra(ch) {
-    const limpo = (ch || "")
-        .toUpperCase()
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "");
-    return matrizMapa[limpo] || 0;
-}
+const matrizMapa = {
+    A: 1, J: 1, S: 1,
+    B: 2, K: 2, T: 2,
+    C: 3, L: 3, U: 3, Ç: 3,
+    D: 4, M: 4, V: 4,
+    E: 5, N: 5, W: 5,
+    F: 6, O: 6, X: 6,
+    G: 7, P: 7, Y: 7,
+    H: 8, Q: 8, Z: 8,
+    I: 9, R: 9
+};
 
 function matrizReduzir(n) {
     let x = Number(n) || 0;
+    if (!x) return 0;
     while (x > 9) {
-        x = String(x).split("").reduce((acc, d) => acc + Number(d), 0);
+        x = String(x).split("").reduce((acc, d) => acc + parseInt(d, 10), 0);
     }
     return x;
+}
+
+function matrizValorLetra(letra) {
+    if (!letra || letra === " ") return 0;
+    const base = letra.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toUpperCase();
+    return matrizReduzir(matrizMapa[base] ?? 0);
+}
+
+function aplicarFiltroTextoMatriz(texto, nomeFallback = "") {
+    if (!texto || typeof texto !== "string") return "";
+    const social = document.getElementById("nomeSocial")?.value.trim() || "";
+    const completo = document.getElementById("nome")?.value.trim() || nomeFallback.trim();
+    const pNome = (social || completo || "MASCULINO-FEMININO-NEUTRO").split(/\s+/)[0];
+    return texto.replace(/MASCULINO-FEMININO-NEUTRO/gi, `<strong>${pNome}</strong>`);
 }
 
 function matrizNomeNumeros(nome) {
@@ -5590,255 +5243,93 @@ function matrizNomeNumeros(nome) {
         .replace(/\s+/g, "")
         .split("")
         .map(matrizValorLetra)
-        .filter((v) => v > 0);
+        .filter(v => v > 0);
 }
 
 function matrizPiramide(base) {
-    const pir = [];
-    if (!Array.isArray(base) || base.length === 0) return pir;
-    pir.push([...base]);
-
-    while (pir[pir.length - 1].length > 1) {
-        const atual = pir[pir.length - 1];
-        const prox = [];
-        for (let i = 0; i < atual.length - 1; i++) {
-            prox.push(matrizReduzir(atual[i] + atual[i + 1]));
+    if (!Array.isArray(base) || !base.length) return [];
+    let b = [...base];
+    const linhas = [b];
+    while (b.length > 1) {
+        const nova = [];
+        for (let i = 0; i < b.length - 1; i++) {
+            nova.push(matrizReduzir(b[i] + b[i + 1]));
         }
-        pir.push(prox);
+        linhas.push(nova);
+        b = nova;
     }
-    return pir;
+    return linhas;
 }
 
-function matrizPiramidePessoal(base, dia = 1) {
-    const deslocado = base.map((n) => matrizReduzir(n + (Number(dia) || 0)));
-    return matrizPiramide(deslocado);
+function matrizTopo(base = []) {
+    const arcanos = [];
+    for (let i = 0; i < base.length - 1; i++) {
+        arcanos.push(parseInt(`${base[i]}${base[i + 1]}`, 10));
+    }
+    return arcanos;
 }
 
-function matrizPiramideSocial(base, mes = 1) {
-    const deslocado = base.map((n) => matrizReduzir(n + (Number(mes) || 0)));
-    return matrizPiramide(deslocado);
+function matrizPiramidePessoal(baseNome, dia) {
+    return matrizPiramide(baseNome.map(n => matrizReduzir(n + matrizReduzir(dia))));
 }
 
-function matrizPiramideDestino(base, dia = 1, mes = 1) {
-    const soma = (Number(dia) || 0) + (Number(mes) || 0);
-    const deslocado = base.map((n) => matrizReduzir(n + soma));
-    return matrizPiramide(deslocado);
+function matrizPiramideSocial(baseNome, mes) {
+    return matrizPiramide(baseNome.map(n => matrizReduzir(n + matrizReduzir(mes))));
 }
 
-function matrizTopo(linhaBase = []) {
-    return linhaBase.map((n) => matrizReduzir(n));
+function matrizPiramideDestino(baseNome, dia, mes) {
+    return matrizPiramide(baseNome.map(n => matrizReduzir(n + matrizReduzir(matrizReduzir(dia) + matrizReduzir(mes)))));
 }
 
-function matrizGerarPlayerYouTube(videoId) {
-    if (!videoId) return "";
-    return `
-    <div class="video-matriz" style="margin: 16px 0; text-align: center;">
-        <iframe width="560" height="315"
-                src="https://www.youtube.com/embed/${videoId}"
-                title="Player da Matriz"
-                frameborder="0"
-                allowfullscreen
-                style="max-width: 100%; border-radius: 10px;"></iframe>
-    </div>`;
+function matrizObterGeneroAtual() {
+    const val = (document.getElementById("generoTexto")?.value || "masculino").toLowerCase().trim();
+    return val.startsWith("f") ? "feminino" : "masculino";
 }
 
-function montarConteudoMatrizComIntros({
-    nome,
-    mVida,
-    mPes,
-    mSoc,
-    mDes,
-    crono,
-    topoV,
-    bancoSintese,
-    textosVida,
-    textosPessoal,
-    textosSocial,
-    textosDestino,
-    explicacoes = {},
-    resultadoPotencia = {},
-    introsPiramides = {}
-}) {
-    const vTopo = mVida[mVida.length - 1][0];
-    const pTopo = mPes[mPes.length - 1][0];
-    const sTopo = mSoc[mSoc.length - 1][0];
-    const dTopo = mDes[mDes.length - 1][0];
+function carregarScriptGeneroEstudo(genero, callback) {
+    const arquivo = genero === "feminino" ? "textosfemininoMatriz.js" : "textosmatriz.js";
+    const tag = document.getElementById("script-textos-dinamico");
 
-    const htmlSintese = (typeof window.gerarSinteseFinal === "function")
-        ? window.gerarSinteseFinal(vTopo, pTopo, sTopo, dTopo, bancoSintese || {})
-        : "";
-
-    const introRegentes = `
-        <div class="separador-luxo"><div class="caixa-interna"><h2>As 4 Matrizes &amp; Regentes 🔱</h2></div></div>
-        <div class="page evitar-corte" style="padding: 20px 0;">
-            <div class="texto-res" style="font-size: 17px; line-height: 1.7; color: #333; text-align: justify;">
-                A <b>Matriz da Vida</b> indica o impacto factual; a <b>Pessoal</b>, o sentimento interno; a <b>Social</b>, a pressão do meio; e a <b>Destino</b>, as tendências de influência.
-            </div>
-        </div>`;
-
-    const htmlMatrizes = (typeof window.montarSecaoMatriz === "function")
-        ? [
-            window.montarSecaoMatriz("VIDA", mVida, textosVida, explicacoes.principal, resultadoPotencia.principal, introsPiramides?.vida?.intro, introsPiramides?.vida?.regente, nome),
-            window.montarSecaoMatriz("PESSOAL", mPes, textosPessoal, explicacoes.pessoal, resultadoPotencia.pessoal, introsPiramides?.pessoal?.intro, introsPiramides?.pessoal?.regente, nome),
-            window.montarSecaoMatriz("SOCIAL", mSoc, textosSocial, explicacoes.social, resultadoPotencia.social, introsPiramides?.social?.intro, introsPiramides?.social?.regente, nome),
-            window.montarSecaoMatriz("DESTINO", mDes, textosDestino, explicacoes.destino, resultadoPotencia.destino, introsPiramides?.destino?.intro, introsPiramides?.destino?.regente, nome)
-          ].join("")
-        : "";
-
-    const htmlEspDados = (typeof window.extrairEspeciaisSincronizadas === "function")
-        ? window.extrairEspeciaisSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV)
-        : "";
-
-    const blocoEspeciais = `
-        <div class="separador-luxo"><div class="caixa-interna"><h2>Sequências Especiais ⭐</h2></div></div>
-        <div class="page evitar-corte" style="padding: 20px 0;">
-            <div class="intro-secao-especial" style="background:#fff;border:1px solid #e6d5a8;border-radius:15px;padding:30px;line-height:1.7;color:#444;text-align:justify;">
-                <p>As <b>Sequências Especiais</b> funcionam como janelas de oportunidade complementares, cuja leitura depende da interação entre a Matriz da Vida e os demais pilares.</p>
-            </div>
-        </div>
-        <section class="page">${htmlEspDados}</section>`;
-
-    const htmlNegDados = (typeof window.extrairNegativasSincronizadas === "function")
-        ? window.extrairNegativasSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV)
-        : "";
-
-    const blocoNegativas = `
-        <div class="separador-luxo"><div class="caixa-interna"><h2>Vulnerabilidades e Bloqueios ⚠️</h2></div></div>
-        <div class="page evitar-corte" style="padding: 20px 0;">
-            <div class="intro-secao-vulnerabilidade" style="background:#fff;border:1px solid #f5c2c2;border-radius:15px;padding:30px;line-height:1.7;color:#444;text-align:justify;">
-                <p>As <b>Sequências de Bloqueios</b> apontam pontos de resistência; sua intensidade muda conforme nascem na Vida, no Pessoal, no Social ou no Destino.</p>
-            </div>
-        </div>
-        <section class="page">${htmlNegDados}</section>`;
-
-    const htmlFinDados = (typeof window.extrairFinanceiroSincronizado === "function")
-        ? window.extrairFinanceiroSincronizado(mVida, mPes, mSoc, mDes, crono, topoV)
-        : "";
-
-    const blocoFinanceiro = htmlFinDados ? `
-        <div class="separador-luxo"><div class="caixa-interna"><h2>Fluxos Financeiros 💰</h2></div></div>
-        <div class="page evitar-corte" style="padding: 20px 0;">
-            <div class="intro-secao-financeira" style="background:#fff;border:1px solid #c8e6c9;border-radius:15px;padding:30px;line-height:1.7;color:#444;text-align:justify;">
-                <p>O potencial financeiro reflete a sincronia entre as matrizes e exige atenção a bloqueios próximos que possam drenar ganhos.</p>
-            </div>
-        </div>
-        <section class="page">${htmlFinDados}</section>` : "";
-
-    const htmlLoopDados = (typeof window.gerarLoopIntegrado === "function")
-        ? window.gerarLoopIntegrado(mVida, mPes, mSoc, mDes, crono)
-        : "";
-
-    const blocoPotencias = `
-        <div class="separador-luxo"><div class="caixa-interna"><h2>Ciclos de Potências Numéricas ✡︎</h2></div></div>
-        <div class="page evitar-corte" style="padding: 20px 0;">
-            <div class="intro-secao-premium" style="background:#fff;border:1px solid #e6d5a8;border-radius:12px;padding:30px;line-height:1.7;color:#333;text-align:justify;">
-                <p>A <b>Sinfonia das Quatro Matrizes</b> mostra quando há influência direta sobre a Matriz da Vida ou quando cada campo exige um ritmo próprio.</p>
-            </div>
-        </div>
-        <section class="page">${htmlLoopDados}</section>`;
-
-    return [
-        htmlSintese,
-        introRegentes,
-        htmlMatrizes,
-        blocoEspeciais,
-        blocoNegativas,
-        blocoFinanceiro,
-        blocoPotencias
-    ].join("");
-}
-
-function montarBlocoMatrizCompletoNoEstudo(params = {}) {
-    const {
-        nomeRaw = "",
-        mVida,
-        mPes,
-        mSoc,
-        mDes,
-        crono,
-        topoV
-    } = params;
-
-    if (!mVida || !mPes || !mSoc || !mDes || !crono || !topoV) {
-        return `
-        <div class="page evitar-corte" style="padding: 25px; text-align: center;">
-            <p style="color:#b91c1c; font-weight:bold;">
-                Aguardando dados da Matriz (${matrizObterGeneroAtual()}). Use matrizGerar("resultado-matriz-estudo").
-            </p>
-        </div>`;
+    if (tag && tag.dataset.generoMatriz === genero) {
+        if (typeof callback === "function") callback();
+        return;
     }
 
-    const origemTextos = window.textosMatrizAtivos || window;
-    const bancoSintese = origemTextos.textosSintese || window.textosSintese || {};
-    const introsPiramides = origemTextos.introsPiramides || window.introsPiramides || {
-        vida: { intro: "", regente: "" },
-        pessoal: { intro: "", regente: "" },
-        social: { intro: "", regente: "" },
-        destino: { intro: "", regente: "" }
-    };
+    const novo = document.createElement("script");
+    novo.id = "script-textos-dinamico";
+    novo.dataset.generoMatriz = genero;
+    novo.src = `${arquivo}?v=${Date.now()}`;
+    novo.onload = () => { if (typeof callback === "function") callback(); };
+    novo.onerror = () => { if (typeof callback === "function") callback(); };
 
-    const conteudo = montarConteudoMatrizComIntros({
-        nome: nomeRaw,
-        mVida,
-        mPes,
-        mSoc,
-        mDes,
-        crono,
-        topoV,
-        bancoSintese,
-        textosVida: origemTextos.textosVida || window.textosVida,
-        textosPessoal: origemTextos.textosPessoal || window.textosPessoal,
-        textosSocial: origemTextos.textosSocial || window.textosSocial,
-        textosDestino: origemTextos.textosDestino || window.textosDestino,
-        explicacoes: origemTextos.explicacoes || window.explicacoes || {},
-        resultadoPotencia: origemTextos.resultadoPotencia || window.resultadoPotencia || {},
-        introsPiramides
-    });
-
-    return `
-    <div id="matriz-completa-integrada" data-genero="${matrizObterGeneroAtual()}" data-isolado="matriz" style="width:100%;">
-        ${conteudo}
-    </div>`;
+    if (tag) tag.replaceWith(novo);
+    else document.body.appendChild(novo);
 }
 
 function matrizGerar(alvoId = "resultado-matriz-estudo") {
-    const idIsolado = (alvoId === "resultado" || !alvoId)
-        ? "resultado-matriz-estudo"
-        : alvoId;
-
-    const destino = document.getElementById(idIsolado);
+    const destino = document.getElementById(alvoId);
     if (!destino) return;
 
-    const nomeEl = document.getElementById("nome");
-    const dataEl = document.getElementById("data");
-    const nomeAtual = (typeof nomeRaw !== "undefined" && nomeRaw)
-        ? nomeRaw
-        : (nomeEl ? nomeEl.value.trim() : "");
-    const dataAtual = (typeof dataRaw !== "undefined" && dataRaw)
-        ? dataRaw
-        : (dataEl ? dataEl.value.trim() : "");
+    const nome = document.getElementById("nome")?.value.trim() || "";
+    const dataInput = document.getElementById("data")?.value.trim() || "";
+    if (!nome || dataInput.length < 10) return;
 
-    const base = matrizNomeNumeros(nomeAtual);
-    if (!base.length) return;
-
-    const partes = dataAtual.includes("-")
-        ? dataAtual.split("-").reverse()
-        : dataAtual.split("/");
+    const partes = dataInput.split("/");
     const dia = parseInt(partes[0], 10) || 1;
     const mes = parseInt(partes[1], 10) || 1;
     const ano = parseInt(partes[2], 10) || 1990;
     const dataISO = `${ano}-${String(mes).padStart(2, "0")}-${String(dia).padStart(2, "0")}`;
+
+    const base = matrizNomeNumeros(nome);
+    if (!base.length) return;
 
     const mVida = matrizPiramide(base);
     const mPes  = matrizPiramidePessoal(base, dia);
     const mSoc  = matrizPiramideSocial(base, mes);
     const mDes  = matrizPiramideDestino(base, dia, mes);
     const topoV = matrizTopo(mVida[0]);
-    const crono = (typeof window.gerarCronogramaMestre === "function")
-        ? window.gerarCronogramaMestre(topoV, dataISO)
-        : [];
 
-    const funcoesObrigatorias = [
+    const obrigatorias = [
         "gerarCronogramaMestre",
         "gerarSinteseFinal",
         "montarSecaoMatriz",
@@ -5847,149 +5338,53 @@ function matrizGerar(alvoId = "resultado-matriz-estudo") {
         "extrairFinanceiroSincronizado",
         "gerarLoopIntegrado"
     ];
-
-    const faltando = funcoesObrigatorias.filter((fn) => typeof window[fn] !== "function");
-
+    const faltando = obrigatorias.filter(fn => typeof window[fn] !== "function");
     if (faltando.length) {
-        destino.dataset.isolado = "matriz";
-        destino.innerHTML = `
-            <div class="page evitar-corte" style="padding:24px;border:2px solid #b91c1c;border-radius:12px;background:#fff5f5;color:#7f1d1d;">
-                <h3 style="margin-top:0;">Funções da Matriz não carregadas no Estudo</h3>
-                <p style="margin-bottom:10px;">Inclua o script da Matriz (onde essas funções moram) <strong>antes</strong> de <code>gerar()</code>:</p>
-                <ul style="margin:0;padding-left:20px;">
-                    ${faltando.map((nomeFn) => `<li><code>${nomeFn}</code></li>`).join("")}
-                </ul>
-            </div>`;
+        destino.innerHTML = `<p style="color:#b91c1c;font-weight:bold;">Faltando no motor: ${faltando.join(", ")}</p>`;
         return;
     }
 
-    const origemTextos = window.textosMatrizAtivos || window;
-    const bancoSintese = origemTextos.textosSintese || window.textosSintese || {};
-    const introsPiramides = origemTextos.introsPiramides || window.introsPiramides || {};
-    const textosVida = origemTextos.textosVida || window.textosVida;
-    const textosPessoal = origemTextos.textosPessoal || window.textosPessoal;
-    const textosSocial = origemTextos.textosSocial || window.textosSocial;
-    const textosDestino = origemTextos.textosDestino || window.textosDestino;
-    const explicacoesObj = origemTextos.explicacoes || window.explicacoes || {};
-    const resultadoPotenciaObj = origemTextos.resultadoPotencia || window.resultadoPotencia || {};
+    const crono = window.gerarCronogramaMestre(topoV, dataISO);
+    const vTopo = mVida.at(-1)[0];
+    const pTopo = mPes.at(-1)[0];
+    const sTopo = mSoc.at(-1)[0];
+    const dTopo = mDes.at(-1)[0];
 
-    console.table({
-        alvo: idIsolado,
-        genero: matrizObterGeneroAtual(),
-        textosSintese: typeof bancoSintese,
-        introsPiramides: typeof introsPiramides,
-        textosVida: typeof textosVida,
-        gerarSinteseFinal: typeof window.gerarSinteseFinal,
-        montarSecaoMatriz: typeof window.montarSecaoMatriz,
-        extrairEspeciais: typeof window.extrairEspeciaisSincronizadas,
-        extrairNegativas: typeof window.extrairNegativasSincronizadas,
-        extrairFinanceiro: typeof window.extrairFinanceiroSincronizado,
-        gerarLoopIntegrado: typeof window.gerarLoopIntegrado,
-        cronoLen: crono.length,
-        mVidaLen: mVida.length
+    const htmlSintese = window.gerarSinteseFinal(vTopo, pTopo, sTopo, dTopo, window.textosSintese || {});
+    const htmlLoop    = window.gerarLoopIntegrado(mVida, mPes, mSoc, mDes, crono);
+    const htmlFin     = window.extrairFinanceiroSincronizado(mVida, mPes, mSoc, mDes, crono, topoV);
+    const htmlEsp     = window.extrairEspeciaisSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV);
+    const htmlNeg     = window.extrairNegativasSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV);
+
+    destino.innerHTML = htmlSintese + htmlLoop + htmlFin + htmlEsp + htmlNeg;
+}
+
+function verificarGeneroEGerar() {
+    const genero = matrizObterGeneroAtual();
+    carregarScriptGeneroEstudo(genero, () => {
+        if (typeof gerarMapaCompleto === "function") gerarMapaCompleto(genero);
+        matrizGerar("resultado-matriz-estudo");
     });
-
-    const conteudoMatriz = montarConteudoMatrizComIntros({
-        nome: nomeAtual,
-        mVida,
-        mPes,
-        mSoc,
-        mDes,
-        crono,
-        topoV,
-        bancoSintese,
-        textosVida,
-        textosPessoal,
-        textosSocial,
-        textosDestino,
-        explicacoes: explicacoesObj,
-        resultadoPotencia: resultadoPotenciaObj,
-        introsPiramides
-    });
-
-    destino.dataset.isolado = "matriz";
-    destino.dataset.genero = matrizObterGeneroAtual();
-    destino.innerHTML = `<div class="matriz-isolada-wrapper">${conteudoMatriz}</div>`;
 }
 
-async function matrizVerificarGeneroEGerar(alvoId = "resultado-matriz-estudo") {
-    await matrizGarantirTextosGenero();
-    matrizGerar(alvoId);
-}
-
-function abrirMatrizNoEstudo(forcarRegerar = false) {
-    const alvoId = "resultado-matriz-estudo";
-
-    if (typeof abrirAba === "function") {
-        abrirAba("aba-matriz");
-    } else if (typeof conectarAbaMatrizEstudo === "function") {
-        conectarAbaMatrizEstudo(forcarRegerar);
-        return;
-    }
-
-    const container = document.getElementById(alvoId);
-    if (!container) return;
-
-    const precisaGerar = forcarRegerar || container.innerHTML.trim().length === 0;
-    if (!precisaGerar) return;
-
-    matrizVerificarGeneroEGerar(alvoId);
-}
-
-function carregarTextosEstudoSeguro(arquivoAlvo, callback) {
-    const antigo = document.getElementById("script-textos-estudo");
-    if (antigo) antigo.remove();
-
-    const frame = document.createElement("iframe");
-    frame.id = "frame-textos-estudo";
-    frame.style.display = "none";
-    document.body.appendChild(frame);
-
-    frame.onload = () => {
-        try {
-            const win = frame.contentWindow;
-            if (win) {
-                if (typeof win.textos !== "undefined") {
-                    window.textos = win.textos;
-                    globalThis.textos = win.textos;
-                }
-                if (typeof win.resultadoPotencia !== "undefined") {
-                    window.resultadoPotencia = win.resultadoPotencia;
-                    globalThis.resultadoPotencia = win.resultadoPotencia;
-                }
-            }
-
-            if (typeof window.textos === "undefined") {
-                console.error("textos não foi definido após carregar:", arquivoAlvo);
-                return;
-            }
-
-            if (typeof callback === "function") callback();
-        } catch (err) {
-            console.error("Erro ao isolar textos do Estudo:", err);
-        } finally {
-            setTimeout(() => frame.remove(), 200);
-        }
+if (typeof window.desembaralharID === "undefined") {
+    window.desembaralharID = function (id) {
+        if (!id || typeof id !== "string") return null;
+        const s = id.trim();
+        if (!s) return null;
+        if (s.length === 11 && !s.includes("=")) return s;
+        try { return atob(s); } catch { return s; }
     };
-
-    frame.src = `${arquivoAlvo}?v=${Date.now()}`;
 }
 
-[
-    "gerarCronogramaMestre",
-    "gerarSinteseFinal",
-    "montarSecaoMatriz",
-    "extrairEspeciaisSincronizadas",
-    "extrairNegativasSincronizadas",
-    "extrairFinanceiroSincronizado",
-    "gerarLoopIntegrado"
-].forEach((nomeFn) => {
-    if (typeof globalThis[nomeFn] === "function") {
-        window[nomeFn] = globalThis[nomeFn];
-    }
-});
+function calcularValorLetra(letra) {
+    const base = letra.normalize("NFD")[0].toUpperCase();
+    return (typeof tabela !== "undefined" ? tabela[base] : 0) || 0;
+}
 
 
+
+    
         
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
