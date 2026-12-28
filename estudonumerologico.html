@@ -1103,7 +1103,7 @@ const gruposPlanos = {
 };
 
 const coresPlanos = { fisico: "#ff4d4d", mental: "#4da6ff", emocional: "#33cc66", intuitivo: "#ffd633" };
-
+let generoAtual = "masculino"; // Valor padrão
                 const mapaMatriz = { 
             A:1, J:1, S:1, 
             B:2, K:2, T:2, 
@@ -1115,7 +1115,30 @@ const coresPlanos = { fisico: "#ff4d4d", mental: "#4da6ff", emocional: "#33cc66"
             H:8, Q:8, Z:8, 
             I:9, R:9 
         };
-let generoAtual = "masculino"; // Valor padrão
+
+
+    function valorLetraMatriz(letra) {
+    if (!letra || letra === " ") return 0;
+    if (typeof matrizValorLetra === "function") return matrizValorLetra(letra);
+
+    const base = letra
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .toUpperCase();
+
+    const tabelaBase =
+        (typeof mapaMatriz !== "undefined" && mapaMatriz) ||
+        (typeof MAPA_LETRAS !== "undefined" && MAPA_LETRAS) ||
+        {};
+
+    const valor = tabelaBase[base] ?? 0;
+    if (!valor) return 0;
+
+    return typeof reduzirPuro === "function"
+        ? reduzirPuro(valor)
+        : matrizReduzir(valor);
+}
+
 
 
 
