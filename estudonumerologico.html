@@ -1597,11 +1597,7 @@ input[type="text"], select {
 
 
 
-    <nav class="menu-modulos-topo" aria-label="Outros módulos do estudo">
-  <a href="./plano_de_expressao.html" class="btn-modulo-topo">Plano de Expressão</a>
-  <a href="./harmoniaconjugal.html" class="btn-modulo-topo">Harmonia Conjugal</a>
-  <a href="./matrizpiramide.html" class="btn-modulo-topo">Matriz Pirâmide</a>
-</nav>
+
 
          <h1>Estudo Numerológico</h1>
     <select id="generoTexto">
@@ -6187,6 +6183,17 @@ let html = `
     </button>
 </div>
 
+<div class="no-print" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 810px; margin: -40px auto 40px;">
+    <a href="./plano_de_expressao.html" style="padding: 12px 18px; background: #161b22; color: #d4af37; border: 1px solid #d4af37; border-radius: 8px; text-decoration: none; font-weight: bold;">
+        Plano de Expressão
+    </a>
+    <a href="./harmoniaconjugal.html" style="padding: 12px 18px; background: #161b22; color: #d4af37; border: 1px solid #d4af37; border-radius: 8px; text-decoration: none; font-weight: bold;">
+        Harmonia Conjugal
+    </a>
+    <a href="./matrizpiramide.html" style="padding: 12px 18px; background: #161b22; color: #d4af37; border: 1px solid #d4af37; border-radius: 8px; text-decoration: none; font-weight: bold;">
+        Matriz Pirâmide
+    </a>
+</div>
 
 <div class="no-print" style="position: fixed; top: 10px; left: 10px; z-index: 9999; text-align: center;">
     <button onclick="location.reload()" style="background: #d62600; color: white; border: 2px solid white; border-radius: 50%; width: 45px; height: 45px; cursor: pointer; font-weight: bold; font-size: 18px; box-shadow: 0 0 10px rgba(0,0,0,0.5);">
@@ -9799,23 +9806,7 @@ function salvarTravaPerfil() {
 </script>
 
 
-        <script>
-  document.querySelectorAll('.menu-modulos-topo a').forEach((link) => {
-    link.addEventListener('click', (e) => {
-      const nome = document.getElementById('nome')?.value.trim() || '';
-      const data = document.getElementById('data')?.value.trim() || '';
-      const genero = document.getElementById('generoTexto')?.value || '';
-      const url = new URL(link.getAttribute('href'), window.location.href);
 
-      if (nome) url.searchParams.set('nome', nome);
-      if (data) url.searchParams.set('data', data);
-      if (genero) url.searchParams.set('genero', genero);
-
-      e.preventDefault();
-      window.location.href = url.toString();
-    });
-  });
-</script>
         
 </body>
 
