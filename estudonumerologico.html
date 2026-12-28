@@ -5733,7 +5733,59 @@ function matrizGerar(alvoId = "resultado-matriz-estudo") {
         crono,
         topoV
     });
-}        
+}   
+
+
+
+
+
+
+function carregarTextosEstudoSeguro(arquivoAlvo, callback) {
+    const antigo = document.getElementById("script-textos-estudo");
+    if (antigo) antigo.remove();
+
+    const frame = document.createElement("iframe");
+    frame.id = "frame-textos-estudo";
+    frame.style.display = "none";
+    document.body.appendChild(frame);
+
+    frame.onload = () => {
+        try {
+            const win = frame.contentWindow;
+            if (win) {
+                if (typeof win.textos !== "undefined") {
+                    window.textos = win.textos;
+                    globalThis.textos = win.textos;
+                }
+                if (typeof win.resultadoPotencia !== "undefined") {
+                    window.resultadoPotencia = win.resultadoPotencia;
+                    globalThis.resultadoPotencia = win.resultadoPotencia;
+                }
+            }
+
+            if (typeof window.textos === "undefined") {
+                console.error("textos não foi definido após carregar:", arquivoAlvo);
+                return;
+            }
+
+            if (typeof callback === "function") callback();
+        } catch (err) {
+            console.error("Erro ao isolar textos do Estudo:", err);
+        } finally {
+            setTimeout(() => frame.remove(), 200);
+        }
+    };
+
+    frame.src = `${arquivoAlvo}?v=${Date.now()}`;
+}
+
+
+
+
+
+
+
+        
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
     
