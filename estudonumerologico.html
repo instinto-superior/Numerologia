@@ -5419,7 +5419,12 @@ if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
     
     const nomeRaw = document.getElementById("nome").value.trim();
     const dataRaw = document.getElementById("data").value; // Agora vem como DD/MM/AAAA
-
+const textos =
+    (typeof globalThis.textos !== "undefined" && globalThis.textos) ||
+    window.textosEstudo ||
+    window.textosNumerologicos ||
+    window.textosMatrizAtivos ||
+    {};
     if (!nomeRaw || !dataRaw) return alert("Por favor, preencha todos os dados.");
 
     // 1. CAPTURA DO TEXTO DIGITADO (Lógica para DD/MM/AAAA)
