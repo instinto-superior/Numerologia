@@ -1539,44 +1539,74 @@ input[type="text"], select {
 
 
 
-.menu-modulos-topo {
+.card-upsell-modulo {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
-  gap: 10px;
-  padding: 12px 16px;
-  margin: 0 0 18px 0;
-  background: #0f172a;
-  border: 1px solid #334155;
-  border-radius: 10px;
+  justify-content: space-between;
+  gap: 14px;
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 16px 18px;
+  background: linear-gradient(135deg, #11161f 0%, #1b2230 100%);
+  border: 1px solid rgba(212, 175, 55, 0.7);
+  border-left: 4px solid #d4af37;
+  border-radius: 12px;
+  color: #f8fafc;
   box-sizing: border-box;
-  width: 100%;
 }
 
-.btn-modulo-topo {
+.card-upsell-texto {
+  flex: 1 1 320px;
+}
+
+.card-upsell-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  margin-bottom: 6px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #0f172a;
+  background: #d4af37;
+  border-radius: 999px;
+}
+
+.card-upsell-titulo {
+  margin: 0 0 4px 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.card-upsell-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #cbd5e1;
+}
+
+.card-upsell-cta {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 10px 16px;
-  background: #1e293b;
-  color: #f8fafc;
-  border: 1px solid #475569;
-  border-radius: 8px;
-  text-decoration: none;
+  padding: 11px 16px;
+  background: #d4af37;
+  color: #0f172a;
   font-size: 13px;
-  font-weight: 600;
-  line-height: 1;
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: 8px;
   white-space: nowrap;
 }
 
-.btn-modulo-topo:hover {
-  background: #334155;
-  border-color: #94a3b8;
+.card-upsell-cta:hover {
+  background: #eab308;
 }
 
 @media print {
-  .menu-modulos-topo {
+  .card-upsell-modulo {
     display: none !important;
   }
 }
@@ -1593,9 +1623,17 @@ input[type="text"], select {
 
     
 <div class="container">
+    <button type="button" id="btnVideo" class="btn-video-toggle">
+        <span>🎥 Assistir Vídeo Introdutório</span>
+        <i class="seta">▼</i>
+    </button>
 
-
-
+    <div id="wrapperVideo" class="video-wrapper" style="display: none; margin-top: 10px;">
+        <video id="videoExplicativo" width="100%" controls poster="https://hemricciinstintosuperior-rcci.github.io/Trabalho_venda_Numerologia/INSTINTOFOTOO.png">
+            <source src="https://hemricciinstintosuperior-rcci.github.io/Trabalho_venda_Numerologia/introducao.mp4" type="video/mp4">
+            Seu navegador não suporta vídeos.
+        </video>
+    </div>
 
 
 
@@ -1612,7 +1650,7 @@ input[type="text"], select {
          <input type="text" id="nomeCasado" placeholder="NOME COMPLETO DE CASADO(A) (SE HOUVER ADIÇÃO DE SOBRENOME)">
          <input type="text" id="input_nova_assinatura" placeholder="DIGITE SUA ASSINATURA OU FAÇA UMA NOVA">
     
-
+    
     <!-- NOVO CAMPO DE SELEÇÃO DE TEXTO ADICIONADO AQUI -->
 
     
@@ -5448,7 +5486,7 @@ videosMomento.push(
                 }
             }
 
-// 5. Potências Numéricas (apenas atual + próximas 2 = 3 ciclos)
+            // 5. Potências Numéricas (linear, repetindo com idade, tempo e datas)
             videosMatriz.push({
                 titulo: "Clipe - Potências Numéricas",
                 videoIDDireto: resolverIDVideoMomento("z1nW3rmNeEI")
@@ -5468,17 +5506,7 @@ videosMomento.push(
                 const anoPot = parseInt(partesPot[2], 10);
                 const dtNasciPot = new Date(anoPot, mesPot - 1, diaPot);
 
-                const hojePot = new Date();
-                let idadeCronPot = hojePot.getFullYear() - dtNasciPot.getFullYear();
-                const aindaNaoFezAniversario = (
-                    hojePot.getMonth() < dtNasciPot.getMonth() ||
-                    (hojePot.getMonth() === dtNasciPot.getMonth() && hojePot.getDate() < dtNasciPot.getDate())
-                );
-                if (aindaNaoFezAniversario) idadeCronPot--;
-
                 const potenciasTopoLista = topo(piramide[0]) || [];
-                const ciclosPotVideos = [];
-                let indiceAtualPot = -1;
                 let idadeAcum = 0;
                 let idxLoop = 0;
 
@@ -5488,51 +5516,29 @@ videosMomento.push(
 
                     const idadeIni = idadeAcum;
                     const idadeFim = idadeAcum + duracaoAnos;
-                    const ativaAgora = (idadeCronPot >= idadeIni && idadeCronPot < idadeFim);
 
                     const dtIniPot = new Date(dtNasciPot.getFullYear() + idadeIni, dtNasciPot.getMonth(), dtNasciPot.getDate());
                     const dtFimPot = new Date(dtNasciPot.getFullYear() + idadeFim, dtNasciPot.getMonth(), dtNasciPot.getDate());
 
-                    ciclosPotVideos.push({
-                        p,
-                        duracaoAnos,
-                        idadeIni,
-                        idadeFim,
-                        dtIniPot,
-                        dtFimPot,
-                        ativaAgora
-                    });
-
-                    if (ativaAgora && indiceAtualPot === -1) {
-                        indiceAtualPot = ciclosPotVideos.length - 1;
-                    }
-
-                    idadeAcum = idadeFim;
-                    idxLoop++;
-                }
-
-                if (indiceAtualPot === -1 && ciclosPotVideos.length > 0) {
-                    indiceAtualPot = ciclosPotVideos.length - 1;
-                }
-
-                const rotulosVideosPot = ["Atual", "Próxima", "3ª"];
-                const tresPotVideos = ciclosPotVideos.slice(indiceAtualPot, indiceAtualPot + 3);
-
-                tresPotVideos.forEach((ciclo, idx) => {
-                    const { p, duracaoAnos, idadeIni, idadeFim, dtIniPot, dtFimPot, ativaAgora } = ciclo;
                     const dadoPot = (typeof textos !== "undefined" && textos.Potencias) ? textos.Potencias[p] : null;
                     const rawPot = (typeof dadoPot === "object" && dadoPot !== null) ? dadoPot.videoID : null;
                     const idPot = resolverIDVideoMomento(rawPot);
 
                     if (idPot) {
-                        const marcacao = ativaAgora ? "Atual" : rotulosVideosPot[idx];
                         videosMatriz.push({
-                            titulo: `Potência ${p} (${marcacao}) — ${duracaoAnos} anos (dos ${idadeIni} aos ${idadeFim} anos: ${dtIniPot.toLocaleDateString("pt-BR")} até ${dtFimPot.toLocaleDateString("pt-BR")})`,
+                            titulo: `Potência ${p} — ${duracaoAnos} anos (dos ${idadeIni} aos ${idadeFim} anos: ${dtIniPot.toLocaleDateString("pt-BR")} até ${dtFimPot.toLocaleDateString("pt-BR")})`,
                             videoIDDireto: idPot
                         });
                     }
-                });
+
+                    idadeAcum = idadeFim;
+                    idxLoop++;
+                }
             }
+        }
+    } catch (errMatriz) {
+        console.warn("Aviso ao montar vídeos da Matriz:", errMatriz);
+    }
 
     const videosIntro = [
         { titulo: "Clipe - Potenciais do Momento", videoIDDireto: "S3dDSUkyUUtUTlU" },
@@ -5862,7 +5868,23 @@ function imprimirPDFMapa() {
     }, 1500);
 }
 
-        
+ function renderCardUpsellModulo({ badge, titulo, descricao, textoBotao, urlCompra, modulo }) {
+  const url = new URL(urlCompra, window.location.href);
+  if (modulo) url.searchParams.set("modulo", modulo);
+
+  return `
+    <aside class="card-upsell-modulo no-print" aria-label="${titulo}">
+      <div class="card-upsell-texto">
+        <span class="card-upsell-badge">${badge}</span>
+        <h4 class="card-upsell-titulo">${titulo}</h4>
+        <p class="card-upsell-desc">${descricao}</p>
+      </div>
+      <a class="card-upsell-cta" href="${url.toString()}" target="_blank" rel="noopener noreferrer">
+        ${textoBotao}
+      </a>
+    </aside>
+  `;
+}       
         
 function gerarMapaCompleto(generoAtual) {
 if (typeof salvarTravaPerfil === 'function' && !salvarTravaPerfil()) return;
@@ -6215,17 +6237,6 @@ let html = `
     </button>
 </div>
 
-<div class="no-print" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: 810px; margin: -40px auto 40px;">
-    <a href="./plano_de_expressao.html" style="padding: 12px 18px; background: #161b22; color: #d4af37; border: 1px solid #d4af37; border-radius: 8px; text-decoration: none; font-weight: bold;">
-        Plano de Expressão
-    </a>
-    <a href="./harmoniaconjugal.html" style="padding: 12px 18px; background: #161b22; color: #d4af37; border: 1px solid #d4af37; border-radius: 8px; text-decoration: none; font-weight: bold;">
-        Harmonia Conjugal
-    </a>
-    <a href="./matrizpiramide.html" style="padding: 12px 18px; background: #161b22; color: #d4af37; border: 1px solid #d4af37; border-radius: 8px; text-decoration: none; font-weight: bold;">
-        Matriz Pirâmide
-    </a>
-</div>
 
 <div class="no-print" style="position: fixed; top: 10px; left: 10px; z-index: 9999; text-align: center;">
     <button onclick="location.reload()" style="background: #d62600; color: white; border: 2px solid white; border-radius: 50%; width: 45px; height: 45px; cursor: pointer; font-weight: bold; font-size: 18px; box-shadow: 0 0 10px rgba(0,0,0,0.5);">
@@ -8463,7 +8474,14 @@ const resultadoMomentoCompleto = montarHtmlPlanosMomento(
     dadosNegativas.nums
 );
   
-    
+   renderCardUpsellModulo({
+  badge: "100 Anos • Completo",
+  titulo: "Quer o Plano de Expressão completo (100 anos)?",
+  descricao: "Acesse a linha do tempo completa de 100 anos com os ciclos naturais e de momento sem cortes.",
+  textoBotao: "Liberar Plano de Expressão",
+  urlCompra: "./index.html",
+  modulo: "plano_expressao"
+}) 
 // 2. Como o gráfico já está embutido no HTML da função, basta somar o resultado
 html += resultadoMomentoCompleto.html;
 
@@ -8526,7 +8544,16 @@ const videoRelBruto = (typeof dadosRelacionamento === 'object' && dadosRelaciona
     ? dadosRelacionamento.videoID 
     : null;
 const videoRel = window.desembaralharID(videoRelBruto);
-
+    
+renderCardUpsellModulo({
+  badge: "Módulo Completo",
+  titulo: "Quer a Harmonia Conjugal completa?",
+  descricao: "Desbloqueie a leitura completa de compatibilidade, sinergias e pontos de atrito entre os mapas.",
+  textoBotao: "Liberar Harmonia Conjugal",
+  urlCompra: "./index.html",
+  modulo: "harmonia_conjugal"
+})
+    
 tituloBonito = "Relacionamento"; 
 html += `
 <div class="separador-luxo">
@@ -8712,7 +8739,14 @@ html += `
         </p>
     </div>
 `;
-    
+    renderCardUpsellModulo({
+  badge: "Módulo Completo",
+  titulo: "Quer a Matriz completa (100 anos)?",
+  descricao: "Aqui você vê o recorte inicial; o acesso completo libera todas as transições e ciclos.",
+  textoBotao: "Liberar Matriz Completa",
+  urlCompra: "./index.html",
+  modulo: "matriz"
+})
 // --- FUNÇÃO AUXILIAR DE EMBARALHAMENTO (Algoritmo Fisher-Yates) ---
 function embaralharArray(array) {
     let copia = [...array];
@@ -9020,73 +9054,33 @@ let idadeAcumulada = 0;
 let indiceLoop = 0;
 
 // --- LOOP DAS POTÊNCIAS ATÉ 100 ANOS ---
-// --- LOOP DAS POTÊNCIAS: APENAS ATUAL + PRÓXIMAS 2 (TOTAL: 3) ---
-const ciclosGerados = [];
-let indiceAtual = -1;
-
 while (idadeAcumulada < 100) {
     const p = potenciasTopo[indiceLoop % potenciasTopo.length];
-    const duracaoAnos = parseInt(p.toString()[0], 10) || 1;
+    const duracaoAnos = parseInt(p.toString()[0]) || 1;
 
     const idadeInicio = idadeAcumulada;
     const idadeFim = idadeAcumulada + duracaoAnos;
-    const potenciaAtivaAgora = (idadeCronologica >= idadeInicio && idadeCronologica < idadeFim);
 
+    const potenciaAtivaAgora = (idadeCronologica >= idadeInicio && idadeCronologica < idadeFim);
+    
     const dataIniPot = new Date(dtNasci.getFullYear() + idadeInicio, dtNasci.getMonth(), dtNasci.getDate());
     const dataFimPot = new Date(dtNasci.getFullYear() + idadeFim, dtNasci.getMonth(), dtNasci.getDate());
 
-    ciclosGerados.push({
-        p,
-        idadeInicio,
-        idadeFim,
-        potenciaAtivaAgora,
-        dataIniPot,
-        dataFimPot
-    });
-
-    if (potenciaAtivaAgora && indiceAtual === -1) {
-        indiceAtual = ciclosGerados.length - 1;
-    }
-
-    idadeAcumulada = idadeFim;
-    indiceLoop++;
-}
-
-// Fallback de segurança caso idadeCronologica esteja fora da faixa (ex.: > 100)
-if (indiceAtual === -1) {
-    indiceAtual = Math.max(0, ciclosGerados.length - 1);
-}
-
-const tresPotencias = ciclosGerados.slice(indiceAtual, indiceAtual + 3);
-
-const rotulosPotencia = [
-    "POTÊNCIA ATUAL",
-    "PRÓXIMA POTÊNCIA",
-    "TERCEIRA POTÊNCIA"
-];
-
-tresPotencias.forEach((ciclo, idx) => {
-    const { p, idadeInicio, idadeFim, potenciaAtivaAgora, dataIniPot, dataFimPot } = ciclo;
-
     const dadoPotencia = (typeof textos !== 'undefined' && textos.Potencias) ? textos.Potencias[p] : null;
-    const textoParaExibir = (typeof dadoPotencia === 'object' && dadoPotencia !== null)
-        ? dadoPotencia.conteudo
+    const textoParaExibir = (typeof dadoPotencia === 'object' && dadoPotencia !== null) 
+        ? dadoPotencia.conteudo 
         : (dadoPotencia || "Vibração em análise.");
-
-    const videoParaExibirBruto = (typeof dadoPotencia === 'object' && dadoPotencia !== null)
-        ? dadoPotencia.videoID
+        
+    const videoParaExibirBruto = (typeof dadoPotencia === 'object' && dadoPotencia !== null) 
+        ? dadoPotencia.videoID 
         : null;
-    const videoParaExibir = (typeof window.desembaralharID === 'function')
-        ? window.desembaralharID(videoParaExibirBruto)
-        : videoParaExibirBruto;
-
-    const badgeTexto = potenciaAtivaAgora ? "ATIVO NESTE CICLO" : rotulosPotencia[idx];
+    const videoParaExibir = window.desembaralharID(videoParaExibirBruto);
 
     htmlPotenciasCalculadas += `
         <div class="bloco-potencia" style="${potenciaAtivaAgora ? 'border: 2px solid var(--gold); background: #fffcf0; padding: 15px; border-radius: 8px;' : 'border-bottom: 1px solid #eee; padding: 10px;'}">
-            <div style="display: flex; justify-content: space-between; align-items: center; gap: 10px;">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
                 <h2 style="color: #827108; font-size: 24px; margin: 0;">Potência ${p} ✡︎</h2>
-                <span style="background:var(--gold); color:black; font-size:11px; padding:3px 14px; border-radius:10px; font-weight:bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">${badgeTexto}</span>
+                ${potenciaAtivaAgora ? '<span style="background:var(--gold); color:black; font-size:10px; padding:2px 14px; border-radius:10px; font-weight:bold; box-shadow: 0 2px 4px rgba(0,0,0,0.1);">ATIVO NESTE CICLO</span>' : ''}
             </div>
 
             <div style="font-size: 20px; color: #827108; margin-top: 10px; font-weight: bold;">
@@ -9099,9 +9093,13 @@ tresPotencias.forEach((ciclo, idx) => {
 
             <div class="texto-res" style="${potenciaAtivaAgora ? 'color:#000; font-weight:500;' : 'color:#222;'}">
                 ${aplicarFiltroTexto(textoParaExibir)}
-            </div>
-        </div>`;
-});
+               
+            </div>     
+        </div>`;  // ${videoParaExibir ? `<div style="margin-top: 15px;">${gerarPlayerYouTube(videoParaExibir)}</div>` : ""}
+    
+    idadeAcumulada = idadeFim;
+    indiceLoop++;
+}
 
 // --- CAIXINHAS DOURADAS (VITRINE) ---
 let htmlCaixinhas = `<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 25px; border: 1px solid #ffffff;">`;
@@ -9688,7 +9686,24 @@ window.onload = function() {
         
 
 
+   <script>
+document.getElementById('btnVideo').addEventListener('click', function() {
+    const wrapper = document.getElementById('wrapperVideo');
+    const video = document.getElementById('videoExplicativo');
+    const btn = this;
 
+    if (wrapper.style.display === 'none') {
+        wrapper.style.display = 'block';
+        btn.classList.add('ativo');
+        btn.querySelector('span').innerText = '❌ Fechar Vídeo';
+    } else {
+        wrapper.style.display = 'none';
+        btn.classList.remove('ativo');
+        btn.querySelector('span').innerText = '🎥 Assistir Vídeo Introdutório';
+        video.pause(); // Pausa o vídeo automaticamente ao fechar para não ficar saindo som
+    }
+});
+</script> 
 
         
 <script>
@@ -9855,9 +9870,6 @@ function salvarTravaPerfil() {
     return true;
 }*/
 </script>
-
-
-
         
 </body>
 
