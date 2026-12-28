@@ -5691,28 +5691,32 @@ async function matrizVerificarGeneroEGerar(alvoId = "resultado-matriz-estudo") {
 }
 
 function matrizGerar(alvoId = "resultado-matriz-estudo") {
-    const destino = document.getElementById(alvoId);
+    const idIsolado = (alvoId === "resultado" || !alvoId)
+        ? "resultado-matriz-estudo"
+        : alvoId;
+
+    const destino = document.getElementById(idIsolado);
     if (!destino) return;
 
     const nomeEl = document.getElementById("nome");
     const dataEl = document.getElementById("data");
     const nomeAtual = (typeof nomeRaw !== "undefined" && nomeRaw)
         ? nomeRaw
-        : (nomeEl ? nomeEl.value : "");
+        : (nomeEl ? nomeEl.value.trim() : "");
     const dataAtual = (typeof dataRaw !== "undefined" && dataRaw)
         ? dataRaw
-        : (dataEl ? dataEl.value : "");
+        : (dataEl ? dataEl.value.trim() : "");[cite: 2]
 
     const base = matrizNomeNumeros(nomeAtual);
-    if (!base.length) return;
+    if (!base.length) return;[cite: 2]
 
     const partes = dataAtual.includes("-")
         ? dataAtual.split("-").reverse()
-        : dataAtual.split("/");
+        : dataAtual.split("/");[cite: 2]
     const dia = parseInt(partes[0], 10) || 1;
     const mes = parseInt(partes[1], 10) || 1;
     const ano = parseInt(partes[2], 10) || 1990;
-    const dataISO = `${ano}-${String(mes).padStart(2, "0")}-${String(dia).padStart(2, "0")}`;
+    const dataISO = `${ano}-${String(mes).padStart(2, "0")}-${String(dia).padStart(2, "0")}`;[cite: 2]
 
     const mVida = matrizPiramide(base);
     const mPes  = matrizPiramidePessoal(base, dia);
@@ -5721,39 +5725,164 @@ function matrizGerar(alvoId = "resultado-matriz-estudo") {
     const topoV = matrizTopo(mVida[0]);
     const crono = (typeof gerarCronogramaMestre === "function")
         ? gerarCronogramaMestre(topoV, dataISO)
-        : [];
+        : [];[cite: 2]
 
-console.table({
-    textosSintese: typeof window.textosSintese,
-    introsPiramides: typeof window.introsPiramides,
-    textosVida: typeof window.textosVida,
-    textosPessoal: typeof window.textosPessoal,
-    textosSocial: typeof window.textosSocial,
-    textosDestino: typeof window.textosDestino,
-    gerarSinteseFinal: typeof gerarSinteseFinal,
-    montarSecaoMatriz: typeof montarSecaoMatriz,
-    extrairEspeciais: typeof extrairEspeciaisSincronizadas,
-    extrairNegativas: typeof extrairNegativasSincronizadas,
-    extrairFinanceiro: typeof extrairFinanceiroSincronizado,
-    gerarLoopIntegrado: typeof gerarLoopIntegrado,
-    cronoLen: crono?.length ?? 0,
-    mVidaLen: mVida?.length ?? 0
-});
-    
-    destino.innerHTML = montarBlocoMatrizCompletoNoEstudo({
-        nomeRaw: nomeAtual,
-        dataISO,
-        mVida,
-        mPes,
-        mSoc,
-        mDes,
-        crono,
-        topoV
+    const origemTextos = window.textosMatrizAtivos || window;
+    const bancoSintese = origemTextos.textosSintese || window.textosSintese || {};
+    const introsPiramides = origemTextos.introsPiramides || window.introsPiramides || {};
+    const textosVida = origemTextos.textosVida || window.textosVida;
+    const textosPessoal = origemTextos.textosPessoal || window.textosPessoal;
+    const textosSocial = origemTextos.textosSocial || window.textosSocial;
+    const textosDestino = origemTextos.textosDestino || window.textosDestino;
+    const explicacoesObj = origemTextos.explicacoes || window.explicacoes || {};
+    const resultadoPotenciaObj = origemTextos.resultadoPotencia || window.resultadoPotencia || {};
+
+    console.table({
+        alvo: idIsolado,
+        textosSintese: typeof bancoSintese,
+        introsPiramides: typeof introsPiramides,
+        textosVida: typeof textosVida,
+        gerarSinteseFinal: typeof window.gerarSinteseFinal,
+        montarSecaoMatriz: typeof window.montarSecaoMatriz,
+        extrairEspeciais: typeof window.extrairEspeciaisSincronizadas,
+        extrairNegativas: typeof window.extrairNegativasSincronizadas,
+        extrairFinanceiro: typeof window.extrairFinanceiroSincronizado,
+        gerarLoopIntegrado: typeof window.gerarLoopIntegrado,
+        cronoLen: crono.length,
+        mVidaLen: mVida.length
     });
-}   
+
+    const conteudoMatriz = (typeof montarConteudoMatrizComIntros === "function")
+        ? montarConteudoMatrizComIntros({
+            nome: nomeAtual,
+            mVida,
+            mPes,
+            mSoc,
+            mDes,
+            crono,
+            topoV,
+            bancoSintese,
+            textosVida,
+            textosPessoal,
+            textosSocial,
+            textosDestino,
+            explicacoes: explicacoesObj,
+            resultadoPotencia: resultadoPotenciaObj,
+            introsPiramides
+        })
+        : "";
+
+    destino.dataset.isolado = "matriz";
+    destino.dataset.genero = (document.getElementById("generoTexto")?.value || "masculino").toLowerCase();
+    destino.innerHTML = `<div class="matriz-isolada-wrapper">${conteudoMatriz}</div>`;
+}
 
 
+function montarConteudoMatrizComIntros({
+    nome,
+    mVida,
+    mPes,
+    mSoc,
+    mDes,
+    crono,
+    topoV,
+    bancoSintese,
+    textosVida,
+    textosPessoal,
+    textosSocial,
+    textosDestino,
+    explicacoes = {},
+    resultadoPotencia = {},
+    introsPiramides = {}
+}) {
+    const vTopo = mVida[mVida.length - 1][0];
+    const pTopo = mPes[mPes.length - 1][0];
+    const sTopo = mSoc[mSoc.length - 1][0];
+    const dTopo = mDes[mDes.length - 1][0];
 
+    const htmlSintese = (typeof gerarSinteseFinal === "function")
+        ? gerarSinteseFinal(vTopo, pTopo, sTopo, dTopo, bancoSintese || {})
+        : "";
+
+    const introRegentes = `
+        <div class="separador-luxo"><div class="caixa-interna"><h2>As 4 Matrizes &amp; Regentes 🔱</h2></div></div>
+        <div class="page evitar-corte" style="padding: 20px 0;">
+            <div class="texto-res" style="font-size: 17px; line-height: 1.7; color: #333; text-align: justify;">
+                A <b>Matriz da Vida</b> indica o impacto factual; a <b>Pessoal</b>, o sentimento interno; a <b>Social</b>, a pressão do meio; e a <b>Destino</b>, as tendências de influência.
+            </div>
+        </div>`;
+
+    const htmlMatrizes = (typeof montarSecaoMatriz === "function")
+        ? [
+            montarSecaoMatriz("VIDA", mVida, textosVida, explicacoes.principal, resultadoPotencia.principal, introsPiramides?.vida?.intro, introsPiramides?.vida?.regente, nome),
+            montarSecaoMatriz("PESSOAL", mPes, textosPessoal, explicacoes.pessoal, resultadoPotencia.pessoal, introsPiramides?.pessoal?.intro, introsPiramides?.pessoal?.regente, nome),
+            montarSecaoMatriz("SOCIAL", mSoc, textosSocial, explicacoes.social, resultadoPotencia.social, introsPiramides?.social?.intro, introsPiramides?.social?.regente, nome),
+            montarSecaoMatriz("DESTINO", mDes, textosDestino, explicacoes.destino, resultadoPotencia.destino, introsPiramides?.destino?.intro, introsPiramides?.destino?.regente, nome)
+          ].join("")
+        : "";
+
+    const htmlEspDados = (typeof extrairEspeciaisSincronizadas === "function")
+        ? extrairEspeciaisSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV)
+        : "";
+
+    const blocoEspeciais = `
+        <div class="separador-luxo"><div class="caixa-interna"><h2>Sequências Especiais ⭐</h2></div></div>
+        <div class="page evitar-corte" style="padding: 20px 0;">
+            <div class="intro-secao-especial" style="background:#fff;border:1px solid #e6d5a8;border-radius:15px;padding:30px;line-height:1.7;color:#444;text-align:justify;">
+                <p>As <b>Sequências Especiais</b> funcionam como janelas de oportunidade complementares, cuja leitura depende da interação entre a Matriz da Vida e os demais pilares.</p>
+            </div>
+        </div>
+        <section class="page">${htmlEspDados}</section>`;
+
+    const htmlNegDados = (typeof extrairNegativasSincronizadas === "function")
+        ? extrairNegativasSincronizadas(mVida, mPes, mSoc, mDes, crono, topoV)
+        : "";
+
+    const blocoNegativas = `
+        <div class="separador-luxo"><div class="caixa-interna"><h2>Vulnerabilidades e Bloqueios ⚠️</h2></div></div>
+        <div class="page evitar-corte" style="padding: 20px 0;">
+            <div class="intro-secao-vulnerabilidade" style="background:#fff;border:1px solid #f5c2c2;border-radius:15px;padding:30px;line-height:1.7;color:#444;text-align:justify;">
+                <p>As <b>Sequências de Bloqueios</b> apontam pontos de resistência; sua intensidade muda conforme nascem na Vida, no Pessoal, no Social ou no Destino.</p>
+            </div>
+        </div>
+        <section class="page">${htmlNegDados}</section>`;
+
+    const htmlFinDados = (typeof extrairFinanceiroSincronizado === "function")
+        ? extrairFinanceiroSincronizado(mVida, mPes, mSoc, mDes, crono, topoV)
+        : "";
+
+    const blocoFinanceiro = htmlFinDados ? `
+        <div class="separador-luxo"><div class="caixa-interna"><h2>Fluxos Financeiros 💰</h2></div></div>
+        <div class="page evitar-corte" style="padding: 20px 0;">
+            <div class="intro-secao-financeira" style="background:#fff;border:1px solid #c8e6c9;border-radius:15px;padding:30px;line-height:1.7;color:#444;text-align:justify;">
+                <p>O potencial financeiro reflete a sincronia entre as matrizes e exige atenção a bloqueios próximos que possam drenar ganhos.</p>
+            </div>
+        </div>
+        <section class="page">${htmlFinDados}</section>` : "";
+
+    const htmlLoopDados = (typeof gerarLoopIntegrado === "function")
+        ? gerarLoopIntegrado(mVida, mPes, mSoc, mDes, crono)
+        : "";
+
+    const blocoPotencias = `
+        <div class="separador-luxo"><div class="caixa-interna"><h2>Ciclos de Potências Numéricas ✡︎</h2></div></div>
+        <div class="page evitar-corte" style="padding: 20px 0;">
+            <div class="intro-secao-premium" style="background:#fff;border:1px solid #e6d5a8;border-radius:12px;padding:30px;line-height:1.7;color:#333;text-align:justify;">
+                <p>A <b>Sinfonia das Quatro Matrizes</b> mostra quando há influência direta sobre a Matriz da Vida ou quando cada campo exige um ritmo próprio.</p>
+            </div>
+        </div>
+        <section class="page">${htmlLoopDados}</section>`;
+
+    return [
+        htmlSintese,
+        introRegentes,
+        htmlMatrizes,
+        blocoEspeciais,
+        blocoNegativas,
+        blocoFinanceiro,
+        blocoPotencias
+    ].join("");
+}
 
 
 
