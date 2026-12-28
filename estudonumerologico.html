@@ -1017,7 +1017,13 @@ input[type="text"], select {
 <!-- Script inicial marcado para evitar duplicação na primeira carga -->
 <script id="script-textos-dinamico" data-genero-matriz="masculino" src="textosmatriz.js"></script>
 
+<!-- 👇 ADICIONE O MOTOR DA MATRIZ AQUI (ANTES DO <script> PRINCIPAL COM gerar()) 👇 -->
+<script src="motorMatriz.js"></script>
+
 <div id="resultado" style="width: 100%; max-width: 810px; margin: 0 auto;"></div>
+
+<script>
+    // ... aqui dentro entra o restante do estudo e a função gerar() ...
 
 
     <script>
@@ -1245,18 +1251,95 @@ function matrizGerarPlayerYouTube(videoID) {
 
 function matrizVerificarGeneroEGerar(alvoId = "resultado-matriz-estudo") {
     const campoGenero = document.getElementById("generoTexto");
-    const formatoGenero = campoGenero ? campoGenero.value : "masculino";
-    const arquivoAlvo = (formatoGenero === "feminino") ? "textosfemininoMatriz.js" : "textosmatriz.js";
+    const formatoGenero = (campoGenero ? campoGenero.value : "masculino").toLowerCase().trim();
 
-    const scriptAntigo = document.getElementById("script-textos-dinamico");
-    if (scriptAntigo) scriptAntigo.remove();
+    const candidatos = (formatoGenero === "feminino")
+        ? ["textos-feminino-matriz.js", "textosfemininoMatriz.js"]
+        : ["textosmatriz.js"];
 
-    const scriptNovo = document.createElement("script");
-    scriptNovo.id = "script-textos-dinamico";
-    scriptNovo.src = `${arquivoAlvo}?v=${Date.now()}`;
-    scriptNovo.onload = () => matrizGerar(alvoId);
-    scriptNovo.onerror = () => alert("Erro ao carregar os textos da Matriz.");
-    document.head.appendChild(scriptNovo);
+    const scriptAtual = document.getElementById("script-textos-dinamico");
+    const jaTemBases =
+        typeof window.textosSintese !== "undefined" &&
+        typeof window.introsPiramides !== "undefined";
+
+    if (scriptAtual && scriptAtual.dataset.generoMatriz === formatoGenero && jaTemBases) {
+        if (typeof matrizGerar === "function") matrizGerar(alvoId);
+        return;
+    }
+
+    let frame = document.getElementById("frame-textos-matriz");
+    if (!frame) {
+        frame = document.createElement("iframe");
+        frame.id = "frame-textos-matriz";
+        frame.style.display = "none";
+        document.body.appendChild(frame);
+    }
+
+    let indice = 0;
+
+    const tentarCarregar = () => {
+        const arquivoAlvo = candidatos[indice];
+        if (!arquivoAlvo) {
+            console.error("Nenhum arquivo de textos da Matriz encontrado para:", formatoGenero);
+            return;
+        }
+
+        frame.onload = () => {
+            try {
+                const win = frame.contentWindow;
+                const chaves = [
+                    "textosSintese",
+                    "introsPiramides",
+                    "textosVida",
+                    "textosPessoal",
+                    "textosSocial",
+                    "textosDestino",
+                    "explicacoes",
+                    "resultadoPotencia"
+                ];
+
+                let carregouAlgo = false;
+                if (win) {
+                    chaves.forEach((chave) => {
+                        if (typeof win[chave] !== "undefined") {
+                            window[chave] = win[chave];
+                            carregouAlgo = true;
+                        }
+                    });
+                    window.textosMatrizAtivos = win;
+                }
+
+                if (!carregouAlgo && indice + 1 < candidatos.length) {
+                    indice++;
+                    tentarCarregar();
+                    return;
+                }
+
+                if (scriptAtual) {
+                    scriptAtual.dataset.generoMatriz = formatoGenero;
+                    scriptAtual.setAttribute("src", arquivoAlvo);
+                }
+
+                if (typeof matrizGerar === "function") matrizGerar(alvoId);
+            } catch (err) {
+                if (indice + 1 < candidatos.length) {
+                    indice++;
+                    tentarCarregar();
+                } else {
+                    console.error("Falha ao carregar textos da Matriz:", err);
+                }
+            }
+        };
+
+        frame.onerror = () => {
+            indice++;
+            tentarCarregar();
+        };
+
+        frame.src = `${arquivoAlvo}?v=${Date.now()}`;
+    };
+
+    tentarCarregar();
 }
 
 function matrizGerar(alvoId = "resultado-matriz-estudo") {
