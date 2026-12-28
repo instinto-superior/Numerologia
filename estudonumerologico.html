@@ -3884,33 +3884,66 @@ function gerarBlocoItem(titulo, resObjeto, chaveNoTexto) {
        
 
 function buscarVideoID(categoria, valor, genero) {
-    if (categoria === "equilibrio") return null; 
+    if (categoria === "equilibrio") return null;
 
-    // A variável 'BibliotecaVideos' está global ou dentro de 'textos'? 
-    // Como você me mostrou, ela parece ser global no arquivo de textos.
-    // Vamos verificar ambos os locais:
-    
-    // 1. TENTA NA BIBLIOTECA GLOBAL
-    if (typeof BibliotecaVideos !== 'undefined' && BibliotecaVideos[categoria]) {
-        if (BibliotecaVideos[categoria][valor]) {
-            return BibliotecaVideos[categoria][valor];
+    const gen = String(genero || "")
+        .toLowerCase()
+        .trim()
+        .startsWith("f") ? "feminino" : "masculino";
+
+    const bases = [
+        (typeof BibliotecaVideos !== "undefined") ? BibliotecaVideos : null,
+        window.BibliotecaVideos || null,
+        window.textos?.BibliotecaVideos || null,
+        window.textosEstudo?.BibliotecaVideos || null
+    ].filter(Boolean);
+
+    const extrairID = (entrada) => {
+        if (!entrada) return null;
+        if (typeof entrada === "string") return entrada.trim() || null;
+        if (typeof entrada === "object") {
+            return entrada.videoID || entrada.idVideo || entrada.video || entrada.id || null;
         }
+        return null;
+    };
+
+    // 1. Tenta em BibliotecaVideos (com e sem gênero)
+    for (const bib of bases) {
+        const catObj = bib[categoria] || bib[gen]?.[categoria];
+        if (!catObj) continue;
+
+        const direto = extrairID(catObj[valor] ?? catObj[String(valor)]);
+        if (direto) return direto;
+
+        const porGenero = extrairID(catObj[gen]?.[valor] ?? catObj[gen]?.[String(valor)]);
+        if (porGenero) return porGenero;
     }
 
-    // 2. BACKUP: TENTA NO OBJETO 'textos' (caso esteja lá dentro)
-    if (typeof textos !== 'undefined' && textos.BibliotecaVideos && textos.BibliotecaVideos[categoria]) {
-        return textos.BibliotecaVideos[categoria][valor] || null;
+    // 2. Backups em textos / globais do Estudo
+    const fontesTexto = [
+        (typeof textos !== "undefined") ? textos : null,
+        window.textos || null,
+        window.textosEstudo || null,
+        window.textosNumerologicos || null
+    ].filter(Boolean);
+
+    for (const src of fontesTexto) {
+        const cat = src[categoria];
+        if (!cat) continue;
+
+        const id1 = extrairID(cat[valor] ?? cat[String(valor)]);
+        if (id1) return id1;
+
+        const id2 = extrairID(cat[gen]?.[valor] ?? cat[gen]?.[String(valor)]);
+        if (id2) return id2;
     }
 
-    // 3. BACKUP ANTIGO: Tenta buscar no formato antigo dos textos
-    if (typeof textos !== 'undefined' && textos[categoria] && textos[categoria][valor]) {
-        const item = textos[categoria][valor];
-        if (typeof item === 'object' && item.videoID) {
-            return item.videoID;
-        }
+    const globalCat = window[categoria];
+    if (globalCat && typeof globalCat === "object") {
+        const idGlobal = extrairID(globalCat[valor] ?? globalCat[gen]?.[valor]);
+        if (idGlobal) return idGlobal;
     }
 
-    console.warn(`DEBUG: Nenhum vídeo encontrado para ${categoria}[${valor}]`);
     return null;
 }
 
