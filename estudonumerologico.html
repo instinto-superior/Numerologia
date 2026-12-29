@@ -6361,8 +6361,8 @@ html += `
 
     
     html += '<div id="tela-Capa" class="conteudo-aba">'; 
-    const idVideocapa = "CQ1bcGIcX_w"; 
-html += renderizarBlocoComVideo(`<div class="container-master">
+  
+html += `<div class="container-master">
     <div id="capa-numerologica" style="
             width: 210mm; 
             height: 297.1mm; 
@@ -6413,7 +6413,7 @@ html += renderizarBlocoComVideo(`<div class="container-master">
     </div>
 
     <div id="conteudo-relatorio" style="background: #ffffff; width: 210mm; min-height: 297mm; box-sizing: border-box;"></div></div>
-`,idVideocapa); 
+`,
 
  
 html += '</div>';
@@ -6685,10 +6685,9 @@ html += `
 
 </div>`;
 
-const idVideoOrigemEmbaralhado = "bmFOdmhBYmhncFk";
-const idVideoOrigemFinal = idVideoOrigemEmbaralhado ? atob(idVideoOrigemEmbaralhado) : null;
 
-html += renderizarBlocoComVideo(`
+
+html += `
 <div class="page evitar-corte" style="padding: 40px; font-family: 'Segoe UI', sans-serif;">
 
     <div style="text-align:center; border-bottom:2px solid #827108; padding-bottom:20px; margin-bottom:30px;">
@@ -6726,13 +6725,12 @@ html += renderizarBlocoComVideo(`
         [ 03 / 03 - O MÉTODO INSTINTO SUPERIOR ]
     </p>
 
-</div>`, idVideoOrigemFinal);
+</div>`, 
 
 
 
 // --- SEÇÃO COMPLEMENTAR: HISTÓRIA DOS PADRÕES, ASTROLOGIA E SISTEMATIZAÇÃO MODERNA ---
-const idVideoHistoriaEmbaralhado = "bmFOdmhBYmhncFk";
-const idVideoHistoriaFinal = idVideoHistoriaEmbaralhado ? atob(idVideoHistoriaEmbaralhado) : null;
+
 tituloBonito = "A História dos Padrões, a Astrologia e a Numerologia Moderna";
 
 html += `
@@ -6742,7 +6740,7 @@ html += `
     </div>
 </div>`;
 
-html += renderizarBlocoComVideo(`
+html += `
 <div class="page evitar-corte" style="padding: 40px; font-family: 'Segoe UI', sans-serif;">
 
     <div style="text-align:center; border-bottom:2px solid #827108; padding-bottom:20px; margin-bottom:30px;">
@@ -6785,12 +6783,11 @@ html += renderizarBlocoComVideo(`
     </div>
 
 </div>
-`, idVideoHistoriaFinal);
+`, 
     
 
 // --- SEÇÃO: COMO CADA CÁLCULO DO MAPA É FEITO E O QUE ELE REVELA ---
-const idVideoMecanicaEmbaralhado = "bmFOdmhBYmhncFk";
-const idVideoMecanicaFinal = idVideoMecanicaEmbaralhado ? atob(idVideoMecanicaEmbaralhado) : null;
+
 tituloBonito = "A Mecânica dos Resultados do Mapa";
 
 html += `
@@ -6800,7 +6797,7 @@ html += `
     </div>
 </div>`;
 
-html += renderizarBlocoComVideo(`
+html += `
 <div class="page evitar-corte" style="padding: 40px; font-family: 'Segoe UI', sans-serif;">
 
     <div style="text-align:center; border-bottom:2px solid #827108; padding-bottom:20px; margin-bottom:30px;">
@@ -6908,10 +6905,9 @@ html += renderizarBlocoComVideo(`
     </div>
 
 </div>
-`, idVideoMecanicaFinal);
+`, 
     
-const idVideoDirecaoEmbaralhado = "bmFOdmhBYmhncFk"; 
-const idVideoDirecaoFinal = idVideoDirecaoEmbaralhado ? atob(idVideoDirecaoEmbaralhado) : null; 
+
 
         tituloBonito = " Direcionamento da sua Jornada";    
 html += `
@@ -6921,7 +6917,7 @@ html += `
     </div>
 </div>`;    
 
-html += renderizarBlocoComVideo(`
+html += `
 <div class="page" style="display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 50px 40px; min-height: 800px;">
     
     <div style="text-align: center; max-width: 800px;">
@@ -6985,11 +6981,10 @@ html += renderizarBlocoComVideo(`
         </div>
     </div>
 </div>
-`,idVideoDirecaoFinal);
+`,
 
     
-const idVideoNomesEmbaralhado = "bmFOdmhBYmhncFk"; 
-const idVideoNomesFinal = idVideoNomesEmbaralhado ? atob(idVideoNomesEmbaralhado) : null; 
+
 TituloBonito = "Os Nomes que Acompanham a Sua Jornada";
 html += `
 <div class="separador-luxo">
@@ -6998,7 +6993,7 @@ html += `
     </div>
 </div>`;
 
-html += renderizarBlocoComVideo(`
+html += `
 <div class="estudo-numerologico-texto" style="max-width: 850px; margin: 0 auto; padding: 20px; line-height: 1.8; color: #333; font-family: sans-serif;">
 
     <div style="text-align: center; margin-bottom: 45px;">
@@ -7057,7 +7052,7 @@ html += renderizarBlocoComVideo(`
 
     <div style="margin-bottom:50px;"></div>
 
-</div>`,idVideoNomesFinal);
+</div>`,
     
  html += '</div>';  
 html += '</div>';
@@ -7298,10 +7293,7 @@ html += `
         <p style="text-align: center; color: #d4af37; margin-bottom: 20px;">Todos os vídeos do seu mapa reunidos em um só lugar:</p>
 
         <div id="central-videos-organizada">
-            <section class="secao-videos">
-                <h3>Clipes</h3>
-                <div id="grid-videos-intro" class="grid-videos-secao"></div>
-            </section>
+ 
 
             <section class="secao-videos">
                 <h3>Vídeos — Estrutura Natural</h3>
@@ -7318,10 +7310,7 @@ html += `
                 <div id="grid-videos-matriz" class="grid-videos-secao"></div>
             </section>
 
-            <section class="secao-videos">
-                <h3>Clipes Especiais</h3>
-                <div id="grid-videos-clipes" class="grid-videos-secao"></div>
-            </section>
+
         </div>
     </div>
 </div>`;
@@ -7350,10 +7339,9 @@ if (nomeSocialValor !== "") {
     const tImp = textos.nomeSocial.impressao[res.social.influencia];
     const tPer = textos.nomeSocial.personalidade[res.social.personalidade];
 
-    const idVideoSocialEmbaralhado = "bmFOdmhBYmhncFk";
-    const idVideoSocialFinal = decodificarBase64Seguro(idVideoSocialEmbaralhado);
 
-    html += renderizarBlocoComVideo(`
+
+    html += `
      <div class="page" style="height: 100vh; max-height: 1120px; padding: 20px; box-sizing: border-box; overflow: hidden; page-break-before: always; display: flex; flex-direction: column;">
         <div class="separador-luxo" style="margin-bottom: 10px;">
             <div class="caixa-interna">
@@ -7398,7 +7386,7 @@ if (nomeSocialValor !== "") {
             </div>
         </div>
     </div>
-    `, idVideoSocialFinal);
+    `, 
 }
 
 // --- BLOCO 2: NOVA ASSINATURA ---
