@@ -2962,13 +2962,13 @@ momentos: {
      conteudo:`<h3>2º Momento 2 - Diplomacia e Parcerias Estratégicas</h3><br>
    <p style="margin-bottom: 20px;">O segundo momento decisivo é marcado por uma diplomacia estratégica refinada, pelo fortalecimento de parcerias leais e pela busca constante por um equilíbrio produtivo em todas as suas relações, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Diferente de fases anteriores onde a ação isolada poderia ser o foco, agora você alcançará resultados muito mais expressivos e lucrativos por meio da cooperação inteligente e da habilidade mestre de saber ouvir. Trata-se de um período de "ouro" para consolidar relações afetivas duradouras, parcerias profissionais de alto nível e alianças baseadas em uma confiança mútua inquebrável.</p>
    <p style="margin-bottom: 20px;">Você aprenderá a perceber as nuances mais sutis nas comunicações e a confiar plenamente em sua intuição ao avaliar pessoas e cenários de mercado, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A força deste momento reside na combinação perfeita entre sensibilidade humana e firmeza ética, permitindo que você navegue por ambientes competitivos com a elegância de quem sabe harmonizar interesses divergentes. O progresso nesta fase tende a ocorrer de forma gradual, porém extremamente consistente e segura, sustentado pelo seu tato social impecável e por uma paciência estratégica que se tornará seu maior diferencial competitivo no longo prazo.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "X0hNSkt5S1RSUXc "
     },
   3: {
      conteudo:`<h3>2º Momento 3 - Expansão Criativa e Presença Social</h3><br>
    <p style="margin-bottom: 20px;">Este segundo momento decisivo representa um período de expansão gloriosa da sua comunicação, criatividade e presença social, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O ambiente ao seu redor a incentivará a demonstrar seus talentos de forma muito mais visível, profissional e magnética, permitindo que suas habilidades expressivas se transformem em oportunidades financeiras e profissionais concretas. É uma fase de crescimento explosivo em áreas que exijam carisma, como vendas, artes, marketing, oratória ou qualquer activity que envolva o encantamento de pessoas e a construção de uma imagem pública forte.</p>
    <p style="margin-bottom: 20px;">Você atrairá novos contatos influentes, amizades poderosas e frequentará ambientes sociais dinâmicos que ampliarão seus horizontes, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Aproveitar essa fase de expansão sem perder o foco nos seus objetivos maiores será a chave para consolidar resultados que durem por décadas. O seu entusiasmo natural e a leveza de espírito funcionarão como ímãs para a sorte e a prosperidade, ampliando sua capacidade de inspirar equipes e motivar multidões. Ao final deste ciclo, você terá construído uma rede de contatos vasta e uma reputação de ser uma mulher que traz luz, criatividade e soluções vibrantes para qualquer projeto.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "ZlhiVDFaNmxZVQ "
     },
   4: {
      conteudo:`<h3>2º Momento 4 - Estabilidade e Construção de Patrimônio</h3><br>
