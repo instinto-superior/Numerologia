@@ -2956,7 +2956,7 @@ momentos: {
      conteudo:`<h3>2º Momento 1 - Liderança Estratégica e Autonomia</h3><br>
    <p style="margin-bottom: 20px;">Neste segundo momento decisivo, você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, entra em uma fase de liderança plena e vigorosa, onde a vida a convoca para assumir a dianteira de projetos ambiciosos e inovadores. Este já não é um tempo de seguir trilhas abertas por terceiros, mas sim de atuar como a mente estratégica e a força motriz que inaugura novos caminhos em sua carreira e vida pessoal. Você sentirá uma força interna renovada para se desvincular de parcerias, métodos ou dependências que já não contribuem para o seu crescimento, agindo com uma autonomia cortante e uma determinação inabalável para imprimir sua marca no mundo.</p>
    <p style="margin-bottom: 20px;">A originalidade e o pioneirismo tornam-se suas marcas dominantes neste período, exigindo que você confie cegamente na própria visão, mesmo quando ela desafiar o senso comum ao seu redor, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Não tema os momentos de isolamento que a liderança de alto nível pode exigir; o sucesso nesta etapa depende exclusivamente da sua coragem de agir antes de todos os outros. É um período extraordinariamente propício para fundar empreendimentos, promover mudanças radicais em sua trajetória profissional ou assumir cargos de alta responsabilidade. Ao atender a esse chamado, você demonstrará uma capacidade de realização individual única, consolidando uma reputação associada à inovação, à coragem e ao sucesso conquistado por mérito próprio.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "TDZEYUlLYmdERTQ "
     },
   2: {
      conteudo:`<h3>2º Momento 2 - Diplomacia e Parcerias Estratégicas</h3><br>
