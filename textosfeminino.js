@@ -2974,37 +2974,37 @@ momentos: {
      conteudo:`<h3>2º Momento 4 - Estabilidade e Construção de Patrimônio</h3><br>
    <p style="margin-bottom: 20px;">O segundo momento decisivo concentra uma energia poderosa na sua estabilidade, na construção de um patrimônio sólido e na organização impecável da sua vida material e familiar, <strong>MASCULINO-FEMININO-NEUTRO</strong>. As circunstâncias do destino exigem que você organize seus processos com uma disciplina férrea e uma visão de longo prazo, fortalecendo as estruturas que trarão segurança e continuidade para você e para os seus. Este é o momento de "fincar raízes" profundas e garantir que o solo onde você pisa seja firme e próspero.</p>
    <p style="margin-bottom: 20px;">Este período favorece decisões de alto impacto relacionadas à sua carreira, à aquisição de bens duráveis ou à consolidação de projetos estruturais complexos, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O progresso não virá por sorte, mas por meio da sua perseverança inabalável, do seu método infalível e da sua dedicação constante aos detalhes que outros negligenciam. Ao final desta etapa, você perceberá resultados tangíveis e extremamente robustos, provenientes do esforço honesto aplicado dia após dia. Sua imagem será a de uma mulher de confiança absoluta, capaz de gerir recursos com maestria e de oferecer segurança a todos que dependem de sua gestão.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "X25taHR2UnVIbHM "
     },
   5: {
      conteudo:`<h3>2º Momento 5 - Renovação, Mudança e Versatilidade</h3><br>
    <p style="margin-bottom: 20px;">Este segundo momento decisivo traz um impulso irresistível de mudança, renovação e quebra de padrões obsoletos, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Caso sua rotina anterior pareça limitada, monótona ou estagnada, agora surgirão stimuli poderosos para explorar novos mercados, tecnologias de ponta, ambientes geográficos diferentes ou estilos de vida inovadores. Você sentirá uma motivação vibrante para viajar, aprender habilidades disruptivas ou experimentar direções profissionais que antes pareciam arriscadas demais.</p>
    <p style="margin-bottom: 20px;">Sua adaptabilidade torna-se sua qualidade mais essencial e lucrativa neste período, pois as melhores oportunidades surgirão de forma inesperada e exigirão uma resposta rápida, <strong>MASCULINO-FEMININO-NEUTRO</strong>. A capacidade de abandonar o "velho" com gratidão e abrir espaço para o "novo" com entusiasmo permitirá que você aproveite plenamente a energia transformadora desta fase. Você se tornará uma mulher muito mais versátil, cosmopolita e preparada para lidar com a volatilidade do mundo moderno, transformando cada mudança em um degrau para uma liberdade pessoal e profissional sem precedentes.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "TXZCXzc5VTBjdDg "
     },
   6: {
      conteudo:`<h3>2º Momento 6 - Equilíbrio Afetivo e Responsabilidade Social</h3><br>
    <p style="margin-bottom: 20px;">O segundo momento decisivo direciona sua atenção e energia para a qualidade das suas relações afetivas, para suas responsabilidades familiares e para o equilíbrio emocional em todos os seus ambientes de convivência, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você assumirá, quase naturalmente, um papel central de liderança benevolente na organização e na harmonia de seus círculos familiares ou comunitários, agindo como o elo que mantém todos unidos e protegidos.</p>
    <p style="margin-bottom: 20px;">Este período valoriza imensamente atitudes de cuidado, justiça social e responsabilidade ética, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Atividades ligadas ao ensino, à orientação de pessoas, à saúde ou ao apoio psicológico podem ganhar um destaque inesperado em sua trajetória. Sua capacidade de promover o equilíbrio nas relações interpessoais e de criar ambientes acolhedores será sua característica mais admirada. Ao final desta fase, você terá consolidado um senso de propósito profundo, entendendo que seu sucesso material ganha um significado muito maior quando está a serviço do bem-estar e da felicidade daqueles que a cercam.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "UTBCeE1EVnRLcjQ "
     },
   7: {
      conteudo:`<h3>2º Momento 7 - Especialização e Aprofundamento Intelectual</h3><br>
    <p style="margin-bottom: 20px;">Neste segundo momento decisivo, a vida a direciona para um aprofundamento intelectual rigoroso e para a busca de um conhecimento especializado de alto nível, <strong>MASCULINO-FEMININO-NEUTRO</strong>. As circunstâncias do destino favorecerão períodos de estudo intenso, pesquisa científica ou reflexão filosófica e espiritual, reduzindo drasticamente o seu interesse por atividades superficiais ou puramente sociais. É o tempo de se tornar uma expert, uma mestre ou uma autoridade técnica respeitada em seu campo de atuação.</p>
    <p style="margin-bottom: 20px;">Esta é a fase ideal para desenvolver um pensamento analítico sofisticado, dedicar-se à produção intelectual ou à investigação de verdade ocultas, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O foco absoluto está na qualidade técnica e na compreensão profunda dos temas estudados, ignorando distrações triviais. Sua mente estará mais aguçada do que nunca, permitindo que você enxergue padrões e soluções que ninguém mais consegue ver. Ao final deste ciclo, você alcançará um nível de clareza mental e especialização que a colocará em um patamar diferenciado de respeito profissional e paz de espírito, fundamentado na rocha do saber verdadeiro.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "X29NWi1qdDJrczA "
     },
   8:{
      conteudo: `<h3>2º Momento 8 - Gestão de Recursos e Autoridade Profissional</h3><br>
    <p style="margin-bottom: 20px;">O segundo momento decisivo representa uma fase de expansão financeira potente, crescimento profissional acelerado e um aumento significativo de suas responsabilidades executivas, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você será chamada a lidar com decisões de alto nível envolvendo grandes recursos financeiros, liderança de equipes complexas ou a gestão de projetos de relevância nacional ou internacional. É o seu momento de "poder" no mundo prático, exigindo uma postura de comando serena e eficiente.</p>
    <p style="margin-bottom: 20px;">Este período exige de você uma disciplina absoluta, um senso estratégico impecável e um equilíbrio constante entre a ambição legítima e a ética profissional, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Quando bem conduzido, este ciclo permite consolidar uma posição de influência e uma estabilidade material que servirá de base para o resto da sua vida. Sua autoridade será reconhecida não apenas pelo cargo que ocupa, mas pela competência administrativa e pela responsabilidade social com que gere seus negócios e sua carreira, transformando sua visão em prosperidade tangível para você e para a sociedade.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "djNIa0hpdlhFOG8 "
     },
   9: {
      conteudo:`<h3>2º Momento 9 - Humanitarismo e Conclusão de Ciclos</h3><br>
    <p style="margin-bottom: 20px;">Este segundo momento decisivo possui uma natureza humanitária profunda e uma energia de conclusão de ciclos importantes em sua vida, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você sentirá um impulso irresistível para contribuir com causas sociais, projetos culturais ou iniciativas voltadas ao bem coletivo, entendendo que seu papel no mundo vai muito além do acúmulo individual. As experiências desta fase ampliarão dramaticamente sua compreensão sobre a interdependência humana e a responsabilidade social.</p>
   <p style="margin-bottom: 20px;">Durante este período, alguns ciclos de amizades, trabalhos ou estilos de vida que já não servem ao seu propósito maior podem chegar ao fim de forma natural, abrindo espaço para novas etapas muito mais alinhadas com seus valores espirituais e éticos, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O reconhecimento que surgirá agora estará diretamente ligado à contribuição positiva e ao impacto que você oferece ao seu entorno. Ao concluir este ciclo, você terá transformado sua percepção sobre sucesso, sentindo a plenitude de quem vive com propósito e deixa um rastro de luz, tolerância e sabedoria por onde passa.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "T0NTVkl5YVpNbmc "
     },
 11: {
      conteudo:`<h3>2º Momento 11 - A Liderança Carismática e o Despertar das Massas</h3><br>
