@@ -3069,19 +3069,19 @@ momentos: {
      conteudo:`<h3>3º Momento 1 - Renovação e Vitalidade Independente</h3><br>
   <p style="margin-bottom: 20px;">No seu terceiro momento decisivo, você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, experimenta uma renovação total e vigorosa da sua energia vital e dos seus propósitos de vida. Justamente no período em que muitos escolhem a inatividade ou o conformismo, você sentirá um forte impulso para começar algo inteiramente novo, desafiador e revolucionário em sua trajetória. É uma fase de pioneirismo maduro, que traz um entusiasmo contagiante e uma vitalidade que permite a você liderar com a força da juventude aliada à sabedoria da experiência, agindo com uma autonomia soberana que não aceita ser colocada em segundo plano.</p>
   <p style="margin-bottom: 20px;">Você não aceitará ficar na sombra ou viver apenas das glórias do passado, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua liderança agora será baseada na autoridade natural que décadas de vivência lhe proporcionaram, tornando sua presença poderosa e influente em todos os seus círculos de convivência. É o momento perfeito para lançar projetos autorais que sempre foram sonhos individuais, ou para assumir a frente de movimentos que exijam coragem, inovação e pulso firme. Ao agir com essa independência, você mostrará ao mundo que sua força de vontade continua intacta e que o seu espírito de superação permanece como o motor principal da sua existência.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "dXcyTzA0VDE2WE0 "
     },
   2: {
      conteudo:`<h3>3º Momento 2 - Serenidade e Colheita Diplomática</h3><br>
   <p style="margin-bottom: 20px;">O seu terceiro momento decisivo é marcado por uma suavidade profunda, pela paz conquistada nas relações e por uma colheita diplomática significativa em sua vida, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você passará a valorizar a companhia de amizades leais, da parceria afetiva e das relações familiares acima de qualquer ambição material desenfreada, agindo como o elo de ligação vital que mantém a união de todo o grupo. É uma fase de profunda serenidade, onde os conflitos e as arestas do passado se dissolvem naturalmente através da sua imensa sabedoria em ouvir, compreender e perdoar.</p>
   <p style="margin-bottom: 20px;">Você será constantemente procurado(a) como a grande voz mediadora em ambientes familiares ou sociais, pois as pessoas confiarão cegamente em seu julgamento equilibrado e em seu tato social refinado, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O sucesso agora virá através da paciência e da receptividade, demonstrando que a gentileza é, na verdade, a forma mais elevada de poder na maturidade. Você descobrirá que ser um ponto de apoio emocional representa uma das missões mais gratificantes desta fase, e que a harmonia cultivada com tanto zelo garantirá a você uma maturidade tranquila, cercada de respeito e apoio mútuo.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "ZVRSWVRWTnNjOTA "
     },
   3: {
      conteudo:`<h3>3º Momento 3 - Celebração e Expressão Criativa</h3><br>
   <p style="margin-bottom: 20px;">Este terceiro momento decisivo para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, é um período de celebração vibrante, popularidade renovada e uma intensa expressão criativa que se torna seu cartão de visitas. Você poderá ser muito requisitado(a) socialmente, tornando-se uma presença magnética em encontros, eventos e círculos culturais. É o tempo ideal para se dedicar a escrever suas memórias, atuar em atividades artísticas ou simplesmente viajar pelo prazer de conhecer novas culturas, compartilhando sua visão otimista e brilhante sobre a existência humana.</p>
   <p style="margin-bottom: 20px;">Você contagiará as gerações mais jovens com seu entusiasmo e seu senso de humor refinado, agindo como un verdadeiro farol de alegria, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua mente estará mais criativa, leve e aberta a novos aprendizados do que nunca, permitindo que você expresse as experiências acumuladas ao longo dos anos com uma eloquência fascinante. Aproveite cada instante para brilhar e desfrutar dos prazeres sociais, pois o mundo demonstra um interesse genuíno em ouvir sua voz e aprender com la leveza da sua alma e a riqueza da sua bagagem de vida.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "U3I2eEFOTWpKWU0 "
     },
   4: {
      conteudo:`<h3>3º Momento 4 - Segurança do Legado e Estabilidade</h3><br>
