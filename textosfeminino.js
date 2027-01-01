@@ -3087,37 +3087,37 @@ momentos: {
      conteudo:`<h3>3º Momento 4 - Segurança do Legado e Estabilidade</h3><br>
   <p style="margin-bottom: 20px;">O seu terceiro momento decisivo foca intensamente na segurança material definitiva, na preservação do seu legado e no respeito profundo às tradições e à ordem, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você se dedicará com vigor a organizar seu patrimônio e a garantir que todas as estruturas construídas ao longo de uma vida permaneçam firmes e prósperas para o futuro das próximas gerações. É uma fase de grande respeitabilidade social, onde você passa a ser visto(a) como o(a) guardião(ã) de valores fundamentais e da integridade estrutural da sua linhagem.</p>
   <p style="margin-bottom: 20px;">Você poderá se envolver em atividades ligadas à gestão de bens, administração de propriedades ou qualquer área que exija um olhar rigoroso, técnico e disciplinado sobre a realidade, <strong>MASCULINO-FEMININO-NEUTRO</strong>. O esforço consciente continuará sendo sua ferramenta de realização, mas agora com a calma de quem já conhece todos os atalhos e armadilhas do caminho. Sua maior satisfação virá da contemplação da solidez absoluta de tudo o que foi construído, sentindo o orgulho de ter sido o alicerce inabalável sobre o qual sua família e seus projetos se sustentam.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "Z0dBVDNpQW9BMTA "
     },
   5: {
      conteudo:`<h3>3º Momento 5 - Liberdade e Rejuvenescimento Mental</h3><br>
   <p style="margin-bottom: 20px;">Este terceiro momento decisivo para você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, traz uma quebra libertadora na rotina da maturidade e um desejo intenso de continuar explorando as novidades incessantes do mundo moderno. Você poderá decidir mudar radicalmente de estilo de vida, investir em experiências de viagem audaciosas ou mergulhar em novas tecnologias e filosofias contemporâneas com uma curiosidade totalmente renovada. É um período de rejuvenescimento mental e de libertação de antigas obrigações que já pesavam demais em seus ombros.</p>
   <p style="margin-bottom: 20px;">Você será o exemplo vivo de que a alma não possui idade e de que a vida é um movimento contínuo que merece ser explorado até o último instante, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua capacidade de adaptação será sua ferramenta essencial para manter a conexão com um mundo em constante transformação, impedindo que você se sinta ultrapassado(a). Aproveite para explorar novos lugares, expandir horizontes e se permitir o luxo da incerteza. Ao concluir esta fase, você terá acumulado uma coleção de vivências tão rica que transformará sua trajetória em uma história de liberdade e coragem admiráveis.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "LWxpZUlzRURTeE0 "
     },
   6: {
      conteudo:`<h3>3º Momento 6 - Serviço Amoroso e Referência Familiar</h3><br>
   <p style="margin-bottom: 20px;">O seu terceiro momento decisivo é voltado para o serviço amoroso, para a harmonia doméstica e para a beleza em sua forma mais madura, generosa e acolhedora, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você assumirá naturalmente o papel de referência emocional suprema dentro do seu grupo, tornando-se o ponto de união entre diferentes gerações e a presença mais procurada quando há necessidade de conforto e justiça. É uma fase de profunda e gratificante dedicação ao bem-estar coletivo.</p>
   <p style="margin-bottom: 20px;">Você investirá tempo e energia na criação de ambientes harmoniosos, no cuidado zeloso com as pessoas próximas e no fortalecimento de vínculos afetivos que resistiram ao tempo, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua responsabilidade será exercida de forma fluida, promovendo a reconciliação e o entendimento onde antes havia discórdia. A influência que você exerce nesta fase gera um ambiente pacífico e equilibrado não apenas para os outros, mas principalmente para você, que colherá o amor incondicional e a gratidão de todos que foram tocados pela sua bondade e pelo seu senso de dever familiar.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "Wi1PZkdXeWNoU2s "
     },
   7: {
      conteudo:`<h3>3º Momento 7 - Sabedoria, Silêncio e Profundidade</h3><br>
   <p style="margin-bottom: 20px;">Neste terceiro momento decisivo, você, <strong>MASCULINO-FEMININO-NEUTRO</strong>, se volta intensamente para a busca interior, para o silêncio reflexivo e para a conexão com conhecimentos profundos e transcendentais. É o período ideal para a dedicação total ao estudo, à escrita acadêmica ou espiritual, e à reflexão filosófica. Você valorizará períodos de isolamento produtivo, buscando compreender os aspectos mais sutis e ocultos da existência humana, longe do ruído e das distrações do mundo material.</p>
   <p style="margin-bottom: 20px;">Você passará a ser visto(a) como uma referência de sabedoria e profundidade de pensamento, alguém cuja palavra oferece reflexões valiosas e soluções enigmáticas para os dilemas alheios, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua intuição torna-se sua faculdade mais aguçada, conduzindo-o(a) a descobertas importantes sobre sua própria alma e sobre o funcionamento do universo. Não haverá mais a necessidade de seguir expectativas externas ou sociais; seu propósito nesta fase está no aprofundamento da clareza espiritual e na conquista de uma paz interior que só os buscadores sinceros conseguem alcançar.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "RTNpZER6MWVwTkU "
     },
   8: {
      conteudo:`<h3>3º Momento 8 - Autoridade Consolidada e Gestão Estratégica</h3><br>
   <p style="margin-bottom: 20px;">O seu terceiro momento decisivo representa uma fase de colheita material poderosa, autoridade consolidada e uma liderança estratégica exercida com a maestria que só a maturidade permite, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você ocupará posições de grande respeito em conselhos diretivos, estruturas familiares ou corporativas, atuando com a segurança de quem possui o mapa completo da situação. É o período de usufruir plenamente do reconhecimento e do prestígio construídos com décadas de esforço e planejamento.</p>
   <p style="margin-bottom: 20px;">Você utilizará essa posição de influência para impactar decisões importantes e promover melhorias significativas em projetos de larga escala, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Sua habilidade de gestão e organização financeira continuará sendo sua marca registrada, mas agora com um foco maior na eficiência e na perpetuidade dos bens. O respeito que você recebe será acompanhado por uma confiança inabalável por parte de seus pares e subordinados, consolidando sua imagem como uma figura de poder estabilizador e sucesso material incontestável.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "a0RnWXBqSXFpd2c "
     },
   9: {
      conteudo:`<h3>3º Momento 9 - Visão Universal e Legado Humanitário</h3><br>
   <p style="margin-bottom: 20px;">Este terceiro momento decisivo representa uma etapa de desapego consciente, visão universal e uma dedicação apaixonada a valores que transcendem seus interesses individuais, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Você sentirá uma conexão espiritual e emocional muito forte com causas humanitárias, buscando contribuir para algo muito maior do que sua própria trajetória pessoal. É uma fase marcada pela generosidade absoluta e pelo desejo de compartilhar sua sabedoria acumulada com o mundo.</p>
   <p style="margin-bottom: 20px;">Você olhará para o passado com uma compreensão profunda e uma serenidade invejável, valorizando cada erro e acerto como parte de um plano maior, <strong>MASCULINO-FEMININO-NEUTRO</strong>. Seu sucesso agora é medido pelo impacto positivo e transformador que você causa na vida das pessoas e da sociedade. Sua presença inspirará muitos a buscarem caminhos mais conscientes e éticos. Ao concluir este ciclo, você sentirá a plenitude da paz interior e a glória de uma missão cumprida dentro da vasta experiência humana, deixando um rastro de luz e compaixão.</p>`,
-  videoID: "F8bg1CTQ9HI "
+  videoID: "Vk9sNk1DNWpwems "
     },
   11: {
      conteudo:`<h3>3º Momento 11 - A Maestria da Sabedoria Revelada e o Conselheiro Visionário</h3><br>
